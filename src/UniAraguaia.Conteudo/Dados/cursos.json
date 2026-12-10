@@ -1,0 +1,620 @@
+[
+  {
+    "nome": "Administração",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Administração da UniAraguaia visa formar administradores capacitados para enfrentar as exigências do mercado de trabalho.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=317"
+    },
+    "professores": 10,
+    "emblema": "img/emblemas/presencial-administracao.webp"
+  },
+  {
+    "nome": "Arquitetura e Urbanismo",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "5 anos - 10 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso visa desenvolver conhecimento para que o futuro profissional atue de forma eficiente no mercado de trabalho, tanto no âmbito do Macro (urbano) como no Micro (edifício), através de uma sólida formação de profissional generalista.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=276"
+    },
+    "professores": 11,
+    "emblema": "img/emblemas/presencial-arquitetura-e-urbanismo.webp"
+  },
+  {
+    "nome": "Biomedicina",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Biomedicina da UniAraguaia tem como compromisso formar profissionais altamente capacitados, de acordo com as diretrizes da Resolução CNE/CES nº 2 de 18/02/2003.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=398"
+    },
+    "professores": 15,
+    "emblema": "img/emblemas/presencial-biomedicina.webp"
+  },
+  {
+    "nome": "Ciências Contábeis",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Ciências Contábeis tem como objetivo formar profissionais com atuação na área da Ciência Contábil e que tenham capacitações técnicas e humanas.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=320"
+    },
+    "professores": 10,
+    "emblema": "img/emblemas/presencial-ciencias-contabeis.webp"
+  },
+  {
+    "nome": "Direito",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "5 anos - 10 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Direito da UniAraguaia é inovador e foi idealizado para promover o acesso à educação e graduar pessoas com autonomia para seguir em uma das carreiras jurídicas ou se tornar um pesquisador e promover o material científico necessário para o desenvolvimento e aprimoramento da justiça.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=324"
+    },
+    "professores": 22,
+    "emblema": "img/emblemas/presencial-direito.webp"
+  },
+  {
+    "nome": "Educação Física",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O Curso de Educação Física da UniAraguaia forma profissionais comprometidos com a realidade de saúde e bem-estar.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=280"
+    },
+    "professores": 5,
+    "emblema": "img/emblemas/presencial-educacao-fisica.webp"
+  },
+  {
+    "nome": "Enfermagem",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "5 anos - 10 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Enfermagem do Centro Universitário Araguaia pretende desenvolver o espírito crítico e investigativo, desenvolver a liberdade e o respeito ao próximo.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=387"
+    },
+    "professores": 22,
+    "emblema": "img/emblemas/presencial-enfermagem.webp"
+  },
+  {
+    "nome": "Engenharia Agronômica",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "5 anos - 10 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Engenharia Agronômica da UniAraguaia tem como principal compromisso formar profissionais com qualificações, competências e habilidades que respondam às transformações constantes e crescentes das necessidades humanas.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=327"
+    },
+    "professores": 21,
+    "emblema": "img/emblemas/presencial-engenharia-agronomica.webp"
+  },
+  {
+    "nome": "Engenharia Ambiental e Sanitária",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "5 anos - 10 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Engenharia Ambiental e Sanitária do Centro Universitário Araguaia tem como principal objetivo tratar os problemas ambientais, adotando o conceito da sustentabilidade para propor soluções mediante as urgências atuais nesse campo.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=314"
+    },
+    "professores": 10,
+    "emblema": "img/emblemas/presencial-engenharia-ambiental-e-sanitaria.webp"
+  },
+  {
+    "nome": "Engenharia Civil",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "5 anos - 10 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Engenharia Civil da UniAraguaia tem como principal compromisso formar profissionais comprometidos com as competências e habilidades, traçadas pela Resolução CNE/CES n° 11/03/2002.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=309"
+    },
+    "professores": 10,
+    "emblema": "img/emblemas/presencial-engenharia-civil.webp"
+  },
+  {
+    "nome": "Estética e Cosmética",
+    "modalidade": "presencial",
+    "titulacao": "Tecnólogo",
+    "duracao": "2,5 anos - 5 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O objetivo do curso de Tecnologia em Estética e Cosmética é formar profissionais éticos capazes de atuar no planejamento e execução de procedimentos estéticos e cosmetológicos não-cirúrgicos e nada invasivos, pautando-se de ética, respeito e postura profissional.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=359"
+    },
+    "professores": 4,
+    "emblema": "img/emblemas/presencial-estetica-e-cosmetica.webp"
+  },
+  {
+    "nome": "Fisioterapia",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "4,5 anos - 9 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O Curso de Fisioterapia do Centro Universitário Araguaia – UniAraguaia, busca através de uma concepção moderna e abrangente em consonância com as mais recentes inovações e desenvolvimento da área, formar profissionais Fisioterapeutas com capacidade teórica, prática, humanista, clínica, reflexiva e argumentativa de excelência capazes de atuar em todos os níveis de atenção à saúde, sejam elas de promoção, manutenção, prevenção e recuperação da saúde.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=373"
+    },
+    "emblema": "img/emblemas/presencial-fisioterapia.webp"
+  },
+  {
+    "nome": "Nutrição",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "A matriz curricular do Curso de Nutrição da UniAraguaia estimula a autonomia em seus alunos para agir profissionalmente e socialmente, sendo capazes de atuar em defesa de uma formação humana que leve em conta a vida pessoal, social e justa e especialmente, na construção da sua identidade, do cultivo livre do conhecimento, da produção e difusão da ciência, da arte e da cultura, articuladas à promoção de uma educação integrada às relações étnicos-raciais, à diversidade e à acessibilidade.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=349"
+    },
+    "professores": 12,
+    "emblema": "img/emblemas/presencial-nutricao.webp"
+  },
+  {
+    "nome": "Odontologia",
+    "modalidade": "presencial",
+    "titulacao": "",
+    "duracao": "5 anos - 10 semestres",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "O curso de Odontologia da UniAraguaia forma profissionais com formação ampla, ética e humanista, com base na Resolução CNE/CES nº 3/2021.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=399"
+    },
+    "professores": 5,
+    "emblema": "img/emblemas/presencial-odontologia.webp"
+  },
+  {
+    "nome": "Psicologia",
+    "modalidade": "presencial",
+    "titulacao": "Bacharelado",
+    "duracao": "5 anos",
+    "local": "Unidade Bueno, Goiânia",
+    "apresentacao": "A proposta do curso de Psicologia do Centro Universitário UniAraguaia é de uma Psicologia crítica e socialmente orientada para uma formação humanizada.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=385"
+    },
+    "professores": 23,
+    "emblema": "img/emblemas/presencial-psicologia.webp"
+  },
+  {
+    "nome": "Agroecologia",
+    "modalidade": "semipresencial",
+    "titulacao": "",
+    "duracao": "3 anos - 6 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O tecnólogo em Agroecologia é um profissional essencial nos tempos em que vivemos.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=371"
+    },
+    "professores": 10
+  },
+  {
+    "nome": "Ciências Biológicas",
+    "modalidade": "semipresencial",
+    "titulacao": "Licenciatura",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Ciências Biológicas tem como objetivo possibilitar aos futuros docentes de Ciências Biológicas uma formação generalista, crítica, pautada nos princípios éticos, com sólida formação pedagógica e humanística.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=336"
+    },
+    "professores": 6
+  },
+  {
+    "nome": "Geografia",
+    "modalidade": "semipresencial",
+    "titulacao": "Licenciatura",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Geografia tem como objetivo possibilitar aos futuros docentes em Geografia uma formação generalista, crítica, pautada nos princípios éticos, com sólida formação pedagógica e humanística.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=347"
+    }
+  },
+  {
+    "nome": "Gestão Ambiental",
+    "modalidade": "semipresencial",
+    "titulacao": "Tecnólogo",
+    "duracao": "2 anos - 4 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O tecnólogo em Gestão Ambiental é um profissional essencial nos tempos em que vivemos.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=368"
+    },
+    "professores": 10
+  },
+  {
+    "nome": "História",
+    "modalidade": "semipresencial",
+    "titulacao": "Licenciatura",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de História tem como objetivo possibilitar aos futuros docentes qualificação para o ensino de História, com competências que permitam dominar diferentes concepções metodológicas e teóricas que servem de referência para a análise das relações sócio-históricas, tendo como habilidade a problematização das múltiplas experiências dos sujeitos históricos constituídos nas diferentes relações de tempo e espaço e em consonância com as Diretrizes Curriculares Nacionais para Educação Básica (Parecer CNE/CEB Nº 7/2010).",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=341"
+    }
+  },
+  {
+    "nome": "Letras",
+    "modalidade": "semipresencial",
+    "titulacao": "Licenciatura",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso tem o objetivo de proporcionar ao acadêmico domínio do uso da língua, em termos de sua estrutura, funcionamento e manifestações culturais, além de ter consciência das variedades linguísticas e culturais; possibilitar estudos no campo do conhecimento específico e no campo educacional, que garantam a apreensão da realidade social em que vai exercer sua atividade docente.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=351"
+    }
+  },
+  {
+    "nome": "Letras – Espanhol",
+    "modalidade": "semipresencial",
+    "titulacao": "Licenciatura",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso tem o objetivo de proporcionar ao acadêmico domínio do uso da língua espanhola, em termos de sua estrutura, funcionamento e manifestações culturais, além de ter consciência das variedades linguísticas e culturais.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=364"
+    }
+  },
+  {
+    "nome": "Letras – Inglês",
+    "modalidade": "semipresencial",
+    "titulacao": "Licenciatura",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O Trabalho de Conclusão de Curso (TCC), componente obrigatório na Matriz Curricular, definido pelas Diretrizes Curriculares do Curso e de formação de professores, com carga horária distribuída entre orientações, pesquisas e produções acadêmicas, para o desenvolvimento de pesquisa científica voltada para a área da educação com temas desenvolvidos em torno de Estudos Linguísticos ou Literários.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=363"
+    }
+  },
+  {
+    "nome": "Pedagogia",
+    "modalidade": "semipresencial",
+    "titulacao": "Licenciatura",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso tem como objetivo formar um profissional que entenda os novos parâmetros da cultura e compreenda a dinâmica da realidade.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=395"
+    }
+  },
+  {
+    "nome": "Teologia",
+    "modalidade": "semipresencial",
+    "titulacao": "Licenciatura",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Teologia da UniAraguaia apresenta-se de forma inovadora, pois, além do reconhecimento do MEC, é um curso de licenciatura, buscando suprir a demanda existente no ensino fundamental e médio no Estado de Goiás.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=352"
+    }
+  },
+  {
+    "nome": "Administração",
+    "modalidade": "ead",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O objetivo do curso é oferecer aos acadêmicos uma formação integral na área de Administração, qualificando-os para enfrentar os desafios do mercado de trabalho e para difusão da pesquisa científica como fundamentos complemantares à formação.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=270"
+    },
+    "professores": 7
+  },
+  {
+    "nome": "Ciências Contábeis",
+    "modalidade": "ead",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Ciências Contábeis tem como objetivo formar profissionais com atuação na área da Ciência Contábil e que tenham capacitações técnicas e humanas.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=365"
+    },
+    "professores": 7
+  },
+  {
+    "nome": "Gestão Comercial",
+    "modalidade": "ead",
+    "titulacao": "Tecnólogo",
+    "duracao": "2 anos - 4 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de graduação Superior de Tecnologia em Gestão Comercial tem por objetivo desenvolver conhecimentos e habilidades na área comercial, proporcionando o aperfeiçoamento de técnicas e ferramentas de gestão e vendas, para o atacado, varejo e representação comercial.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=383"
+    },
+    "professores": 10
+  },
+  {
+    "nome": "Gestão Financeira",
+    "modalidade": "ead",
+    "titulacao": "Tecnólogo",
+    "duracao": "2 anos - 4 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Tecnologia em Gestão Financeira EaD do Centro Universitário Araguaia tem como objetivo fortalecer a sociedade goiana e brasileira, por intermédio da formação de profissionais, em nível de graduação, comprometidos com demandas e questões sociais; com as melhores formas de convivência humana, com ética; promovendo o desenvolvimento e práticas sustentáveis em consonância com o meio ambiente; com as garantias fundamentais do homem e do cidadão e optando por uma carreira como gestor, empreendedor, empresário ou um pesquisador com prontidão tecnológica e perfil humanista, com habilidades críticas e reflexivas; capazes de desenvolver novas tecnologias, com práticas inovadoras de Gestão Financeira, motivando a criatividade, visando à competência na resolução de problemas do campo da Gestão Financeira, considerando seus aspectos políticos, econômicos, sociais da região em que vai atuar.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=369"
+    },
+    "professores": 10
+  },
+  {
+    "nome": "Gestão Pública",
+    "modalidade": "ead",
+    "titulacao": "Tecnólogo",
+    "duracao": "2 anos - 4 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O Curso de Tecnologia em Gestão Pública , na modalidade a distância, estará voltado ao eixo tecnológico de Gestão e Negócios e compreende o uso de tecnologias associadas a instrumentos, técnicas, estratégias e mecanismos de gestão.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=353"
+    },
+    "professores": 10
+  },
+  {
+    "nome": "Gestão de Agronegócios",
+    "modalidade": "ead",
+    "titulacao": "Tecnólogo",
+    "duracao": "2 anos - 4 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Gestão de Agronegócios da UniAraguaia está voltado para formar profissionais aptos a desenvolverem tarefas de cunho administrativo e de gestão em empresas da área da agricultura e pecuária.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=362"
+    },
+    "professores": 10
+  },
+  {
+    "nome": "Gestão de Recursos Humanos",
+    "modalidade": "ead",
+    "titulacao": "Tecnólogo",
+    "duracao": "2 anos - 4 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Tecnologia em Gestão de Recursos Humanos EaD do Centro Universitário Araguaia em como objetivo fortalecer a sociedade goiana e brasileira, por intermédio da formação de profissionais, em nível de graduação tecnológica, comprometidos com demandas e questões sociais; com as melhores formas de convivência humana, com a ética; promovendo o desenvolvimento e práticas sustentáveis em consonância com meio ambiente; com as garantias fundamentais do homem e do cidadão e optando por uma carreira como gestor de Recursos Humanos, empreendedor, empresário ou pesquisador com prontidão tecnológica e perfil humanista, com habilidades críticas e reflexivas; capazes de desenvolver novas tecnologias, com práticas inovadoras de Recursos Humanos, motivando a criatividade, visando à competência na resolução de problemas do campo da gestão de pessoas, considerando aspectos políticos, econômicos, sociais da região em que vai atuar.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=358"
+    },
+    "professores": 10
+  },
+  {
+    "nome": "Jornalismo",
+    "modalidade": "ead",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O Curso de Jornalismo EaD da UniAraguaia possui objetivo de formar profissionais jornalistas atuantes no mundo do trabalho e na academia de modo a fortalecer a sociedade por meio do exercício profissional, comprometido com as demandas e questões sociais, com a qualidade da informação; com a justiça, com a ética; com o desenvolvimento sustentável; com as garantias fundamentais do homem e do cidadão e com a democracia, gozando de liberdade para escolher entre as diferentes funções jornalísticas ou ser um pesquisador.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=350"
+    },
+    "professores": 4
+  },
+  {
+    "nome": "Marketing Tecnológico",
+    "modalidade": "ead",
+    "titulacao": "Tecnólogo",
+    "duracao": "2 anos - 4 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Tecnologia em Marketing foi concebido pela UniAraguaia para formar acadêmicos capazes de coordenar equipes de marketing, assessorar dirigentes de marketing.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=370"
+    },
+    "professores": 10
+  },
+  {
+    "nome": "Publicidade e Propaganda",
+    "modalidade": "ead",
+    "titulacao": "Bacharelado",
+    "duracao": "4 anos - 8 semestres",
+    "local": "Aulas on-line e polos",
+    "apresentacao": "O curso de Publicidade e Propaganda da UniAraguaia está estruturado para formar um publicitário crítico, ético capaz de atuar em diferentes frentes da Publicidade e Propaganda de modo empreendedor e criativo.",
+    "inscricao": {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=361"
+    },
+    "professores": 4
+  },
+  {
+    "nome": "Direito Agrário e Agronegócio",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "6 meses, totalizando 430 horas",
+    "local": "",
+    "apresentacao": "Especialização para profissionais do Direito e das ciências agrárias que atuam ou querem atuar no agronegócio.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Docência Universitária",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "12 meses + até 3 meses de TCC, totalizando 720 horas",
+    "local": "",
+    "apresentacao": "● Modalidade: Híbrida: aulas presenciais aos sábados (quinzenal), das 8h10 às 16h50, e disciplinas EAD intercaladas; ● Carga horária: 720 horas;",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Engenharia de Segurança do Trabalho",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "12 meses - 700 horas",
+    "local": "",
+    "apresentacao": "● Aulas on-line com transmissões ao vivo pela plataforma digital; ● Atividades práticas presenciais; ● Visitas técnicas presenciais; ● Estudos de casos de insalubridade, periculosidade e elaboração de laudos e pareceres técnicos.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Fisiologia do Exercício Aplicada a Grupos Especiais e à Promoção da Saúde",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "12 meses - 478 horas",
+    "local": "",
+    "apresentacao": "A atuação do profissional de Educação Física e profissionais da área da saúde é caracterizada pelo dinamismo em diversas áreas ligadas ao desenvolvimento e aperfeiçoamento humano.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Inteligência Artificial com Ênfase em Educação",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "6 meses - 720 horas",
+    "local": "",
+    "apresentacao": "Oportunize aos seus alunos uma experiência inovadora com o uso da Inteligência Artificial! O Curso de Especialização em Inteligência Artificial com ênfase em Educação tem como objetivo a formação continuada de profissionais da área educacional, aprofundando o conhecimento sobre as diversas aplicações da IA no processo de ensino-aprendizagem.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "MBA Gestão Estratégica Comercial e Contábil",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "12 meses",
+    "local": "",
+    "apresentacao": "O curso Lato Sensu, MBA Gestão Estratégica Comercial e Contábil visa formar profissionais com competências estratégicas integradas nas áreas comercial e contábil, capazes de atuar de forma crítica, inovadora e ética na gestão de organizações, promovendo resultados sustentáveis e competitivos em um mercado em constante transformação.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "MBA Gestão de Recursos Humanos, Departamento Pessoal e Relações Trabalhistas",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "12 MESES - 430 horas",
+    "local": "",
+    "apresentacao": "O curso Lato Sensu, MBA Gestão de Recursos Humanos, Departamento Pessoal e Relações Trabalhistas tem por objetivo ampliar as competências e habilidades, qualificando, desenvolvendo e capacitando profissionais das diferentes áreas a respeito do ambiente organizacional, operacionalizando na área de Talentos Humanos.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "MBA Marketing Digital e Neurociência do Consumo",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "6 meses - 440 horas",
+    "local": "",
+    "apresentacao": "A s transformações que vem permeando o mundo nos últimos anos evidenciam o dinamismo social.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Neuropsicologia e Avaliação Psicológica",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "12 meses, totalizando 480 horas",
+    "local": "",
+    "apresentacao": "● Modalidade: Presencial, aos sábados (quinzenal), das 8h10 às 16h50, com prática supervisionada na Clínica Escola UniAraguaia ● Carga horária: 480 horas;",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Neuropsicopedagogia",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "Total de horas: 720",
+    "local": "",
+    "apresentacao": "Você sabia que a neurociência pode transformar sua prática pedagógica? A pós-graduação em Neuropedagogia oferece a oportunidade única de integrar os avanços da neurociência com metodologias inovadoras de ensino.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Psicopedagogia Institucional e Clínica",
+    "modalidade": "pos-graduacao",
+    "titulacao": "",
+    "duracao": "12 meses - 720 horas",
+    "local": "",
+    "apresentacao": "O curso de especialização em Psicopedagogia oferece os conteúdos interdisciplinares que se articulam e se integram por meio da realização de estudos, pesquisas e atividades prático-metodológicas, culminando com a elaboração e apresentação de uma monografia ou trabalho científico de final de curso.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Formação Pedagógica",
+    "modalidade": "segunda-licenciatura",
+    "titulacao": "",
+    "duracao": "1 ano e meio - 3 semestres",
+    "local": "",
+    "apresentacao": "A Formação Pedagógica da UniAraguaia é destinada a graduados e graduadas em cursos de Bacharelado e Superior de Tecnologia, portadores e portadoras de diplomas de graduação não licenciados ou licenciadas.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  },
+  {
+    "nome": "Pedagogia",
+    "modalidade": "segunda-licenciatura",
+    "titulacao": "",
+    "duracao": "1 ano - 2 semestres",
+    "local": "",
+    "apresentacao": "A Segunda Licenciatura em Pedagogia da UniAraguaia é específica para portadores e portadoras de diplomas de cursos Licenciatura.",
+    "inscricao": {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  }
+]

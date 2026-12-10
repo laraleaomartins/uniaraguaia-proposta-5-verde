@@ -1,0 +1,9 @@
+@* Bandeira ao lado do texto do link, quando o link tem uma (ex.: UniAraguaia USA). *@
+@if (Link.Bandeira is not null)
+{
+    <img class="bandeira" src="@Link.Bandeira" alt="" width="26" height="16">
+}
+
+@code {
+    [Parameter, EditorRequired] public Link Link { get; set; } = default!;
+}

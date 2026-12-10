@@ -1,0 +1,28 @@
+@* Selo "Conceito 5, a nota máxima do MEC": medalha com brilho passando e o texto ao lado. *@
+@if (Decorativo)
+{
+    <div class="@Classes" aria-hidden="true">@Corpo</div>
+}
+@if (!Decorativo)
+{
+    <div class="@Classes" role="img" aria-label="@Textos.SeloRotulo">@Corpo</div>
+}
+
+@code {
+    /// <summary>Classes extras: "sd-escuro" para fundo escuro, "a" para entrar com animação.</summary>
+    [Parameter] public string? Variante { get; set; }
+
+    /// <summary>Quando o mesmo texto já está escrito ao lado, o selo é só enfeite para leitores de tela.</summary>
+    [Parameter] public bool Decorativo { get; set; }
+
+    private string Classes => $"selo-dest {Variante}".Trim();
+
+    private RenderFragment Corpo => @<text>
+        <span class="sd-med"><img src="img/selo-conceito-5-mec.webp" alt="" width="84" height="78"><span class="sd-brilho" aria-hidden="true"></span></span>
+        <span class="sd-txt">
+            <span class="sd-eyebrow">@Textos.SeloChapeu</span>
+            <strong>@Textos.SeloConceito <em>@Textos.SeloNota</em></strong>
+            <span class="sd-sub">@Textos.SeloSubtitulo</span>
+        </span>
+    </text>;
+}

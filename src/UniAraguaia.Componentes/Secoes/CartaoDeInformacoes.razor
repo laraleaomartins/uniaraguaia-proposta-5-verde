@@ -1,0 +1,50 @@
+@* Cartão grande no início com os números e as informações principais da UniAraguaia. *@
+<section class="info9" aria-labelledby="h-info9">
+    <div class="info9-in a">
+        <div class="info9-cab">
+            <span class="info9-sup">@Textos.InfoChapeu</span>
+            <h2 id="h-info9">@Textos.InfoTitulo</h2>
+            <p>@Textos.InfoTexto</p>
+        </div>
+        <ul class="info9-dados">
+            <li style="--k:0">
+                <b class="info9-selo"><img src="img/selo-conceito-5-mec.webp" alt="" width="56" height="52"></b>
+                <strong>@Textos.InfoMecTitulo</strong>
+                <span>@Textos.InfoMecDetalhe</span>
+            </li>
+            <li style="--k:1">
+                <b data-n9="@TotalDeCursos">@TotalDeCursos</b>
+                <strong>@Textos.InfoCursosTitulo</strong>
+                <span>@Textos.InfoCursosDetalhe</span>
+            </li>
+            <li style="--k:2">
+                <b data-n9="@ModalidadesDeGraduacao">@ModalidadesDeGraduacao</b>
+                <strong>@Textos.InfoModalidadesTitulo</strong>
+                <span>@Textos.InfoModalidadesDetalhe</span>
+            </li>
+            <li style="--k:3">
+                <b data-n9="@Instituicao.AnoDeFundacao">@Instituicao.AnoDeFundacao</b>
+                <strong>@Textos.InfoFundacaoTitulo</strong>
+                <span>@Textos.InfoFundacaoDetalhe</span>
+            </li>
+        </ul>
+        <ul class="info9-lista">
+            <li><Icone Nome="estrela" /><span>@Textos.InfoGoogle</span></li>
+            <li><Icone Nome="livro" /><span>@Textos.InfoBiblioteca</span></li>
+            <li><Icone Nome="pino" /><span>@Instituicao.Endereco</span></li>
+            <li><Icone Nome="relogio" /><span>@Instituicao.Horario</span></li>
+        </ul>
+        <div class="info9-bts">
+            <a class="bt info9-bt1" href="#cursos">@Textos.InfoBotaoCursos <Icone Nome="seta" /></a>
+            <a class="bt info9-bt2" href="#quem-somos">@Textos.InfoBotaoHistoria</a>
+        </div>
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public Instituicao Instituicao { get; set; } = default!;
+
+    [Parameter, EditorRequired] public int TotalDeCursos { get; set; }
+
+    [Parameter, EditorRequired] public int ModalidadesDeGraduacao { get; set; }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "imagem": "img/noticias/fachada-letreiro.webp",
+    "textoAlternativo": "Fachada da UniAraguaia com o letreiro verde Centro Universitário, na Avenida T-10",
+    "chapeu": "MEC",
+    "titulo": "Conceito 5: a nota máxima do MEC",
+    "resumo": "O único centro universitário de Goiânia com a nota máxima indicada pelo MEC.",
+    "acao": {
+      "texto": "Ver no e-MEC",
+      "endereco": "#h-emecf"
+    },
+    "usaSeloMec": true
+  },
+  {
+    "imagem": "img/noticias/biblioteca-corredor.webp",
+    "textoAlternativo": "Corredor do acervo da biblioteca, com estantes cheias de livros dos dois lados",
+    "chapeu": "Pesquisa",
+    "titulo": "Jornada de Iniciação Científica",
+    "resumo": "Desde os primeiros períodos, os estudantes elaboram resumos e apresentam trabalhos com o professor orientador.",
+    "acao": {
+      "texto": "Saiba mais",
+      "endereco": "#nao-prototipada"
+    },
+    "usaSeloMec": false
+  },
+  {
+    "imagem": "img/noticias/biblioteca-estantes.webp",
+    "textoAlternativo": "Estantes da biblioteca com livros de vários cursos",
+    "chapeu": "Biblioteca",
+    "titulo": "Biblioteca Carmo Bernardes e Minha Biblioteca",
+    "resumo": "Acervo físico na Unidade Bueno e biblioteca digital para os alunos.",
+    "acao": {
+      "texto": "Conhecer a biblioteca",
+      "endereco": "#nao-prototipada"
+    },
+    "usaSeloMec": false
+  },
+  {
+    "imagem": "img/noticias/atendimento-corredor.webp",
+    "textoAlternativo": "Corredor de atendimento com paredes laranja e verde e placas indicando secretaria, financeiro e matrículas",
+    "chapeu": "Atendimento",
+    "titulo": "Secretaria, financeiro e matrículas",
+    "resumo": "Atendimento presencial na Unidade Bueno, Segunda a sexta, das 8h às 21h · Sábado, das 8h às 12h.",
+    "acao": {
+      "texto": "Como chegar",
+      "endereco": "https://www.google.com/maps/search/?api=1&query=UniAraguaia+Av.+T-10+1047+Setor+Bueno+Goi%C3%A2nia"
+    },
+    "usaSeloMec": false
+  }
+]

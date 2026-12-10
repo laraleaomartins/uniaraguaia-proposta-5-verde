@@ -1,0 +1,50 @@
+@* A página inicial inteira, na ordem em que aparece para quem visita. *@
+<!DOCTYPE html>
+<html lang="@Textos.PaginaIdioma">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    @* Protótipo: o Google não deve mostrar esta página na busca, para não competir com o site oficial. *@
+    <meta name="robots" content="noindex, nofollow">
+    <title>@Textos.PaginaTitulo</title>
+    <meta name="description" content="@Textos.PaginaDescricao">
+    <meta name="theme-color" content="#02713A">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito:wght@400;600;700&family=Rubik:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+    <div class="progresso" aria-hidden="true"></div>
+    <a class="pular" href="#topo">@Textos.PularParaConteudo</a>
+    <div class="faixa" role="note">@Textos.FaixaPrototipo</div>
+    <Cabecalho />
+    <main id="topo">
+        <CarrosselDeNoticias Noticias="Pagina.Noticias" />
+        <Heroi />
+        <AcessoRapido Atalhos="Pagina.Atalhos" />
+        <CartaoDeInformacoes Instituicao="Pagina.Instituicao" TotalDeCursos="Pagina.Catalogo.TotalDeCursos" ModalidadesDeGraduacao="Pagina.ModalidadesDeGraduacao" />
+        <FaixaDeCursos Nomes="Pagina.Catalogo.NomesDaModalidadeInicial" />
+        <GradeDeModalidades Cartoes="Pagina.CartoesDeModalidade" TotalDeCursos="Pagina.Catalogo.TotalDeCursos" />
+        <CatalogoDeCursos Catalogo="Pagina.Catalogo" />
+        <Ingresso Formas="Pagina.FormasDeIngresso" Documentos="Pagina.DocumentosParaMatricula" Instituicao="Pagina.Instituicao" />
+        <SecaoDoMec />
+        <Editais Lista="Pagina.Editais" />
+        <Historia Marcos="Pagina.MarcosHistoricos" Fotos="Pagina.FotosDosEspacos" />
+        <CartaoInscricoes2027 Modalidades="Pagina.Catalogo.Modalidades" WhatsApp="Pagina.Instituicao.WhatsAppIngresso.Link" />
+        <MaisInformacoes Cartoes="Pagina.CartoesDeInformacao" />
+        <EmecFinal CadastroNoEmec="@Pagina.Instituicao.CadastroNoEmec" />
+    </main>
+    <Avisos />
+    <Rodape Instituicao="Pagina.Instituicao" Colunas="Pagina.ColunasDoRodape" />
+    <BarraFixa Instituicao="Pagina.Instituicao" />
+    <MenuLateral Grupos="Pagina.GruposDoMenu" Portais="Pagina.Portais" WhatsAppCentral="Pagina.Instituicao.WhatsAppCentral.Link" />
+    <DadosParaScript Cursos="Pagina.CursosParaFolha" WhatsAppIngresso="Pagina.Instituicao.WhatsAppIngresso.Link" />
+    <script src="js/site.js"></script>
+</body>
+</html>
+
+@code {
+    [Parameter, EditorRequired] public PaginaInicialViewModel Pagina { get; set; } = default!;
+}

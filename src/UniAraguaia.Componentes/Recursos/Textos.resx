@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="PaginaIdioma" xml:space="preserve">
+    <value>pt-BR</value>
+  </data>
+  <data name="PaginaDescricao" xml:space="preserve">
+    <value>Protótipo do novo site da UniAraguaia – Centro Universitário, em Goiânia.</value>
+  </data>
+  <data name="FaixaPrototipo" xml:space="preserve">
+    <value>Proposta 5 · versão 9: site completo, e-MEC, selo e história — protótipo para apresentação, não é o site oficial</value>
+  </data>
+  <data name="PaginaTitulo" xml:space="preserve">
+    <value>UniAraguaia – Proposta 5</value>
+  </data>
+  <data name="MarcaNome" xml:space="preserve">
+    <value>UniAraguaia – Centro Universitário</value>
+  </data>
+  <data name="MarcaLinkInicio" xml:space="preserve">
+    <value>UniAraguaia, início</value>
+  </data>
+  <data name="BotaoInscrevaSe" xml:space="preserve">
+    <value>Inscreva-se</value>
+  </data>
+  <data name="MenuAbrir" xml:space="preserve">
+    <value>Abrir menu</value>
+  </data>
+  <data name="NoticiasTitulo" xml:space="preserve">
+    <value>Notícias</value>
+  </data>
+  <data name="NoticiasCarrossel" xml:space="preserve">
+    <value>carrossel</value>
+  </data>
+  <data name="NoticiasSlide" xml:space="preserve">
+    <value>slide</value>
+  </data>
+  <data name="NoticiaExemplo" xml:space="preserve">
+    <value>Exemplo de notícia</value>
+  </data>
+  <data name="NoticiaPosicao" xml:space="preserve">
+    <value>{0} de {1}</value>
+  </data>
+  <data name="NoticiaAnterior" xml:space="preserve">
+    <value>Notícia anterior</value>
+  </data>
+  <data name="NoticiaProxima" xml:space="preserve">
+    <value>Próxima notícia</value>
+  </data>
+  <data name="NoticiaIrPara" xml:space="preserve">
+    <value>Ir para a notícia {0}</value>
+  </data>
+  <data name="SeloRotulo" xml:space="preserve">
+    <value>Conceito 5, a nota máxima do MEC</value>
+  </data>
+  <data name="SeloChapeu" xml:space="preserve">
+    <value>Avaliação do MEC</value>
+  </data>
+  <data name="SeloConceito" xml:space="preserve">
+    <value>Conceito</value>
+  </data>
+  <data name="SeloNota" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="SeloSubtitulo" xml:space="preserve">
+    <value>a nota máxima do MEC</value>
+  </data>
+  <data name="HeroiTituloInicio" xml:space="preserve">
+    <value>Nota máxima.</value>
+  </data>
+  <data name="HeroiTituloDestaque" xml:space="preserve">
+    <value>Perto de você.</value>
+  </data>
+  <data name="HeroiTexto" xml:space="preserve">
+    <value>O único centro universitário de Goiânia com conceito 5 no MEC.</value>
+  </data>
+  <data name="BotaoVerCursos" xml:space="preserve">
+    <value>Ver cursos</value>
+  </data>
+  <data name="BotaoComoEntrar" xml:space="preserve">
+    <value>Como entrar</value>
+  </data>
+  <data name="AcessoRapidoTitulo" xml:space="preserve">
+    <value>Acesso rápido</value>
+  </data>
+  <data name="InfoChapeu" xml:space="preserve">
+    <value>Conheça a UniAraguaia</value>
+  </data>
+  <data name="InfoTitulo" xml:space="preserve">
+    <value>Centro universitário goiano, com a nota máxima do MEC</value>
+  </data>
+  <data name="InfoTexto" xml:space="preserve">
+    <value>Desde 2001 no Setor Bueno, em Goiânia, com graduação presencial, semipresencial e a distância, pós-graduação e segunda licenciatura.</value>
+  </data>
+  <data name="InfoMecTitulo" xml:space="preserve">
+    <value>conceito no MEC</value>
+  </data>
+  <data name="InfoMecDetalhe" xml:space="preserve">
+    <value>a nota máxima</value>
+  </data>
+  <data name="InfoCursosTitulo" xml:space="preserve">
+    <value>cursos</value>
+  </data>
+  <data name="InfoCursosDetalhe" xml:space="preserve">
+    <value>graduação, pós e segunda licenciatura</value>
+  </data>
+  <data name="InfoModalidadesTitulo" xml:space="preserve">
+    <value>modalidades</value>
+  </data>
+  <data name="InfoModalidadesDetalhe" xml:space="preserve">
+    <value>presencial, semipresencial e EaD</value>
+  </data>
+  <data name="InfoFundacaoTitulo" xml:space="preserve">
+    <value>fundação</value>
+  </data>
+  <data name="InfoFundacaoDetalhe" xml:space="preserve">
+    <value>no Setor Bueno, em Goiânia</value>
+  </data>
+  <data name="InfoGoogle" xml:space="preserve">
+    <value>Parceira Google for Education</value>
+  </data>
+  <data name="InfoBiblioteca" xml:space="preserve">
+    <value>Biblioteca Carmo Bernardes e Minha Biblioteca digital</value>
+  </data>
+  <data name="InfoBotaoCursos" xml:space="preserve">
+    <value>Ver os cursos</value>
+  </data>
+  <data name="InfoBotaoHistoria" xml:space="preserve">
+    <value>Nossa história</value>
+  </data>
+  <data name="CapaFotoAlternativo" xml:space="preserve">
+    <value>Prédio da UniAraguaia na Unidade Bueno, com alunos na entrada</value>
+  </data>
+  <data name="CursosChapeu" xml:space="preserve">
+    <value>Cursos</value>
+  </data>
+  <data name="CursosTitulo" xml:space="preserve">
+    <value>Escolha como estudar</value>
+  </data>
+  <data name="CursosSubtitulo" xml:space="preserve">
+    <value>Cinco modalidades, {0} cursos.</value>
+  </data>
+  <data name="BuscaRotulo" xml:space="preserve">
+    <value>Buscar curso pelo nome</value>
+  </data>
+  <data name="BuscaDica" xml:space="preserve">
+    <value>Buscar pelo nome do curso</value>
+  </data>
+  <data name="CursosModalidade" xml:space="preserve">
+    <value>Modalidade</value>
+  </data>
+  <data name="IngressoChapeu" xml:space="preserve">
+    <value>Ingresso 2027</value>
+  </data>
+  <data name="IngressoTitulo" xml:space="preserve">
+    <value>Seu caminho até a matrícula</value>
+  </data>
+  <data name="IngressoSubtitulo" xml:space="preserve">
+    <value>Quatro formas de entrar. Escolha a sua.</value>
+  </data>
+  <data name="DocumentosTitulo" xml:space="preserve">
+    <value>Documentos para a matrícula</value>
+  </data>
+  <data name="BotaoWhatsApp" xml:space="preserve">
+    <value>WhatsApp</value>
+  </data>
+  <data name="BotaoLigar" xml:space="preserve">
+    <value>Ligar</value>
+  </data>
+  <data name="InstituicaoFotoAlternativo" xml:space="preserve">
+    <value>Entrada da UniAraguaia na Unidade Bueno, com alunos</value>
+  </data>
+  <data name="InstituicaoTexto" xml:space="preserve">
+    <value>Em 2019 se transformou em Centro Universitário com conceito 5, se tornando o único centro universitário de Goiânia com a nota máxima indicada pelo MEC.</value>
+  </data>
+  <data name="MecTitulo" xml:space="preserve">
+    <value>Conceito 5: a nota máxima do MEC</value>
+  </data>
+  <data name="EditaisChapeu" xml:space="preserve">
+    <value>Pesquisa e extensão</value>
+  </data>
+  <data name="EditaisTitulo" xml:space="preserve">
+    <value>Editais abertos</value>
+  </data>
+  <data name="HistoriaChapeu" xml:space="preserve">
+    <value>Nossa história</value>
+  </data>
+  <data name="HistoriaTitulo" xml:space="preserve">
+    <value>Por dentro da UniAraguaia</value>
+  </data>
+  <data name="HistoriaFotosRotulo" xml:space="preserve">
+    <value>Fotos dos espaços da UniAraguaia</value>
+  </data>
+  <data name="HistoriaCredito" xml:space="preserve">
+    <value>Fotos da fachada e do corredor: Carlos Eduardo (@caduscunha), aluno de Agronomia.</value>
+  </data>
+  <data name="InscricoesChapeu" xml:space="preserve">
+    <value>Inscrições</value>
+  </data>
+  <data name="InscricoesAno" xml:space="preserve">
+    <value>2027</value>
+  </data>
+  <data name="InscricoesAbertas" xml:space="preserve">
+    <value>abertas</value>
+  </data>
+  <data name="InscricoesTexto" xml:space="preserve">
+    <value>Escolha o curso e faça a inscrição em poucos minutos.</value>
+  </data>
+  <data name="InscricoesBotaoCurso" xml:space="preserve">
+    <value>Escolher meu curso</value>
+  </data>
+  <data name="InscricoesBotaoWhatsApp" xml:space="preserve">
+    <value>Tirar dúvidas no WhatsApp</value>
+  </data>
+  <data name="InscricoesModalidades" xml:space="preserve">
+    <value>Modalidades</value>
+  </data>
+  <data name="MaisInformacoesRotulo" xml:space="preserve">
+    <value>Mais informações para quem vai estudar</value>
+  </data>
+  <data name="EmecChapeu" xml:space="preserve">
+    <value>Sistema oficial do MEC</value>
+  </data>
+  <data name="EmecTitulo" xml:space="preserve">
+    <value>Confira a UniAraguaia no e-MEC</value>
+  </data>
+  <data name="EmecTexto" xml:space="preserve">
+    <value>O e-MEC é o cadastro oficial do MEC com as instituições de ensino superior do Brasil. Aponte a câmera do celular para o código ou toque no botão para ver os dados da UniAraguaia direto no site do governo.</value>
+  </data>
+  <data name="EmecBotao" xml:space="preserve">
+    <value>Abrir no e-MEC</value>
+  </data>
+  <data name="EmecAviso" xml:space="preserve">
+    <value>Você sai do site da UniAraguaia e vai para emec.mec.gov.br</value>
+  </data>
+  <data name="EmecCartaoAlternativo" xml:space="preserve">
+    <value>Cartão do e-MEC com o QR code do cadastro da UniAraguaia e a frase Acesse já</value>
+  </data>
+  <data name="EmecCartaoRotulo" xml:space="preserve">
+    <value>Abrir o cadastro da UniAraguaia no e-MEC</value>
+  </data>
+  <data name="RodapeEmecTitulo" xml:space="preserve">
+    <value>Conceito 5 no MEC</value>
+  </data>
+  <data name="RodapeEmecTexto" xml:space="preserve">
+    <value>Consulte no e-MEC</value>
+  </data>
+  <data name="RodapeGoogleAlternativo" xml:space="preserve">
+    <value>Parceira Google for Education</value>
+  </data>
+  <data name="RodapeParceira" xml:space="preserve">
+    <value>Parceira</value>
+  </data>
+  <data name="RodapeDireitos" xml:space="preserve">
+    <value>© 2026 UniAraguaia – Centro Universitário. Todos os direitos reservados.</value>
+  </data>
+  <data name="RodapeMantenedora" xml:space="preserve">
+    <value>Mantida pela Sociedade de Educação e Cultura de Goiás, CNPJ 00.140.831/0001-69.</value>
+  </data>
+  <data name="BarraEncontrarCurso" xml:space="preserve">
+    <value>Encontrar meu curso</value>
+  </data>
+  <data name="BarraLigarPara" xml:space="preserve">
+    <value>Ligar para {0}</value>
+  </data>
+  <data name="BarraWhatsApp" xml:space="preserve">
+    <value>WhatsApp</value>
+  </data>
+  <data name="MenuTitulo" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="MenuFechar" xml:space="preserve">
+    <value>Fechar menu</value>
+  </data>
+  <data name="MenuPrincipal" xml:space="preserve">
+    <value>Principal</value>
+  </data>
+  <data name="MenuPortais" xml:space="preserve">
+    <value>Portais</value>
+  </data>
+  <data name="MenuWhatsApp" xml:space="preserve">
+    <value>Falar com a central no WhatsApp</value>
+  </data>
+  <data name="CookiesRotulo" xml:space="preserve">
+    <value>Aviso de cookies</value>
+  </data>
+  <data name="CookiesTexto" xml:space="preserve">
+    <value>Usamos cookies para melhorar sua experiência.</value>
+  </data>
+  <data name="CookiesSaibaMais" xml:space="preserve">
+    <value>Saiba mais</value>
+  </data>
+  <data name="CookiesEntendi" xml:space="preserve">
+    <value>Entendi</value>
+  </data>
+  <data name="VoltarAoTopo" xml:space="preserve">
+    <value>Voltar ao topo</value>
+  </data>
+  <data name="AvisoNaoPrototipada" xml:space="preserve">
+    <value>Esta página entra na implementação. Neste arquivo de proposta só a página inicial existe.</value>
+  </data>
+  <data name="FolhaFechar" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="ScriptContagem" xml:space="preserve">
+    <value>{0} cursos</value>
+  </data>
+  <data name="ScriptBuscaUm" xml:space="preserve">
+    <value>1 curso com “{0}”</value>
+  </data>
+  <data name="ScriptBuscaVarios" xml:space="preserve">
+    <value>{0} cursos com “{1}”</value>
+  </data>
+  <data name="ScriptBuscaNenhum" xml:space="preserve">
+    <value>Nenhum curso com “{0}”. Tente outro nome.</value>
+  </data>
+  <data name="ScriptFolhaTitulacao" xml:space="preserve">
+    <value>Titulação</value>
+  </data>
+  <data name="ScriptFolhaDuracao" xml:space="preserve">
+    <value>Duração</value>
+  </data>
+  <data name="ScriptFolhaLocal" xml:space="preserve">
+    <value>Onde</value>
+  </data>
+  <data name="ScriptFolhaProfessores" xml:space="preserve">
+    <value>{0} professores com currículo Lattes na página do curso</value>
+  </data>
+  <data name="ScriptFolhaWhatsApp" xml:space="preserve">
+    <value>Tirar dúvidas no WhatsApp</value>
+  </data>
+  <data name="ScriptFolhaPaginaCompleta" xml:space="preserve">
+    <value>Ver a página completa do curso →</value>
+  </data>
+  <data name="PularParaConteudo" xml:space="preserve">
+    <value>Pular para o conteúdo</value>
+  </data>
+  <data name="NavegacaoPrincipal" xml:space="preserve">
+    <value>Principal</value>
+  </data>
+  <data name="NavegacaoCursos" xml:space="preserve">
+    <value>Cursos</value>
+  </data>
+  <data name="NavegacaoIngresso" xml:space="preserve">
+    <value>Ingresso</value>
+  </data>
+  <data name="NavegacaoPesquisa" xml:space="preserve">
+    <value>Pesquisa e extensão</value>
+  </data>
+  <data name="HeroiChapeu" xml:space="preserve">
+    <value>Centro universitário em Goiânia</value>
+  </data>
+  <data name="ModalidadeResumo" xml:space="preserve">
+    <value>{0} {1} →</value>
+  </data>
+  <data name="ListaDeCursos" xml:space="preserve">
+    <value>Lista de cursos</value>
+  </data>
+</root>

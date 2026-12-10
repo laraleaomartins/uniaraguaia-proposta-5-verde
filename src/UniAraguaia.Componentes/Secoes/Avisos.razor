@@ -1,0 +1,24 @@
+@* Peças que ficam por cima da página: voltar ao topo, cookies, Libras, aviso e folha do curso. *@
+<button type="button" class="topo-bt" data-topo aria-label="@Textos.VoltarAoTopo" hidden><Icone Nome="subir" /></button>
+
+<div class="cookies" data-cookies hidden role="region" aria-label="@Textos.CookiesRotulo">
+    <p>@Textos.CookiesTexto</p>
+    <div>
+        <a href="#nao-prototipada">@Textos.CookiesSaibaMais</a>
+        <button type="button" class="bt" data-cookies-ok>@Textos.CookiesEntendi</button>
+    </div>
+</div>
+
+@* Espaço do VLibras, o tradutor para Libras do governo (o script carrega depois da página). *@
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+</div>
+
+<div class="aviso" role="status" hidden>@Textos.AvisoNaoPrototipada</div>
+
+<dialog class="folha" id="folha" aria-labelledby="folha-tit">
+    <div class="folha-alca" aria-hidden="true"></div>
+    <button type="button" class="folha-x" data-folha-fecha aria-label="@Textos.FolhaFechar"><Icone Nome="fechar" /></button>
+    <div class="folha-corpo"></div>
+</dialog>

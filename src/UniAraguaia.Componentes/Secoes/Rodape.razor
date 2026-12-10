@@ -1,0 +1,51 @@
+@* Rodapé: logo branco, contatos, colunas de links, selos e redes sociais. *@
+<footer class="rod rod9">
+    <div class="rd-in">
+        <div class="rd-marca">
+            <img class="rod-logo" src="img/logo-branco.webp" alt="@Textos.MarcaNome" width="440" height="81" loading="lazy">
+            <p class="rd-un">@Instituicao.Unidade</p>
+            <p><Icone Nome="pino" /><span>@Instituicao.Endereco</span></p>
+            <p><Icone Nome="fone" /><LinkDoSite Link="Instituicao.Telefone" /></p>
+            <p><Icone Nome="whatsapp" /><span><LinkDoSite Link="Instituicao.WhatsAppCentral.Link" /><small>@Instituicao.WhatsAppCentral.Finalidade</small></span></p>
+            <p><Icone Nome="whatsapp" /><span><LinkDoSite Link="Instituicao.WhatsAppIngresso.Link" /><small>@Instituicao.WhatsAppIngresso.Finalidade</small></span></p>
+            <p><Icone Nome="relogio" /><span>@Instituicao.Horario</span></p>
+        </div>
+        <div class="rd-cols">
+            @foreach (var coluna in Colunas)
+            {
+                <div class="rd-col">
+                    <p class="rd-t">@coluna.Titulo</p>
+                    <ul>
+                        @foreach (var link in coluna.Links)
+                        {
+                            <li><LinkDoSite Link="link">@link.Texto<Bandeira Link="link" /></LinkDoSite></li>
+                        }
+                    </ul>
+                </div>
+            }
+        </div>
+        <div class="rd-selos">
+            <a class="rd-emec" href="@Instituicao.CadastroNoEmec" target="_blank" rel="noopener">
+                <img src="img/emec-qr.png" alt="" width="64" height="64">
+                <span><strong>@Textos.RodapeEmecTitulo</strong><small>@Textos.RodapeEmecTexto</small></span>
+            </a>
+            <span class="rd-gfe">
+                <img src="img/google-for-education.webp" alt="@Textos.RodapeGoogleAlternativo" width="110" height="64" loading="lazy">
+                <small>@Textos.RodapeParceira</small>
+            </span>
+        </div>
+        <div class="rod-redes">
+            @foreach (var rede in Instituicao.RedesSociais)
+            {
+                <LinkDoSite Link="rede" />
+            }
+        </div>
+        <p class="rod-base">@Textos.RodapeDireitos<br>@Textos.RodapeMantenedora</p>
+    </div>
+</footer>
+
+@code {
+    [Parameter, EditorRequired] public Instituicao Instituicao { get; set; } = default!;
+
+    [Parameter, EditorRequired] public IReadOnlyList<GrupoDeLinks> Colunas { get; set; } = [];
+}

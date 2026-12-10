@@ -1,0 +1,63 @@
+using UniAraguaia.Componentes.Paginas;
+
+namespace UniAraguaia.Publicacao;
+
+/// <summary>Gera o site estático completo numa pasta: a página, o visual, os scripts e as imagens.</summary>
+public sealed class GeradorDoSite
+{
+    private readonly string _pastaDeSaida;
+
+    public GeradorDoSite(string pastaDeSaida)
+    {
+        _pastaDeSaida = pastaDeSaida;
+    }
+
+    public async Task GerarAsync()
+    {
+        RecriarPastaDeSaida();
+        await GerarPaginaInicialAsync();
+        CopiarArquivosEstaticos();
+        GerarArquivosDeHospedagem();
+    }
+
+    private void RecriarPastaDeSaida()
+    {
+        if (Directory.Exists(_pastaDeSaida))
+        {
+            Directory.Delete(_pastaDeSaida, recursive: true);
+        }
+
+        Directory.CreateDirectory(_pastaDeSaida);
+    }
+
+    private async Task GerarPaginaInicialAsync()
+    {
+        var pagina = MontagemDaPagina.CriarPaginaInicial();
+        await using var renderizador = new RenderizadorDePaginas();
+        var html = await renderizador.RenderizarAsync<PaginaInicial>(new Dictionary<string, object?> { ["Pagina"] = pagina });
+
+        await File.WriteAllTextAsync(Path.Combine(_pastaDeSaida, "index.html"), html);
+    }
+
+    private void CopiarArquivosEstaticos()
+    {
+        var origem = Path.Combine(AppContext.BaseDirectory, "wwwroot");
+
+        foreach (var arquivo in Directory.EnumerateFiles(origem, "*", SearchOption.AllDirectories))
+        {
+            var destino = Path.Combine(_pastaDeSaida, Path.GetRelativePath(origem, arquivo));
+            Directory.CreateDirectory(Path.GetDirectoryName(destino)!);
+            File.Copy(arquivo, destino, overwrite: true);
+        }
+    }
+
+    /// <summary>
+    /// robots.txt pede aos buscadores que não indexem o protótipo;
+    /// .nojekyll faz o GitHub Pages publicar os arquivos como estão.
+    /// </summary>
+    private void GerarArquivosDeHospedagem()
+    {
+        File.WriteAllText(Path.Combine(_pastaDeSaida, "robots.txt"), "User-agent: *\nDisallow: /\n");
+        File.WriteAllText(Path.Combine(_pastaDeSaida, ".nojekyll"), "");
+    }
+}

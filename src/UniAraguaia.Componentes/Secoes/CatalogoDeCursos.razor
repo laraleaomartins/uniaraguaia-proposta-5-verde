@@ -1,0 +1,52 @@
+@* Lista de cursos com busca pelo nome e abas por modalidade. Tocar num curso abre a folha de detalhes. *@
+<section class="sec lista-sec" id="lista" aria-label="@Textos.ListaDeCursos">
+    <label class="busca a">
+        <Icone Nome="busca" />
+        <span class="sr">@Textos.BuscaRotulo</span>
+        <input type="search" data-busca placeholder="@Textos.BuscaDica" autocomplete="off">
+    </label>
+    <div class="abas" role="group" aria-label="@Textos.CursosModalidade">
+        @foreach (var aba in Catalogo.Modalidades)
+        {
+            <button type="button" class="aba" data-mod="@aba.Modalidade.Chave" aria-pressed="@EstaAberta(aba)">@aba.Modalidade.NomeCurto<span>@aba.Quantidade</span></button>
+        }
+    </div>
+    <p class="conta" data-conta aria-live="polite"></p>
+    <ul class="lista">
+        @foreach (var item in Catalogo.Cursos)
+        {
+            <li class="c" data-mod="@item.Curso.Modalidade" data-nome="@item.Curso.NomeParaBusca">
+                <button type="button" data-curso="@item.Posicao">
+                    @if (item.Curso.Emblema is not null)
+                    {
+                        <img class="em" src="@item.Curso.Emblema" alt="" width="48" height="48">
+                    }
+                    @if (item.Curso.Emblema is null)
+                    {
+                        <span class="@ClasseDoMonograma(item.Curso)" aria-hidden="true">@item.Curso.Iniciais</span>
+                    }
+                    <span class="ct"><strong>@item.Curso.Nome</strong><small>@item.Resumo</small></span>
+                    <Icone Nome="proximo" Classe="sx" />
+                </button>
+            </li>
+        }
+    </ul>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public CatalogoDeCursosViewModel Catalogo { get; set; } = default!;
+
+    /// <summary>Monograma na cor da modalidade; os MBAs ganham um formato próprio.</summary>
+    private static string ClasseDoMonograma(Curso curso)
+    {
+        var classe = $"mono m-{curso.Modalidade}";
+        if (curso.EhMba)
+        {
+            classe += " mba";
+        }
+
+        return classe;
+    }
+
+    private string EstaAberta(ModalidadeNoCatalogo aba) => (aba.Modalidade.Chave == Catalogo.ModalidadeInicial).ToString().ToLowerInvariant();
+}

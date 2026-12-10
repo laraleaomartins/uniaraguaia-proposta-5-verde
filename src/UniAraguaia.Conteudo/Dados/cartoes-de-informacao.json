@@ -1,0 +1,38 @@
+[
+  {
+    "icone": "capelo",
+    "titulo": "Bolsas e financiamento",
+    "texto": "Estude com FIES ou PROUNI. Veja como funciona e os prazos.",
+    "acao": {
+      "texto": "Saber mais",
+      "endereco": "#nao-prototipada"
+    }
+  },
+  {
+    "icone": "troca",
+    "titulo": "Tem diploma ou quer transferir?",
+    "texto": "Atendimento próprio pelo WhatsApp (62) 99289-9408.",
+    "acao": {
+      "texto": "Chamar no WhatsApp",
+      "endereco": "https://wa.me/62992899408"
+    }
+  },
+  {
+    "icone": "pino",
+    "titulo": "Visite a Unidade Bueno",
+    "texto": "Av. T-10, nº 1047, Setor Bueno, Goiânia – GO, 74223-060. Segunda a sexta, das 8h às 21h · Sábado, das 8h às 12h.",
+    "acao": {
+      "texto": "Ver no mapa",
+      "endereco": "https://www.google.com/maps/search/?api=1&query=UniAraguaia+Av.+T-10+1047+Setor+Bueno+Goi%C3%A2nia"
+    }
+  },
+  {
+    "icone": "fone",
+    "titulo": "Fale com a gente",
+    "texto": "Telefone (62) 3923-5400 ou WhatsApp (62) 99130-8095, na central de atendimento.",
+    "acao": {
+      "texto": "Ligar agora",
+      "endereco": "tel:+556239235400"
+    }
+  }
+]

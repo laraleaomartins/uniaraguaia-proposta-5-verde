@@ -1,0 +1,32 @@
+@* "Escolha como estudar": um cartão por modalidade. Tocar no cartão abre a lista já filtrada. *@
+<section class="sec" id="cursos" aria-labelledby="h-cursos">
+    <p class="sobre-t a">@Textos.CursosChapeu</p>
+    <h2 id="h-cursos" class="a" style="--d:.08s">@Textos.CursosTitulo</h2>
+    <p class="sub a" style="--d:.14s">@string.Format(Textos.CursosSubtitulo, TotalDeCursos)</p>
+    <div class="modal-grade">
+        @foreach (var (cartao, posicao) in Cartoes.Select((cartao, posicao) => (cartao, posicao)))
+        {
+            <a class="mg @Formato(posicao) a" style="--d:@Atraso(posicao)" href="#lista" data-ir-mod="@cartao.Destaque.Modalidade">
+                <span class="mg-n" aria-hidden="true">@cartao.Quantidade</span>
+                <strong>@cartao.Destaque.Titulo</strong>
+                <small>@string.Format(Textos.ModalidadeResumo, cartao.Quantidade, cartao.Destaque.Complemento)</small>
+            </a>
+        }
+    </div>
+</section>
+
+@code {
+    /// <summary>
+    /// Cor e tamanho de cada cartão, na ordem da grade: o primeiro é largo e verde,
+    /// os outros alternam folha, branco, laranja e verde.
+    /// </summary>
+    private static readonly string[] Formatos = ["n w", "f", "", "l", "n"];
+
+    [Parameter, EditorRequired] public IReadOnlyList<CartaoDeModalidade> Cartoes { get; set; } = [];
+
+    [Parameter, EditorRequired] public int TotalDeCursos { get; set; }
+
+    private static string Formato(int posicao) => Formatos[posicao % Formatos.Length];
+
+    private static string Atraso(int posicao) => (posicao * 0.07).ToString("0.00", CultureInfo.InvariantCulture) + "s";
+}

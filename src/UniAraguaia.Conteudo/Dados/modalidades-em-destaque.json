@@ -1,0 +1,27 @@
+[
+  {
+    "modalidade": "presencial",
+    "titulo": "Graduação presencial",
+    "complemento": "cursos na Unidade Bueno"
+  },
+  {
+    "modalidade": "semipresencial",
+    "titulo": "Semipresencial",
+    "complemento": "cursos"
+  },
+  {
+    "modalidade": "ead",
+    "titulo": "EaD",
+    "complemento": "cursos on-line"
+  },
+  {
+    "modalidade": "pos-graduacao",
+    "titulo": "Pós-graduação",
+    "complemento": "especializações e MBAs"
+  },
+  {
+    "modalidade": "segunda-licenciatura",
+    "titulo": "Segunda licenciatura",
+    "complemento": "cursos"
+  }
+]

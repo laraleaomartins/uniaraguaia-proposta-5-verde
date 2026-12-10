@@ -1,0 +1,11 @@
+@* Ícone desenhado em SVG. O nome vem de Icones.cs. *@
+<svg class="@Classes" viewBox="0 0 24 24" aria-hidden="true">@((MarkupString)Icones.Desenho(Nome))</svg>
+
+@code {
+    [Parameter, EditorRequired] public string Nome { get; set; } = "";
+
+    /// <summary>Classe extra além de "i" (ex.: "sx" na seta dos cartões de curso).</summary>
+    [Parameter] public string? Classe { get; set; }
+
+    private string Classes => $"i {Classe}".Trim();
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "marca": "2001",
+    "titulo": "Nasce no Setor Bueno",
+    "texto": "Uma instituição genuinamente goiana, na Av. T-10."
+  },
+  {
+    "marca": "2019",
+    "titulo": "Vira Centro Universitário",
+    "texto": "Com conceito 5, a nota máxima do MEC: o único de Goiânia."
+  },
+  {
+    "marca": "{total-de-cursos}",
+    "titulo": "Cursos hoje",
+    "texto": "De graduação, pós e segunda licenciatura, além dos cursos técnicos."
+  }
+]

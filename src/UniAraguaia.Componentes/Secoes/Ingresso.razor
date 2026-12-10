@@ -1,0 +1,43 @@
+@* O caminho até a matrícula: as formas de entrar, os documentos e os contatos para tirar dúvidas. *@
+<section class="sec" id="ingresso" aria-labelledby="h-ing">
+    <p class="sobre-t a">@Textos.IngressoChapeu</p>
+    <h2 id="h-ing" class="a" style="--d:.08s">@Textos.IngressoTitulo</h2>
+    <p class="sub a" style="--d:.14s">@Textos.IngressoSubtitulo</p>
+    <ol class="trilha">
+        @foreach (var (forma, posicao) in Formas.Select((forma, posicao) => (forma, posicao)))
+        {
+            <li class="a" style="--d:@Atraso(posicao)">
+                <span class="ic"><Icone Nome="@forma.Icone" /></span>
+                <div>
+                    <h3>@forma.Titulo</h3>
+                    <p>@forma.Texto</p>
+                </div>
+            </li>
+        }
+    </ol>
+    <details class="docs a">
+        <summary>@Textos.DocumentosTitulo <Icone Nome="abrir" /></summary>
+        <ul>
+            @foreach (var documento in Documentos)
+            {
+                <li>@documento</li>
+            }
+        </ul>
+    </details>
+    <div class="contato a">
+        <LinkDoSite Link="Instituicao.WhatsAppIngresso.Link" Classe="bt bt-v"><Icone Nome="whatsapp" />@Textos.BotaoWhatsApp</LinkDoSite>
+        <LinkDoSite Link="Instituicao.Telefone" Classe="bt bt-c"><Icone Nome="fone" />@Textos.BotaoLigar</LinkDoSite>
+    </div>
+    <p class="conta" style="margin-top:10px">@Instituicao.Horario</p>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<FormaDeIngresso> Formas { get; set; } = [];
+
+    [Parameter, EditorRequired] public IReadOnlyList<string> Documentos { get; set; } = [];
+
+    [Parameter, EditorRequired] public Instituicao Instituicao { get; set; } = default!;
+
+    /// <summary>Cada passo entra um pouquinho depois do anterior.</summary>
+    private static string Atraso(int posicao) => (posicao * 0.10).ToString("0.00", CultureInfo.InvariantCulture) + "s";
+}

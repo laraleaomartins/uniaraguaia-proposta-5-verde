@@ -1,0 +1,22 @@
+[
+  {
+    "icone": "lapis",
+    "titulo": "Inscrição simplificada",
+    "texto": "Por carta de apresentação, sem prova. Você escolhe o curso e se inscreve on-line."
+  },
+  {
+    "icone": "documento",
+    "titulo": "Nota do ENEM",
+    "texto": "Nota a partir de 2019, com 450 pontos ou mais e sem zerar a redação."
+  },
+  {
+    "icone": "troca",
+    "titulo": "Transferência",
+    "texto": "Para quem estuda em outra instituição e quer continuar o curso aqui."
+  },
+  {
+    "icone": "diploma",
+    "titulo": "Portador de diploma",
+    "texto": "Para quem já tem graduação e quer fazer um novo curso."
+  }
+]

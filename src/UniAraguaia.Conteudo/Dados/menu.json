@@ -1,0 +1,197 @@
+[
+  {
+    "titulo": "Cursos",
+    "links": [
+      {
+        "texto": "Graduação presencial",
+        "endereco": "#cursos"
+      },
+      {
+        "texto": "Graduação semipresencial",
+        "endereco": "#cursos"
+      },
+      {
+        "texto": "Graduação EaD",
+        "endereco": "#cursos"
+      },
+      {
+        "texto": "Pós-graduação",
+        "endereco": "#cursos"
+      },
+      {
+        "texto": "Segunda licenciatura",
+        "endereco": "#cursos"
+      },
+      {
+        "texto": "Cursos técnicos",
+        "endereco": "https://cursostecnicos.uniaraguaia.edu.br"
+      },
+      {
+        "texto": "UniAraguaia USA",
+        "endereco": "https://www.uniaraguaiausa.com/",
+        "bandeira": "img/bandeira-estados-unidos.png"
+      }
+    ]
+  },
+  {
+    "titulo": "Ingresso",
+    "links": [
+      {
+        "texto": "Vestibular (inscrição simplificada)",
+        "endereco": "#ingresso"
+      },
+      {
+        "texto": "Nota do ENEM",
+        "endereco": "#ingresso"
+      },
+      {
+        "texto": "Portador de diploma",
+        "endereco": "#ingresso"
+      },
+      {
+        "texto": "Transferência",
+        "endereco": "#ingresso"
+      },
+      {
+        "texto": "FIES",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "PROUNI",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Unidades e polos",
+        "endereco": "#nao-prototipada"
+      }
+    ]
+  },
+  {
+    "titulo": "A UniAraguaia",
+    "links": [
+      {
+        "texto": "Quem somos",
+        "endereco": "#quem-somos"
+      },
+      {
+        "texto": "Dirigentes e coordenadores",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Documentos institucionais",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Secretaria geral",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "CPA – Comissão Própria de Avaliação",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Ouvidoria",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Atendimento ao discente – INCLUI",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Laboratórios",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Contatos e vagas PcD",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Política de privacidade",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Termos de uso do e-mail institucional",
+        "endereco": "https://www.uniaraguaia.edu.br/cdn/files/general/UniAraguaia-Termos-de-Uso-Email-Institucional.pdf"
+      }
+    ]
+  },
+  {
+    "titulo": "Acadêmico",
+    "links": [
+      {
+        "texto": "Calendário acadêmico",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Diplomas registrados",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Trabalho de conclusão de curso",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Portal do egresso",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Araguaia On-line",
+        "endereco": "https://www.araguaiaonline.com/"
+      },
+      {
+        "texto": "Protocolo de biossegurança",
+        "endereco": "https://www.uniaraguaia.edu.br/cdn/files/div/Protocolo-de-Biosseguranca-UniAraguaia-versao-2022-1.pdf"
+      }
+    ]
+  },
+  {
+    "titulo": "Biblioteca",
+    "links": [
+      {
+        "texto": "Biblioteca Carmo Bernardes",
+        "endereco": "#quem-somos"
+      },
+      {
+        "texto": "Consulta ao acervo físico",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Minha Biblioteca",
+        "endereco": "https://faculdadearaguaia.edu.br/minhabiblioteca"
+      }
+    ]
+  },
+  {
+    "titulo": "Pesquisa e extensão",
+    "links": [
+      {
+        "texto": "Iniciação científica",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Produções acadêmicas",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Extensão",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Revistas científicas",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Jornada científica",
+        "endereco": "#pesquisa"
+      },
+      {
+        "texto": "Editais",
+        "endereco": "#pesquisa"
+      },
+      {
+        "texto": "Programa Intervalo de Aula",
+        "endereco": "https://www.youtube.com/@CanalIntervaloDeAula"
+      }
+    ]
+  }
+]

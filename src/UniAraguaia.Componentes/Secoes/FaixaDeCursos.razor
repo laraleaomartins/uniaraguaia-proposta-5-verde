@@ -1,0 +1,14 @@
+@* Faixa que corre na horizontal com os nomes dos cursos presenciais.
+   A lista aparece duas vezes para o movimento emendar sem pulo. Leitores de tela ignoram a faixa. *@
+<div class="corre" aria-hidden="true">
+    <div class="corre-in">
+        @foreach (var nome in Nomes.Concat(Nomes))
+        {
+            <span>@nome<i class="sep" aria-hidden="true"></i></span>
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<string> Nomes { get; set; } = [];
+}

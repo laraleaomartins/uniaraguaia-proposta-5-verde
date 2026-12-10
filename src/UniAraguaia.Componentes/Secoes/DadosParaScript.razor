@@ -1,0 +1,29 @@
+@* Dados que o JavaScript usa: os cursos (para a folha de detalhes) e os textos que ele escreve na tela. *@
+<script type="application/json" id="dados-cursos">@((MarkupString)ParaJson(Cursos))</script>
+<script type="application/json" id="textos-script">@((MarkupString)ParaJson(TextosDoScript))</script>
+
+@code {
+    private static readonly System.Text.Json.JsonSerializerOptions Opcoes = new(System.Text.Json.JsonSerializerDefaults.Web);
+
+    [Parameter, EditorRequired] public IReadOnlyList<CursoParaFolha> Cursos { get; set; } = [];
+
+    [Parameter, EditorRequired] public Link WhatsAppIngresso { get; set; } = default!;
+
+    private object TextosDoScript => new
+    {
+        Contagem = Textos.ScriptContagem,
+        BuscaUm = Textos.ScriptBuscaUm,
+        BuscaVarios = Textos.ScriptBuscaVarios,
+        BuscaNenhum = Textos.ScriptBuscaNenhum,
+        FolhaTitulacao = Textos.ScriptFolhaTitulacao,
+        FolhaDuracao = Textos.ScriptFolhaDuracao,
+        FolhaLocal = Textos.ScriptFolhaLocal,
+        FolhaProfessores = Textos.ScriptFolhaProfessores,
+        FolhaWhatsApp = Textos.ScriptFolhaWhatsApp,
+        FolhaPaginaCompleta = Textos.ScriptFolhaPaginaCompleta,
+        EnderecoWhatsApp = WhatsAppIngresso.Endereco,
+    };
+
+    /// <summary>JSON seguro para ir dentro de &lt;script&gt; (o "&lt;" vira <).</summary>
+    private static string ParaJson(object valor) => System.Text.Json.JsonSerializer.Serialize(valor, Opcoes);
+}

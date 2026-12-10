@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Componentes do ASP.NET Core vindos do próprio .NET instalado (atualizam junto com ele) -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\UniAraguaia.Visao\UniAraguaia.Visao.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Textos das telas: edite Textos.resx; o Visual Studio refaz Textos.Designer.cs ao salvar -->
+    <EmbeddedResource Update="Recursos\Textos.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Textos.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Update="Recursos\Textos.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Textos.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,40 @@
+{
+  "unidade": "Unidade Bueno",
+  "endereco": "Av. T-10, nº 1047, Setor Bueno, Goiânia – GO, 74223-060",
+  "horario": "Segunda a sexta, das 8h às 21h · Sábado, das 8h às 12h",
+  "anoDeFundacao": 2001,
+  "telefone": {
+    "texto": "(62) 3923-5400",
+    "endereco": "tel:+556239235400"
+  },
+  "whatsAppCentral": {
+    "link": {
+      "texto": "WhatsApp (62) 99130-8095",
+      "endereco": "https://wa.me/62991308095"
+    },
+    "finalidade": "Central de atendimento"
+  },
+  "whatsAppIngresso": {
+    "link": {
+      "texto": "WhatsApp (62) 99289-9408",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    },
+    "finalidade": "Transferência, portador de diploma, egresso e segunda licenciatura"
+  },
+  "mapa": "https://www.google.com/maps/search/?api=1&query=UniAraguaia+Av.+T-10+1047+Setor+Bueno+Goi%C3%A2nia",
+  "cadastroNoEmec": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/MTY2Mw==",
+  "redesSociais": [
+    {
+      "texto": "Instagram",
+      "endereco": "https://www.instagram.com/uniaraguaia"
+    },
+    {
+      "texto": "Facebook",
+      "endereco": "https://www.facebook.com/UniAraguaia/"
+    },
+    {
+      "texto": "YouTube",
+      "endereco": "https://www.youtube.com/@CanalIntervaloDeAula"
+    }
+  ]
+}

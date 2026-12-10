@@ -1,0 +1,27 @@
+[
+  {
+    "chave": "presencial",
+    "nome": "Graduação presencial",
+    "nomeCurto": "Presencial"
+  },
+  {
+    "chave": "semipresencial",
+    "nome": "Graduação semipresencial",
+    "nomeCurto": "Semipresencial"
+  },
+  {
+    "chave": "ead",
+    "nome": "Graduação EaD",
+    "nomeCurto": "EaD"
+  },
+  {
+    "chave": "pos-graduacao",
+    "nome": "Pós-graduação",
+    "nomeCurto": "Pós"
+  },
+  {
+    "chave": "segunda-licenciatura",
+    "nome": "Segunda licenciatura",
+    "nomeCurto": "2ª licenciatura"
+  }
+]

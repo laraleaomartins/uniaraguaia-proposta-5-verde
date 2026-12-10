@@ -1,0 +1,86 @@
+[
+  {
+    "titulo": "Ingresso",
+    "links": [
+      {
+        "texto": "Vestibular",
+        "endereco": "#ingresso"
+      },
+      {
+        "texto": "ENEM",
+        "endereco": "#ingresso"
+      },
+      {
+        "texto": "Portador de diploma",
+        "endereco": "#ingresso"
+      },
+      {
+        "texto": "Transferência",
+        "endereco": "#ingresso"
+      },
+      {
+        "texto": "Cursos técnicos",
+        "endereco": "https://cursostecnicos.uniaraguaia.edu.br"
+      },
+      {
+        "texto": "UniAraguaia USA",
+        "endereco": "https://www.uniaraguaiausa.com/",
+        "bandeira": "img/bandeira-estados-unidos.png"
+      }
+    ]
+  },
+  {
+    "titulo": "Para quem já estuda",
+    "links": [
+      {
+        "texto": "Portal do Aluno",
+        "endereco": "https://www.portalprismaweb.com.br/PortalWeb/v2/Login/8281c443-ed4b-4c99-bdb7-9fb1acbaa9ea"
+      },
+      {
+        "texto": "Plataforma EaD",
+        "endereco": "https://portalead.uniaraguaia.edu.br/login/index.php?loginredirect=1"
+      },
+      {
+        "texto": "Minha Biblioteca",
+        "endereco": "https://faculdadearaguaia.edu.br/minhabiblioteca"
+      },
+      {
+        "texto": "Calendário acadêmico",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Portal do egresso",
+        "endereco": "#nao-prototipada"
+      }
+    ]
+  },
+  {
+    "titulo": "Institucional",
+    "links": [
+      {
+        "texto": "Quem somos",
+        "endereco": "#quem-somos"
+      },
+      {
+        "texto": "Unidades",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Ouvidoria",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "CPA",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Política de privacidade",
+        "endereco": "#nao-prototipada"
+      },
+      {
+        "texto": "Contatos e vagas PcD",
+        "endereco": "#nao-prototipada"
+      }
+    ]
+  }
+]

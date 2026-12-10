@@ -1,0 +1,30 @@
+@* Cartão exclusivo das inscrições 2027, com atalhos para cada modalidade. *@
+<section class="c27 a" aria-labelledby="h-c27">
+    <span class="c27-aneis" aria-hidden="true"></span>
+    <div class="c27-tit">
+        <h2 id="h-c27">
+            <span class="c27-sup">@Textos.InscricoesChapeu</span>
+            <span class="c27-ano">@Textos.InscricoesAno</span>
+            <span class="c27-ab"><i aria-hidden="true"></i>@Textos.InscricoesAbertas</span>
+        </h2>
+    </div>
+    <div class="c27-corpo">
+        <p>@Textos.InscricoesTexto</p>
+        <div class="c27-bts">
+            <a class="bt c27-pri" href="#cursos">@Textos.InscricoesBotaoCurso <Icone Nome="seta" /></a>
+            <a class="bt c27-sec" href="@WhatsApp.Endereco" target="_blank" rel="noopener">@Textos.InscricoesBotaoWhatsApp</a>
+        </div>
+        <nav class="c27-mods" aria-label="@Textos.InscricoesModalidades">
+            @foreach (var aba in Modalidades)
+            {
+                <a href="#cursos" data-ir-mod="@aba.Modalidade.Chave">@aba.Modalidade.NomeCurto<b>@aba.Quantidade</b></a>
+            }
+        </nav>
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<ModalidadeNoCatalogo> Modalidades { get; set; } = [];
+
+    [Parameter, EditorRequired] public Link WhatsApp { get; set; } = default!;
+}

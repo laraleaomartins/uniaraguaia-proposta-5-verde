@@ -1,0 +1,22 @@
+@* Link que abre em nova aba quando leva para outro site. *@
+@if (Link.EhExterno)
+{
+    <a class="@Classe" href="@Link.Endereco" target="_blank" rel="noopener" @attributes="Atributos">@Conteudo</a>
+}
+@if (!Link.EhExterno)
+{
+    <a class="@Classe" href="@Link.Endereco" @attributes="Atributos">@Conteudo</a>
+}
+
+@code {
+    [Parameter, EditorRequired] public Link Link { get; set; } = default!;
+
+    [Parameter] public string? Classe { get; set; }
+
+    /// <summary>O que aparece dentro do link. Sem isso, aparece o texto do próprio link.</summary>
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+
+    [Parameter(CaptureUnmatchedValues = true)] public Dictionary<string, object>? Atributos { get; set; }
+
+    private RenderFragment Conteudo => ChildContent ?? (construtor => construtor.AddContent(0, Link.Texto));
+}

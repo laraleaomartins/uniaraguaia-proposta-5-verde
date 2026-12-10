@@ -1,0 +1,30 @@
+[
+  {
+    "link": {
+      "texto": "Portal do Aluno",
+      "endereco": "https://www.portalprismaweb.com.br/PortalWeb/v2/Login/8281c443-ed4b-4c99-bdb7-9fb1acbaa9ea"
+    },
+    "descricao": "Notas, faltas, boletos e documentos"
+  },
+  {
+    "link": {
+      "texto": "Plataforma EaD",
+      "endereco": "https://portalead.uniaraguaia.edu.br/login/index.php?loginredirect=1"
+    },
+    "descricao": "Moodle: aulas on-line"
+  },
+  {
+    "link": {
+      "texto": "Professor On-line",
+      "endereco": "https://www.portalprismaweb.com.br/"
+    },
+    "descricao": "Diários e lançamentos"
+  },
+  {
+    "link": {
+      "texto": "Minha Biblioteca",
+      "endereco": "https://faculdadearaguaia.edu.br/minhabiblioteca"
+    },
+    "descricao": "Livros digitais para alunos"
+  }
+]

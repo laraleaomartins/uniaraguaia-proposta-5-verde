@@ -1,0 +1,12 @@
+# Resultado do build
+bin/
+obj/
+
+# Site gerado (o GitHub gera de novo a cada publicação)
+saida/
+
+# Arquivos do Visual Studio
+.vs/
+*.user
+*.suo
+TestResults/

@@ -1,0 +1,60 @@
+@* Carrossel grande de notícias logo abaixo do topo. Passa sozinho e para quando a pessoa toca. *@
+<section class="nt" aria-roledescription="@Textos.NoticiasCarrossel" aria-labelledby="h-nt">
+    <h2 id="h-nt" class="nt-h">@Textos.NoticiasTitulo</h2>
+    <ul class="nt-trilho" data-nt tabindex="0">
+        @foreach (var (noticia, posicao) in Noticias.Select((noticia, posicao) => (noticia, posicao)))
+        {
+            <li class="nt-s" id="nt-@posicao" aria-roledescription="@Textos.NoticiasSlide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Noticias.Count)">
+                <img src="@noticia.Imagem" alt="@noticia.TextoAlternativo" loading="@CarregamentoDa(posicao)">
+                <div class="nt-t">
+                    <span class="nt-ex">@Textos.NoticiaExemplo</span>
+                    <span class="nt-ch">@noticia.Chapeu</span>
+                    @if (noticia.UsaSeloMec)
+                    {
+                        <h3 class="nt-h3s">@noticia.Titulo</h3>
+                        <SeloMec Variante="sd-escuro" Decorativo="true" />
+                    }
+                    @if (!noticia.UsaSeloMec)
+                    {
+                        <h3>@noticia.Titulo</h3>
+                    }
+                    <p>@noticia.Resumo</p>
+                    <LinkDoSite Link="noticia.Acao" Classe="nt-bt">@noticia.Acao.Texto <Icone Nome="seta" /></LinkDoSite>
+                </div>
+            </li>
+        }
+    </ul>
+    <button type="button" class="nt-seta nt-ant" aria-label="@Textos.NoticiaAnterior"><Icone Nome="anterior" /></button>
+    <button type="button" class="nt-seta nt-prox" aria-label="@Textos.NoticiaProxima"><Icone Nome="proximo" /></button>
+    <div class="nt-pts">
+        @for (var numero = 1; numero <= Noticias.Count; numero++)
+        {
+            <button type="button" class="nt-p" aria-label="@string.Format(Textos.NoticiaIrPara, numero)" aria-current="@MarcaDaPrimeira(numero)"></button>
+        }
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<Noticia> Noticias { get; set; } = [];
+
+    /// <summary>Só a primeira foto carrega na hora; as outras quando forem aparecer.</summary>
+    private static string? CarregamentoDa(int posicao)
+    {
+        if (posicao == 0)
+        {
+            return null;
+        }
+
+        return "lazy";
+    }
+
+    private static string? MarcaDaPrimeira(int numero)
+    {
+        if (numero == 1)
+        {
+            return "true";
+        }
+
+        return null;
+    }
+}

@@ -1,0 +1,27 @@
+@* Linha do tempo e fotos reais dos espaços da UniAraguaia. *@
+<section class="sec hist" id="quem-somos" aria-labelledby="h-hist">
+    <p class="sobre-t a">@Textos.HistoriaChapeu</p>
+    <h2 id="h-hist" class="a">@Textos.HistoriaTitulo</h2>
+    <ol class="hist-tl">
+        @foreach (var (marco, posicao) in Marcos.Select((marco, posicao) => (marco, posicao)))
+        {
+            <li style="--k:@posicao"><b>@marco.Marca</b><strong>@marco.Titulo</strong><span>@marco.Texto</span></li>
+        }
+    </ol>
+    <div class="hist-fotos" tabindex="0" aria-label="@Textos.HistoriaFotosRotulo">
+        @foreach (var (foto, posicao) in Fotos.Select((foto, posicao) => (foto, posicao)))
+        {
+            <figure style="--k:@posicao">
+                <img src="@foto.Imagem" alt="@foto.TextoAlternativo" width="560" height="700" loading="lazy" decoding="async">
+                <figcaption>@foto.Legenda</figcaption>
+            </figure>
+        }
+    </div>
+    <p class="hist-cred">@Textos.HistoriaCredito</p>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<MarcoHistorico> Marcos { get; set; } = [];
+
+    [Parameter, EditorRequired] public IReadOnlyList<FotoDeEspaco> Fotos { get; set; } = [];
+}

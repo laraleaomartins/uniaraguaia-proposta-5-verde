@@ -1,0 +1,37 @@
+@* Menu completo que abre pelo botão de três tracinhos. *@
+<div class="menu" id="menu" hidden>
+    <div class="menu-topo">
+        <span class="menu-tit">@Textos.MenuTitulo</span>
+        <button type="button" class="menu-x" data-menu-fecha aria-label="@Textos.MenuFechar"><Icone Nome="fechar" /></button>
+    </div>
+    <nav aria-label="@Textos.MenuPrincipal" class="menu-nav">
+        @foreach (var grupo in Grupos)
+        {
+            <details>
+                <summary>@grupo.Titulo<Icone Nome="abrir" /></summary>
+                <ul>
+                    @foreach (var link in grupo.Links)
+                    {
+                        <li><LinkDoSite Link="link" data-fecha-menu>@link.Texto<Bandeira Link="link" /></LinkDoSite></li>
+                    }
+                </ul>
+            </details>
+        }
+    </nav>
+    <div class="menu-portais">
+        <p>@Textos.MenuPortais</p>
+        @foreach (var portal in Portais)
+        {
+            <LinkDoSite Link="portal.Link"><Icone Nome="pessoa" /><span>@portal.Link.Texto<small>@portal.Descricao</small></span></LinkDoSite>
+        }
+    </div>
+    <LinkDoSite Link="WhatsAppCentral" Classe="menu-zap"><Icone Nome="whatsapp" />@Textos.MenuWhatsApp</LinkDoSite>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<GrupoDeLinks> Grupos { get; set; } = [];
+
+    [Parameter, EditorRequired] public IReadOnlyList<Portal> Portais { get; set; } = [];
+
+    [Parameter, EditorRequired] public Link WhatsAppCentral { get; set; } = default!;
+}

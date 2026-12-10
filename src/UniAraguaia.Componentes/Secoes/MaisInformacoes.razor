@@ -1,0 +1,18 @@
+@* Quatro cartões com informações para quem vai estudar. *@
+<section class="mais9" aria-label="@Textos.MaisInformacoesRotulo">
+    <div class="mais9-grade">
+        @foreach (var (cartao, posicao) in Cartoes.Select((cartao, posicao) => (cartao, posicao)))
+        {
+            <article class="m9 a" style="--k:@posicao">
+                <span class="m9-ic"><Icone Nome="@cartao.Icone" /></span>
+                <h3>@cartao.Titulo</h3>
+                <p>@cartao.Texto</p>
+                <LinkDoSite Link="cartao.Acao">@cartao.Acao.Texto <Icone Nome="seta" /></LinkDoSite>
+            </article>
+        }
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<CartaoDeInformacao> Cartoes { get; set; } = [];
+}

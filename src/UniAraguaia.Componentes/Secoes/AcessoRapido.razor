@@ -1,0 +1,18 @@
+@* Atalhos para os portais e páginas mais procurados. *@
+<nav class="atalhos" aria-label="@Textos.AcessoRapidoTitulo">
+    <span class="at-tit">@Textos.AcessoRapidoTitulo</span>
+    <div class="at-trilho">
+        @foreach (var atalho in Atalhos)
+        {
+            <LinkDoSite Link="atalho.Link">
+                <Icone Nome="@atalho.Icone" />
+                <span>@atalho.Link.Texto</span>
+                <Bandeira Link="atalho.Link" />
+            </LinkDoSite>
+        }
+    </div>
+</nav>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<Atalho> Atalhos { get; set; } = [];
+}
