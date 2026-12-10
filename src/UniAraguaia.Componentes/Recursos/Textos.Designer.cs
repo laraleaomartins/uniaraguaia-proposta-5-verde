@@ -529,10 +529,6 @@ namespace UniAraguaia.Componentes.Recursos {
         /// </summary>
         public static string VoltarAoTopo => ResourceManager.GetString("VoltarAoTopo", resourceCulture)!;
 
-        /// <summary>
-        ///   Esta página entra na implementação. Neste arquivo de proposta só a página inicial existe.
-        /// </summary>
-        public static string AvisoNaoPrototipada => ResourceManager.GetString("AvisoNaoPrototipada", resourceCulture)!;
 
         /// <summary>
         ///   Fechar

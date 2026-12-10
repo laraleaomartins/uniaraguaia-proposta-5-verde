@@ -185,22 +185,6 @@ function prepararNoticias() {
   });
   carrossel.rodar();
 }
-/* ---------- links de páginas que ainda não existem no protótipo ---------- */
-function prepararAvisoDePaginaNaoPrototipada() {
-  const aviso = buscar('.aviso');
-  let relogio;
-  document.addEventListener('click', evento => {
-    const link = evento.target.closest('a[href="#nao-prototipada"]');
-    if (!link) {
-      return;
-    }
-    evento.preventDefault();
-    aviso.hidden = false;
-    clearTimeout(relogio);
-    relogio = setTimeout(() => { aviso.hidden = true; }, 3200);
-  });
-}
-
 /* ---------- barra fixa que aparece quando o topo sai da tela ---------- */
 function prepararBarraFixa() {
   const barra = buscar('.barra-fixa');
@@ -355,7 +339,6 @@ prepararCascata();
 prepararMenu();
 prepararCatalogo();
 prepararNoticias();
-prepararAvisoDePaginaNaoPrototipada();
 prepararBarraFixa();
 prepararAnimacoes();
 prepararExtras();

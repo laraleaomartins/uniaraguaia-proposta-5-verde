@@ -306,9 +306,6 @@
   <data name="VoltarAoTopo" xml:space="preserve">
     <value>Voltar ao topo</value>
   </data>
-  <data name="AvisoNaoPrototipada" xml:space="preserve">
-    <value>Esta página entra na implementação. Neste arquivo de proposta só a página inicial existe.</value>
-  </data>
   <data name="FolhaFechar" xml:space="preserve">
     <value>Fechar</value>
   </data>
