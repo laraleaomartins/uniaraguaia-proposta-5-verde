@@ -293,7 +293,18 @@ function prepararSombraDoCabecalho() {
   if (!cabecalho) {
     return;
   }
-  const atualizar = () => cabecalho.classList.toggle('rolou', scrollY > 8);
+  /* Encolher o cabeçalho muda a altura da página e o navegador recua a rolagem;
+     com um limite só, ele encolhia e crescia sem parar (tremia ao recarregar).
+     Dois limites, com folga maior que a diferença de altura, deixam o estado estável. */
+  const atualizar = () => {
+    if (scrollY > 48) {
+      cabecalho.classList.add('rolou');
+      return;
+    }
+    if (scrollY < 8) {
+      cabecalho.classList.remove('rolou');
+    }
+  };
   addEventListener('scroll', atualizar, { passive: true });
   atualizar();
 }
