@@ -365,6 +365,8 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
  .info9-dados{grid-column:2;grid-row:1/span 3;margin:0;gap:14px}.info9-dados li{padding:24px 20px}.info9-dados b{font-size:56px}}
 img[alt^="Letreiro da UniAraguaia, Centro Universitário, no alto do prédio da Unidade"],img[alt^="Fachada da UniAraguaia com o letreiro"]{object-position:50% 0!important}
 .hist-cred{margin:14px 0 0;font-size:13px;color:var(--t2)}
+.hist-mais{margin:24px 0 0}.hist-mais a{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--f-ui);color:var(--verde);text-decoration:none;border-bottom:1px solid rgba(2,113,58,.35);padding-bottom:3px;transition:color .2s,border-color .2s}
+.hist-mais a:hover{color:var(--laranja-t);border-color:currentColor}.hist-mais svg{width:16px;height:16px}
 /* cartões de informação junto do cartão 2027 */
 .mais9{padding:20px 16px 8px}
 .mais9-grade{max-width:1180px;margin:0 auto;display:grid;gap:12px}

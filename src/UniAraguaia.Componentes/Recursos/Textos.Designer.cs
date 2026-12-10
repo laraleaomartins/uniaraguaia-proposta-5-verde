@@ -350,6 +350,11 @@ namespace UniAraguaia.Componentes.Recursos {
         public static string HistoriaFotosRotulo => ResourceManager.GetString("HistoriaFotosRotulo", resourceCulture)!;
 
         /// <summary>
+        ///   Conheça a UniAraguaia
+        /// </summary>
+        public static string HistoriaConheca => ResourceManager.GetString("HistoriaConheca", resourceCulture)!;
+
+        /// <summary>
         ///   Fotos da fachada e do corredor: Carlos Eduardo (@caduscunha), aluno de Agronomia. Fotos de formatura: Making Of Formatur
         /// </summary>
         public static string HistoriaCredito => ResourceManager.GetString("HistoriaCredito", resourceCulture)!;

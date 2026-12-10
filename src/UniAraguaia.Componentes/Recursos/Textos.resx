@@ -198,6 +198,9 @@
   <data name="HistoriaFotosRotulo" xml:space="preserve">
     <value>Fotos dos espaços e das formaturas da UniAraguaia</value>
   </data>
+  <data name="HistoriaConheca" xml:space="preserve">
+    <value>Conheça a UniAraguaia</value>
+  </data>
   <data name="HistoriaCredito" xml:space="preserve">
     <value>Fotos da fachada e do corredor: Carlos Eduardo (@caduscunha), aluno de Agronomia. Fotos de formatura: Making Of Formaturas, publicadas no Instagram da UniAraguaia.</value>
   </data>
