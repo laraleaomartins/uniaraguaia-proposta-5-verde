@@ -48,7 +48,7 @@ public sealed class GeradorDoSite
         foreach (var pagina in MontagemDaPagina.CriarPaginasInternas())
         {
             var html = await renderizador.RenderizarAsync<PaginaInterna>(new Dictionary<string, object?> { ["Pagina"] = pagina });
-            var pasta = Path.Combine(_pastaDeSaida, pagina.Pagina.Endereco);
+            var pasta = Path.Combine(_pastaDeSaida, pagina.Conteudo.Endereco);
             Directory.CreateDirectory(pasta);
             await File.WriteAllTextAsync(Path.Combine(pasta, "index.html"), html);
         }

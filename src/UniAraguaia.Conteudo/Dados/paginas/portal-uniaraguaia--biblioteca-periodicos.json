@@ -11,15 +11,15 @@
       "tipo": "lista",
       "ordenada": true,
       "itens": [
-        "<a href=\"#\">Início</a>",
-        "<a href=\"#\">A UniAraguaia</a>",
+        "Início",
+        "A UniAraguaia",
         "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\">Biblioteca Carmo Bernardes</a>a&gt;",
         "Periódicos"
       ]
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"\">Biblioteca Carmo Bernardes - Periódicos</a>"
+      "html": "Biblioteca Carmo Bernardes - Periódicos"
     },
     {
       "tipo": "tabela",

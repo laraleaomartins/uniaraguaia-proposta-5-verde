@@ -43,36 +43,6 @@
     {
       "tipo": "texto",
       "html": "<a href=\"portal-uniaraguaia/quem-somos/\">Portal UniAraguaia</a>"
-    },
-    {
-      "tipo": "botao",
-      "texto": "×",
-      "endereco": ""
-    },
-    {
-      "tipo": "botao",
-      "texto": "EaD",
-      "endereco": ""
-    },
-    {
-      "tipo": "botao",
-      "texto": "Aluno Online",
-      "endereco": ""
-    },
-    {
-      "tipo": "botao",
-      "texto": "Biblioteca Online",
-      "endereco": ""
-    },
-    {
-      "tipo": "botao",
-      "texto": "Biblioteca: Acervo Online",
-      "endereco": ""
-    },
-    {
-      "tipo": "botao",
-      "texto": "Professor Online",
-      "endereco": ""
     }
   ]
 }

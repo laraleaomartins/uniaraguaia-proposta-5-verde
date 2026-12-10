@@ -11,7 +11,7 @@
       "tipo": "lista",
       "ordenada": true,
       "itens": [
-        "<a href=\"#\">Início</a>",
+        "Início",
         "A UniAraguaia",
         "Comissão Própria de Avaliação"
       ]
@@ -22,99 +22,99 @@
       "texto": "Atualizado em 11/11/2025"
     },
     {
-      "tipo": "link",
-      "texto": "Portarias",
-      "endereco": "#collapse1"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Portarias"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2025/UniAraguaia-Portaria-01-CPA-24-03-2025.pdf\"> <strong>» Portaria 01 / Reitoria, de 24 de março de 2025</strong><br> Nomeia os membros da Comissão Própria de Avaliação</a>"
     },
     {
-      "tipo": "link",
-      "texto": "Regulamento da Comissão Própria de Avaliação",
-      "endereco": "#collapse2"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Regulamento da Comissão Própria de Avaliação"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2025/UniAraguaia-Regulamento-CPA.pdf\"> <strong>» Regulamento da Comissão Própria de Avaliação (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Projeto de Autoavaliação Institucional",
-      "endereco": "#collapse3"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Projeto de Autoavaliação Institucional"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/UniAraguaia-Projeto-de-autoavaliacao-institucional-2024-2028.pdf\"> <strong>» Projeto de Autoavaliação Institucional (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Plano de Melhorias Institucional",
-      "endereco": "#collapse5"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Plano de Melhorias Institucional"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2025/UniAraguaia-2025-Plano-de-Acao-e-Melhorias-CPA.pdf\"><strong>» Plano de Ação e Melhorias (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2024 - Parcial",
-      "endereco": "#collapse6d"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2024 - Parcial"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2024/UniAraguaia-2024-historico-relatorio-PARCIAL-CPA.pdf\"><strong>» CPA - 2024 - Parcial - Histórico (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2023 - Integral",
-      "endereco": "#collapse6c"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2023 - Integral"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2023/UniAraguaia-2023-historico-relatorio-integral-CPA.pdf\"><strong>» CPA - 2023 - Integral - Histórico (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2022 - Parcial",
-      "endereco": "#collapse6b"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2022 - Parcial"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2022/UniAraguaia-2022-historico-relatorio-PARCIAL-CPA.pdf\"><strong>» CPA - 2022 - Parcial - Histórico (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2021 - Parcial",
-      "endereco": "#collapse6a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2021 - Parcial"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2021/UniAraguaia-2021-historico-relatorio-PARCIAL-CPA.pdf\"><strong>» CPA - 2021 - Parcial - Histórico (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2020 - Integral",
-      "endereco": "#collapse6"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2020 - Integral"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2020/UniAraguaia-2020-historico-relatorio-integral-CPA.pdf\"><strong>» CPA - 2020 - Integral - Histórico (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2019",
-      "endereco": "#collapse7"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2019"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2019/2019-historico-CPA.pdf\"><strong>» CPA 2019 - Histórico (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2018",
-      "endereco": "#collapse8"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2018"
     },
     {
       "tipo": "texto",
@@ -189,9 +189,9 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2018/cpa-faculdade-araguaia-publicidade-e-propaganda.pdf\"><strong>» CPA 2018 - Publicidade e Propaganda (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2017",
-      "endereco": "#collapse9"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2017"
     },
     {
       "tipo": "texto",
@@ -210,9 +210,9 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2017/RAI-Saude-2017.pdf\"><strong>» Saúde - Relatório de Autoavaliação Institucional - Ano letivo 2017 (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2016",
-      "endereco": "#collapse10"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2016"
     },
     {
       "tipo": "texto",
@@ -251,9 +251,9 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2016/2016-ciencias-sociais.pdf\"><strong>» Ciências Sociais - 2016 (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2015",
-      "endereco": "#collapse11"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2015"
     },
     {
       "tipo": "texto",
@@ -288,9 +288,9 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2015/2015-saude.pdf\"><strong>» CPA 2015 - Saúde (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2014",
-      "endereco": "#collapse12"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2014"
     },
     {
       "tipo": "texto",
@@ -337,9 +337,9 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2014/Relatorio-CPA-2014-Curso-de-Publicidade-e-Propaganda.pdf\"><strong>» CPA 2014 - Publicidade e Propaganda (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2013",
-      "endereco": "#collapse13"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2013"
     },
     {
       "tipo": "texto",
@@ -382,9 +382,9 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2013/relatoriocpa-publicidadepropaganda.pdf\"><strong>» CPA 2013 - Publicidade e Propaganda (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2012",
-      "endereco": "#collapse14"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2012"
     },
     {
       "tipo": "texto",
@@ -423,27 +423,27 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2012/2012-publicidadepropaganda.pdf\"><strong>» CPA 2012 - Publicidade e Propaganda (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2011",
-      "endereco": "#collapse15"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2011"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2011/relatorio-geral-2011.pdf\"><strong>» CPA 2011- Relatório Geral (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2010",
-      "endereco": "#collapse16"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2010"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2010/relatorio-geral-2010.pdf\"><strong>» CPA 2010 - Relatório Geral (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2009",
-      "endereco": "#collapse17"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2009"
     },
     {
       "tipo": "texto",
@@ -458,18 +458,18 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2009/relatorio.pdf\"><strong>» CPA 2009 - Relatório (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2008",
-      "endereco": "#collapse18"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2008"
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#\"><strong>» </strong></a>"
+      "html": "<strong>» </strong>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2007",
-      "endereco": "#collapse19"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2007"
     },
     {
       "tipo": "texto",
@@ -504,9 +504,9 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2007/professores_ni_20072.pdf\"><strong>» CPA 2007 - Avaliação Não Identificada Corpo Docente (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2006",
-      "endereco": "#collapse20"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2006"
     },
     {
       "tipo": "texto",
@@ -533,18 +533,18 @@
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2006/apresent_20062.pdf\"><strong>» CPA 2006 - Avaliação 2006/2 - Apresentação (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2005",
-      "endereco": "#collapse21"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2005"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cpa/2005/professores_20052.pdf\"><strong>» CPA 2005 - Avaliação de Docentes (PDF)</strong></a>"
     },
     {
-      "tipo": "link",
-      "texto": "Relatórios - 2004",
-      "endereco": "#collapse22"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Relatórios - 2004"
     },
     {
       "tipo": "texto",

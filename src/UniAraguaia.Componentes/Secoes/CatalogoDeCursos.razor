@@ -42,7 +42,7 @@
         var classe = $"mono m-{curso.Modalidade}";
         if (curso.EhMba)
         {
-            classe += " mba";
+            classe = $"{classe} mba";
         }
 
         return classe;

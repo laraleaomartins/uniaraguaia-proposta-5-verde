@@ -6,7 +6,7 @@ namespace UniAraguaia.Testes;
 /// <summary>Gera o site numa pasta temporária e confere o que precisa sair dele.</summary>
 public class GeradorDoSiteTestes : IDisposable
 {
-    private readonly string _pasta = Path.Combine(Path.GetTempPath(), "uniaraguaia-teste-" + Guid.NewGuid().ToString("N"));
+    private readonly string _pasta = Path.Combine(Path.GetTempPath(), $"uniaraguaia-teste-{Guid.NewGuid():N}");
 
     [Fact]
     public async Task Gera_a_pagina_com_os_arquivos_de_visual_e_hospedagem()

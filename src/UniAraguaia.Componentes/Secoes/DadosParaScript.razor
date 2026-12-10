@@ -4,15 +4,12 @@
 @code {
     private static readonly System.Text.Json.JsonSerializerOptions Opcoes = new(System.Text.Json.JsonSerializerDefaults.Web);
 
-    [Parameter, EditorRequired] public Link WhatsAppIngresso { get; set; } = default!;
-
     private object TextosDoScript => new
     {
         Contagem = Textos.ScriptContagem,
         BuscaUm = Textos.ScriptBuscaUm,
         BuscaVarios = Textos.ScriptBuscaVarios,
         BuscaNenhum = Textos.ScriptBuscaNenhum,
-        EnderecoWhatsApp = WhatsAppIngresso.Endereco,
     };
 
     /// <summary>JSON seguro para ir dentro de &lt;script&gt; (o "&lt;" vira <).</summary>

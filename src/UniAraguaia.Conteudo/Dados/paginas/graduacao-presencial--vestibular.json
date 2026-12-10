@@ -11,7 +11,7 @@
       "tipo": "lista",
       "ordenada": true,
       "itens": [
-        "<a href=\"#\">Início</a>",
+        "Início",
         "Vestibular"
       ]
     },
@@ -30,29 +30,29 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse1\">Graduação Presencial</a>"
+      "html": "Graduação Presencial"
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse11\">Administração</a>"
+      "html": "Administração"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse11a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=274\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=317\">Noturno</a>"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Centro",
-      "endereco": "#collapse11b"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
     },
     {
       "tipo": "texto",
@@ -60,16 +60,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse21\">Arquitetura e Urbanismo</a>"
+      "html": "Arquitetura e Urbanismo"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse21a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -77,16 +77,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse31\">Ciências Biológicas</a>"
+      "html": "Ciências Biológicas"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse31a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -94,25 +94,25 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse41\">Ciências Contábeis</a>"
+      "html": "Ciências Contábeis"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse41a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=292\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=320\">Noturno</a>"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Centro",
-      "endereco": "#collapse41b"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
     },
     {
       "tipo": "texto",
@@ -120,16 +120,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse51\">Design de Moda - Tecnólogo</a>"
+      "html": "Design de Moda - Tecnólogo"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidades Bueno",
-      "endereco": "#collapse51a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidades Bueno"
     },
     {
       "tipo": "texto",
@@ -137,25 +137,25 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse61\">Direito</a>"
+      "html": "Direito"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse61a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=289\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=324\">Noturno</a>"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Centro",
-      "endereco": "#collapse61b"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
     },
     {
       "tipo": "texto",
@@ -163,16 +163,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse71\">Educação Física (Bacharelado)</a>"
+      "html": "Educação Física (Bacharelado)"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidades Bueno",
-      "endereco": "#collapse71a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidades Bueno"
     },
     {
       "tipo": "texto",
@@ -180,16 +180,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse81\">Educação Física (Licenciatura)</a>"
+      "html": "Educação Física (Licenciatura)"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidades Bueno",
-      "endereco": "#collapse81a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidades Bueno"
     },
     {
       "tipo": "texto",
@@ -197,16 +197,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse91\">Engenharia Agronômica</a>"
+      "html": "Engenharia Agronômica"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse91a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -214,16 +214,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse101\">Engenharia Ambiental e Sanitária</a>"
+      "html": "Engenharia Ambiental e Sanitária"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse101a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -231,16 +231,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse111\">Engenharia Civil</a>"
+      "html": "Engenharia Civil"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse111a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -248,16 +248,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse121\">Estética e Cosmética - Tecnólogo</a>"
+      "html": "Estética e Cosmética - Tecnólogo"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse121a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -265,16 +265,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse131\">Fisioterapia</a>"
+      "html": "Fisioterapia"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse131a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -282,16 +282,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse141\">Gastronomia - Tecnólogo</a>"
+      "html": "Gastronomia - Tecnólogo"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse141a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -299,16 +299,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse151\">Gestão Comercial - Tecnólogo</a>"
+      "html": "Gestão Comercial - Tecnólogo"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Centro",
-      "endereco": "#collapse151a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Centro"
     },
     {
       "tipo": "texto",
@@ -316,16 +316,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse161\">Jornalismo</a>"
+      "html": "Jornalismo"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse161a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -333,16 +333,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse171\">Nutrição</a>"
+      "html": "Nutrição"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse171a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -350,25 +350,25 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse181\">Pedagogia</a>"
+      "html": "Pedagogia"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse181a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
       "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=290\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=331\">Noturno</a>"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Centro",
-      "endereco": "#collapse181b"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
     },
     {
       "tipo": "texto",
@@ -376,16 +376,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse191\">Publicidade e Propaganda</a>"
+      "html": "Publicidade e Propaganda"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Bueno",
-      "endereco": "#collapse191a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
     },
     {
       "tipo": "texto",
@@ -393,16 +393,16 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse201\">Segurança no Trabalho - Tecnólogo</a>"
+      "html": "Segurança no Trabalho - Tecnólogo"
     },
     {
       "tipo": "texto",
       "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
     },
     {
-      "tipo": "link",
-      "texto": "Unidade Centro",
-      "endereco": "#collapse201a"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
     },
     {
       "tipo": "texto",
@@ -410,7 +410,7 @@
     },
     {
       "tipo": "texto",
-      "html": "<a href=\"#collapse2\">Graduação EaD </a>"
+      "html": "Graduação EaD "
     },
     {
       "tipo": "texto",

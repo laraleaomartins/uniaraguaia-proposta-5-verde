@@ -9,10 +9,10 @@ public sealed class PaginaInicialViewModel
     /// <summary>Marcador usado em marcos-historicos.json para mostrar o total de cursos atualizado.</summary>
     public const string MarcadorDoTotalDeCursos = "{total-de-cursos}";
 
-    public PaginaInicialViewModel(IConteudoRepositorio conteudo, CatalogoDeCursosViewModel catalogo)
+    public PaginaInicialViewModel(IConteudoRepositorio conteudo, CatalogoDeCursosViewModel catalogo, PartesComunsDoSite partes)
     {
         Catalogo = catalogo;
-        Instituicao = conteudo.ObterInstituicao();
+        Partes = partes;
         Noticias = conteudo.ListarNoticias();
         Atalhos = conteudo.ListarAtalhos();
         FormasDeIngresso = conteudo.ListarFormasDeIngresso();
@@ -20,9 +20,6 @@ public sealed class PaginaInicialViewModel
         Editais = conteudo.ListarEditais();
         FotosDosEspacos = conteudo.ListarFotosDosEspacos();
         CartoesDeInformacao = conteudo.ListarCartoesDeInformacao();
-        GruposDoMenu = conteudo.ListarGruposDoMenu();
-        Portais = conteudo.ListarPortais();
-        ColunasDoRodape = conteudo.ListarColunasDoRodape();
         MarcosHistoricos = conteudo.ListarMarcosHistoricos()
             .Select(marco => marco with { Marca = marco.Marca.Replace(MarcadorDoTotalDeCursos, catalogo.TotalDeCursos.ToString()) })
             .ToList();
@@ -32,7 +29,7 @@ public sealed class PaginaInicialViewModel
     }
 
     public CatalogoDeCursosViewModel Catalogo { get; }
-    public Instituicao Instituicao { get; }
+    public PartesComunsDoSite Partes { get; }
     public IReadOnlyList<Noticia> Noticias { get; }
     public IReadOnlyList<Atalho> Atalhos { get; }
     public IReadOnlyList<FormaDeIngresso> FormasDeIngresso { get; }
@@ -41,9 +38,6 @@ public sealed class PaginaInicialViewModel
     public IReadOnlyList<MarcoHistorico> MarcosHistoricos { get; }
     public IReadOnlyList<FotoDeEspaco> FotosDosEspacos { get; }
     public IReadOnlyList<CartaoDeInformacao> CartoesDeInformacao { get; }
-    public IReadOnlyList<GrupoDeLinks> GruposDoMenu { get; }
-    public IReadOnlyList<Portal> Portais { get; }
-    public IReadOnlyList<GrupoDeLinks> ColunasDoRodape { get; }
     public IReadOnlyList<CartaoDeModalidade> CartoesDeModalidade { get; }
 
     /// <summary>Quantas modalidades de graduação existem (presencial, semipresencial e EaD).</summary>

@@ -1,0 +1,63 @@
+@* O que toda página tem em volta do conteúdo: o <head> (fontes, visual, título), a faixa de protótipo,
+   o cabeçalho, os avisos, o rodapé, a barra fixa, o menu e o script. Cada página entrega só o miolo. *@
+<!DOCTYPE html>
+<html lang="@Textos.PaginaIdioma">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    @if (Raiz is not null)
+    {
+        @* Páginas em subpastas: os endereços do site (css, js, imagens, outras páginas) partem da raiz. *@
+        <base href="@Raiz">
+    }
+    @* Protótipo: o Google não deve mostrar esta página na busca, para não competir com o site oficial. *@
+    <meta name="robots" content="noindex, nofollow">
+    <title>@Titulo</title>
+    @if (Descricao is not null)
+    {
+        <meta name="description" content="@Descricao">
+    }
+    <meta name="theme-color" content="#02713A">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito:wght@400;600;700&family=Rubik:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="@ClasseDoCorpo">
+    <div class="progresso" aria-hidden="true"></div>
+    <a class="pular" href="@EnderecoDoPrincipal">@Textos.PularParaConteudo</a>
+    <div class="faixa" role="note">@Textos.FaixaPrototipo</div>
+    <Cabecalho />
+    <main id="@IdDoPrincipal">
+        @ChildContent
+    </main>
+    <Avisos />
+    <Rodape Instituicao="Partes.Instituicao" Colunas="Partes.ColunasDoRodape" />
+    <BarraFixa Instituicao="Partes.Instituicao" />
+    <MenuLateral Grupos="Partes.GruposDoMenu" Portais="Partes.Portais" WhatsAppCentral="Partes.Instituicao.WhatsAppCentral.Link" />
+    <DadosParaScript />
+    <script src="js/site.js"></script>
+</body>
+</html>
+
+@code {
+    [Parameter, EditorRequired] public PartesComunsDoSite Partes { get; set; } = default!;
+
+    [Parameter, EditorRequired] public string Titulo { get; set; } = "";
+
+    /// <summary>Id do &lt;main&gt;, para onde leva o link "Pular para o conteúdo".</summary>
+    [Parameter, EditorRequired] public string IdDoPrincipal { get; set; } = "";
+
+    /// <summary>Endereço do link "Pular para o conteúdo". Com &lt;base&gt;, precisa do caminho da própria página.</summary>
+    [Parameter, EditorRequired] public string EnderecoDoPrincipal { get; set; } = "";
+
+    [Parameter, EditorRequired] public RenderFragment ChildContent { get; set; } = default!;
+
+    /// <summary>Caminho até a raiz do site (ex.: "../../"); só nas páginas em subpastas.</summary>
+    [Parameter] public string? Raiz { get; set; }
+
+    [Parameter] public string? Descricao { get; set; }
+
+    [Parameter] public string? ClasseDoCorpo { get; set; }
+}

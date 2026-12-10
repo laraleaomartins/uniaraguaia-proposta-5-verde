@@ -306,9 +306,6 @@
   <data name="VoltarAoTopo" xml:space="preserve">
     <value>Voltar ao topo</value>
   </data>
-  <data name="FolhaFechar" xml:space="preserve">
-    <value>Fechar</value>
-  </data>
   <data name="ScriptContagem" xml:space="preserve">
     <value>{0} cursos</value>
   </data>
@@ -320,24 +317,6 @@
   </data>
   <data name="ScriptBuscaNenhum" xml:space="preserve">
     <value>Nenhum curso com “{0}”. Tente outro nome.</value>
-  </data>
-  <data name="ScriptFolhaTitulacao" xml:space="preserve">
-    <value>Titulação</value>
-  </data>
-  <data name="ScriptFolhaDuracao" xml:space="preserve">
-    <value>Duração</value>
-  </data>
-  <data name="ScriptFolhaLocal" xml:space="preserve">
-    <value>Onde</value>
-  </data>
-  <data name="ScriptFolhaProfessores" xml:space="preserve">
-    <value>{0} professores com currículo Lattes na página do curso</value>
-  </data>
-  <data name="ScriptFolhaWhatsApp" xml:space="preserve">
-    <value>Tirar dúvidas no WhatsApp</value>
-  </data>
-  <data name="ScriptFolhaPaginaCompleta" xml:space="preserve">
-    <value>Ver a página completa do curso →</value>
   </data>
   <data name="PularParaConteudo" xml:space="preserve">
     <value>Pular para o conteúdo</value>

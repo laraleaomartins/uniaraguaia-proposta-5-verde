@@ -70,16 +70,6 @@
     {
       "tipo": "texto",
       "html": "SAIBA COMO SE<br> <strong> TORNAR UM ALUNO </strong><br> UNIARAGUAIA"
-    },
-    {
-      "tipo": "botao",
-      "texto": "Clique aqui",
-      "endereco": ""
-    },
-    {
-      "tipo": "botao",
-      "texto": "Falar com o consultor",
-      "endereco": ""
     }
   ]
 }

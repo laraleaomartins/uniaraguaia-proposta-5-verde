@@ -1,4 +1,4 @@
-/* Interações da página inicial da UniAraguaia.
+/* Interações das páginas do site da UniAraguaia (a inicial e as internas).
    Cada bloco cuida de uma parte da tela. Os textos mostrados vêm do arquivo de recursos
    (Textos.resx), enviados pela página no bloco <script id="textos-script">. */
 
@@ -14,13 +14,6 @@ const jeitoDeRolar = () => {
 };
 const formatar = (modelo, ...valores) => valores.reduce((texto, valor, posicao) => texto.replace(`{${posicao}}`, valor), modelo);
 const semAcento = texto => texto.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-const seHouver = (valor, montar) => {
-  if (!valor) {
-    return '';
-  }
-  return montar(valor);
-};
-const protegerHtml = texto => String(texto).replace(/[&<>"]/g, letra => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[letra]));
 
 const TEXTOS = lerJson('textos-script');
 

@@ -25,18 +25,18 @@
       ]
     },
     {
-      "tipo": "link",
-      "texto": "Objetivos do curso",
-      "endereco": "#collapseobj"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Objetivos do curso"
     },
     {
       "tipo": "texto",
       "html": "A Formação Pedagógica da UniAraguaia é destinada a graduados e graduadas em cursos de Bacharelado e Superior de Tecnologia, portadores e portadoras de diplomas de graduação não licenciados ou licenciadas. Por meio dele, você estará habilitado e habilitada para o exercício do magistério nos anos iniciais do ensino fundamental. Ao final do curso, cumprindo de forma satisfatória todas as atividades propostas, você receberá um diploma.<br><br> O curso é ofertado na modalidade a distância e atende à Resolução do Conselho Nacional de Educação no. 2, de 20 de dezembro de 2019, que define as Diretrizes Curriculares Nacionais para a Formação Inicial de Professores para a Educação Básica e institui a Base Nacional Comum para a Formação Inicial de Professores da Educação Básica (BNC-Formação).<br><br> A Formação Pedagógica tem como objetivo formar um e uma profissional que entenda os novos parâmetros da cultura e compreenda a dinâmica da realidade, sendo capaz de identificar os processos pedagógicos que ocorrem nas instituições escolares e também fora delas, nos movimentos sociais, a fim de assumir o compromisso de transformar a educação e as condições sociais sobre as quais ela se dá, contribuindo assim para a transformação da sociedade. Para isso terá oportunidade de vivenciar a prática profissional por meio dos estágios e projetos a serem realizados presencialmente em unidades escolares.<br><br> Um pedagogo e uma pedagoga podem fazer mais do que dar aulas. Além de atuar nos estabelecimentos de ensino público e privado, o profissional e a profissional encontram espaços para trabalhar nas áreas de treinamento de recursos humanos em empresas, no setor de produção didática das editoras e de outros meios de comunicação, na pesquisa do ensino em geral, na educação especial, na orientação educacional, na supervisão escolar e na educação à distância, um segmento em expansão graças à internet."
     },
     {
-      "tipo": "link",
-      "texto": "Matriz Curricular",
-      "endereco": "#collapse2"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Matriz Curricular"
     },
     {
       "tipo": "tabela",
@@ -50,18 +50,18 @@
       ]
     },
     {
-      "tipo": "link",
-      "texto": "Perfil do Aluno",
-      "endereco": "#collapse4"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Perfil do Aluno"
     },
     {
       "tipo": "texto",
       "html": "No que se refere à condução de suas ações profissionais a UniAraguaia busca a formação de pedagogos e pedagogas que:<br><br> • reconheçam a prática educativa como prática social e política que contribui para a transformação da sociedade;<br> • assumam uma postura ética e solidária em suas ações profissionais e questões sociais;<br> • reconheçam e respeitem as manifestações e necessidades físicas, cognitivas, emocionais e afetivas dos educandos nas suas relações individuais e coletivas;<br> • tenham um pensamento crítico e analítico diante das questões que envolvem a ação docente e os problemas apresentados pela sociedade atual;<br> • sejam capazes de perceber a relação entre escola e sociedade, nos seus aspectos políticos, pedagógicos e epistemológicos;<br> • demonstrem consciência da diversidade, respeitando as diferenças de natureza étnico-racial, de gêneros, faixas geracionais, classes sociais, religiões, necessidades educativas especiais, escolhas sexuais, dentre outras.<br> • Sejam profissionais éticos, com ação profissional imbuída de competência, humildade, qualidade, responsabilidade, honestidade, prudência, perseverança e compreensão.<br> • Que tenham adquirido uma formação integral com novas possibilidades de desenvolvimento pessoal; novos conhecimentos, habilidades, atitudes e valores éticos.<br> • Desenvolvam conhecimentos e habilidades para a gestão pedagógica de recursos e produção na modalidade a distância."
     },
     {
-      "tipo": "link",
-      "texto": "Áreas de Atuação",
-      "endereco": "#collapse5"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Áreas de Atuação"
     },
     {
       "tipo": "texto",

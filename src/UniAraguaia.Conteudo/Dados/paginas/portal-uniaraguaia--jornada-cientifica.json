@@ -11,8 +11,8 @@
       "tipo": "lista",
       "ordenada": true,
       "itens": [
-        "<a href=\"#\">Início</a>",
-        "<a href=\"#\">Pesquisa e Extensão</a>",
+        "Início",
+        "Pesquisa e Extensão",
         "Jornada Científica"
       ]
     },

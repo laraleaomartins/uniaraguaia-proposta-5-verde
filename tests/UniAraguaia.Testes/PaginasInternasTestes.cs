@@ -5,7 +5,10 @@ using UniAraguaia.Visao;
 
 namespace UniAraguaia.Testes;
 
-/// <summary>Confere as páginas internas: todo curso tem a sua, todas são geradas e nenhum link interno fica quebrado.</summary>
+/// <summary>
+/// Confere as páginas internas: todo curso tem a sua, todas são geradas, nenhum link interno fica quebrado
+/// e nenhum link vazio ou âncora solta leva, sem querer, de volta à página inicial (por causa do &lt;base&gt;).
+/// </summary>
 public class PaginasInternasTestes : IDisposable
 {
     private const string EnderecoDoSiteOficial = "https://www.uniaraguaia.edu.br/";
@@ -47,6 +50,25 @@ public class PaginasInternasTestes : IDisposable
             .ToList();
 
         Assert.Empty(quebrados);
+    }
+
+    [Fact]
+    public async Task Nenhum_link_volta_a_pagina_inicial_sem_querer()
+    {
+        await new GeradorDoSite(_pasta).GerarAsync();
+        var idsDaInicial = Regex.Matches(File.ReadAllText(Path.Combine(_pasta, "index.html")), " id=\"([^\"]+)\"")
+            .Select(achado => achado.Groups[1].Value)
+            .ToHashSet();
+
+        var perdidos = Directory.EnumerateFiles(_pasta, "index.html", SearchOption.AllDirectories)
+            .Where(arquivo => Path.GetDirectoryName(arquivo) != _pasta)
+            .SelectMany(arquivo => Regex.Matches(File.ReadAllText(arquivo), "href=\"(#?)([^\"]*)\"")
+                .Where(achado => achado.Groups[2].Value.Length == 0 || (achado.Groups[1].Value.Length > 0 && !idsDaInicial.Contains(achado.Groups[2].Value)))
+                .Select(achado => $"{Path.GetRelativePath(_pasta, arquivo)}: {achado.Value}"))
+            .Distinct()
+            .ToList();
+
+        Assert.Empty(perdidos);
     }
 
     [Fact]

@@ -530,10 +530,6 @@ namespace UniAraguaia.Componentes.Recursos {
         public static string VoltarAoTopo => ResourceManager.GetString("VoltarAoTopo", resourceCulture)!;
 
 
-        /// <summary>
-        ///   Fechar
-        /// </summary>
-        public static string FolhaFechar => ResourceManager.GetString("FolhaFechar", resourceCulture)!;
 
         /// <summary>
         ///   {0} cursos
@@ -555,35 +551,11 @@ namespace UniAraguaia.Componentes.Recursos {
         /// </summary>
         public static string ScriptBuscaNenhum => ResourceManager.GetString("ScriptBuscaNenhum", resourceCulture)!;
 
-        /// <summary>
-        ///   Titulação
-        /// </summary>
-        public static string ScriptFolhaTitulacao => ResourceManager.GetString("ScriptFolhaTitulacao", resourceCulture)!;
 
-        /// <summary>
-        ///   Duração
-        /// </summary>
-        public static string ScriptFolhaDuracao => ResourceManager.GetString("ScriptFolhaDuracao", resourceCulture)!;
 
-        /// <summary>
-        ///   Onde
-        /// </summary>
-        public static string ScriptFolhaLocal => ResourceManager.GetString("ScriptFolhaLocal", resourceCulture)!;
 
-        /// <summary>
-        ///   {0} professores com currículo Lattes na página do curso
-        /// </summary>
-        public static string ScriptFolhaProfessores => ResourceManager.GetString("ScriptFolhaProfessores", resourceCulture)!;
 
-        /// <summary>
-        ///   Tirar dúvidas no WhatsApp
-        /// </summary>
-        public static string ScriptFolhaWhatsApp => ResourceManager.GetString("ScriptFolhaWhatsApp", resourceCulture)!;
 
-        /// <summary>
-        ///   Ver a página completa do curso →
-        /// </summary>
-        public static string ScriptFolhaPaginaCompleta => ResourceManager.GetString("ScriptFolhaPaginaCompleta", resourceCulture)!;
 
         /// <summary>
         ///   Pular para o conteúdo

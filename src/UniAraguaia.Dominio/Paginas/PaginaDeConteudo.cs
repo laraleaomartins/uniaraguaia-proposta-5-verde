@@ -32,12 +32,12 @@ public sealed record PaginaDeConteudo
 
     public bool EhCurso => Tipo == TipoCurso;
 
+    /// <summary>O endereço como link: a pasta da página, terminada em "/" (ex.: "portal-uniaraguaia/quem-somos/").</summary>
+    public string EnderecoDaPasta => $"{Endereco}/";
+
     /// <summary>
     /// Caminho de volta à raiz do site, contado pelas pastas do endereço:
     /// "pos/cursos/docencia-universitaria" fica três pastas abaixo, então volta "../../../".
     /// </summary>
     public string CaminhoAteARaiz => string.Concat(Enumerable.Repeat("../", Endereco.Split('/').Length));
 }
-
-/// <summary>Um dado curto da ficha do curso. O valor pode ter link (ex.: o e-mail da coordenação).</summary>
-public sealed record ItemDaFicha(string Rotulo, string Valor);
