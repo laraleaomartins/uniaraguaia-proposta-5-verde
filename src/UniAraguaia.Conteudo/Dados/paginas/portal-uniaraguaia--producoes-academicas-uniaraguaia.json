@@ -24,47 +24,72 @@
     {
       "tipo": "imagem",
       "src": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/img/files/Laboratorio_de_Ideias_Vol_II_ABNT.jpg",
-      "alt": "Laboratório De Ideias: Produções em Ciências da Natureza e Suas Tecnologias Volume II"
+      "alt": "Laboratório De Ideias: Produções em Ciências da Natureza e Suas Tecnologias Volume II",
+      "link": "https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/Laboratorio_de_Ideias_Vol_II_ABNT_versao_final.pdf"
     },
     {
       "tipo": "texto",
-      "html": "<strong>- LABORATÓRIO DE IDEIAS: PRODUÇÕES EM CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS - Volume II</strong> <br> Professora Aline Helena da Silva Cruz (Organizadora)"
+      "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/Laboratorio_de_Ideias_Vol_II_ABNT_versao_final.pdf\"><br> <strong>- LABORATÓRIO DE IDEIAS: PRODUÇÕES EM CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS - Volume II</strong> </a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Aline Helena da Silva Cruz (Organizadora)"
     },
     {
       "tipo": "imagem",
       "src": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/img/files/Anais-do-1-SIMPOSIO-DE-URGENCIA-E-EMERGENCIA-CURSO-DE-ENFERMAGEM.jpg",
-      "alt": "Anais do 1º SIMPÓSIO DE URGÊNCIA & EMERGÊNCIA - CURSO DE ENFERMAGEM - UNIDADE BUENO"
+      "alt": "Anais do 1º SIMPÓSIO DE URGÊNCIA & EMERGÊNCIA - CURSO DE ENFERMAGEM - UNIDADE BUENO",
+      "link": "https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/E-book-Anais-do-1o-Simposio-de-Urgencia-e-Emergencia-Uniaraguaia.pdf"
     },
     {
       "tipo": "texto",
-      "html": "<strong>- Anais do 1º SIMPÓSIO DE URGÊNCIA &amp; EMERGÊNCIA</strong> <br> <strong>CURSO DE ENFERMAGEM - UNIDADE BUENO</strong><br> Integração do Atendimento Terrestre, Aéreo e Hospitalar"
+      "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/E-book-Anais-do-1o-Simposio-de-Urgencia-e-Emergencia-Uniaraguaia.pdf\"> <br> <strong>- Anais do 1º SIMPÓSIO DE URGÊNCIA &amp; EMERGÊNCIA</strong> </a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>CURSO DE ENFERMAGEM - UNIDADE BUENO</strong><br> Integração do Atendimento Terrestre, Aéreo e Hospitalar"
     },
     {
       "tipo": "imagem",
       "src": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/img/files/Anais-da-1-SEMANA-DE-ENFERMAGEM-E-JORNADA-CIENTIFICA-UNIARAGUAIA-CURSO-DE-ENFERMAGEM.jpg",
-      "alt": "Anais da 1º SEMANA DE ENFERMAGEM & JORNADA CIENTÍFICA UNIARAGUAIA - CURSO DE ENFERMAGEM - UNIDADE BUENO"
+      "alt": "Anais da 1º SEMANA DE ENFERMAGEM & JORNADA CIENTÍFICA UNIARAGUAIA - CURSO DE ENFERMAGEM - UNIDADE BUENO",
+      "link": "https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/E-book-Anais-da-Semana-de-Enfermagem-Uniaraguaia.pdf"
     },
     {
       "tipo": "texto",
-      "html": "<strong>- Anais da 1º SEMANA DE ENFERMAGEM &amp; JORNADA CIENTÍFICA UNIARAGUAIA</strong> <br> <strong>CURSO DE ENFERMAGEM - UNIDADE BUENO</strong><br> Ciência, Tecnologia e Inovação na Enfermagem"
+      "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/E-book-Anais-da-Semana-de-Enfermagem-Uniaraguaia.pdf\"> <br> <strong>- Anais da 1º SEMANA DE ENFERMAGEM &amp; JORNADA CIENTÍFICA UNIARAGUAIA</strong> </a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>CURSO DE ENFERMAGEM - UNIDADE BUENO</strong><br> Ciência, Tecnologia e Inovação na Enfermagem"
     },
     {
       "tipo": "imagem",
       "src": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/img/files/Producoes-Academico-Cientificas-da-Licenciatura.jpg",
-      "alt": "Produções Acadêmico-Científicas da Licenciatura"
+      "alt": "Produções Acadêmico-Científicas da Licenciatura",
+      "link": "https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/caderno-de-producoes-academico-cientificas-da-licenciatura-volume1.pdf"
     },
     {
       "tipo": "texto",
-      "html": "<strong>- Produções Acadêmico-Científicas da Licenciatura</strong><br> Professora Elaine Nicolodi (Organizadora)"
+      "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/caderno-de-producoes-academico-cientificas-da-licenciatura-volume1.pdf\"> <br> <strong>- Produções Acadêmico-Científicas da Licenciatura</strong></a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Elaine Nicolodi (Organizadora)"
     },
     {
       "tipo": "imagem",
       "src": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/img/files/Producoes-Academicas-Laboratorio-de-Ideias-Producoes-em-Ciencias-da-Natureza-e-suas Tecnologias.jpg",
-      "alt": "Produções Acadêmicas - Laboratório de Ideias - Produções em Ciências da Natureza e suas Tecnologias"
+      "alt": "Produções Acadêmicas - Laboratório de Ideias - Produções em Ciências da Natureza e suas Tecnologias",
+      "link": "https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/caderno-de-producoes-laboratorio-de-ideias-producoes-em-ciencias-da-natureza-e-suas-tecnologias.pdf"
     },
     {
       "tipo": "texto",
-      "html": "<strong>- Produções Acadêmicas - Laboratório de Ideias - Produções em Ciências da Natureza e suas Tecnologias</strong><br> Professora Aline Helena da Silva Cruz (Organizadora)"
+      "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/cadernodeproducoes/caderno-de-producoes-laboratorio-de-ideias-producoes-em-ciencias-da-natureza-e-suas-tecnologias.pdf\"> <br> <strong>- Produções Acadêmicas - Laboratório de Ideias - Produções em Ciências da Natureza e suas Tecnologias</strong></a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Aline Helena da Silva Cruz (Organizadora)"
     }
   ]
 }
