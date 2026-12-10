@@ -66,5 +66,53 @@
   {
     "pagina": "graduacao-ead/ciencias-contabeis",
     "video": "video/cursos/ciencias-contabeis.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/gestao-de-agronegocios-tecnologo-ead",
+    "video": "video/cursos/gestao-de-agronegocios.mp4"
+  },
+  {
+    "pagina": "graduacao-semi-presencial/letras-ingles-semi",
+    "video": "video/cursos/letras-ingles.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/gestao-publica-tecnologo-ead",
+    "video": "video/cursos/gestao-publica.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/gestao-comercial-tecnologo-ead",
+    "video": "video/cursos/gestao-comercial.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/gestao-financeira-tecnologo-ead",
+    "video": "video/cursos/gestao-financeira.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/gestao-de-recursos-humanos-tecnologo-ead",
+    "video": "video/cursos/gestao-de-recursos-humanos.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/jornalismo-ead",
+    "video": "video/cursos/jornalismo.mp4"
+  },
+  {
+    "pagina": "graduacao-semi-presencial/letras-espanhol-semi",
+    "video": "video/cursos/letras-espanhol.mp4"
+  },
+  {
+    "pagina": "graduacao-semi-presencial/teologia-semi",
+    "video": "video/cursos/teologia.mp4"
+  },
+  {
+    "pagina": "graduacao-semi-presencial/pedagogia-semi",
+    "video": "video/cursos/pedagogia.mp4"
+  },
+  {
+    "pagina": "segunda-licenciatura/segunda-licenciatura-pedagogia",
+    "video": "video/cursos/pedagogia.mp4"
+  },
+  {
+    "pagina": "graduacao-semi-presencial/gestao-ambiental-tecnologo-semi",
+    "video": "video/cursos/gestao-ambiental.mp4"
   }
 ]
