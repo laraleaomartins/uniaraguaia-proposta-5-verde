@@ -7,7 +7,12 @@
                 <span class="m9-ic"><Icone Nome="@cartao.Icone" /></span>
                 <h3>@cartao.Titulo</h3>
                 <p>@cartao.Texto</p>
-                <LinkDoSite Link="cartao.Acao">@cartao.Acao.Texto <Icone Nome="seta" /></LinkDoSite>
+                <div class="m9-acoes">
+                    @foreach (var acao in cartao.Acoes)
+                    {
+                        <LinkDoSite Link="acao">@acao.Texto <Icone Nome="seta" /></LinkDoSite>
+                    }
+                </div>
             </article>
         }
     </div>

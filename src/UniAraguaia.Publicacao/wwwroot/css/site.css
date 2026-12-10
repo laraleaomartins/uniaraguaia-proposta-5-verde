@@ -594,3 +594,4 @@ ol.pi-lista li::before{content:counter(item);transform:none;aspect-ratio:auto;wi
  .pi-vizinhas ul{grid-template-columns:repeat(4,1fr)}
 }
 .pi-corpo>.pi-img+p,.pi-corpo>p:first-child{font-size:clamp(19px,2.6vw,21px);line-height:1.6;color:var(--noite)}
+.m9-acoes{display:flex;flex-wrap:wrap;gap:8px 20px}
