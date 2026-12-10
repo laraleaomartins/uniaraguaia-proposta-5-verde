@@ -1,8 +1,8 @@
 @* Barra que aparece embaixo ao rolar a página: achar curso, ligar e WhatsApp. *@
 <div class="barra-fixa">
     <a class="bt bt-l" href="#cursos">@Textos.BarraEncontrarCurso</a>
-    <a class="bt tel" href="@Instituicao.Telefone.Endereco" aria-label="@string.Format(Textos.BarraLigarPara, Instituicao.Telefone.Texto)"><Icone Nome="fone" /></a>
-    <a class="bt z" href="@Instituicao.WhatsAppIngresso.Link.Endereco" target="_blank" rel="noopener" aria-label="@Textos.BarraWhatsApp"><Icone Nome="whatsapp" /></a>
+    <LinkDoSite Link="Instituicao.Telefone" Classe="bt tel" aria-label="@string.Format(Textos.BarraLigarPara, Instituicao.Telefone.Texto)"><Icone Nome="fone" /></LinkDoSite>
+    <LinkDoSite Link="Instituicao.WhatsAppIngresso.Link" Classe="bt z" aria-label="@Textos.BarraWhatsApp"><Icone Nome="whatsapp" /></LinkDoSite>
 </div>
 
 @code {

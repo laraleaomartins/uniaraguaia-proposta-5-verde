@@ -18,7 +18,7 @@
     private string Classes => $"selo-dest {Variante}".Trim();
 
     private RenderFragment Corpo => @<text>
-        <span class="sd-med"><img src="img/selo-conceito-5-mec.webp" alt="" width="84" height="78"><span class="sd-brilho" aria-hidden="true"></span></span>
+        <span class="sd-med"><img src="@Imagens.SeloMec" alt="" width="84" height="78"><span class="sd-brilho" aria-hidden="true"></span></span>
         <span class="sd-txt">
             <span class="sd-eyebrow">@Textos.SeloChapeu</span>
             <strong>@Textos.SeloConceito <em>@Textos.SeloNota</em></strong>

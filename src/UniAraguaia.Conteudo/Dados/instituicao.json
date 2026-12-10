@@ -22,7 +22,10 @@
     "finalidade": "Transferência, portador de diploma, egresso e segunda licenciatura"
   },
   "mapa": "https://www.google.com/maps/search/?api=1&query=UniAraguaia+Av.+T-10+1047+Setor+Bueno+Goi%C3%A2nia",
-  "cadastroNoEmec": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/MTY2Mw==",
+  "cadastroNoEmec": {
+    "texto": "Cadastro da UniAraguaia no e-MEC",
+    "endereco": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/MTY2Mw=="
+  },
   "redesSociais": [
     {
       "texto": "Instagram",

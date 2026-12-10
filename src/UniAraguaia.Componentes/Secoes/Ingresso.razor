@@ -1,12 +1,10 @@
 @* O caminho até a matrícula: as formas de entrar, os documentos e os contatos para tirar dúvidas. *@
 <section class="sec" id="ingresso" aria-labelledby="h-ing">
-    <p class="sobre-t a">@Textos.IngressoChapeu</p>
-    <h2 id="h-ing" class="a" style="--d:.08s">@Textos.IngressoTitulo</h2>
-    <p class="sub a" style="--d:.14s">@Textos.IngressoSubtitulo</p>
+    <CabecalhoDaSecao Chapeu="@Textos.IngressoChapeu" Titulo="@Textos.IngressoTitulo" IdDoTitulo="h-ing" Subtitulo="@Textos.IngressoSubtitulo" />
     <ol class="trilha">
-        @foreach (var (forma, posicao) in Formas.Select((forma, posicao) => (forma, posicao)))
+        @foreach (var (forma, posicao) in Formas.ComPosicao())
         {
-            <li class="a" style="--d:@Atraso(posicao)">
+            <li class="a" style="--d:@Animacao.Atraso(posicao, 0.10)">
                 <span class="ic"><Icone Nome="@forma.Icone" /></span>
                 <div>
                     <h3>@forma.Titulo</h3>
@@ -37,7 +35,4 @@
     [Parameter, EditorRequired] public IReadOnlyList<string> Documentos { get; set; } = [];
 
     [Parameter, EditorRequired] public Instituicao Instituicao { get; set; } = default!;
-
-    /// <summary>Cada passo entra um pouquinho depois do anterior.</summary>
-    private static string Atraso(int posicao) => (posicao * 0.10).ToString("0.00", CultureInfo.InvariantCulture) + "s";
 }

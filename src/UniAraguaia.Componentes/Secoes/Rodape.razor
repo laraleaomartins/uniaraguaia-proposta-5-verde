@@ -18,17 +18,17 @@
                     <ul>
                         @foreach (var link in coluna.Links)
                         {
-                            <li><LinkDoSite Link="link">@link.Texto<Bandeira Link="link" /></LinkDoSite></li>
+                            <li><LinkDoSite Link="link" /></li>
                         }
                     </ul>
                 </div>
             }
         </div>
         <div class="rd-selos">
-            <a class="rd-emec" href="@Instituicao.CadastroNoEmec" target="_blank" rel="noopener">
+            <LinkDoSite Link="Instituicao.CadastroNoEmec" Classe="rd-emec">
                 <img src="img/emec-qr.png" alt="" width="64" height="64">
                 <span><strong>@Textos.RodapeEmecTitulo</strong><small>@Textos.RodapeEmecTexto</small></span>
-            </a>
+            </LinkDoSite>
             <span class="rd-gfe">
                 <img src="img/google-for-education.webp" alt="@Textos.RodapeGoogleAlternativo" width="110" height="64" loading="lazy">
                 <small>@Textos.RodapeParceira</small>
@@ -40,7 +40,7 @@
                 <LinkDoSite Link="rede" />
             }
         </div>
-        <p class="rod-base">@Textos.RodapeDireitos<br>@Textos.RodapeMantenedora</p>
+        <p class="rod-base">@Textos.RodapeDireitos<br>@Textos.RodapeMantenedora<br>@Textos.RodapeCredito</p>
     </div>
 </footer>
 

@@ -1,0 +1,34 @@
+@* Abertura de uma seção: sobretítulo, título e, quando houver, uma linha de apoio. *@
+<p class="sobre-t a">@Chapeu</p>
+<h2 id="@IdDoTitulo" class="a" style="@EstiloDoTitulo">@Titulo</h2>
+@if (Subtitulo is not null)
+{
+    <p class="sub a" style="--d:.14s">@Subtitulo</p>
+}
+
+@code {
+    [Parameter, EditorRequired] public string Chapeu { get; set; } = "";
+
+    [Parameter, EditorRequired] public string Titulo { get; set; } = "";
+
+    /// <summary>Id do título, usado pela seção para dizer aos leitores de tela qual é o nome dela.</summary>
+    [Parameter, EditorRequired] public string IdDoTitulo { get; set; } = "";
+
+    [Parameter] public string? Subtitulo { get; set; }
+
+    /// <summary>O título entra logo depois do sobretítulo; desligue para ele entrar junto.</summary>
+    [Parameter] public bool TituloComAtraso { get; set; } = true;
+
+    private string? EstiloDoTitulo
+    {
+        get
+        {
+            if (TituloComAtraso)
+            {
+                return "--d:.08s";
+            }
+
+            return null;
+        }
+    }
+}

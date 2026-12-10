@@ -8,25 +8,18 @@
         </div>
         <ul class="info9-dados">
             <li style="--k:0">
-                <b class="info9-selo"><img src="img/selo-conceito-5-mec.webp" alt="" width="56" height="52"></b>
+                <b class="info9-selo"><img src="@Imagens.SeloMec" alt="" width="56" height="52"></b>
                 <strong>@Textos.InfoMecTitulo</strong>
                 <span>@Textos.InfoMecDetalhe</span>
             </li>
-            <li style="--k:1">
-                <b data-n9="@TotalDeCursos">@TotalDeCursos</b>
-                <strong>@Textos.InfoCursosTitulo</strong>
-                <span>@Textos.InfoCursosDetalhe</span>
-            </li>
-            <li style="--k:2">
-                <b data-n9="@ModalidadesDeGraduacao">@ModalidadesDeGraduacao</b>
-                <strong>@Textos.InfoModalidadesTitulo</strong>
-                <span>@Textos.InfoModalidadesDetalhe</span>
-            </li>
-            <li style="--k:3">
-                <b data-n9="@Instituicao.AnoDeFundacao">@Instituicao.AnoDeFundacao</b>
-                <strong>@Textos.InfoFundacaoTitulo</strong>
-                <span>@Textos.InfoFundacaoDetalhe</span>
-            </li>
+            @foreach (var (dado, posicao) in Numeros.ComPosicao())
+            {
+                <li style="--k:@(posicao + 1)">
+                    <b data-n9="@dado.Valor">@dado.Valor</b>
+                    <strong>@dado.Titulo</strong>
+                    <span>@dado.Detalhe</span>
+                </li>
+            }
         </ul>
         <ul class="info9-lista">
             <li><Icone Nome="estrela" /><span>@Textos.InfoGoogle</span></li>
@@ -47,4 +40,12 @@
     [Parameter, EditorRequired] public int TotalDeCursos { get; set; }
 
     [Parameter, EditorRequired] public int ModalidadesDeGraduacao { get; set; }
+
+    /// <summary>Os números que contam ao aparecer: cursos, modalidades de graduação e ano de fundação.</summary>
+    private (int Valor, string Titulo, string Detalhe)[] Numeros =>
+    [
+        (TotalDeCursos, Textos.InfoCursosTitulo, Textos.InfoCursosDetalhe),
+        (ModalidadesDeGraduacao, Textos.InfoModalidadesTitulo, Textos.InfoModalidadesDetalhe),
+        (Instituicao.AnoDeFundacao, Textos.InfoFundacaoTitulo, Textos.InfoFundacaoDetalhe),
+    ];
 }

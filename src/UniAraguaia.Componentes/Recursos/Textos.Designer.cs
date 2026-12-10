@@ -465,6 +465,11 @@ namespace UniAraguaia.Componentes.Recursos {
         public static string RodapeMantenedora => ResourceManager.GetString("RodapeMantenedora", resourceCulture)!;
 
         /// <summary>
+        ///   Desenvolvido por Lara Leão Martins
+        /// </summary>
+        public static string RodapeCredito => ResourceManager.GetString("RodapeCredito", resourceCulture)!;
+
+        /// <summary>
         ///   Encontrar meu curso
         /// </summary>
         public static string BarraEncontrarCurso => ResourceManager.GetString("BarraEncontrarCurso", resourceCulture)!;

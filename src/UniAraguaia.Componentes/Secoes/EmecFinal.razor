@@ -1,19 +1,19 @@
 @* Cartão oficial do e-MEC com o QR code, em evidência no fim da página. *@
 <section class="emecf" aria-labelledby="h-emecf">
     <div class="emecf-in">
-        <a class="emecf-card a" href="@CadastroNoEmec" target="_blank" rel="noopener" aria-label="@Textos.EmecCartaoRotulo">
+        <LinkDoSite Link="Cadastro" Classe="emecf-card a" aria-label="@Textos.EmecCartaoRotulo">
             <img src="img/emec-cartao.png" alt="@Textos.EmecCartaoAlternativo" width="278" height="374" loading="lazy">
-        </a>
+        </LinkDoSite>
         <div class="emecf-t a">
             <span class="emecf-sup">@Textos.EmecChapeu</span>
             <h2 id="h-emecf">@Textos.EmecTitulo</h2>
             <p>@Textos.EmecTexto</p>
-            <a class="bt emecf-bt" href="@CadastroNoEmec" target="_blank" rel="noopener">@Textos.EmecBotao <Icone Nome="externo" /></a>
+            <LinkDoSite Link="Cadastro" Classe="bt emecf-bt">@Textos.EmecBotao <Icone Nome="externo" /></LinkDoSite>
             <small>@Textos.EmecAviso</small>
         </div>
     </div>
 </section>
 
 @code {
-    [Parameter, EditorRequired] public string CadastroNoEmec { get; set; } = "";
+    [Parameter, EditorRequired] public Link Cadastro { get; set; } = default!;
 }

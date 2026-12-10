@@ -14,9 +14,59 @@ const jeitoDeRolar = () => {
 };
 const formatar = (modelo, ...valores) => valores.reduce((texto, valor, posicao) => texto.replace(`{${posicao}}`, valor), modelo);
 const semAcento = texto => texto.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const seHouver = (valor, montar) => {
+  if (!valor) {
+    return '';
+  }
+  return montar(valor);
+};
 const protegerHtml = texto => String(texto).replace(/[&<>"]/g, letra => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[letra]));
 
 const TEXTOS = lerJson('textos-script');
+
+/* Faz a ação uma única vez para cada elemento, quando ele entra na tela. */
+function quandoAparecer(elementos, acao, opcoes) {
+  const observador = new IntersectionObserver(entradas => entradas.forEach(entrada => {
+    if (!entrada.isIntersecting) {
+      return;
+    }
+    observador.unobserve(entrada.target);
+    acao(entrada.target);
+  }), opcoes);
+  elementos.forEach(elemento => observador.observe(elemento));
+}
+
+/* Motor comum dos carrosséis: anda de um em um, dá a volta no fim, passa sozinho a cada 6 segundos
+   (menos para quem pediu pouco movimento) e avisa qual item está na vez. */
+function criarCarrossel({ trilho, quantidade, larguraDoPasso, aoMudar }) {
+  let atual = 0;
+  let relogio = null;
+  const marcar = posicao => {
+    atual = posicao;
+    aoMudar(posicao);
+  };
+  const irPara = posicao => {
+    const destino = (posicao + quantidade) % quantidade;
+    trilho.scrollTo({ left: destino * larguraDoPasso(), behavior: jeitoDeRolar() });
+    marcar(destino);
+  };
+  const parar = () => clearInterval(relogio);
+  const rodar = () => {
+    parar();
+    if (!preferePoucoMovimento()) {
+      relogio = setInterval(() => irPara(atual + 1), 6000);
+    }
+  };
+
+  trilho.addEventListener('scroll', () => {
+    const posicao = Math.round(trilho.scrollLeft / larguraDoPasso());
+    if (posicao !== atual) {
+      marcar(posicao);
+    }
+  }, { passive: true });
+  marcar(0);
+  return { irPara, avancar: () => irPara(atual + 1), voltar: () => irPara(atual - 1), parar, rodar };
+}
 const CURSOS = lerJson('dados-cursos');
 
 /* ---------- menu lateral ---------- */
@@ -102,33 +152,10 @@ function prepararFolhaDoCurso() {
   const folha = buscar('#folha');
   const corpo = buscar('.folha-corpo');
 
-  const linhaDaFicha = (rotulo, valor) => {
-    if (!valor) {
-      return '';
-    }
-    return `<li><span>${rotulo}</span><strong>${protegerHtml(valor)}</strong></li>`;
-  };
-
-  const emblema = curso => {
-    if (!curso.emblema) {
-      return '';
-    }
-    return `<img src="${curso.emblema}" alt="" width="64" height="64">`;
-  };
-
-  const apresentacao = curso => {
-    if (!curso.apresentacao) {
-      return '';
-    }
-    return `<p class="f-txt">${protegerHtml(curso.apresentacao)}</p>`;
-  };
-
-  const professores = curso => {
-    if (!curso.professores) {
-      return '';
-    }
-    return `<p class="f-prof">${formatar(TEXTOS.folhaProfessores, curso.professores)}</p>`;
-  };
+  const linhaDaFicha = (rotulo, valor) => seHouver(valor, texto => `<li><span>${rotulo}</span><strong>${protegerHtml(texto)}</strong></li>`);
+  const emblema = curso => seHouver(curso.emblema, imagem => `<img src="${imagem}" alt="" width="64" height="64">`);
+  const apresentacao = curso => seHouver(curso.apresentacao, texto => `<p class="f-txt">${protegerHtml(texto)}</p>`);
+  const professores = curso => seHouver(curso.professores, total => `<p class="f-prof">${formatar(TEXTOS.folhaProfessores, total)}</p>`);
 
   const abrir = posicao => {
     const curso = CURSOS[posicao];
@@ -172,52 +199,37 @@ function prepararNoticias() {
   const slides = [...trilho.children];
   const pontos = buscarTodos('.nt-p');
   const caixa = trilho.closest('.nt');
-  let atual = 0;
-  let relogio;
-
-  const marcar = posicao => {
-    atual = posicao;
-    slides.forEach((slide, indice) => slide.classList.toggle('on', indice === posicao));
-    pontos.forEach((ponto, indice) => ponto.toggleAttribute('aria-current', indice === posicao));
-  };
-  const irPara = posicao => {
-    const destino = (posicao + slides.length) % slides.length;
-    trilho.scrollTo({ left: destino * trilho.clientWidth, behavior: jeitoDeRolar() });
-    marcar(destino);
-  };
-  const parar = () => clearInterval(relogio);
-  const rodar = () => {
-    parar();
-    if (!preferePoucoMovimento()) {
-      relogio = setInterval(() => irPara(atual + 1), 6000);
-    }
+  const carrossel = criarCarrossel({
+    trilho,
+    quantidade: slides.length,
+    larguraDoPasso: () => trilho.clientWidth,
+    aoMudar: posicao => {
+      slides.forEach((slide, indice) => slide.classList.toggle('on', indice === posicao));
+      pontos.forEach((ponto, indice) => ponto.toggleAttribute('aria-current', indice === posicao));
+    },
+  });
+  const eRecomecar = acao => () => {
+    acao();
+    carrossel.rodar();
   };
 
-  trilho.addEventListener('scroll', () => {
-    const posicao = Math.round(trilho.scrollLeft / trilho.clientWidth);
-    if (posicao !== atual) {
-      marcar(posicao);
-    }
-  }, { passive: true });
-  pontos.forEach((ponto, indice) => ponto.addEventListener('click', () => { irPara(indice); rodar(); }));
-  buscar('.nt-ant').addEventListener('click', () => { irPara(atual - 1); rodar(); });
-  buscar('.nt-prox').addEventListener('click', () => { irPara(atual + 1); rodar(); });
-  ['pointerdown', 'focusin', 'mouseenter'].forEach(evento => caixa.addEventListener(evento, parar));
-  ['mouseleave', 'focusout'].forEach(evento => caixa.addEventListener(evento, rodar));
+  pontos.forEach((ponto, indice) => ponto.addEventListener('click', eRecomecar(() => carrossel.irPara(indice))));
+  buscar('.nt-ant').addEventListener('click', eRecomecar(carrossel.voltar));
+  buscar('.nt-prox').addEventListener('click', eRecomecar(carrossel.avancar));
+  ['pointerdown', 'focusin', 'mouseenter'].forEach(evento => caixa.addEventListener(evento, carrossel.parar));
+  ['mouseleave', 'focusout'].forEach(evento => caixa.addEventListener(evento, carrossel.rodar));
   trilho.addEventListener('keydown', evento => {
     if (evento.key === 'ArrowRight') {
-      irPara(atual + 1);
+      carrossel.avancar();
       evento.preventDefault();
     }
     if (evento.key === 'ArrowLeft') {
-      irPara(atual - 1);
+      carrossel.voltar();
       evento.preventDefault();
     }
   });
-  marcar(0);
-  rodar();
+  carrossel.rodar();
 }
-
 /* ---------- links de páginas que ainda não existem no protótipo ---------- */
 function prepararAvisoDePaginaNaoPrototipada() {
   const aviso = buscar('.aviso');
@@ -246,13 +258,7 @@ function prepararBarraFixa() {
 
 /* ---------- entradas suaves e números que contam ---------- */
 function prepararAnimacoes() {
-  const aoAparecer = new IntersectionObserver(entradas => entradas.forEach(entrada => {
-    if (entrada.isIntersecting) {
-      entrada.target.classList.add('vis');
-      aoAparecer.unobserve(entrada.target);
-    }
-  }), { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
-  buscarTodos('.a,.a-pop,.a-rev').forEach(elemento => aoAparecer.observe(elemento));
+  quandoAparecer(buscarTodos('.a,.a-pop,.a-rev'), elemento => elemento.classList.add('vis'), { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
 
   const contarAte = (elemento, fim) => {
     if (preferePoucoMovimento()) {
@@ -273,21 +279,12 @@ function prepararAnimacoes() {
     };
     requestAnimationFrame(passo);
   };
-  const contador = new IntersectionObserver(entradas => entradas.forEach(entrada => {
-    if (!entrada.isIntersecting) {
-      return;
-    }
-    contador.unobserve(entrada.target);
-    const valor = entrada.target.dataset.num ?? entrada.target.dataset.n9;
-    contarAte(entrada.target, Number(valor));
-  }), { threshold: 0.6 });
-  buscarTodos('[data-num]').forEach(elemento => contador.observe(elemento));
-  buscarTodos('[data-n9]').forEach(elemento => {
-    if (Number(elemento.dataset.n9) < 1000) {
-      elemento.textContent = '0';
-      contador.observe(elemento);
-    }
-  });
+  const numerosDoCartao = buscarTodos('[data-n9]').filter(elemento => Number(elemento.dataset.n9) < 1000);
+  numerosDoCartao.forEach(elemento => { elemento.textContent = '0'; });
+  quandoAparecer(
+    [...buscarTodos('[data-num]'), ...numerosDoCartao],
+    elemento => contarAte(elemento, Number(elemento.dataset.num ?? elemento.dataset.n9)),
+    { threshold: 0.6 });
 }
 
 /* ---------- título do topo entra palavra por palavra ---------- */
@@ -355,13 +352,7 @@ function prepararCascata() {
     grupos.forEach(grupo => grupo.classList.add('vis'));
     return;
   }
-  const aoAparecer = new IntersectionObserver(entradas => entradas.forEach(entrada => {
-    if (entrada.isIntersecting) {
-      entrada.target.classList.add('vis');
-      aoAparecer.unobserve(entrada.target);
-    }
-  }), { rootMargin: '0px 0px -8% 0px' });
-  grupos.forEach(grupo => aoAparecer.observe(grupo));
+  quandoAparecer(grupos, grupo => grupo.classList.add('vis'), { rootMargin: '0px 0px -8% 0px' });
 }
 
 /* ---------- voltar ao topo, aviso de cookies e VLibras ---------- */

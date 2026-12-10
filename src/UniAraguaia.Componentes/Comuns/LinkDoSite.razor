@@ -1,22 +1,29 @@
-@* Link que abre em nova aba quando leva para outro site. *@
-@if (Link.EhExterno)
-{
-    <a class="@Classe" href="@Link.Endereco" target="_blank" rel="noopener" @attributes="Atributos">@Conteudo</a>
-}
-@if (!Link.EhExterno)
-{
-    <a class="@Classe" href="@Link.Endereco" @attributes="Atributos">@Conteudo</a>
-}
+@* Link do site. Quando leva para outro site, abre em nova aba.
+   Sem conteúdo próprio, mostra o texto do link e, se houver, a bandeira (ex.: UniAraguaia USA). *@
+<a class="@Classe" href="@Link.Endereco" target="@SoSeForExterno("_blank")" rel="@SoSeForExterno("noopener")" @attributes="Atributos">@Conteudo</a>
 
 @code {
     [Parameter, EditorRequired] public Link Link { get; set; } = default!;
 
     [Parameter] public string? Classe { get; set; }
 
-    /// <summary>O que aparece dentro do link. Sem isso, aparece o texto do próprio link.</summary>
+    /// <summary>O que aparece dentro do link. Sem isso, aparece o texto do próprio link com a bandeira.</summary>
     [Parameter] public RenderFragment? ChildContent { get; set; }
 
     [Parameter(CaptureUnmatchedValues = true)] public Dictionary<string, object>? Atributos { get; set; }
 
-    private RenderFragment Conteudo => ChildContent ?? (construtor => construtor.AddContent(0, Link.Texto));
+    private RenderFragment Conteudo => ChildContent ?? TextoComBandeira;
+
+    private RenderFragment TextoComBandeira => @<text>@Link.Texto<Bandeira Link="Link" /></text>;
+
+    /// <summary>Atributo que só existe em link externo; nos internos fica de fora do HTML.</summary>
+    private string? SoSeForExterno(string valor)
+    {
+        if (Link.EhExterno)
+        {
+            return valor;
+        }
+
+        return null;
+    }
 }

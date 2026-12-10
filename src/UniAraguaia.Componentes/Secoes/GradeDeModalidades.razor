@@ -1,12 +1,10 @@
 @* "Escolha como estudar": um cartão por modalidade. Tocar no cartão abre a lista já filtrada. *@
 <section class="sec" id="cursos" aria-labelledby="h-cursos">
-    <p class="sobre-t a">@Textos.CursosChapeu</p>
-    <h2 id="h-cursos" class="a" style="--d:.08s">@Textos.CursosTitulo</h2>
-    <p class="sub a" style="--d:.14s">@string.Format(Textos.CursosSubtitulo, TotalDeCursos)</p>
+    <CabecalhoDaSecao Chapeu="@Textos.CursosChapeu" Titulo="@Textos.CursosTitulo" IdDoTitulo="h-cursos" Subtitulo="@string.Format(Textos.CursosSubtitulo, TotalDeCursos)" />
     <div class="modal-grade">
-        @foreach (var (cartao, posicao) in Cartoes.Select((cartao, posicao) => (cartao, posicao)))
+        @foreach (var (cartao, posicao) in Cartoes.ComPosicao())
         {
-            <a class="mg @Formato(posicao) a" style="--d:@Atraso(posicao)" href="#lista" data-ir-mod="@cartao.Destaque.Modalidade">
+            <a class="mg @Formato(posicao) a" style="--d:@Animacao.Atraso(posicao, 0.07)" href="#lista" data-ir-mod="@cartao.Destaque.Modalidade">
                 <span class="mg-n" aria-hidden="true">@cartao.Quantidade</span>
                 <strong>@cartao.Destaque.Titulo</strong>
                 <small>@string.Format(Textos.ModalidadeResumo, cartao.Quantidade, cartao.Destaque.Complemento)</small>
@@ -27,6 +25,4 @@
     [Parameter, EditorRequired] public int TotalDeCursos { get; set; }
 
     private static string Formato(int posicao) => Formatos[posicao % Formatos.Length];
-
-    private static string Atraso(int posicao) => (posicao * 0.07).ToString("0.00", CultureInfo.InvariantCulture) + "s";
 }

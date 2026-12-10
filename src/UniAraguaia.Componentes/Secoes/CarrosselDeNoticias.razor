@@ -2,12 +2,19 @@
 <section class="nt" aria-roledescription="@Textos.NoticiasCarrossel" aria-labelledby="h-nt">
     <h2 id="h-nt" class="nt-h">@Textos.NoticiasTitulo</h2>
     <ul class="nt-trilho" data-nt tabindex="0">
-        @foreach (var (noticia, posicao) in Noticias.Select((noticia, posicao) => (noticia, posicao)))
+        @foreach (var (noticia, posicao) in Noticias.ComPosicao())
         {
-            <li class="nt-s" id="nt-@posicao" aria-roledescription="@Textos.NoticiasSlide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Noticias.Count)">
+            <li class="@ClasseDo(noticia)" id="nt-@posicao" aria-roledescription="@Textos.NoticiasSlide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Noticias.Count)">
                 <img src="@noticia.Imagem" alt="@noticia.TextoAlternativo" loading="@CarregamentoDa(posicao)">
+                @if (noticia.EhDestaque)
+                {
+                    <span class="nt-num" aria-hidden="true">@noticia.NumeroEmDestaque</span>
+                }
                 <div class="nt-t">
-                    <span class="nt-ex">@Textos.NoticiaExemplo</span>
+                    @if (noticia.Exemplo)
+                    {
+                        <span class="nt-ex">@Textos.NoticiaExemplo</span>
+                    }
                     <span class="nt-ch">@noticia.Chapeu</span>
                     @if (noticia.UsaSeloMec)
                     {
@@ -19,6 +26,15 @@
                         <h3>@noticia.Titulo</h3>
                     }
                     <p>@noticia.Resumo</p>
+                    @if (noticia.Etiquetas is not null)
+                    {
+                        <ul class="nt-tags">
+                            @foreach (var etiqueta in noticia.Etiquetas)
+                            {
+                                <li>@etiqueta</li>
+                            }
+                        </ul>
+                    }
                     <LinkDoSite Link="noticia.Acao" Classe="nt-bt">@noticia.Acao.Texto <Icone Nome="seta" /></LinkDoSite>
                 </div>
             </li>
@@ -36,6 +52,17 @@
 
 @code {
     [Parameter, EditorRequired] public IReadOnlyList<Noticia> Noticias { get; set; } = [];
+
+    /// <summary>A notícia em destaque ganha o formato especial (número grande, brilho e etiquetas).</summary>
+    private static string ClasseDo(Noticia noticia)
+    {
+        if (noticia.EhDestaque)
+        {
+            return "nt-s nt-vest";
+        }
+
+        return "nt-s";
+    }
 
     /// <summary>Só a primeira foto carrega na hora; as outras quando forem aparecer.</summary>
     private static string? CarregamentoDa(int posicao)

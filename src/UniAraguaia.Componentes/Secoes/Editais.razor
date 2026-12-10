@@ -1,16 +1,15 @@
 @* Editais abertos de pesquisa e extensão, em PDF. *@
 <section class="sec" id="pesquisa" aria-labelledby="h-pesq">
-    <p class="sobre-t a">@Textos.EditaisChapeu</p>
-    <h2 id="h-pesq" class="a" style="--d:.08s">@Textos.EditaisTitulo</h2>
+    <CabecalhoDaSecao Chapeu="@Textos.EditaisChapeu" Titulo="@Textos.EditaisTitulo" IdDoTitulo="h-pesq" />
     <ul class="eds a" style="--d:.14s">
         @foreach (var edital in Lista)
         {
             <li class="e">
-                <a href="@edital.Endereco" target="_blank" rel="noopener">
+                <LinkDoSite Link="edital.Link">
                     <small>@edital.Rotulo</small>
                     <strong>@edital.Titulo</strong>
                     <Icone Nome="externo" />
-                </a>
+                </LinkDoSite>
             </li>
         }
     </ul>

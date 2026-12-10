@@ -1,5 +1,25 @@
 [
   {
+    "imagem": "img/espacos/letreiro.webp",
+    "textoAlternativo": "Letreiro verde da UniAraguaia, Centro Universitário, no alto do prédio",
+    "chapeu": "Vestibular 2027",
+    "titulo": "Inscrições abertas",
+    "resumo": "Quatro formas de entrar na UniAraguaia. Escolha o curso e faça sua inscrição on-line, em poucos minutos.",
+    "acao": {
+      "texto": "Escolher meu curso",
+      "endereco": "#cursos"
+    },
+    "usaSeloMec": false,
+    "exemplo": false,
+    "numeroEmDestaque": "2027",
+    "etiquetas": [
+      "Inscrição simplificada",
+      "Nota do ENEM",
+      "Transferência",
+      "Portador de diploma"
+    ]
+  },
+  {
     "imagem": "img/noticias/fachada-letreiro.webp",
     "textoAlternativo": "Fachada da UniAraguaia com o letreiro verde Centro Universitário, na Avenida T-10",
     "chapeu": "MEC",
@@ -9,7 +29,8 @@
       "texto": "Ver no e-MEC",
       "endereco": "#h-emecf"
     },
-    "usaSeloMec": true
+    "usaSeloMec": true,
+    "exemplo": true
   },
   {
     "imagem": "img/noticias/biblioteca-corredor.webp",
@@ -21,7 +42,8 @@
       "texto": "Saiba mais",
       "endereco": "#nao-prototipada"
     },
-    "usaSeloMec": false
+    "usaSeloMec": false,
+    "exemplo": true
   },
   {
     "imagem": "img/noticias/biblioteca-estantes.webp",
@@ -33,7 +55,8 @@
       "texto": "Conhecer a biblioteca",
       "endereco": "#nao-prototipada"
     },
-    "usaSeloMec": false
+    "usaSeloMec": false,
+    "exemplo": true
   },
   {
     "imagem": "img/noticias/atendimento-corredor.webp",
@@ -45,6 +68,7 @@
       "texto": "Como chegar",
       "endereco": "https://www.google.com/maps/search/?api=1&query=UniAraguaia+Av.+T-10+1047+Setor+Bueno+Goi%C3%A2nia"
     },
-    "usaSeloMec": false
+    "usaSeloMec": false,
+    "exemplo": true
   }
 ]

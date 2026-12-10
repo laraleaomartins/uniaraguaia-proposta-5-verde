@@ -267,6 +267,9 @@
   <data name="RodapeMantenedora" xml:space="preserve">
     <value>Mantida pela Sociedade de Educação e Cultura de Goiás, CNPJ 00.140.831/0001-69.</value>
   </data>
+  <data name="RodapeCredito" xml:space="preserve">
+    <value>Desenvolvido por Lara Leão Martins</value>
+  </data>
   <data name="BarraEncontrarCurso" xml:space="preserve">
     <value>Encontrar meu curso</value>
   </data>

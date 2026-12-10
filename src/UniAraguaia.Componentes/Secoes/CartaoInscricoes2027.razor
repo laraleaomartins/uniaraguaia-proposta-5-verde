@@ -12,7 +12,7 @@
         <p>@Textos.InscricoesTexto</p>
         <div class="c27-bts">
             <a class="bt c27-pri" href="#cursos">@Textos.InscricoesBotaoCurso <Icone Nome="seta" /></a>
-            <a class="bt c27-sec" href="@WhatsApp.Endereco" target="_blank" rel="noopener">@Textos.InscricoesBotaoWhatsApp</a>
+            <LinkDoSite Link="WhatsApp" Classe="bt c27-sec">@Textos.InscricoesBotaoWhatsApp</LinkDoSite>
         </div>
         <nav class="c27-mods" aria-label="@Textos.InscricoesModalidades">
             @foreach (var aba in Modalidades)
