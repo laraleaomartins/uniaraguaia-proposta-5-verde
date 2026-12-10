@@ -262,6 +262,31 @@ function criarPalavra(texto, posicao) {
   return caixa;
 }
 
+/* ---------- arte do curso: o desenho se forma uma vez e fica pronto na tela ----------
+   O vídeo termina se apagando; por isso ele para um pouco antes do fim, com o desenho completo.
+   Quem prefere pouco movimento já vê o desenho pronto, sem animação. */
+function prepararArteDoCurso() {
+  const SEGUNDOS_ANTES_DO_FIM = 0.9;
+  buscarTodos('[data-arte]').forEach(video => {
+    const pontoFinal = () => video.duration - SEGUNDOS_ANTES_DO_FIM;
+    if (preferePoucoMovimento()) {
+      video.pause();
+      const mostrarPronto = () => { video.currentTime = pontoFinal(); };
+      if (video.readyState >= 1) {
+        mostrarPronto();
+        return;
+      }
+      video.addEventListener('loadedmetadata', mostrarPronto, { once: true });
+      return;
+    }
+    video.addEventListener('timeupdate', () => {
+      if (video.currentTime >= pontoFinal()) {
+        video.pause();
+      }
+    });
+  });
+}
+
 /* ---------- cabeçalho ganha sombra quando a página rola ---------- */
 function prepararSombraDoCabecalho() {
   const cabecalho = buscar('.cab');
@@ -328,6 +353,7 @@ function prepararExtras() {
 
 prepararTituloPorPalavras();
 prepararSombraDoCabecalho();
+prepararArteDoCurso();
 prepararCascata();
 prepararMenu();
 prepararCatalogo();

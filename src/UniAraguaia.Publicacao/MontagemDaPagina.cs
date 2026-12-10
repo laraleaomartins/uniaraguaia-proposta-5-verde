@@ -18,9 +18,11 @@ public static class MontagemDaPagina
     public static IReadOnlyList<PaginaInternaViewModel> CriarPaginasInternas()
     {
         var leitor = LeitorDeJson.DaPastaDoPrograma();
-        var partes = new PartesComunsDoSite(new RepositorioDeConteudo(leitor));
+        var conteudo = new RepositorioDeConteudo(leitor);
+        var partes = new PartesComunsDoSite(conteudo);
+        var artes = conteudo.ListarArtesDosCursos();
         var paginas = new RepositorioDePaginas(leitor).ListarPaginas();
 
-        return paginas.Select(pagina => new PaginaInternaViewModel(pagina, paginas, partes)).ToList();
+        return paginas.Select(pagina => new PaginaInternaViewModel(pagina, paginas, partes, artes)).ToList();
     }
 }

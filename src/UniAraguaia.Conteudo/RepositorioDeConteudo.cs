@@ -38,4 +38,6 @@ public sealed class RepositorioDeConteudo : IConteudoRepositorio
     public IReadOnlyList<Portal> ListarPortais() => _leitor.Ler<List<Portal>>("portais.json");
 
     public IReadOnlyList<GrupoDeLinks> ListarColunasDoRodape() => _leitor.Ler<List<GrupoDeLinks>>("rodape.json");
+
+    public IReadOnlyList<ArteDoCurso> ListarArtesDosCursos() => _leitor.Ler<List<ArteDoCurso>>("artes-dos-cursos.json");
 }

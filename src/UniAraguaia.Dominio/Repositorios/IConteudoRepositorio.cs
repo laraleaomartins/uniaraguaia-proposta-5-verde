@@ -30,4 +30,6 @@ public interface IConteudoRepositorio
     IReadOnlyList<Portal> ListarPortais();
 
     IReadOnlyList<GrupoDeLinks> ListarColunasDoRodape();
+
+    IReadOnlyList<ArteDoCurso> ListarArtesDosCursos();
 }

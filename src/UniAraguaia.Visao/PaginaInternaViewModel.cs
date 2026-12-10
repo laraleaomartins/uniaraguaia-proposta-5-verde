@@ -1,4 +1,5 @@
 using UniAraguaia.Dominio;
+using UniAraguaia.Dominio.Conteudo;
 using UniAraguaia.Dominio.Paginas;
 
 namespace UniAraguaia.Visao;
@@ -11,10 +12,11 @@ public sealed class PaginaInternaViewModel
 {
     private const int LimiteDeVizinhas = 8;
 
-    public PaginaInternaViewModel(PaginaDeConteudo conteudo, IReadOnlyList<PaginaDeConteudo> todas, PartesComunsDoSite partes)
+    public PaginaInternaViewModel(PaginaDeConteudo conteudo, IReadOnlyList<PaginaDeConteudo> todas, PartesComunsDoSite partes, IReadOnlyList<ArteDoCurso> artes)
     {
         Conteudo = conteudo;
         Partes = partes;
+        Arte = artes.FirstOrDefault(arte => arte.Pagina == conteudo.Endereco);
         Vizinhas = todas
             .Where(outra => outra.Area == conteudo.Area && outra.EhCurso == conteudo.EhCurso && outra.Endereco != conteudo.Endereco)
             .Take(LimiteDeVizinhas)
@@ -30,6 +32,9 @@ public sealed class PaginaInternaViewModel
     public PaginaDeConteudo Conteudo { get; }
 
     public PartesComunsDoSite Partes { get; }
+
+    /// <summary>A animação do curso para o topo da página, quando o curso tem uma.</summary>
+    public ArteDoCurso? Arte { get; }
 
     /// <summary>Outras páginas da mesma parte do site (ex.: outros cursos presenciais), para seguir navegando.</summary>
     public IReadOnlyList<Link> Vizinhas { get; }

@@ -1,0 +1,70 @@
+[
+  {
+    "pagina": "graduacao-presencial/administracao",
+    "video": "video/cursos/administracao.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/arquitetura-e-urbanismo",
+    "video": "video/cursos/arquitetura-e-urbanismo.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/biomedicina",
+    "video": "video/cursos/biomedicina.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/ciencias-contabeis",
+    "video": "video/cursos/ciencias-contabeis.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/direito",
+    "video": "video/cursos/direito.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/educacao-fisica-bacharelado",
+    "video": "video/cursos/educacao-fisica.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/enfermagem",
+    "video": "video/cursos/enfermagem.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/engenharia-agronomica",
+    "video": "video/cursos/engenharia-agronomica.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/engenharia-ambiental-e-sanitaria",
+    "video": "video/cursos/engenharia-ambiental-e-sanitaria.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/engenharia-civil",
+    "video": "video/cursos/engenharia-civil.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/estetica-e-cosmetica",
+    "video": "video/cursos/estetica-e-cosmetica.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/fisioterapia",
+    "video": "video/cursos/fisioterapia.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/nutricao",
+    "video": "video/cursos/nutricao.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/odontologia",
+    "video": "video/cursos/odontologia.mp4"
+  },
+  {
+    "pagina": "graduacao-presencial/psicologia",
+    "video": "video/cursos/psicologia.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/administracao",
+    "video": "video/cursos/administracao.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/ciencias-contabeis",
+    "video": "video/cursos/ciencias-contabeis.mp4"
+  }
+]

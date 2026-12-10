@@ -28,6 +28,20 @@ public class PaginasInternasTestes : IDisposable
     }
 
     [Fact]
+    public async Task Cada_arte_de_curso_tem_pagina_e_video()
+    {
+        await new GeradorDoSite(_pasta).GerarAsync();
+        var leitor = LeitorDeJson.DaPastaDoPrograma();
+        var paginas = new RepositorioDePaginas(leitor).ListarPaginas().Select(pagina => pagina.Endereco).ToHashSet();
+
+        var soltas = new RepositorioDeConteudo(leitor).ListarArtesDosCursos()
+            .Where(arte => !paginas.Contains(arte.Pagina) || !File.Exists(Path.Combine(_pasta, arte.Video)))
+            .Select(arte => arte.Pagina);
+
+        Assert.Empty(soltas);
+    }
+
+    [Fact]
     public async Task Cada_pagina_vira_uma_pasta_com_index_html()
     {
         await new GeradorDoSite(_pasta).GerarAsync();
