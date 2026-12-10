@@ -13,15 +13,14 @@
       "alt": "thumb"
     },
     {
-      "tipo": "imagem",
-      "src": "https://www.faculdadearaguaia.edu.br/imgs/uniaraguia-vestibular-online.jpg",
-      "alt": "Vestibular Online",
-      "link": "portal-uniaraguaia/processo-seletivo/"
+      "tipo": "botao",
+      "texto": "Vestibular Online",
+      "endereco": "portal-uniaraguaia/processo-seletivo/"
     },
     {
-      "tipo": "imagem",
-      "src": "https://www.faculdadearaguaia.edu.br/images/pg-inicial/2018-vaga-pessoa-com-deficiencia.png",
-      "alt": "Vagas para Pessoa com Deficiência - UniAraguaia"
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Vagas para Pessoa com Deficiência"
     },
     {
       "tipo": "formulario",
