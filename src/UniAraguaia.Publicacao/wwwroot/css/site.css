@@ -92,7 +92,7 @@ body{background:var(--sup)}
 .aba span{font-size:12px;color:var(--t2)}.aba[aria-pressed=true]{background:var(--noite);color:#fff;box-shadow:none}.aba[aria-pressed=true] span{color:#9FD0B2}
 .lista{list-style:none;margin:8px 0 0;padding:0;background:#fff;border-radius:var(--r-lg) var(--r-sm) var(--r-lg) var(--r-sm);overflow:hidden;border:1px solid var(--linha)}
 .lista li{animation:sobe .4s var(--ease) both}.lista li+li a{border-top:1px solid var(--linha)}
-.lista a{width:100%;display:flex;align-items:center;gap:14px;text-align:left;border:0;background:none;padding:12px 14px;min-height:72px;transition:background .2s}
+.lista a{width:100%;display:flex;text-decoration:none;color:inherit;align-items:center;gap:14px;text-align:left;border:0;background:none;padding:12px 14px;min-height:72px;transition:background .2s}
 .lista a:active{background:var(--verde-cl)}.lista .ct{flex:1}.lista strong{display:block;font:700 15.5px/1.25 var(--f-tit)}.lista small{font:400 12.5px var(--f-ui);color:var(--t2)}.lista .sx{color:var(--verde)}
 .trilha{list-style:none;margin:0;padding:0;position:relative}.trilha::before{content:"";position:absolute;left:25px;top:20px;bottom:20px;width:2px;background:linear-gradient(var(--verde),var(--laranja))}
 .trilha li{position:relative;display:grid;grid-template-columns:52px 1fr;gap:14px;padding:12px 0}

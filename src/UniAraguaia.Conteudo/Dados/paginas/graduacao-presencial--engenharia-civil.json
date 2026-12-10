@@ -110,11 +110,11 @@
               "carga": "36h, EaD"
             },
             {
-              "nome": "Estagio Supervisionado I",
+              "nome": "Estágio Supervisionado I",
               "carga": "72h"
             },
             {
-              "nome": "Estagio Supervisionado II",
+              "nome": "Estágio Supervisionado II",
               "carga": "90h"
             },
             {
@@ -325,7 +325,7 @@
         "Direitos humanos e cidadania - 36 horas",
         "Economia ambiental - 36 horas",
         "Estabilidade de taludes e estruturas de contenção - 36 horas",
-        "Humanidades, etica e cidadania - 36 horas",
+        "Humanidades, ética e cidadania - 36 horas",
         "Patologia das construções - 36 horas",
         "Pavimentação - 36 horas",
         "Projeto de estruturas de concreto armado - 36 horas",
@@ -414,7 +414,7 @@
     },
     {
       "tipo": "texto",
-      "html": "No Curso de Engenharia Civil da UniAraguaia, o trabalho de conclusão de curso (TCC) é desenvolvido nas últimas fases da formação discente, ou seja, os dois últimos períodos apresentarão disciplinas que tenham como objetivo a produção do projeto de pesquisa, levantamento bibliográfico e escrito do trabalho final. No nono e décimo período, cursará a disciplina de Trabalho de Conclusão de Curso I e II, respectivamente, para orientação, planejamento, aplicação do projeto, coleta de dados e desenvolvimento do trabalho.O Trabalho de Conclusão de Curso é uma exigência obrigatória à integralização curricular do acadêmico de graduação da UniAraguaia, sendo acompanhado individualmente por um professor do quadro efetivo da FARA que tenha interesse e afinidade com o tema abordado. Os alunos do Curso de Engenharia Civil podem optar entre as seguintes modalidades de trabalho: monografia, produção de artigo científico e projeto didático-pedagógico, seguindo as normas da ABNT. O TCC visa o aprofundamento dos estudos acadêmicos, com estímulo à produção científica, para o aprimoramento das competências de análise, de redação e de crítica científica e de apresentação e divulgação de resultados de estudos superiores."
+      "html": "No Curso de Engenharia Civil da UniAraguaia, o trabalho de conclusão de curso (TCC) é desenvolvido nas últimas fases da formação discente, ou seja, os dois últimos períodos apresentarão disciplinas que tenham como objetivo a produção do projeto de pesquisa, levantamento bibliográfico e escrito do trabalho final. No nono e décimo período, cursará a disciplina de Trabalho de Conclusão de Curso I e II, respectivamente, para orientação, planejamento, aplicação do projeto, coleta de dados e desenvolvimento do trabalho. O Trabalho de Conclusão de Curso é uma exigência obrigatória à integralização curricular do acadêmico de graduação da UniAraguaia, sendo acompanhado individualmente por um professor do quadro efetivo da FARA que tenha interesse e afinidade com o tema abordado. Os alunos do Curso de Engenharia Civil podem optar entre as seguintes modalidades de trabalho: monografia, produção de artigo científico e projeto didático-pedagógico, seguindo as normas da ABNT. O TCC visa o aprofundamento dos estudos acadêmicos, com estímulo à produção científica, para o aprimoramento das competências de análise, de redação e de crítica científica e de apresentação e divulgação de resultados de estudos superiores."
     },
     {
       "tipo": "titulo",
@@ -423,7 +423,7 @@
     },
     {
       "tipo": "texto",
-      "html": "O Estágio Curricular para o curso de Engenharia Civil é um componente obrigatório para integralização da matriz curricular do curso tal qual exige a Resolução CNE/CES 11, de 11 de março de 2002. A proposta para desenvolvimentodo Estágio Curricular estão previstas no Projeto Pedagógico do Curso, com carga horária mínima de 160 horas. Pretende-se desenvolvê-lo por meio de orientações e atividades praticas dedicadas ao conhecimento e atuação na área de atividade profissional a serexercida em Instituições conveniadas com a UniAraguaia, conforme o regulamento específico de estágio previsto no Projeto fundamentado na lei de estágio nº. 11.788 de 25 de setembro de 2008. As atividades estruturadas para o estágio deverão congregar as diversas práticas correspondentes as inovações no campo da Engenharia Civil relacionadas também às diversasteorias e estudos dessa área de forma interdisciplinar, com o intuito de propiciar ao aluno a reflexão sobre os temas estudados e ao mesmo tempo reavaliar a sua aplicação."
+      "html": "O Estágio Curricular para o curso de Engenharia Civil é um componente obrigatório para integralização da matriz curricular do curso tal qual exige a Resolução CNE/CES 11, de 11 de março de 2002. A proposta para desenvolvimento do Estágio Curricular estão previstas no Projeto Pedagógico do Curso, com carga horária mínima de 160 horas. Pretende-se desenvolvê-lo por meio de orientações e atividades práticas dedicadas ao conhecimento e atuação na área de atividade profissional a ser exercida em Instituições conveniadas com a UniAraguaia, conforme o regulamento específico de estágio previsto no Projeto fundamentado na lei de estágio nº. 11.788 de 25 de setembro de 2008. As atividades estruturadas para o estágio deverão congregar as diversas práticas correspondentes as inovações no campo da Engenharia Civil relacionadas também às diversas teorias e estudos dessa área de forma interdisciplinar, com o intuito de propiciar ao aluno a reflexão sobre os temas estudados e ao mesmo tempo reavaliar a sua aplicação."
     }
   ]
 }

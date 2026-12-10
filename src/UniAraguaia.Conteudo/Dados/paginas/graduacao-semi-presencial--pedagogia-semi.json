@@ -23,7 +23,7 @@
     },
     {
       "rotulo": "Turno",
-      "valor": "matutino (8h às 12h) e noturno (18h30h às 22h)"
+      "valor": "matutino (8h às 12h) e noturno (18h30 às 22h)"
     }
   ],
   "acoes": [
@@ -47,7 +47,7 @@
     },
     {
       "tipo": "texto",
-      "html": "O curso tem como objetivo formar um profissional que entenda os novos parâmetros da cultura e compreenda a dinâmica da realidade. o intuito é formar um aluno capaz de identificar os processos pedagógicos que ocorrem nas instituições escolares e também fora delas, como nos movimentos sociais. Além disso, buscar formar pessoas que assumam o compromisso de transformar a educação e as condições sociais sobre as quais ela se dá, contribuindo para a transformação da sociedade."
+      "html": "O curso tem como objetivo formar um profissional que entenda os novos parâmetros da cultura e compreenda a dinâmica da realidade. O intuito é formar um aluno capaz de identificar os processos pedagógicos que ocorrem nas instituições escolares e também fora delas, como nos movimentos sociais. Além disso, buscar formar pessoas que assumam o compromisso de transformar a educação e as condições sociais sobre as quais ela se dá, contribuindo para a transformação da sociedade."
     },
     {
       "tipo": "titulo",
