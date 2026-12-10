@@ -509,7 +509,7 @@ img[alt^="Letreiro da UniAraguaia, Centro Universitário, no alto do prédio da 
  .atalhos{padding:24px 24px 0}.at-tit{padding-left:0}.at-trilho{padding:0 0 10px;flex-wrap:wrap;overflow:visible}
  .hist{max-width:1180px;margin:0 auto}
  .hist-tl{grid-template-columns:repeat(3,1fr);gap:32px}.hist-tl li{grid-template-columns:1fr;row-gap:6px}.hist-tl b{grid-row:auto;font-size:44px}
- .hist-fotos{display:grid;grid-template-columns:repeat(4,1fr);row-gap:24px;overflow:visible;margin:36px 0 0;padding:0}
+ .hist-fotos{display:grid;grid-template-columns:repeat(5,1fr);row-gap:24px;overflow:visible;margin:36px 0 0;padding:0}
  .hist-fotos figure:nth-child(even){margin-top:48px}
  .emec{grid-template-columns:auto 1fr;max-width:640px}.emec-qr{width:132px;height:132px}@keyframes emec-scan{50%{transform:translateY(117px)}}
  .rod9 .rd-in{grid-template-columns:1.1fr 2fr;column-gap:56px}.rd-cols{grid-template-columns:repeat(3,1fr)}

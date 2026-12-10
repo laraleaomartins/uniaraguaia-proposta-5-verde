@@ -5,6 +5,11 @@
     "legenda": "Nossa sede na Av. T-10"
   },
   {
+    "imagem": "img/formatura/capelos-no-palco.webp",
+    "textoAlternativo": "Dois formandos de beca preta e faixa azul seguram o capelo acima da cabeça no palco, com letras grandes UniAraguaia na frente e o painel da UniAraguaia ao fundo",
+    "legenda": "Colação de grau"
+  },
+  {
     "imagem": "img/espacos/letreiro.webp",
     "textoAlternativo": "Letreiro verde da UniAraguaia, Centro Universitário, no alto do prédio",
     "legenda": "Nossa marca no alto do prédio"
@@ -15,6 +20,11 @@
     "legenda": "Secretaria, financeiro e matrículas"
   },
   {
+    "imagem": "img/formatura/juramento.webp",
+    "textoAlternativo": "Formandos de beca com a mão no peito durante o juramento, diante do painel UniAraguaia Centro Universitário",
+    "legenda": "O juramento"
+  },
+  {
     "imagem": "img/espacos/biblioteca-corredor.webp",
     "textoAlternativo": "Corredor do acervo da biblioteca, com estantes cheias de livros dos dois lados",
     "legenda": "Biblioteca Carmo Bernardes"
@@ -23,6 +33,11 @@
     "imagem": "img/espacos/sala-verde-entrada.webp",
     "textoAlternativo": "Entrada da Sala Verde UniAraguaia, com a placa verde e laranja acima da porta",
     "legenda": "Sala Verde UniAraguaia"
+  },
+  {
+    "imagem": "img/formatura/turma-com-diplomas.webp",
+    "textoAlternativo": "Turma de formandos de beca e capelo sorrindo com os diplomas na mão, em frente ao painel UniAraguaia Centro Universitário",
+    "legenda": "Diploma na mão"
   },
   {
     "imagem": "img/espacos/biblioteca-estantes.webp",
