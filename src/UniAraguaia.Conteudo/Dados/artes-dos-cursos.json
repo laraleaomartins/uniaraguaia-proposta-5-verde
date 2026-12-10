@@ -166,5 +166,29 @@
   {
     "pagina": "pos/cursos/mba-gestao-de-recursos-humanos-departamento-pessoal-e-relacoes-trabalhistas",
     "video": "video/cursos/mba-rh.mp4"
+  },
+  {
+    "pagina": "pos/cursos/mba-marketing-digital-e-neurociencia-do-consumo",
+    "video": "video/cursos/mba-marketing-neurociencia.mp4"
+  },
+  {
+    "pagina": "pos/cursos/inteligencia-artificial-com-enfase-em-educacao",
+    "video": "video/cursos/ia-educacao.mp4"
+  },
+  {
+    "pagina": "pos/cursos/neuropsicologia-e-avaliacao-psicologica",
+    "video": "video/cursos/neuropsicologia.mp4"
+  },
+  {
+    "pagina": "pos/cursos/neuropsicopedagogia",
+    "video": "video/cursos/neuropsicopedagogia.mp4"
+  },
+  {
+    "pagina": "pos/cursos/psicopedagogia-institucional-e-clinica",
+    "video": "video/cursos/psicopedagogia.mp4"
+  },
+  {
+    "pagina": "segunda-licenciatura/formacao-pedagogica",
+    "video": "video/cursos/formacao-pedagogica.mp4"
   }
 ]
