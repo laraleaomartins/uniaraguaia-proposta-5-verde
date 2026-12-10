@@ -95,11 +95,6 @@ namespace UniAraguaia.Componentes.Recursos {
         public static string NoticiasSlide => ResourceManager.GetString("NoticiasSlide", resourceCulture)!;
 
         /// <summary>
-        ///   Exemplo de notícia
-        /// </summary>
-        public static string NoticiaExemplo => ResourceManager.GetString("NoticiaExemplo", resourceCulture)!;
-
-        /// <summary>
         ///   {0} de {1}
         /// </summary>
         public static string NoticiaPosicao => ResourceManager.GetString("NoticiaPosicao", resourceCulture)!;

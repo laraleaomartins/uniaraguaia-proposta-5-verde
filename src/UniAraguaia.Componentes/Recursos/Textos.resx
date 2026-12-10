@@ -45,9 +45,6 @@
   <data name="NoticiasSlide" xml:space="preserve">
     <value>slide</value>
   </data>
-  <data name="NoticiaExemplo" xml:space="preserve">
-    <value>Exemplo de notícia</value>
-  </data>
   <data name="NoticiaPosicao" xml:space="preserve">
     <value>{0} de {1}</value>
   </data>
