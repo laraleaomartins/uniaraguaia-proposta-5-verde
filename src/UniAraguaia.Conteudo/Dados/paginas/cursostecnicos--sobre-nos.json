@@ -1,0 +1,30 @@
+{
+  "endereco": "cursostecnicos/sobre-nos",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/sobre-nos.php",
+  "area": "Cursos técnicos",
+  "titulo": "Conheça a UniAraguaia",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Sobre nós"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Nossa Essência"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Pilares Estratégicos"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>1. Qualidade inegociável</strong> — <br><br> <strong>2. Confiança e transparência</strong> — <br><br> <strong>3. Educação e inovação</strong> — <br><br> <strong>5. Compromisso com o resultado do aluno</strong> —"
+    }
+  ]
+}

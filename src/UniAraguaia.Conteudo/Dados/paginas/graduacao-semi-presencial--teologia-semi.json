@@ -1,0 +1,351 @@
+{
+  "endereco": "graduacao-semi-presencial/teologia-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/teologia-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Teologia",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Carga horária",
+      "valor": "3.448"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos – 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "licenciatura"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=352"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Licenciatura"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso de Teologia da UniAraguaia apresenta-se de forma inovadora, pois, além do reconhecimento do MEC, é um curso de licenciatura, buscando suprir a demanda existente no ensino fundamental e médio no Estado de Goiás. O curso na modalidade Semipresencial, supre as necessidades da maioria dos interessados e possibilita que qualquer pessoa e em qualquer lugar do estado, do país e até mesmo no mundo possa realizar o desejo de se formar em um curso superior. Dessa forma, a UniAraguaia possibilitará a formação de indivíduos que poderão amenizar ou suprir a demanda nacional de educadores ligado ao Ensino Religioso."
+    },
+    {
+      "tipo": "texto",
+      "html": "O Curso fundamenta-se na reflexão sobre sua missão, concepção e seus objetivos, complementada pelos referenciais de qualidade do MEC e legislação vigente, pela Resolução n° 4, de 16 de setembro de 2016. Tem como perspectiva a formação de um profissional que possua a capacidade de perceber as influências religiosas na sociedade, no indivíduo e nos debates ontológicos."
+    },
+    {
+      "tipo": "texto",
+      "html": "É importante considerar que o curso não visa formar apenas teólogos, mas Licenciados em Teologia que gozarão da liberdade para escolher entre as várias carreiras vinculado ao conhecimento teológico, entre as quais a de docente de Ensino Religioso, professores em instituições religiosas, função sacerdotal e, sendo sacerdote, poderá exercer a função de capelania, visto que a Constituição Federal de 1988 prevê em seu art. 5, inciso VII que “é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de interação coletiva”."
+    },
+    {
+      "tipo": "texto",
+      "html": "Proporcionar ao egresso a possibilidade de conhecer os fundamentos educacionais e suas práticas, voltado para o conhecimento teológico, centrado nas diversas áreas das ciências humanas, bem como nos processos interpretativos de textos sagrados e nos fenômenos religiosos, visando focar esses elementos na prática da sala de aula bem como, uma formação básica na área da religião, especificamente na área da educação religiosa, buscando capacitá-lo na área pedagógica e nos métodos didáticos, com intuito de permitir a ele lecionar na Educação Básica sobre Ensino Religioso."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ÉRICA SANDOVAL GARCÊZ - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/4844949689984017\">https://lattes.cnpq.br/4844949689984017</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"https://lattes.cnpq.br/0728006090054892\">https://lattes.cnpq.br/0728006090054892</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LORENA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/0147640501096692\">http://lattes.cnpq.br/0147640501096692</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE</strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANÁLISE DOS MANUSCRITOS DO NOVO TESTAMENTO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANÁLISE DOS MANUSCRITOS DO PRIMEIRO TESTAMENTO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANTROPOLOGIA DA RELIGIÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ARQUEOLOGIA BÍBLICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES V"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CURRÍCULO E CULTURAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• DIDÁTICA FUNDAMENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO AMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO DAS RELAÇÕES ÉTNICO-RACIAIS E O ENSINO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E AFRICANA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO EM DIREITOS HUMANOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EPISTEMOLOGIA E DOS TEXTOS SAGRADOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ÉTICA NA PRÁTICA PROFISSIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EXEGESE BÍBLICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FENÔMENO RELIGIOSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FILOSOFIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FILOSOFIA DAS TRADIÇÕES RELIGIOSAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS - LIBRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GEOGRAFIA BÍBLICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GREGO I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GREGO II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HEBRAICO I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HEBRAICO II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HERMENÊUTICA DAS ESCRITURAS SAGRADAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DE ISRAEL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DO CRISTIANISMO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HOMILÉTICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO A TEOLOGIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LINGUA PORTUGUESA APLICADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PESQUISA EDUCACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• POLITICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) V"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) VI"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) VII"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) VIII"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PSICOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• SOCIOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEOLOGIA CONTEMPORÂNEA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEOLOGIA DO NOVO TESTAMENTO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEOLOGIA DO PRIMEIRO TESTAMENTO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEOLOGIA SISTEMÁTICA I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEOLOGIA SISTEMÁTICA II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DE ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O egresso do Curso de Licenciatura em Teologia deverá ter um perfil de profissional crítico, com formação humanística e axiológica, capacidade de análise, domínio de conceitos no âmbito da religiosidade, manuscritos antigos, história da religiosidade e dos fenômenos religiosos. Visa proporcionar aos que tenham interesse em atuar na área de docência de Teologia e ensino religioso pesquisa de fenômenos e instituições religiosas e interpretação de textos sagrados. Para aqueles indivíduos que estimam o ambiente educacional e acreditam que a educação é o espaço de mudança e transformação social."
+    },
+    {
+      "tipo": "texto",
+      "html": "Com efeito, a escolha dos estudantes possibilitará a ampliação de conhecimento pela oferta dos referidos eixos temáticos e, sobretudo, estimular-se-á posteriores pesquisas, que não deixa de ser uma indicação finalística da vocação do ensino superior, elemento essencial aos ditames da UniAraguaia."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso oportuniza a qualificação para a atuação nas mais diversas áreas e carreiras teológicas, investindo em campos emergentes do mercado de trabalho ligado à religiosidade. O espírito pedagógico em que se baseia o projeto do curso tem por objetivo inserir o aluno em um ambiente acadêmico e profissionalizante que lhe faculte atingir o mesmo nível de conhecimento fornecido pelos melhores cursos de Teologia do país."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Trabalho de Conclusão de Curso (TCC), componente obrigatório na matriz Curricular, totaliza uma carga horária de 72 horas distribuídas entre orientações, pesquisas e produções acadêmicas com regulamento próprio a partir do funcionamento do curso."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Estágio Supervisionado é componente obrigatório na matriz curricular e tem carga horária prevista de 400 horas, cujo projeto está fundamentado na lei de estágio nº 11.788, de 25 de setembro de 2008, e Resolução nº 3, de 14 de julho de 2017, que altera o Art. 7º da Resolução CNE/CES nº 9/2004, que institui as Diretrizes Curriculares Nacionais do Curso de Graduação em Teologia, e está devidamente regulamentado pelo colegiado pedagógico do curso de Teologia e também pelo Conselho Superior da UniAraguaia."
+    },
+    {
+      "tipo": "texto",
+      "html": "Como componente curricular, o estágio visa proporcionar ao estudante a formação necessária para o efetivo exercício das carreiras docente, não se atendo somente à profissão de professor, motivo pelo qual se oportunizará ao estudante, por intermédio de convênios, a realização do estágio em instituições reconhecidas, como escolas públicas e privadas, entre outros."
+    }
+  ]
+}

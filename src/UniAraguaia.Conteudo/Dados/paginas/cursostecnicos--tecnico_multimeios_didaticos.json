@@ -1,0 +1,209 @@
+{
+  "endereco": "cursostecnicos/tecnico_multimeios_didaticos",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_multimeios_didaticos.php",
+  "area": "Cursos técnicos",
+  "titulo": "Multimeios Didáticos",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1,5 ano, 3 módulos semestrais (1.200 horas)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 51, de 29 de dezembro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Érica Sandoval Garcêz (<a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Multimeios_Didaticos.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso para quem gosta de tecnologia e educação e quer trabalhar produzindo vídeos, jogos e materiais digitais para escolas, cursos e empresas. O aluno aprende produção de material digital, gamificação, acessibilidade e suporte a professores no uso de tecnologias.<br><br> <strong>Para quem é:</strong> Quem já trabalha em escolas e quer se especializar em tecnologia educacional, quem gosta de produção de conteúdo e quem quer atuar com cursos on-line."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Érica Sandoval Garcêz (coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aline Helena da Silva Cruz"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ariane Carreiro de Sousa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elaine Nicolodi"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Mayra Drogomirecki Dourado"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sandra Maria de Oliveira."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aulas práticas em laboratório de informática multimídia, com câmeras e recursos para produção e edição de vídeo."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conteúdos atuais, como jogos educacionais, gamificação, produção de material digital e metodologias ativas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano e meio. Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Escolas, universidades e cursos livres."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instituições de ensino a distância."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Empresas de tecnologia educacional."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Produtoras de conteúdo digital."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Centros de treinamento e formação profissional."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Atuação autônoma."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo I: (240h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão Educacional (75h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tecnologia da Informação e Comunicação na Educação (45h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fundamentos da Educação Especial (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Língua Brasileira de Sinais (Libras) (60h, a distância)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo II (420h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Práticas de Linguagem (60h, a distância)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Introdução à Psicologia para Técnicos em Educação (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sociedade e Tecnologia (48h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Diversidade e Inclusão (60h, a distância)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Multimeios na Educação (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Segurança, Meio Ambiente e Saúde (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tecnologias Educacionais (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo III (540h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Jogos Educacionais e Gamificação (88h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Práticas Curriculares e Metodológicas (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Legislação e Ética (60h, a distância)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Produção de Material Digital (88h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Acessibilidade e Tecnologia (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Espaços Educativos Formais e Não Formais (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Metodologias Ativas (88h)"
+    }
+  ]
+}

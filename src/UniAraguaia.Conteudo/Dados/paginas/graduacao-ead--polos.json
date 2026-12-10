@@ -1,0 +1,100 @@
+{
+  "endereco": "graduacao-ead/polos",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/polos.php",
+  "area": "Graduação EaD",
+  "titulo": "Polos",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "Polos"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "DF - BRASÍLIA POLO - EaD - SCS 01"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Polo de Apoio Presencial - UniAraguaia</strong><br>SCS - Qd. 01, BL D, nº 28, Sala 106 - Edifício JK<br>Setor Comercial Sul<br>CEP: 70306-900 - Brasília-DF<br><a href=\"mailto:polo.brasilia@uniaraguaia.edu.br\">polo.brasilia@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "GO - GOIÂNIA POLO EaD - UNIDADE SEDE - BUENO"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Centro Universitário Araguaia - UniAraguaia</strong><br>Avenida T-10, nº 1047, Setor Bueno<br>Goiânia-GO<br>(62) 3923-5400<br><a href=\"mailto:secretaria.ead@uniaraguaia.edu.br\">secretaria.ead@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "GO - ANÁPOLIS POLO - EaD - JK Nova Capital"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Colégio Águia</strong><br>Rua Adriano Silva, nº 2.190, Bairro JK Nova Capital<br>CEP: 75114-420 - Anápolis-GO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "GO - GOIANIRA POLO - EaD - LINDA VISTA"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Quality Info Escola de Profissões</strong><br>Rua 24, Qd. 25, Lt. 05, Bairro Linda Vista, Goianira-GO<br>(62) 98407-7014/ (62) 3516-2208/ (62) 98408-1160<br><a href=\"mailto:qualityinfotreinamentos@hotmail.com\">qualityinfotreinamentos@hotmail.com</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "SE - ARACAJU POLO - EaD - FAROLÂNDIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "Praça Major Edeltrudes Teles, n° 284, Farolândia<br>CEP: 49030-510 - Aracaju-SE<br><a href=\"mailto:secretaria.ead@uniaraguaia.edu.br\">secretaria.ead@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "SE - NEÓPOLIS POLO - EaD - NEÓPOLIS"
+    },
+    {
+      "tipo": "texto",
+      "html": "Avenida Prefeito Sebastião Campos<br>Neópolis-SE<br><a href=\"mailto:secretaria.ead@uniaraguaia.edu.br\">secretaria.ead@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "SP - SÃO PAULO POLO - EaD - AV PAULISTA - BELA VISTA"
+    },
+    {
+      "tipo": "texto",
+      "html": "Av Paulista, 509, Edifício Patrimônio<br>São Paulo-SP<br>(11) 3283-2398<br><a href=\"mailto:secretaria.ead@uniaraguaia.edu.br\">secretaria.ead@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/usa-icon.png",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "POLOS EUA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "POLO LONG BRANCH - NEW JERSEY (EUA)"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Instituto Educacional Brasileiro</strong><br>93 Liberty ST, Long Branch, New Jersey, 07740<br>+1 (732) 693-1240<br><a href=\"mailto:institutoeducacionalbrasileiro@yahoo.com.br\">institutoeducacionalbrasileiro@yahoo.com.br</a>"
+    }
+  ]
+}

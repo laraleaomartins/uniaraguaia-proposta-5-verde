@@ -1,0 +1,182 @@
+{
+  "endereco": "graduacao-ead/administracao",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/administracao.php",
+  "area": "Graduação EaD",
+  "titulo": "Administração",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharel"
+    },
+    {
+      "rotulo": "Carga horária",
+      "valor": "3200"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "a distância"
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:ronaldo@uniaraguaia.edu.br\">ronaldo@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Portaria de autorização",
+      "valor": "nº 619 de 13/10/2016."
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=270"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O objetivo do curso é oferecer aos acadêmicos uma formação integral na área de Administração, qualificando-os para enfrentar os desafios do mercado de trabalho e para difusão da pesquisa científica como fundamentos complemantares à formação. Além disso:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Contribuir com a formação de administradores qualificados no processo de desenvolvimento à compreensão adequada da conjuntura Nacional e Internacional, antecedidos com os temas emergentes;",
+        "Desenvolver uma nova concepção do administrador, sintonizado com as políticas econômicas e culturais, atuando como profissionais competentes para tomada de decisões, no momento certo e no meio em que vive;",
+        "Relacionar a formação técnica e científica do acadêmico à realidade das organizações mundial, nacional e regional;",
+        "Promover a formação de líderes e de empreendedores dentro de uma abordagem organizacional, capacitando – os a atuar em equipes multi – disciplinares;",
+        "Discutir e promover a compreensão da educação continuada, ampliando e aperfeiçoando cada vez mais as atividades do Administrador."
+      ]
+    },
+    {
+      "tipo": "botao",
+      "texto": "Inscreva-se.",
+      "endereco": "portal-uniaraguaia/processo-seletivo/"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> LUANA MACHADO DOS SANTOS </strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "ADMINISTRAÇÃO DE PRODUÇÃO",
+        "ADMINISTRAÇÃO DE RECURSOS HUMANOS I",
+        "ADMINISTRAÇÃO DE RECURSOS HUMANOS II",
+        "ADMINISTRAÇÃO DE RECURSOS MATERIAIS E LOGÍSTICA",
+        "ADMINISTRAÇÃO DE SISTEMAS DE INFORMAÇÕES",
+        "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA I",
+        "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA II",
+        "ADMINISTRAÇÃO MERCADOLÓGICA",
+        "ANTROPOLOGIA E CULTURA BRASILEIRA",
+        "ATIVIDADES COMPLEMENTARES",
+        "ATIVIDADES DE CAMPO DE ESTÁGIO SUPERVISIONADO",
+        "COMÉRCIO EXTERIOR E OPERAÇÕES ADUANEIRAS",
+        "COMPORTAMENTO DO CONSUMIDOR",
+        "CONSULTORIA EMPRESARIAL",
+        "CONTABILIDADE E ANÁLISE DE CUSTOS",
+        "CONTABILIDADE GERAL I",
+        "CONTABILIDADE GERAL II",
+        "CONTROLADORIA",
+        "DIREITO EMPRESARIAL",
+        "DIREITO TRABALHISTA E PREVIDENCIÁRIO",
+        "DISCIPLINA OPTATIVA I",
+        "DISCIPLINA OPTATIVA II",
+        "EDUCAÇÃO DAS RELAÇÕES ÉTNICOS RACIAIS PARA O ENSINO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "EDUCAÇÃO E GESTÃO AMBIENTAL",
+        "EMPREENDEDORISMO",
+        "ESTÁGIO SUPERVISIONADO I",
+        "ESTÁGIO SUPERVISIONADO II",
+        "ESTATÍSTICA APLICADA",
+        "ÉTICA GERAL E PROFISSIONAL",
+        "GESTÃO DA QUALIDADE E PRODUTIVIDADE",
+        "INSTITUIÇÕES DE DIREITO",
+        "INTRODUÇÃO À ECONOMIA",
+        "JOGOS EMPRESARIAIS",
+        "LIBRAS",
+        "LÍNGUA PORTUGUESA APLICADA",
+        "MACROECONOMIA",
+        "MARKETING APLICADO",
+        "MATEMÁTICA FINANCEIRA",
+        "METODOLOGIA CIENTÍFICA",
+        "MÉTODOS QUANTITATIVOS",
+        "ORÇAMENTO EMPRESARIAL",
+        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS I",
+        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS II",
+        "PESQUISA OPERACIONAL",
+        "PLANEJAMENTO ESTRATÉGICO",
+        "PSICOLOGIA DAS ORGANIZAÇÕES",
+        "SOCIOLOGIA",
+        "TÉCNICAS DE NEGOCIAÇÃO E DECISÃO",
+        "TEORIA DA ADMINISTRAÇÃO I",
+        "TEORIA DA COMUNICAÇÃO",
+        "TEORIA GERAL DA ADMINISTRAÇÃO II"
+      ]
+    },
+    {
+      "tipo": "botao",
+      "texto": "Inscreva-se.",
+      "endereco": "portal-uniaraguaia/processo-seletivo/"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "De acordo com o Decreto-Lei n.º 5.452, de 1º de maio de 1943 que regulamenta a profissão do Administrador, as atuações do Conselho Federal de Administração (CFA) e do Conselho Regional de Administração (CRA), além da definição do campo de atuação do profissional de administração, segundo o Art. 2º, a atividade profissional de Administrador será exercida, como profissão liberal ou não, mediante:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "a) pareceres, relatórios, planos, projetos, arbitragens, laudos, assessoria em geral, chefia intermediária, direção superior;",
+        "b) pesquisas, estudos, análise, interpretação, planejamento, implantação, coordenação e controle dos trabalhos nos campos da Administração, como administração e seleção de pessoal, organização e métodos, orçamentos, administração de material, administração financeira, administração mercadológica, administração de produção, relações industriais, bem como outros campos em que esses se desdobrem ou aos quais sejam conexos (BRASIL, 1943)."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "O Conselho Federal de Administração também define como área de atuação do Administrador:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong>I</strong> - Administração e Seleção de Pessoal e Recursos Humanos: Cargos e Salários, Controle de Pessoal, Coordenação de Pessoal, Desenvolvimento de Pessoal, Interpretação de Performances, Locação de Mão-de-Obra, Pessoal Administrativo, Pessoal de Operações, Recrutamento, Recursos Humanos, Seleção, Treinamento",
+        "<strong>II</strong> - Organização e Métodos/Análise de Sistemas: Administração de Empresas, Análise de Formulários, Análise de Métodos, Análise de Processos, Análise de Sistemas, Assessoria Administrativa, Assessoria Empresarial, Assistência Administrativa, Auditoria Administrativa, Consultoria Administrativa, Controle Administrativo, Gerência Administrativa e de Projetos, Implantação de Controle e de Projetos, Implantação de Estruturas Empresariais, Implantação de Métodos e Processos, Implantação de Planos, Implantação de Serviços, Implantação de Sistemas, Organização Administrativa, Organização de Empresa, Organização e Implantação de Custos, Pareceres Administrativos, Perícias Administrativas, Planejamento Empresarial, Planos de Racionalização e Reorganização, Processamento de Dados/Informática, Projetos Administrativos, Racionalização.",
+        "<strong>III</strong> - Orçamento: Controle de Custos, Controle e Custo Orçamentário, Elaboração de Orçamento, Empresarial, Implantação de Sistemas, Projeções, Provisões e Previsões.",
+        "<strong>IV</strong> - Administração de Material/Logística: Administração de Estoque, Assessoria de Compras, Assessoria de Estoques, Assessoria de Materiais, Catalogação de Materiais, Codificação de Materiais, Controle de Materiais, Estudo de Materiais, Logística, Orçamento e Procura de Materiais, Planejamento de Compras, Sistemas de Suprimento.",
+        "<strong>V</strong> - Administração Financeira: Análise Financeira, Apuração do E.V.A. (Economic Value Added), Assessoria Financeira, Assistência Técnica Financeira, Consultoria Técnica Financeira, Diagnóstico Financeiro, Orientação Financeira, Projeções Financeiras, Projetos Financeiros, Sistemas Financeiros, Administração de Bens e Valores, Administração de Capitais, Controladoria, Controle de Custos, Levantamento de Aplicação de Recursos, Arbitragens, Controle de Bens Patrimoniais, Participação em outras Sociedades - (Holding), Planejamento de Recursos, Plano de Cobrança, Projetos de Estudo e Preparo para Financiamento.",
+        "<strong>VI</strong> - Administração Mercadológica/Marketing: Administração de Vendas, Canais de Distribuição, Consultoria Promocional, Coordenação de Promoções, Estudos de Mercado, Informações Comerciais - Extra – Contábeis, Marketing, Pesquisa de Mercado, Pesquisa de Desenvolvimento de Produto, Planejamento de Vendas, Promoções, Técnica Comercial, Técnica de Varejo (grandes magazines).",
+        "<strong>VII</strong> - Administração de Produção: Controle de Produção, Pesquisa de Produção, Planejamento de Produção, Planejamento e Análise de Custo, Relações Industriais/Benefícios/Segurança do Trabalho.",
+        "<strong>VIII</strong> - Campos considerados como Desdobramentos ou Conexos: Administração de Consórcio, Administração de Comércio Exterior, Administração de Cooperativas, Administração Hospitalar, Administração de Condomínios, Administração de Imóveis, Administração de Processamento de Dados/ Informática, Administração Rural, Administração Hoteleira, Factoring, Turismo."
+      ]
+    }
+  ]
+}

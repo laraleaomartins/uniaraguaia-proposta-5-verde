@@ -1,0 +1,50 @@
+{
+  "endereco": "portal-uniaraguaia/calendario-academico",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/calendario-academico.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Calendário Acadêmico",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 01/07/2026."
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/calendario-academico/UniAraguaia-Calendario-072026-A-.jpg",
+      "alt": "UniAraguaia - Calendário Acadêmico"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/calendario-academico/UniAraguaia-Calendario-082026-A-.jpg",
+      "alt": "UniAraguaia - Calendário Acadêmico"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/calendario-academico/UniAraguaia-Calendario-092026-A-.jpg",
+      "alt": "UniAraguaia - Calendário Acadêmico"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/calendario-academico/UniAraguaia-Calendario-102026-A-.jpg",
+      "alt": "UniAraguaia - Calendário Acadêmico"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/calendario-academico/UniAraguaia-Calendario-112026-A-.jpg",
+      "alt": "UniAraguaia - Calendário Acadêmico"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/calendario-academico/UniAraguaia-Calendario-122026-A-.jpg",
+      "alt": "UniAraguaia - Calendário Acadêmico"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/calendario-academico/UniAraguaia-Calendario-012027-A-.jpg",
+      "alt": "UniAraguaia - Calendário Acadêmico"
+    }
+  ]
+}

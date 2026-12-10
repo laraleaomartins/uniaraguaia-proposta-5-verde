@@ -1,0 +1,52 @@
+{
+  "endereco": "portal-uniaraguaia/editais-uniaraguaia",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/editais-uniaraguaia.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Editais",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Editais UniAraguaia"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "PIC - Programa de Iniciação Científica"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 26/02/2026."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>2026<br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2026-edital-nr-01-Feirantes.pdf\"><strong>EDITAL 01/2026<br> FEIRA MULHERES EM MOVIMENTO: EMPREENDER É RESISTIR</strong></a></strong><br> O Observatório dos Direitos das Mulheres da UniAraguaia, em parceria com o Curso de Direito e demais cursos da instituição, torna público o presente Edital de Seleção de Empreendedoras para participação na Feira Mulheres em Movimento: Empreender é Resistir, a ser realizada no dia 18 de março de 2026, em comemoração ao Dia Internacional da Mulher.<br> <a href=\"https://encurtador.com.br/KhMO\"><strong>- Feira da Mulher - Inscrição</strong><br><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2026-edital-nr-02-Apresentacao-Cultural.pdf\"><strong>EDITAL 02/2026<br> APRESENTAÇÕES CULTURAIS “VOZES FEMININAS: ARTE, RESISTÊNCIA E EXPRESSÃO”</strong></a><br> Feira Mulheres em Movimento: Empreender é Resistir – 2026<br> <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSd2U5yUo2REIoBMyIUEDIFd6FhQE8sMk0C1wSS-bNUmYwJmFQ/viewform?usp=publish-editor\"><strong>- Apresentações Culturais “Vozes Femininas\" - Inscrição</strong><br><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2026-edital-nr-03-Monitores-Feira.pdf\"><strong>EDITAL 03/2026<br> SELEÇÃO DE MONITORES VOLUNTÁRIOS PARA A FEIRA DE MULHERES EM MOVIMENTO: EMPREENDER É RESISTIR </strong></a><br> Feira Mulheres em Movimento: Empreender é Resistir – 2026<br> <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdF5zoF6SzsMF5m5I4gYEunCH_KNMTW_UVGaWJ4JGVRzzdb0Q/viewform?usp=dialog\"><strong>- Seleção Monitores Voluntários - Inscrição</strong><br><br> </a></a></a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>2025<br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/EDITAL-5-LIVRO-INCLUI.pdf\">- Chamada de Capítulos para o 5º Volume do Livro do INCLUI</a></strong><br> Tema: Inovações e Práticas Interdisciplinares para a Inclusão<br><br> <strong><a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2025-edital-de-selecao-iniciacao-cientitica-desenvolvimento-dos-planos-de-trabalho-2025.pdf\">- Programa de Iniciação Científica 2025</a></strong><br> Edital de Seleção Iniciação Científica<br> Inscrição: 05/08/2025 a 31/08/2025"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>2022<br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2022-edital-de-selecao-iniciacao-cientitica-alunos-Curso-DireitoCurso-Direito.pdf\">- Programa de Iniciação Científica - Curso Direito</a></strong><br> Edital de Seleção Iniciação científica<br> Inscrição: 07/03/2022 a 11/03/2022<br><br> <strong><a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2022-edital-de-selecao-iniciacao-cientitica-desenvolvimento-dos-planos-de-trabalho-2022.pdf\">- Programa de Iniciação Científica 2022</a></strong><br> Edital de Seleção Iniciação científica<br> Inscrição: 14/02/2022 a 25/02/2022"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>2021<br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2021-edital-de-selecao-iniciacao-cientitica-desenvolvimento-dos-planos-de-trabalho-2021.pdf\">- Programa de Iniciação Científica 2021</a></strong><br> Edital de Seleção Iniciação científica<br> Inscrição: 15/02/2021 a 24/02/2021"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>2020<br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2020-edital-de-selecao-iniciacao-cientitica-desenvolvimento-dos-planos-de-trabalho-2020.pdf\">- Programa de Iniciação Científica 2020</a></strong><br> Edital de Seleção Iniciação científica<br> Inscrição: 10/02/2020 a 21/02/2020"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>2019<br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2019-edital-de-selecao-iniciacao-cientitica-VACABRAVA.pdf\">- Sub bacia Escola Urbana: Impactos Ambientais, Econômicos e Sociais no Vaca Brava</a></strong><br> Edital de Seleção Iniciação Científica<br> Inscrição: 20/03/2019 a 03/04/2019<br><br> <strong> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2019-edital-de-selecao-iniciacao-cientitica--Metodologias-ativas-imersivas-e-analiticas-no-processo-de-aprendizagem-na-area-de-negocios.pdf\">- Metodologias ativas, imersivas e analíticas no processo de aprendizagem na área de negócios</a></strong><br> Edital de Seleção Iniciação Científica<br> Inscrição: 14/03/2019 a 18/03/2019<br><br> <strong> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2019-edital-de-selecao-iniciacao-cientitica-GPEA.pdf\">- Análise comparativa fitoquímica e anatômica de espécies vegetais que margeiam o Córrego Botafogo sujeitas à poluição ambiental</a></strong><br> Edital de Seleção Iniciação Científica<br> Inscrição: 14/03/2019 a 18/03/2019<br><br> <strong> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2019-edital-de-selecao-iniciacao-cientitica-Transito-e-Mobilidade-Urbana.pdf\">- Pesquisa Trânsito e Mobilidade Urbana</a></strong><br> Edital de Seleção Iniciação Científica<br> Inscrição: 11/03/2019 a 15/03/2019<br><br> <strong> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2019-edital-de-selecao-iniciacao-cientitica-Biodiversidade-da-Fazenda-Morro-Feio.pdf\">- Estudo da biodiversidade da fauna e flora da Fazenda Experimental Morro Feio (Hidrolândia, GO, Brasil) como estratégia para educação ambiental</a></strong><br> Edital de Seleção Iniciação Científica<br> Inscrição: 28/02/2019 a 13/03/2019<br><br> <strong> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/2019-edital-de-selecao-iniciacao-cientitica-FOMENTO-PESQUISA-NEPPG.pdf\">- Projetos de pesquisas junto ao Núcleo de Extensão, Pesquisa e Pós-Graduação (NEPPG)</a></strong><br> Edital de Seleção Iniciação Científica<br> Inscrição: 26/01/2019 a 05/02/2019"
+    }
+  ]
+}

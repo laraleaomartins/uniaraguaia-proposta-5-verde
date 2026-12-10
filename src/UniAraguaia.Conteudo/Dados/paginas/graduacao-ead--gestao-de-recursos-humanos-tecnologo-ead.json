@@ -1,0 +1,186 @@
+{
+  "endereco": "graduacao-ead/gestao-de-recursos-humanos-tecnologo-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/gestao-de-recursos-humanos-tecnologo-ead.php",
+  "area": "Graduação EaD",
+  "titulo": "Gestão de Recursos Humanos",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Reconhecimento",
+      "valor": "PORTARIA N° 61, DE 06 DE ABRIL DE 2023."
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "gestã<a href=\"mailto:o.ead@uniaraguaia.edu.br\">o.ead@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "Tecnólogo"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "2 anos - 4 semestres"
+    },
+    {
+      "rotulo": "Carga Horária",
+      "valor": "1.828 horas"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "a Distância"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=358"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Tecnologia em Gestão de Recursos Humanos EaD do Centro Universitário Araguaia em como objetivo fortalecer a sociedade goiana e brasileira, por intermédio da formação de profissionais, em nível de graduação tecnológica, comprometidos com demandas e questões sociais; com as melhores formas de convivência humana, com a ética; promovendo o desenvolvimento e práticas sustentáveis em consonância com meio ambiente; com as garantias fundamentais do homem e do cidadão e optando por uma carreira como gestor de Recursos Humanos, empreendedor, empresário ou pesquisador com prontidão tecnológica e perfil humanista, com habilidades críticas e reflexivas; capazes de desenvolver novas tecnologias, com práticas inovadoras de Recursos Humanos, motivando a criatividade, visando à competência na resolução de problemas do campo da gestão de pessoas, considerando aspectos políticos, econômicos, sociais da região em que vai atuar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ALEXANDRE NASCIMENTO PINHEIRO</strong><br> <a href=\"http://lattes.cnpq.br/9694866038308503\">http://lattes.cnpq.br/9694866038308503</a><br><br> <strong> CLÁUDIO FERREIRA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/2432508369320856\">http://lattes.cnpq.br/2432508369320856</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> LUANA MACHADO DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE GERAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CULTURA E CLIMA ORGANIZACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• DESENVOLVIMENTO DE EQUIPES E MEDIAÇÃO DE CONFLITOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• DIREITO TRABALHISTA E PREVIDENCIÁRIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GESTÃO DE CARGOS E SALÁRIOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GESTÃO DE CARREIRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GESTÃO ESTRATÉGICA DE PESSOAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INSTITUIÇOES DE DIREITO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO A ECONOMIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA PORTUGUESA APLICADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• OPTATIVA I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• OPTATIVA II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ORGANIZAÇÃO SISTEMAS E MÉTODOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PSICOLOGIA ORGANIZACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• RECURSOS HUMANOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEORIA DA ADMINISTRAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "DISCIPLINAS OPTATIVAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• COMPORTAMENTO DO CONSUMIDORGES"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO DAS RELAÇÕES ÉTNICOS RACIAIS PARA O ENSINO DE HISTÓRIA E CULTURA AFROBRASILEIRA AFRICANA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO E GESTÃO AMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO AO AGRONEGÓCIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LIBRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TÉCNICAS DE NEGOCIAÇÃO E DECISÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professores Mestres e Doutores atuantes e com vasta experiência no mercado de trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PORQUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Para desenvolver uma nova concepção do Gestor de Recursos Humanos, sintonizado com as políticas econômicas e culturais, atuando como profissionais competentes para tomada de decisões, no momento certo e no meio em que vive; relacionar a formação técnica e científica do acadêmico à realidade das organizações mundial, nacional e regional; promover a formação de líderes e de empreendedores dentro de uma abordagem organizacional, capacitando-os a atuar em equipes interdisciplinares; discutir e promover a compreensão da educação continuada, ampliando e aperfeiçoando cada vez mais as atividades do Gestor de Recursos Humanos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO EGRESSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "I - Planejar e gerenciar sistemas de gestão de pessoas, tais como recrutamento e seleção, cargos e salários, treinamento e desenvolvimento, rotinas de pessoal e benefícios.<br><br> II - Desenvolver planos de carreira.<br><br> III - Promover o desenvolvimento do comportamento individual (motivação), de grupo (negociação, liderança, poder e conflitos) e organizacionais (cultura, estrutura e tecnologias).<br><br> IV - Planeja programas de qualidade de vida no trabalho.<br><br> V - Especificar e gerenciar sistemas de avaliação de desempenho dos colaboradores da organização.<br><br> VI - Avaliar a necessidade de contratação de novos colaboradores.<br><br> VII – Avaliar e emitir parecer técnico em sua área de formação.<br><br> VIII - Fazer o uso da educação ambiental para preservar o meio ambiente, e liderar no ambiente organizacional políticas ambientais de sustentabilidade.<br><br> IX - Planejar e promover a inclusão social, respeitar as diferenças culturais, combater o racismo, a xenofobia e qualquer outra forma de discriminação em especial no que se refere as políticas de inserção ao mercado de trabalho.<br><br> X - Estabelecer discussões em torno da história da África, dos povos africanos e indígenas, de forma a combater qualquer forma de exclusão e preconceito.<br><br> XI - Aplicar metodologias inovadoras de gestão, baseadas nos princípios da gestão organizacional, legislação vigente, tecnologias gerenciais, aspectos ambientais e ética profissional.<br><br> XII - Demonstrar espírito empreendedor e visão sistêmica, identificando oportunidades de mercado.<br><br> XIII - Aplicar recursos visando melhorias na relação entre colaborador e empresa, gerando como resultado a maior satisfação do cliente interno e externo além das suas necessidades"
+    }
+  ]
+}

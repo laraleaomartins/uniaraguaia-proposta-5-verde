@@ -1,0 +1,323 @@
+{
+  "endereco": "graduacao-semi-presencial/historia-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/historia-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "História",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos – 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "Licenciatura"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=341"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de História tem como objetivo possibilitar aos futuros docentes qualificação para o ensino de História, com competências que permitam dominar diferentes concepções metodológicas e teóricas que servem de referência para a análise das relações sócio-históricas, tendo como habilidade a problematização das múltiplas experiências dos sujeitos históricos constituídos nas diferentes relações de tempo e espaço e em consonância com as Diretrizes Curriculares Nacionais para Educação Básica (Parecer CNE/CEB Nº 7/2010)."
+    },
+    {
+      "tipo": "texto",
+      "html": "Para efetivar os objetivos do curso, a UniAraguaia operacionalizará instrumentos pedagógicos, em atendimento às diretrizes curriculares, com a finalidade de propiciar o desenvolvimento de habilidades e competências que permitam ao discente compreender aspectos locais, regionais e nacionais na área do curso. O Projeto Pedagógico do <strong>Curso de Licenciatura em História</strong>, observados os preceitos da Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/1996), foi concebido com base nas Diretrizes Curriculares Nacionais e está em consonância com o Projeto Pedagógico Institucional (PPI) e com o Plano de Desenvolvimento Institucional (PDI) do <strong>Centro Universitário - UniAraguaia</strong>."
+    },
+    {
+      "tipo": "texto",
+      "html": "A concepção do curso se fundamenta na reflexão sobre sua missão, concepção e seus objetivos, complementada pelos referenciais de qualidade do MEC e legislação vigente. Tem como perspectiva a formação de um profissional que esteja capacitado a incluir permanentemente a implementação de objetivos crescentes na busca de uma educação superior efetiva, desenvolvida em bases sólidas do conhecimento científico e da formação de professores, concebendo profissionais capacitados para atender às demandas sociais da região em que a instituição está inserida."
+    },
+    {
+      "tipo": "texto",
+      "html": "O Curso de Licenciatura em História deve primar pela qualidade do ensino centrado no aluno e atento com a qualificação de profissionais, para que exerçam sua tarefa pedagógica com domínio e competência. O curso então propiciará a formação do Historiador, a modalidade em questão, delineados a partir da incorporação de disciplinas voltadas ao desenvolvimento dos conhecimentos teóricos em educação e a aplicação dos conhecimentos de História na esfera da Educação Básica."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ÉRICA SANDOVAL GARCÊZ - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/4844949689984017\">https://lattes.cnpq.br/4844949689984017</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"https://lattes.cnpq.br/0728006090054892\">https://lattes.cnpq.br/0728006090054892</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LORENA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/0147640501096692\">http://lattes.cnpq.br/0147640501096692</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE</strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Atividades complementares (iniciação científica, iniciação à Docência, da extensão e da monitoria, participação em eventos internos e externos)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES V"
+    },
+    {
+      "tipo": "texto",
+      "html": "• AVALIAÇÃO EDUCACIONAL EM HISTÓRIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CURRÍCULO E CULTURAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• DIDÁTICA FUNDAMENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO AMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO EM DIREITOS HUMANOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTUDO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E INDÍGENA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ÉTICA NA PRÁTICA PROFISSIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FILOSOFIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS - LIBRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA ANTIGA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA CONTEMPORÂNEA I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA CONTEMPORÂNEA II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DA ÁFRICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DA AMÉRICA I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DA AMÉRICA II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DA OCEANIA E ÁSIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DO BRASIL COLÔNIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DO BRASIL CONTEMPORÂNEO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DO BRASIL IMPÉRIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DO BRASIL REPUBLICANO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA MEDIEVAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA MODERNA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA REGIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO AOS ESTUDOS HISTÓRICOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA PORTUGUESA APLICADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• METODOLOGIAS DO ENSINO DE HISTÓRIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PENSAMENTO POLÍTICO AMERICANO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PENSAMENTO POLÍTICO BRASILEIRO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PESQUISA EDUCACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• POLITICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PSICOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• SOCIOLOGIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• SOCIOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEORIA DA HISTÓRIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Dominar as diferentes concepções metodológicas que referenciam a construção de categorias para a investigação e a análise das relações sócio-históricas; Problematizar, nas múltiplas dimensões das experiências dos sujeitos históricos, a constituição de diferentes relações de tempo e espaço; Conhecer as informações básicas referentes às diferentes épocas históricas nas várias tradições civilizatórias assim como sua interrelação; Transitar pelas fronteiras entre a História e outras áreas do conhecimento; Desenvolver a pesquisa, a produção do conhecimento e sua difusão não só no âmbito acadêmico, mas também em instituições de ensino, museus, em órgãos de preservação de documentos e no desenvolvimento de políticas e projetos de gestão do patrimônio cultural; competência na utilização da informática; Domínio dos conteúdos básicos que são objeto de ensino-aprendizagem no ensino fundamental e médio; domínio dos métodos e técnicas pedagógicos que permitem a transmissão do conhecimento para os diferentes níveis de ensino (BRASIL, CNE/CEF492/2001)."
+    },
+    {
+      "tipo": "texto",
+      "html": "O egresso do Curso de Licenciatura em História na modalidade a distância deverá ter um perfil de profissional crítico, com formação humanística e axiológica, capacidade de análise, domínio de conceitos e a qualidade de suas ações estarem intimamente ligada à sua fundamentação teórica, que deverá ser baseada em um conhecimento profundo da diversidade e dos diferentes tipos de relações humanas ao longo da história, bem como o conhecimento dos aspectos de transformações históricas que interferem nas estruturas sociais."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Magistério da disciplina de História nos estabelecimentos de ensino fundamental e médio, desde que seja cumprida a exigência da Lei nº 9.394, de 20 de dezembro de 1996 – Lei de diretrizes e Bases da Educação -LDB quanto à obrigatoriedade da licenciatura;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Organização de informações para publicações, exposições e eventos sobre temas de História;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Planejamento, organização, implantação e direção de serviços de pesquisa histórica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Assessoramento, organização, implantação e direção de serviços de documentação e informação histórica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Assessoramento voltado à avaliação e seleção de documentos para fins de preservação;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elaboração de pareceres, relatórios, planos, projetos, laudos e trabalhos sobre temas históricos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Trabalho de Conclusão de Curso – TCC é exigência obrigatória para integralização curricular do Discente de graduação da UniAraguaia. Define-se o TCC como sendo o trabalho final, em formato definido conforme a peculiaridade de cada formação, desenvolvido pelo Discente, no último período da graduação, sob a orientação de um professor, como resultado finalístico de seu aprendizado integral ao longo do curso."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O estágio caracteriza-se por atividades pedagógicas previstas na matriz curricular do curso e tem por finalidade articular concomitantemente estudos teóricos e práticos alicerçados no desenvolvimento de competências, habilidades e atitudes e tem por finalidade proporcionar aos acadêmicos aproximação com a escola campo que é locus da profissão docente, possibilitando desenvolver competências, habilidades e atitudes importantes para o exercício profissional. As atividades de estágio, componentes acadêmicos determinantes na formação profissional e da cidadania, devem estar articuladas em ensino, pesquisa e extensão."
+    }
+  ]
+}

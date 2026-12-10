@@ -1,0 +1,513 @@
+{
+  "endereco": "portal-uniaraguaia/biblioteca-periodicos-online-bueno",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-online-bueno.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca Carmo Bernardes",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"\">Periódicos Online Bueno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "A Biblioteca Carmo Bernardes possui assinaturas de várias Áreas do conhecimento.<br> Segue relação abaixo, bem como indicações de Sites, revistas e base de dados de acesso gratuito."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "SITE DAS ASSINATURAS CORRENTES:"
+    },
+    {
+      "tipo": "texto",
+      "html": "A Construção em Goiás"
+    },
+    {
+      "tipo": "texto",
+      "html": "Acta Botanica Brasilica<br> <a href=\"http://acta.botanica.org.br/index.php/acta\">http://acta.botanica.org.br/index.php/acta</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Acta Brasileira do Movimento Humano<br> <a href=\"http://revista.ulbrajp.edu.br/ojs/index.php/actabrasileira/login\">http://revista.ulbrajp.edu.br/ojs/index.php/actabrasileira/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ambiência<br> <a href=\"http://revistas..unicentro.br/index.php/ambiencia\">http://revistas..unicentro.br/index.php/ambiencia</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ambiente Construído (São Paulo. Impresso)<br> <a href=\"http://seer.ufrgs.br/ambienteconstruido\">http://seer.ufrgs.br/ambienteconstruido</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ambiente e Sociedade (Campinas)<br> <a href=\"http://submission.scielo.br/index.php/asoc\">http://submission.scielo.br/index.php/asoc</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Arquivos em Movimento<br> <a href=\"http://www.eefd.ufrj.br/revista\">http://www.eefd.ufrj.br/revista</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Bio<br> <a href=\"http://www.abes-dn.org.br/portal/index.php/publicacoes/revista- bio\">http://www.abes-dn.org.br/portal/index.php/publicacoes/revista- bio</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Bravo<br> <a href=\"http://bravonline.abril.com.br/revista/\">http://bravonline.abril.com.br/revista/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Caderno de Educação Física e Esporte<br> <a href=\"http://e-revista.unioeste.br/index.php/cadernoedfisica/index\">http://e-revista.unioeste.br/index.php/cadernoedfisica/index</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Cadernos de Arquitetura e Urbanismo (PUCMG)<br> <a href=\"http://periodicos.pucminas.br/index.php/Arquiteturaeurbanismo\">http://periodicos.pucminas.br/index.php/Arquiteturaeurbanismo</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Cadernos de Ciência &amp; Tecnologia<br> <a href=\"https://seer.sct.embrapa.br/index.php/cct\">https://seer.sct.embrapa.br/index.php/cct</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Cadernos de Engenharia de Estruturas (Online)<br> <a href=\"http://cadernos.set.eesc.usp.br\">http://cadernos.set.eesc.usp.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ciência Hoje<br> <a href=\"http://cienciahoje.uol.com.br/\">http://cienciahoje.uol.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clube de noticias - Clube de Engenharia<br> <a href=\"https://www.clubedeengenharia.com.br\">www.clubedeengenharia.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Concreto &amp; Construção<br> <a href=\"http://www.ibracon.org.br/publicacoes/revistas_ibracon/rev_construcao/index.html\">http://www.ibracon.org.br/publicacoes/revistas_ibracon/rev_construcao/index.html</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Conexões - Revista da Faculdade de Educação Física<br> <a href=\"http://fefnet178.fef.unicamp.br/ojs/index.php/fef/login\">http://fefnet178.fef.unicamp.br/ojs/index.php/fef/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Construir Mais (impressa)<br> <a href=\"https://www.sinduscongoias.com.br\">www.sinduscongoias.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Eco 21<br> <a href=\"https://www.eco21.com.br\">www.eco21.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Educar em Revista<br> <a href=\"http://www.scielo.br/revistas/er/psubscrp.htm\">http://www.scielo.br/revistas/er/psubscrp.htm</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Engenharia Agrícola<br> <a href=\"http://www.engenhariaagricola.org.br/\">http://www.engenhariaagricola.org.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Equipe de Obra<br> <a href=\"http://www.equipedeobra.com.br/\">http://www.equipedeobra.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Folha de São Paulo<br> <a href=\"http://www.folha.uol.com.br/\">http://www.folha.uol.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Fotografe<br> <a href=\"http://www.europanet.com.br/site/index.php?cat_id=56\">http://www.europanet.com.br/site/index.php?cat_id=56</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Galáxia<br> <a href=\"http://revistas.pucsp.br/index.php/galaxia/user/register\">http://revistas.pucsp.br/index.php/galaxia/user/register</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Geo<br> <a href=\"https://www.revistageo.com.br\">www.revistageo.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Gestão &amp; Tecnologia de Projetos<br> <a href=\"http://www.arquitetura.eesc.usp.br/gestaodeprojetos\">http://www.arquitetura.eesc.usp.br/gestaodeprojetos</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Imprensa<br> <a href=\"http://portalimprensa.uol.com.br/revista/edicoes_anteriores.asp\">http://portalimprensa.uol.com.br/revista/edicoes_anteriores.asp</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Infraestrutura Urbana<br> <a href=\"http://www.infraestruturaurbana.com.br/\">http://www.infraestruturaurbana.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ingeniéria Sanitaria y Ambiental<br> <a href=\"http://www..aidis.org.br/html/esp/not_xxxiv_aidis.html\">http://www..aidis.org.br/html/esp/not_xxxiv_aidis.html</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Intercom<br> <a href=\"http://revcom2.portcom.intercom.org.br/index.php/rbcc/issue/archive\">http://revcom2.portcom.intercom.org.br/index.php/rbcc/issue/archive</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Jornal do Esporte (Assinatura)<br> <a href=\"http://www.jornaldoesporte.com.br/edicoes-em- pdf/\">http://www.jornaldoesporte.com.br/edicoes-em- pdf/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Jornal O Hoje<br> <a href=\"https://www.hojenoticia.com.br\">www.hojenoticia.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Marketing<br> <a href=\"http://www.revistamarketing.com.br/\">http://www.revistamarketing.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Meio e Mensagem<br> <a href=\"http://meioemensagem.ideavalley.com.br/flip/\">http://meioemensagem.ideavalley.com.br/flip/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Popular – Jornal<br> <a href=\"https://www.opopular.com.br\">www.opopular.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Propaganda<br> <a href=\"http://www.revistapropaganda.com.br/\">http://www.revistapropaganda.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Radis<br> <a href=\"http://www6.ensp.fiocruz.br/radis/revista-radis/142\">http://www6.ensp.fiocruz.br/radis/revista-radis/142</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista About<br> <a href=\"http://www.portaldapropaganda.com/\">http://www.portaldapropaganda.com/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Acadêmica: Ciências Agrárias e Ambientais<br> <a href=\"http://www2.pucpr.br/reol/index.php/ACADEMICA\">http://www2.pucpr.br/reol/index.php/ACADEMICA</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Água e Meio Ambiente Subterrâneo<br> <a href=\"https://www.abas.org/revista.php\">www.abas.org/revista.php</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Árvore<br> <a href=\"http://revistas.cpd.ufv.br/arvoreweb/index.php\">http://revistas.cpd.ufv.br/arvoreweb/index.php</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira ciência da saúde (B3) Grátis<br> <a href=\"http://seer.uscs.edu.br/index.php/revista_ciencias_saude/user\">http://seer.uscs.edu.br/index.php/revista_ciencias_saude/user</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Atividade Física e Saúde<br> <a href=\"http://periodicos.ufpel.edu.br/ojs2/index.php/RBAFS/login/signIn\">http://periodicos.ufpel.edu.br/ojs2/index.php/RBAFS/login/signIn</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Biomecânica<br> <a href=\"http://citrus.uspnet.usp.br/biomecan/ojs/index.php/rbb/login\">http://citrus.uspnet.usp.br/biomecan/ojs/index.php/rbb/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Ciência do Solo (Impresso)<br> <a href=\"https://www.sbcs.org.br\">www.sbcs.org.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de ciência e movimento<br> <a href=\"http://portalrevistas.ucb.br/index.php/RBCM/login\">http://portalrevistas.ucb.br/index.php/RBCM/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Ciências do Esporte<br> <a href=\"http://www.rbceonline.org.br/revista/index.php/RBCE/user/register\">http://www.rbceonline.org.br/revista/index.php/RBCE/user/register</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Cineantropometria &amp; desempenho humano<br> <a href=\"http://www.periodicos.ufsc.br/index.php/rbcdh/user\">http://www.periodicos.ufsc.br/index.php/rbcdh/user</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Educação<br> <a href=\"http://www.anped.org.br/rbe/sobre-a- rbe\">http://www.anped.org.br/rbe/sobre-a- rbe</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Educação Especial<br> <a href=\"http://www.abpee.net/\">http://www.abpee.net/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de educação física e esporte<br> <a href=\"http://www.revistas.usp.br/rbefe\">http://www.revistas.usp.br/rbefe</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Educação Física, Esporte, Lazer e Dança<br> <a href=\"http://lepespe.com.br/revista/\">http://lepespe.com.br/revista/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Engenharia Agrícola e Ambiental<br> <a href=\"http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=1415-4366&amp;lng=pt&amp;nrm=iso\">http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=1415-4366&amp;lng=pt&amp;nrm=iso</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista brasileira de fisiologia do exercício<br> <a href=\"http://www.editoraatlantica.com.br/fisiologia/\">http://www.editoraatlantica.com.br/fisiologia/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista brasileira de medicina do esporte<br> <a href=\"http://www.medicinadoesporte.org.br/\">http://www.medicinadoesporte.org.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Nutrição Esportiva<br> <a href=\"http://www.rbne.com.br/index.php/rbne/login\">http://www.rbne.com.br/index.php/rbne/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira de Reabilitação e Atividade Física<br> <a href=\"http://revistas.es.estacio.br/index.php/rbraf/about/submissions#onlineSubmissions\">http://revistas.es.estacio.br/index.php/rbraf/about/submissions#onlineSubmissions</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira em Prescrição e Fisiologia do Exercício<br> <a href=\"http://www.rbpfex.com.br/index.php/rbpfex/login\">http://www.rbpfex.com.br/index.php/rbpfex/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira Geriatria e Gerontologia<br> <a href=\"http://revista.unati.uerj.br/scielo.php?script=sci_serial&amp;pid=1809-9823&amp;lng=pt&amp;nrm=iso\">http://revista.unati.uerj.br/scielo.php?script=sci_serial&amp;pid=1809-9823&amp;lng=pt&amp;nrm=iso</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Brasileira qualidade de vida<br> <a href=\"http://revistas.utfpr.edu.br/pg/index.php/rbqv/login\">http://revistas.utfpr.edu.br/pg/index.php/rbqv/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Ciência em movimento<br> <a href=\"https://www.metodista.br/revistas/revistas-ipa/index.php/EUM/login\">https://www.metodista.br/revistas/revistas-ipa/index.php/EUM/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Científica da FACIMED<br> <a href=\"http://www.facimed.edu.br/site/revista/\">http://www.facimed.edu.br/site/revista/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Cinergis<br> <a href=\"http://online.unisc.br/seer/index.php/cinergis\">http://online.unisc.br/seer/index.php/cinergis</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Construção Metálica - Editora ABCEM<br> <a href=\"http://www.abcem.org.br/revista-construcao- metalica.php\">http://www.abcem.org.br/revista-construcao- metalica.php</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Corpoconciência<br> <a href=\"http://fefisa.com/revista/index.php/revcorp/login\">http://fefisa.com/revista/index.php/revcorp/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Educação e Realidade<br> <a href=\"http://www.ufrgs.br/edu_realidade/\">http://www.ufrgs.br/edu_realidade/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista de Educação Física<br> <a href=\"https://www.revistadeeducacaofisica.com.br\">www.revistadeeducacaofisica.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista de Engenharia e Tecnologia<br> <a href=\"http://www.revistaret.com.br/ojs-2.2.3/index.php/ret\">http://www.revistaret.com.br/ojs-2.2.3/index.php/ret</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista de Gestão Social e Ambiental<br> <a href=\"http://www.revistargsa.org/rgsa\">http://www.revistargsa.org/rgsa</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista de História do Esporte <br> <a href=\"http://www.sport.ifcs.ufrj.br/recorde/home.asp\">http://www.sport.ifcs.ufrj.br/recorde/home.asp</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista do Crea - Go<br> <a href=\"http://www.crea-go.org.br/site/destino.php?id_menu=54\">http://www.crea-go.org.br/site/destino.php?id_menu=54</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista do setor de Ciências Agrárias<br> <a href=\"http://agraria.pro.br/sistema/index.php?journal=agraria\">http://agraria.pro.br/sistema/index.php?journal=agraria</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista dos Condomínios Horizontais<br> <a href=\"https://www.secovigo.com.br\">www.secovigo.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Educação <br> <a href=\"http://revistaeducacao.uol.com.br/\">http://revistaeducacao.uol.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Educação e Sociedade<br> <a href=\"http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=0101-7330&amp;nrm=iso&amp;rep=&amp;lng=pt\">http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=0101-7330&amp;nrm=iso&amp;rep=&amp;lng=pt</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Eletrônica de Engenharia Civil<br> <a href=\"http://www.revistas.ufg.br/index.php/reec\">http://www.revistas.ufg.br/index.php/reec</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista equilíbrio corporal e saúde<br> <a href=\"http://periodicos.uniban.br/index.php?journal=RECES&amp;page=login\">http://periodicos.uniban.br/index.php?journal=RECES&amp;page=login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Esporte e Sociedade <br> <a href=\"http://www.uff.br/esportesociedade/\">http://www.uff.br/esportesociedade/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Floresta<br> <a href=\"http://ojs.c3sl..ufpr.br/ojs2/index.php/floresta/\">http://ojs.c3sl..ufpr.br/ojs2/index.php/floresta/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Fundações e Obras Geotécnicas (Impressa)<br> <a href=\"https://www.revistafundacoes.com.br\">www.revistafundacoes.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista IBRACON de Estruturas e Materiais<br> <a href=\"http://revistas.ibracon.org.br/index.php/riem\">http://revistas.ibracon.org.br/index.php/riem</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista mackenzie de educação física e esporte<br> <a href=\"http://editorarevistas.mackenzie.br/index.php/index/login\">http://editorarevistas.mackenzie.br/index.php/index/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista motrivivência<br> <a href=\"https://periodicos.ufsc.br/index.php/motrivivencia/index\">https://periodicos.ufsc.br/index.php/motrivivencia/index</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Motriz Revista de Educação Física<br> <a href=\"http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=1980-6574&amp;lng=pt&amp;nrm=iso\">http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=1980-6574&amp;lng=pt&amp;nrm=iso</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Movimento<br> <a href=\"http://seer.ufrgs.br/Movimento\">http://seer.ufrgs.br/Movimento</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista on line de Educação Física da UEG (PRAXIA) <br> <a href=\"http://www.prp.ueg.br/revista/index.php/praxia/index\">http://www.prp.ueg.br/revista/index.php/praxia/index</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Outside <br> <a href=\"http://www.outsideonline.com/magazine/\">http://www.outsideonline.com/magazine/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista pensar a prática<br> <a href=\"http://www.revistas.ufg.br/index.php/fef/login\">http://www.revistas.ufg.br/index.php/fef/login</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Saúde"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Saúde e Sociedade <br> <a href=\"http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=0104-1290&amp;lng=pt&amp;nrm=iso\">http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=0104-1290&amp;lng=pt&amp;nrm=iso</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Secovi Goiás<br> <a href=\"https://www.secovigo.com.br\">www.secovigo.com.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Super Interessante<br> <a href=\"http://super.abril.com.br/\">http://super.abril.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Veja<br> <a href=\"http://veja.abril.com.br/\">http://veja.abril.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Via Esporte &amp; Tracks <br> <a href=\"http://www.stracks.com.br/artigo-dir.php\">http://www.stracks.com.br/artigo-dir.php</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Revista Viva Saúde<br> <a href=\"http://revistavivasaude.uol.com.br/\">http://revistavivasaude.uol.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Scientia Florestalis<br> <a href=\"http://www.ipef.br/publicacoes/scientia/\">http://www.ipef.br/publicacoes/scientia/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Super Interessante<br> <a href=\"http://super.abril.com.br/superarquivo/\">http://super.abril.com.br/superarquivo/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Techne : Revista de Tecnologia da Construção (São Paulo)<br> <a href=\"http://revistatechne.com.br/\">http://revistatechne.com.br/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Scientific American<br> <a href=\"http://www.scientificamerican.com/\">http://www.scientificamerican.com/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Studium <br> <a href=\"http://www.studium.iar.unicamp.br/indexass.html\">http://www.studium.iar.unicamp.br/indexass.html</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Teoria e Prática na Engenharia Civil (Online)<br> <a href=\"http://www.editoradunas.com.br/revistatpec/\">http://www.editoradunas.com.br/revistatpec/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Vetor (FURG)<br> <a href=\"http://www.seer.furg.br/index.php/vetor\">http://www.seer.furg.br/index.php/vetor</a>"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\"> BIBLIOTECA CARMO BERNARDES</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-biologicas/\"> PERIÓDICOS - CIÊNCIAS BIOLÓGICAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-contabeis-ead/\"> PERIÓDICOS - CIÊNCIAS CONTÁBEIS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-design-de-moda/\"> PERIÓDICOS - DESIGN DE MODA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-engenharia-ambiental-e-sanitaria/\"> PERIÓDICOS - ENGENHARIA AMBIENTAL E SANITÁRIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-fisioterapia/\"> PERIÓDICOS - FISIOTERAPIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-geografia/\"> PERIÓDICOS - GEOGRAFIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-comercial/\"> PERIÓDICOS - GESTÃO COMERCIAL</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-publica/\"> PERIÓDICOS - GESTÃO PÚBLICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-jornalismo/\"> PERIÓDICOS - JORNALISMO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-letras/\"> PERIÓDICOS - LETRAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-marketing-ead/\"> PERIÓDICOS - MARKETING</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-matematica/\"> PERIÓDICOS - MATEMÁTICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-nutricao/\"> PERIÓDICOS - NUTRIÇÃO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-pedagogia/\"> PERIÓDICOS - PEDAGOGIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-publicidade-e-propaganda/\"> PERIÓDICOS - PUBLICIDADE E PROPAGANDA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-periodicos-online-bueno/\"> PERIÓDICOS ONLINE BUENO</a>"
+        ],
+        [
+          "",
+          "<a href=\"https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-sitesimportantes\"> SITES IMPORTANTES</a>"
+        ]
+      ]
+    }
+  ]
+}

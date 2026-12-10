@@ -1,0 +1,86 @@
+{
+  "endereco": "portal-uniaraguaia/ouvidoria",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/ouvidoria.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Ouvidoria",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Início",
+        "A faculdade",
+        "Ouvidoria"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Utilize o formulário abaixo para enviar seu elogio, denúncia, pedido de informação, reclamação ou sugestão."
+    },
+    {
+      "tipo": "formulario",
+      "acao": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/ouvidoria-mensagem-enviada.php",
+      "metodo": "post",
+      "id": "",
+      "campos": [
+        {
+          "nome": "nome",
+          "id": "nome",
+          "tipo": "text",
+          "rotulo": "Nome:",
+          "placeholder": "",
+          "obrigatorio": true,
+          "valor": ""
+        },
+        {
+          "nome": "email",
+          "id": "email",
+          "tipo": "email",
+          "rotulo": "E-mail:",
+          "placeholder": "",
+          "obrigatorio": true,
+          "valor": ""
+        },
+        {
+          "nome": "telefone",
+          "id": "telefone",
+          "tipo": "text",
+          "rotulo": "",
+          "placeholder": "",
+          "obrigatorio": true,
+          "valor": ""
+        },
+        {
+          "nome": "assunto",
+          "id": "assunto",
+          "tipo": "text",
+          "rotulo": "Assunto:",
+          "placeholder": "",
+          "obrigatorio": true,
+          "valor": ""
+        },
+        {
+          "nome": "mensagem",
+          "id": "mensagem",
+          "tipo": "textarea",
+          "rotulo": "Mensagem:",
+          "placeholder": "",
+          "obrigatorio": true,
+          "valor": ""
+        }
+      ],
+      "textos": [
+        "Nome:",
+        "E-mail:",
+        "Telefone:",
+        "Assunto:",
+        "Mensagem:"
+      ],
+      "envio": "Enviar"
+    }
+  ]
+}

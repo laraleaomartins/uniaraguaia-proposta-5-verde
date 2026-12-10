@@ -1,0 +1,553 @@
+{
+  "endereco": "portal-uniaraguaia/dirigentes-e-coordenadores",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/dirigentes-e-coordenadores.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Dirigentes e Coordenadores",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 11/05/2026."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "DIRETORIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Reitor"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Doutor Arnaldo Cardoso Freire"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Pró-Reitoria Administrativa e Financeira"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Adriana Cardoso Freire<br><a href=\"mailto:adriana@uniaraguaia.edu.br\">adriana@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Vice Pró-Reitoria Administrativa"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Hernalde Menezes<br><a href=\"mailto:hernalde@uniaraguaia.edu.br\">hernalde@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Pró-Reitoria Acadêmica"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Ana Angélica Cardoso Freire<br><a href=\"mailto:angelica@uniaraguaia.edu.br\">angelica@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Pró-Reitoria Pedagógica"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Doutora Tatiana Carilly Ooliveira Andrade<br><a href=\"mailto:tatiana@uniaraguaia.edu.br\">tatiana@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "EXTENSÃO, PESQUISA E PÓS-GRADUAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Pró-Reitor do Núcleo de Extensão, Pesquisa e Pós-Graduação - NEPPG"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Doutor Ronaldo Rosa dos Santos Júnior<br> <a href=\"mailto:ronaldo.junior@uniaraguaia.edu.br\">ronaldo.junior@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "COORDENAÇÃO GERAL DOS CURSOS DE GRADUAÇÃO PRESENCIAL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Coordenadora Geral dos Cursos de Graduação Presencial"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br> <a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "COORDENAÇÃO GERAL DO NÚCLEO DE TECNOLOGIA EM EDUCAÇÃO A DISTÂNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Coordenadora Geral do Núcleo de Tecnologia em Educação a Distância"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Érica Sandoval Garcêz<br> <a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "GRADUAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "COORDENAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Administração"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Administração - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Agroecologia - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Doutor Fernando Ernesto Ucker<br><a href=\"mailto:fernando@uniaraguaia.edu.br\">fernando@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Arquitetura e Urbanismo"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Daniela José da Silva <br><a href=\"mailto:daniela.jsilva@uniaraguaia.edu.br\">daniela.jsilva@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Biomedicina"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Doutora Yara Bezerra de Paiva<br><a href=\"mailto:yara.bezerra@uniaraguaia.edu.br\">yara.bezerra@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Ciências Biológicas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Erica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Ciências Biológicas - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Erica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Ciências Contábeis"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Ciências Contábeis - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Design de Moda"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Aline Souza Hardman<br><a href=\"mailto:designdemoda@uniaraguaia.edu.br\">designdemoda@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Direito"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestre Luciana Moura Lima<br><a href=\"mailto:luciana.lima@uniaraguaia.edu.br\">luciana.lima@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestrea Kelly Teixeira Norões - Coordenadora Adjunta"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Educação Física"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Doutor Célio Antônio de Paula Júnior<br><a href=\"mailto:coordedufisica@uniaraguaia.edu.br\">coordedufisica@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Educação Física - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Doutor Célio Antônio de Paula Júnior<br><a href=\"mailto:coordedufisica@uniaraguaia.edu.br\">coordedufisica@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Enfermagem"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Jessica da Silva Campos<br><a href=\"mailto:jessica.campos@uniaraguaia.edu.br\">jessica.campos@uniaraguaia.edu.br</a>--&gt;"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Engenharia Agronômica"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Angelina Harmyans Ciappina<br><a href=\"mailto:angelina.ciappina@uniaraguaia.edu.br\">angelina.ciappina@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Engenharia Ambiental e Sanitária"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Doutor Fernando Ernesto Ucker<br><a href=\"mailto:fernando@uniaraguaia.edu.br\">fernando@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Engenharia Ambiental e Sanitária - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Doutor Fernando Ernesto Ucker<br><a href=\"mailto:fernando@uniaraguaia.edu.br\">fernando@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Engenharia Civil"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Tairine Roquete Alves Carneiro<br><a href=\"mailto:tairine.carneiro@uniaraguaia.edu.br\">tairine.carneiro@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Estética e Cosmética"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Mestre Helton Celestino de Sousa<br><a href=\"mailto:helton.celestino@uniaraguaia.edu.br\">helton.celestino@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Fisioterapia"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Tauana Callais Franco do Nascimento<br><a href=\"mailto:tauana.callais@uniaraguaia.edu.br\">tauana.callais@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Geografia - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Erica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Gestão Ambiental - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Doutor Fernando Ernesto Ucker<br><a href=\"mailto:fernando@uniaraguaia.edu.br\">fernando@uniaraguaia.edu.br</a>--&gt;"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Gestão Comercial"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Gestão Comercial - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Gestão do Agronegócio - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Gestão de Recursos Humanos - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Gestão Financeira - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Gestão de Pública - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "História - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Erica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Jornalismo"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Jornalismo - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Letras - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Erica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Letras - Espanhol - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Erica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Letras - Inglês - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Erica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Marketing - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Nutrição"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Larissa Morinaga Matida<br><a href=\"mailto:larissa.matida@uniaraguaia.edu.br\">larissa.matida@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Odontoloiga"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professor Mestre Tawan Manze<br><a href=\"mailto:tawan.manze@uniaraguaia.edu.br\">tawan.manze@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Pedagogia"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Érica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Pedagogia - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Érica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Psicologia"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Gabriela Carvalho Mizuno Alves<br><a href=\"mailto:gabriela.alves@uniaraguaia.edu.br\">gabriela.alves@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Publicidade e Propaganda"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Publicidade e Propaganda - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Karla Kellem de Lima<br><a href=\"mailto:karlakellem@uniaraguaia.edu.br\">karlakellem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Teologia - EaD"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professora Mestra Erica Sandoval Garcêz<br><a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "COMISSÃO PRÓPRIA DE AVALIAÇÃO - CPA"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Presidente:</strong> Professora Doutora Rosane de Paula Castro<br> <a href=\"mailto:cpa@uniaraguaia.edu.br\">cpa@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "NÚCLEO DE ACESSIBILIDADE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Coordenadora:</strong> Professora Mestra Tairine Roquete Alves Carneiro<br> <a href=\"mailto:inclui@uniaraguaia.edu.br\">inclui@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "NÚCLEO DE ACOMPANHAMENTO DE ACORDOS E CONVÊNIOS INTERNACIONAIS"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Coordenadora:</strong> Professora Doutora Tatiana Carilly Oliveira Andrade<br> <a href=\"mailto:tatiana@uniaraguaia.edu.br\">tatiana@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "NÚCLEO DE ATENDIMENTO PSCIOPEDAGÓCICO - NAP"
+    },
+    {
+      "tipo": "texto",
+      "html": "Psicopedagoga responsável: Maria Lúcia Gonçalves<br> <a href=\"mailto:nap@uniaraguaia.edu.br\">nap@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "NÚCLEO DE ESTÁGIO E INTEGRAÇÃO PROFISSIONAL - NEIP"
+    },
+    {
+      "tipo": "texto",
+      "html": "Coordenador: Professor Doutor Ronaldo Rosa dos Santos Júnior<br> <a href=\"mailto:ronaldo.junior@uniaraguaia.edu.br\">ronaldo.junior@uniaraguaia.edu.br</a>"
+    }
+  ]
+}

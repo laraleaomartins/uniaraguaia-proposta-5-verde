@@ -1,0 +1,23 @@
+{
+  "endereco": "portal-do-egresso/oportunidades",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-do-egresso/oportunidades.php",
+  "area": "Portal do Egresso",
+  "titulo": "PORTAL DO EGRESSO OPORTUNIDADES",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"portal-do-egresso/\">Início</a>",
+        "Oportunidades"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cursos de <a href=\"pos/\"><strong>Pós-Graduação</strong></a>.<br> • Parceria - <strong>AGROSKILLS</strong> – É uma empresa de desenvolvimento humano e de lideranças focada no aperfeiçoamento e performance de profissionais tanto no agronegócio, quanto em outros setores."
+    }
+  ]
+}

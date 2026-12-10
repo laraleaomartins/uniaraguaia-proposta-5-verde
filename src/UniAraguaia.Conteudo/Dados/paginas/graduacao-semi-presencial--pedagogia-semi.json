@@ -1,0 +1,161 @@
+{
+  "endereco": "graduacao-semi-presencial/pedagogia-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/pedagogia-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Pedagogia",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Polos",
+      "valor": "Unidade Bueno e Arapiraca-AL"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "licenciatura"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "matutino (8h às 12h) e noturno (18h30h às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=395"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<strong>UNIDADE BUENO</strong> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=290\"> MATUTINO</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=331\"> NOTURNO</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Licenciatura"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso tem como objetivo formar um profissional que entenda os novos parâmetros da cultura e compreenda a dinâmica da realidade. o intuito é formar um aluno capaz de identificar os processos pedagógicos que ocorrem nas instituições escolares e também fora delas, como nos movimentos sociais. Além disso, buscar formar pessoas que assumam o compromisso de transformar a educação e as condições sociais sobre as quais ela se dá, contribuindo para a transformação da sociedade."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Renovação de Reconhecimento pela Portaria SERES nº 1092 - DOU 24/12/2015."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ÉRICA SANDOVAL GARCÊZ - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/4844949689984017\">https://lattes.cnpq.br/4844949689984017</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"https://lattes.cnpq.br/0728006090054892\">https://lattes.cnpq.br/0728006090054892</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LORENA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/0147640501096692\">http://lattes.cnpq.br/0147640501096692</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE</strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "ADMINISTRAÇÃO E GESTÃO ESCOLAR / EaD (72H)",
+        "ANTROPOLOGIA E CULTURA BRASILEIRA / EaD (36H)",
+        "ATIVIDADES COMPLEMENTARES / (40H)",
+        "ATIVIDADES COMPLEMENTARES / (40H)",
+        "ATIVIDADES COMPLEMENTARES / (40H)",
+        "ATIVIDADES COMPLEMENTARES / (40H)",
+        "ATIVIDADES COMPLEMENTARES / (40H)",
+        "AVALIAÇÃO NA EDUCAÇÃO BÁSICA / (72H)",
+        "CURRÍCULO E CULTURAS / EaD (72H)",
+        "DIDÁTICA FUNDAMENTAL / (72H)",
+        "EDUCAÇÃO A DISTÂNCIA: ORGANIZAÇÃO E GESTÃO / EaD (72H)",
+        "EDUCAÇÃO AMBIENTAL / EaD (36H)",
+        "EDUCAÇÃO E TRABALHO / EaD (36H)",
+        "EDUCAÇÃO EM DIREITOS HUMANOS / EaD (36H)",
+        "EDUCAÇÃO, DIVERSIDADE E INCLUSÃO I / EaD (36H)",
+        "EDUCAÇÃO, DIVERSIDADE E INCLUSÃO / (72H)",
+        "ESTÁGIO SUPERVISIONADO EM EDUCAÇÃO INFANTIL / (100H)",
+        "ESTÁGIO SUPERVISIONADO NA EDUCAÇÃO DE JOVENS E ADULTOS / (100H)",
+        "ESTÁGIO SUPERVISIONADO NO ENSINO FUNDAMENTAL / (100H)",
+        "ESTÁGIO SUPERVISIONADO NO ENSINO FUNDAMENTAL / (108H)",
+        "ESTATÍSTICA APLICADA À EDUCAÇÃO / (72H)",
+        "ÉTICA NA PRÁTICA PROFISSIONAL / EaD (36H)",
+        "FILOSOFIA / (72H)",
+        "FUNDAMENTOS DA ALFABETIZAÇÃO E LETRAMENTO / (72H)",
+        "FUNDAMENTOS DA ARTE-EDUCAÇÃO / EaD (72H)",
+        "FUNDAMENTOS DA EDUCAÇÃO / (72H)",
+        "FUNDAMENTOS DA EDUCAÇÃO DE JOVENS E ADULTOS / (72H)",
+        "FUNDAMENTOS DA EDUCAÇÃO INFANTIL / (72H)"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS – LIBRAS / (72H)",
+        "HISTÓRIA DA EDUCAÇÃO BRASILEIRA / EaD (72H)",
+        "LINGUA PORTUGUESA / EaD (72H)",
+        "LINGUA PORTUGUESA APLICADA / (72H)",
+        "PESQUISA E PRÁTICA EM EDUCAÇÃO DE JOVENS E ADULTOS / (36H)",
+        "PESQUISA E PRÁTICA EM EDUCAÇÃO INFANTIL / (36H)",
+        "PESQUISA E PRÁTICA NO ENSINO FUNDAMENTAL / (72H)",
+        "PESQUISA EDUCACIONAL / EaD (36H)",
+        "PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO / (72H)",
+        "POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA / EaD (72H)",
+        "PROJETOS E GESTÃO EM ESPAÇOS NÃO ESCOLARES / (72H)",
+        "PSICOLOGIA / EaD (72H)",
+        "PSICOLOGIA DA EDUCAÇÃO / (72H)",
+        "SOCIOLOGIA / (72H)",
+        "SOCIOLOGIA DA EDUCAÇÃO / EaD (72H)",
+        "TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO / (72H)",
+        "TEORIA, METODOS E PRÁTICAS DO ENSINO DE CIÊNCIAS DA NATUREZA / (72H)",
+        "TEORIA, MÉTODOS E PRÁTICAS DO ENSINO DE GEOGRAFIA / (72H)",
+        "TEORIA, MÉTODOS E PRÁTICAS DO ENSINO DE HISTÓRIA / (72H)",
+        "TEORIA, MÉTODOS E PRÁTICAS DO ENSINO DE LÍNGUA PORTUGUESA / (72H)",
+        "TEORIA, MÉTODOS E PRÁTICAS DO ENSINO DE MATEMÁTICA / (72H)",
+        "TRABALHO DE CONCLUSÃO DE CURSO I / EaD (36H)",
+        "TRABALHO DE CONCLUSÃO DE CURSO / (36H)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "POR QUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "No Curso de Pedagogia da UniAraguaia, o Trabalho de Conclusão do Curso será desenvolvido nas últimas fases da formação discente. Nos dois últimos períodos apresentarão disciplinas que tenham como objetivo a produção do projeto de pesquisa , levantamento bibliográfico e escrita do trabalho final."
+    },
+    {
+      "tipo": "texto",
+      "html": "Conhecimento atualizado das demandas educacionais"
+    },
+    {
+      "tipo": "texto",
+      "html": "Equipe docente com qualidade acadêmica (Mestres e Doutores) e do mundo do trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Temos convênios com instituições públicas o que traz um diferencial no atendimento dos estudantes nesse processo. No contexto atual e com um mercado intelectual e profissional cada vez mais exigente de conhecimentos, habilidades e competências, a prática no estágio traz aos educandos uma oportunidade de realizar atividade de pesquisa e prática nos espaços escolares e não escolares fundamentais a formação."
+    }
+  ]
+}

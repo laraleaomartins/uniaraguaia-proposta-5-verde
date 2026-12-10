@@ -1,0 +1,148 @@
+{
+  "endereco": "graduacao-presencial/enfermagem",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/enfermagem.php",
+  "area": "Graduação presencial",
+  "titulo": "Enfermagem",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Portaria de autorização",
+      "valor": "Portaria nº 364, de 28 de janeiro de 2022"
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:enfermagem@uniaraguaia.edu.br\">enfermagem@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "Bacharelado"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "5 anos - 10 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Matutino (8h às 12h) e Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=387"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Enfermagem do Centro Universitário Araguaia pretende desenvolver o espírito crítico e investigativo, desenvolver a liberdade e o respeito ao próximo. A graduação ainda intui o cultivo de valores que enfatizem a dignidade do indivíduo como cidadão produtivo. O enfermeiro sai apto para o exercício da capacidade teórica, prática, humanista, clínica, reflexiva e argumentativa de excelência. O curso propõe a formação de um profissional capaz de escutar, compreender, avaliar e intervir sobre os problemas/situações de saúde e doença individual ou coletivamente. Além de atuar com responsabilidade social, compromisso com a cidadania e em acordo com os princípios bioéticos estabelecidos pela profissão."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> JESSICA DA SILVA CAMPOS - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/7849599391816074\">http://lattes.cnpq.br/7849599391816074</a><br><br> <strong> ANA CAROLINE CAVALCANTE DE MENEZES</strong><br> <a href=\"http://lattes.cnpq.br/4762791882832094\">http://lattes.cnpq.br/4762791882832094</a><br><br> <strong> CAMILA OLIVEIRA BARBOSA DE MORAIS</strong><br> <a href=\"http://lattes.cnpq.br/9581075578436516\">http://lattes.cnpq.br/9581075578436516</a><br><br> <strong> CAROLINE CHRISTINE PINCELA DA COSTA</strong><br> <a href=\"http://lattes.cnpq.br/5683101228321525\">http://lattes.cnpq.br/5683101228321525</a><br><br> <strong> CRISTINA GALDINO DE ALENCAR</strong><br> <a href=\"http://lattes.cnpq.br/5907119540417670\">http://lattes.cnpq.br/5907119540417670</a><br><br> <strong> DÉBORA JULIANA DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/7235358818100256\">http://lattes.cnpq.br/7235358818100256</a><br><br> <strong> DIVINA APARECIDA ANUNCIAÇÃO VILHALVA</strong><br> <a href=\"http://lattes.cnpq.br/4571466252320234\">http://lattes.cnpq.br/4571466252320234</a><br><br> <strong> ELAINE FERNANDA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/4840936725091079\">http://lattes.cnpq.br/4840936725091079</a><br><br> <strong> FABIANA DIVINA MENDANHA DE MATTOS VIDAL</strong><br> <a href=\"http://lattes.cnpq.br/3975596699641038\">http://lattes.cnpq.br/3975596699641038</a><br><br> <strong> FABIOLA DA CRUZ TELES</strong><br> <a href=\"http://lattes.cnpq.br/6475074052431145\">http://lattes.cnpq.br/6475074052431145</a><br><br> <strong> GABRIELLA CRISTINE GUERRA DE CARVALHO</strong><br> <a href=\"http://lattes.cnpq.br/4185324807364553\">http://lattes.cnpq.br/4185324807364553</a><br><br> <strong> GUSTAVO ALMEIDA DE CARVALHO</strong><br> <a href=\"http://lattes.cnpq.br/1650832043824574\">http://lattes.cnpq.br/1650832043824574</a><br><br> <strong> JESSICA OLIVEIRA CECILIO</strong><br> <a href=\"http://lattes.cnpq.br/0348325876746522\">http://lattes.cnpq.br/0348325876746522</a><br><br> <strong> MARIA IRENE DE CASTRO BARBOSA</strong><br> <a href=\"http://lattes.cnpq.br/4857656304595117\">http://lattes.cnpq.br/4857656304595117</a><br><br> <strong> MICAELE NASCIMENTO DA SILVA AMORIM</strong><br> <a href=\"http://lattes.cnpq.br/4102848614475617\">http://lattes.cnpq.br/4102848614475617</a><br><br> <strong> MICAELLE COSTA GONDIM</strong><br> <a href=\"http://lattes.cnpq.br/3862687236790931\">http://lattes.cnpq.br/3862687236790931</a><br><br> <strong> PAULO HENRIQUE ASFORA LOPES PERES</strong><br> <a href=\"http://lattes.cnpq.br/1691284242443037\">http://lattes.cnpq.br/1691284242443037</a><br><br> <strong> PAULO HENRIQUE ASFORA LOPES PERES</strong><br> <a href=\"http://lattes.cnpq.br/1691284242443037\">http://lattes.cnpq.br/1691284242443037</a><br><br> <strong> RENATA OLIVEIRA AQUINO MORAIS</strong><br> <a href=\"http://lattes.cnpq.br/2026064424576529\">http://lattes.cnpq.br/2026064424576529</a><br><br> <strong> ROSANE DE PAULA CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/1117103500695625\">http://lattes.cnpq.br/1117103500695625</a><br><br> <strong> SARA OLIVEIRA SOUZA</strong><br> <a href=\"http://lattes.cnpq.br/5505384716683647\">http://lattes.cnpq.br/5505384716683647</a><br><br> <strong> TAUANA DE SOUZA AMARAL</strong><br> <a href=\"http://lattes.cnpq.br/7405472995232023\">http://lattes.cnpq.br/7405472995232023</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Administração e Gerenciamento de Enfermagem I",
+        "Administração e Gerenciamento de Enfermagem II",
+        "Anatomia I",
+        "Anatomia II",
+        "Bioestatística",
+        "Bioética e Ética Aplicada a Enfermagem",
+        "Bioquímica",
+        "Biossegurança",
+        "Central de Material e Esterilização (CME)",
+        "Enfermagem Cirúrgica",
+        "Enfermagem Clínica I",
+        "Enfermagem Clínica II",
+        "Enfermagem e Unidade de Terapia Intensiva",
+        "Enfermagem em Urgência e Emergência",
+        "Enfermagem Pediátrica e Neonatológica I",
+        "Enfermagem Pediátrica e Neonatológica II",
+        "Epidemiologia",
+        "Estágio Supervisionado I",
+        "Estágio Supervisionado II",
+        "Farmacologia",
+        "Filosofia e Sociologia Aplicada à Enfermagem",
+        "Fisiologia",
+        "Genética",
+        "Histologia e Embriologia I",
+        "Histologia e Embriologia II",
+        "História da Enfermagem"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Imunologia",
+        "Língua Portuguesa",
+        "Metodologia Científica",
+        "Microbiologia",
+        "Nutrição Aplicada à Enfermagem",
+        "Optativa I",
+        "Optativa II",
+        "Parasitologia",
+        "Patologia",
+        "Práticas de Saúde Coletiva",
+        "Práticas Metodológicas de Enfermagem I",
+        "Práticas Metodológicas De Enfermagem II",
+        "Processos Infecciosos",
+        "Promoção da Saúde",
+        "Psicologia Aplicada à Enfermagem",
+        "Qualidade e Segurança do Paciente",
+        "Saúde Coletiva",
+        "Saúde da Mulher I",
+        "Saúde da Mulher II",
+        "Saúde do Adolescente",
+        "Saúde Mental",
+        "Semiologia e Semiotécnica Aplicada à Enfermagem",
+        "Trabalho de Conclusão de Curso I",
+        "Trabalho de Conclusão de Curso II",
+        "Vigilância em Saúde"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "POR QUE FAZER O CURSO DE ENFERMAGEM NA UNIARAGUAIA?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Escolher o curso de Enfermagem da UniAraguaia – Unidade Bueno é optar por uma formação completa, humanizada e voltada para a realidade do cuidado em saúde. Aqui, o estudante aprende muito mais do que técnicas: aprende a cuidar de pessoas com empatia, ética e compromisso social.<br><br> Desde o início do curso, a teoria e a prática caminham juntas. Os alunos têm vivências que favorecem o aprendizado gradual e seguro, permitindo compreender o papel do enfermeiro no cuidado e na promoção da saúde.<br><br> Nosso corpo docente é formado por profissionais experientes e comprometidos com a formação do estudante, sempre prontos para orientar, incentivar e apoiar em todas as etapas da jornada acadêmica. Além disso, utilizamos metodologias ativas, que estimulam a participação, o pensamento crítico e o protagonismo no processo de aprendizagem.<br><br> A UniAraguaia também oferece atividades de extensão que aproximam o aluno da comunidade, promovendo experiências de cuidado supervisionadas diretamente pelos docentes, o que contribui para o desenvolvimento da autonomia e da responsabilidade profissional.<br><br> Os estudantes ainda podem participar de ligas acadêmicas, projetos científicos, eventos e do Centro Acadêmico Laís Moura Netto (CAEnf), fortalecendo a liderança, o trabalho em equipe e o vínculo com a instituição.<br><br> Com um olhar humano e compromisso com a qualidade, a Enfermagem da UniAraguaia prepara profissionais prontos para atuar com competência, sensibilidade e ética em todos os níveis de atenção à saúde. Venha fazer parte da UniAraguaia."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Os estágios curriculares do curso de enfermagem do Centro Universitário Araguaia são realizados de maneira supervisionada por docente enfermeiro, sendo um processo interdisciplinar avaliativo e criativo. É realizado nos dois últimos períodos da graduação seguindo o modelo atual de progressão em nível de complexidade, conta com campos de estágios em diversas áreas de atuação para assegurar que os egressos terão experiência clínica nas intervenções preventiva e curativa nos diferentes níveis de atuação: comunitário, ambulatorial e hospitalar."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "endereco": "cursostecnicos/tecnico_cuidador_de_idosos",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_cuidador_de_idosos.php",
+  "area": "Cursos técnicos",
+  "titulo": "Cuidador de Idosos",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1 ano, 2 módulos semestrais (800 horas)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 46, de 30 de outubro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Gabriela Carvalho Mizuno Alves (<a href=\"mailto:gabriela.alves@uniaraguaia.edu.br\">gabriela.alves@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Cuidador_de_Idosos.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso para quem quer trabalhar no cuidado da pessoa idosa, em instituições de longa permanência, hospitais ou atendimento domiciliar. Em apenas 1 ano, o aluno aprende higiene e conforto, apoio na alimentação e na medicação, primeiros socorros, cuidados paliativos e a legislação que protege o idoso.<br><br> <strong>Para quem é:</strong> Cuidadores que já atuam e querem a certificação técnica, pessoas que cuidam de familiares idosos e quem busca uma profissão ligada ao envelhecimento da população."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gabriela Carvalho Mizuno Alves (coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Anna Carolina Gonçalves Souza"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ariane Carreiro de Sousa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Christielly Rodrigues da Silva"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elisa Silva Correia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Jéssica da Silva Campos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Juliana Vila Verde Ribeiro"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Lúcio Flávio de Santana Gimenes"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sabryna Thais Silva Nogueira"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação alinhada ao Estatuto da Pessoa Idosa e à Política Nacional do Idoso."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Preparação para atuar em instituições, hospitais, atendimento domiciliar ou com serviço próprio de cuidado."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano. Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instituições de longa permanência para idosos."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Hospitais e clínicas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Unidades Básicas de Saúde."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Serviços de atenção domiciliar."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Centros de convivência e programas comunitários."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Atuação autônoma."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo I: Fundamentos do Cuidado ao Idoso (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Anatomia e Fisiologia Humana (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Processo de Envelhecimento (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Legislação e Políticas Públicas para a Pessoa Idosa (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ética e Bioética no Cuidado ao Idoso (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Nutrição e Alimentação na Terceira Idade (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Inclusão e Diversidade no Envelhecimento (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo II: Práticas de Cuidado e Atenção ao Idoso (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Higiene, Conforto e Suporte Nutricional ao Idoso (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Assistência ao Idoso e Administração de Medicamentos (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Primeiros Socorros e Prevenção de Acidentes (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenvolvimento Psicossocial da Pessoa Idosa (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Atenção Domiciliar e Cuidados Paliativos (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Saúde Mental e Qualidade de Vida na Terceira Idade (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Projeto Integrador (40h)"
+    }
+  ]
+}

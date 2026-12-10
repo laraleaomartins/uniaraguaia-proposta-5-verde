@@ -1,0 +1,187 @@
+{
+  "endereco": "graduacao-ead/gestao-financeira-tecnologo-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/gestao-financeira-tecnologo-ead.php",
+  "area": "Graduação EaD",
+  "titulo": "Gestão Financeira",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Reconhecimento",
+      "valor": "PORTARIA N° 17, DE 18 DE AGOSTO DE 2020."
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "gestã<a href=\"mailto:o.ead@uniaraguaia.edu.br\">o.ead@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "Tecnólogo"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "2 anos - 4 semestres"
+    },
+    {
+      "rotulo": "Carga Horária",
+      "valor": "1.864 horas"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "a Distância"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=369"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Tecnologia em Gestão Financeira EaD do Centro Universitário Araguaia tem como objetivo fortalecer a sociedade goiana e brasileira, por intermédio da formação de profissionais, em nível de graduação, comprometidos com demandas e questões sociais; com as melhores formas de convivência humana, com ética; promovendo o desenvolvimento e práticas sustentáveis em consonância com o meio ambiente; com as garantias fundamentais do homem e do cidadão e optando por uma carreira como gestor, empreendedor, empresário ou um pesquisador com prontidão tecnológica e perfil humanista, com habilidades críticas e reflexivas; capazes de desenvolver novas tecnologias, com práticas inovadoras de Gestão Financeira, motivando a criatividade, visando à competência na resolução de problemas do campo da Gestão Financeira, considerando seus aspectos políticos, econômicos, sociais da região em que vai atuar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ALEXANDRE NASCIMENTO PINHEIRO</strong><br> <a href=\"http://lattes.cnpq.br/9694866038308503\">http://lattes.cnpq.br/9694866038308503</a><br><br> <strong> CLÁUDIO FERREIRA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/2432508369320856\">http://lattes.cnpq.br/2432508369320856</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> LUANA MACHADO DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANÁLISE DAS DEMONSTRAÇÕES CONTÁBEIS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• AUDITORIA E PERÍCIA FINANCEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE GERAL I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE GERAL II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE E PLANEJAMENTO TRIBUTÁRIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTROLADORIA E ACCOUNTABILITY"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GERENCIAMENTO DE RISCO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GESTÃO DE CUSTOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INSTITUIÇOES DE DIREITO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO A ECONOMIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA PORTUGUESA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• MATEMÁTICA FINANCEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• OPTATIVA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ORÇAMENTO EMPRESARIAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ORGANIZAÇÃO SISTEMAS E MÉTODOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PLANEJAMENTO E GESTÃO FINANCEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEORIA DA ADMINISTRAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "DISCIPLINAS OPTATIVAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO DAS RELAÇÕES ÉTNICOS RACIAIS PARA O ENSINO DE HISTÓRIA E CULTURA AFROBRASILEIRA AFRICANA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LIBRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• MERCADO FINANCEIRO E DE CAPITAIS –"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO AO AGRONEGÓCIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO AMBIENTAL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professores Mestres e doutores atuantes e com vasta experiência no mercado de trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PORQUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Para contribuir com a formação do Gestor Financeiro qualificados no processo de desenvolvimento à compreensão adequada da conjuntura Nacional e Internacional, antecedidos com os temas emergentes; desenvolver uma nova concepção do Gestor Financeiro, sintonizado com as políticas econômicas e culturais, atuando como profissionais competentes para tomada de decisões, no momento certo e no meio em que vive; relacionar a formação técnica e científica do acadêmico à realidade das organizações mundial, nacional e regional; promover a formação de líderes e de empreendedores dentro de uma abordagem organizacional, capacitando – os a atuar em equipes interdisciplinares; discutir e promover a compreensão da educação continuada, ampliando e aperfeiçoando cada vez mais as atividades do Gestor Financeiro."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO EGRESSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "I - Elaborar relatórios analíticos para acompanhamento dos resultados financeiros das empresas.<br><br> II - Elaborar indicadores quantitativos para tomada de decisões.<br><br> III - Coletar, organizar e analisar informações gerenciais para construção de orçamento empresarial.<br><br> IV - Qualificar os diversos indicadores econômicos e financeiros para a gestão do negócio.<br><br> V - Avaliar os custos das fontes de financiamento e de produção a curto e longo prazo.<br><br> VI - Articular soluções de fluxo de caixa.<br><br> VII - Avaliar potenciais de captação e aplicação de recursos financeiros.<br><br> VIII - Gerenciar processos financeiros.<br><br> IX - Avaliar e emitir parecer técnico em sua área de formação.<br><br> X - Demonstrar espírito empreendedor e visão sistêmica, identificando oportunidades de mercado."
+    }
+  ]
+}

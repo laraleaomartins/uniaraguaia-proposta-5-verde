@@ -1,0 +1,28 @@
+{
+  "endereco": "portal-uniaraguaia/trabalho-de-conclusao-de-curso",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/trabalho-de-conclusao-de-curso.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Trabalho de Conclusão de Curso - TCC",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "Acadêmico",
+        "Trabalho de Conclusão de Curso - TCC"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 02/04/2025"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/tcc/uniaraguaia-regulamento-do-trabalho-de-conclusao-de-curso.pdf\">- Regulamento TCC Graduação</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/tcc/uniaraguaia-modelo-de-monografia.pdf\">- Modelo de Monografia</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/tcc/uniaraguaia-modelo-de-artigo-cientifico.pdf\">- Modelo de Artigo Científico</a><br> <a href=\"https://tcc.uniaraguaia.edu.br\">- Repositório de Trabalho de Conclusão de Curso</a><br> </strong>"
+    }
+  ]
+}

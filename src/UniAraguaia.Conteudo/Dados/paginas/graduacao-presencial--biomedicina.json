@@ -1,0 +1,89 @@
+{
+  "endereco": "graduacao-presencial/biomedicina",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/biomedicina.php",
+  "area": "Graduação presencial",
+  "titulo": "Biomedicina",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "Bacharelado"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Matutino (8h às 12h) e Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=398"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Biomedicina da UniAraguaia tem como compromisso formar profissionais altamente capacitados, de acordo com as diretrizes da Resolução CNE/CES nº 2 de 18/02/2003. Com uma formação abrangente, humanista, crítica e reflexiva, o curso prepara o aluno para atuar em diversos níveis de atenção à saúde, sempre com rigor científico e intelectual. Nossos alunos são habilitados para realizar Análises Clínicas, Citologia Oncótica, Análises Hematológicas e Moleculares, além de atuar em áreas como Bioengenharia, Estética, Imagenologia e muito mais. Tudo isso pautado em princípios éticos e na compreensão das realidades sociais, culturais e econômicas, direcionando suas ações para a transformação positiva da sociedade."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><strong>E-mail:</strong> <a href=\"mailto:coord.biomedicina@uniaraguaia.edu.br\">coord.biomedicina@uniaraguaia.edu.br</a> </strong>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> YARA BEZERRA DE PAIVA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/9373901340899742\">http://lattes.cnpq.br/9373901340899742</a><br><br> <strong> CAMILA OLIVEIRA BARBOSA DE MORAIS</strong><br> <a href=\"http://lattes.cnpq.br/9581075578436516\">http://lattes.cnpq.br/9581075578436516</a><br><br> <strong> CAROLINE CHRISTINE PINCELA DA COSTA</strong><br> <a href=\"http://lattes.cnpq.br/5683101228321525\">http://lattes.cnpq.br/5683101228321525</a><br><br> <strong> CÉLIO ANTÔNIO DE PAULA JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/3703828349276877\">http://lattes.cnpq.br/3703828349276877</a><br><br> <strong> DIVINA APARECIDA ANUNCIAÇÃO VILHALVA</strong><br> <a href=\"http://lattes.cnpq.br/4571466252320234\">http://lattes.cnpq.br/4571466252320234</a><br><br> <strong> ELAINE FERNANDA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/4840936725091079\">http://lattes.cnpq.br/4840936725091079</a><br><br> <strong> GUSTAVO ALMEIDA DE CARVALHO</strong><br> <a href=\"http://lattes.cnpq.br/1650832043824574\">http://lattes.cnpq.br/1650832043824574</a><br><br> <strong> JULIANA VILA VERDE RIBEIRO</strong><br> <a href=\"http://lattes.cnpq.br/7181420015015036\">http://lattes.cnpq.br/7181420015015036</a><br><br> <strong> LUAN TORRES DE CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/8213706019670200\">http://lattes.cnpq.br/8213706019670200</a><br><br> <strong> LUANA MACHADO DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> PAULO HENRIQUE ASFORA LOPES PERES</strong><br> <a href=\"http://lattes.cnpq.br/1691284242443037\">http://lattes.cnpq.br/1691284242443037</a><br><br> <strong> ROSANE DE PAULA CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/1117103500695625\">http://lattes.cnpq.br/1117103500695625</a><br><br> <strong> SÂMELLA DE SOUZA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/8335789416382809\">http://lattes.cnpq.br/8335789416382809</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a><br><br> <strong> VIVIANE OVÍDIO DE ALMEIDA</strong><br> <a href=\"http://lattes.cnpq.br/9492470945521883\">http://lattes.cnpq.br/9492470945521883</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O mercado de Biomedicina tem crescido exponencialmente. Em Goiás, por exemplo, houve uma expansão significativa de laboratórios de análises clínicas e moleculares, onde o biomédico desempenha um papel crucial tanto na área diagnóstica como nas chefias técnicas, assessorias ou direção destas atividades. Além disso, a área de estética continua em ascensão, e o biomédico é uma referência no mercado, atendendo a alta demanda por profissionais especializados. A Biomedicina conta com mais de 60 campos de atuação, dentro das mais de 3S habilitações e atividades contempladas nas Práticas Integrativas Complementares em Saúde (PICs), o que faz da Biomedicina uma das áreas da saúde que mais possibilita a atuação profissional."
+    },
+    {
+      "tipo": "texto",
+      "html": "Um dos diferenciais do curso de Biomedicina da UniAraguaia é o corpo docente formado por mestres e doutores que são referência no mercado, laboratórios equipados com novas tecnologias e métodos de ensino inovadores, que alinham prática e teoria. A matriz curricular inovadora tem como foco principal o diagnóstico clínico e também oferece conhecimentos em saúde integrativa e estética, preparando o estudante para se destacar no mundo do trabalho. Existem ainda muitas áreas com carência de biomédicos qualificados, o que oferece excelentes oportunidades de inserção e crescimento profissional."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O estágio supervisionado é obrigatório para a conclusão do curso, com uma carga horária de 684 horas, conforme previsto na Resolução CNE/CES nº 02, de 18 de fevereiro de 2003, e na Lei de Estágio nº 11.788 de 25 de setembro de 2008. O estágio é realizado em instituições conveniadas com a UniAraguaia e proporciona ao estudante a oportunidade de aplicar na prática os conhecimentos adquiridos, especialmente nas áreas de análises clínicas, estética e imagenologia, preparando-o para atuar no mercado do trabalho com excelência.<br><br> Seja um biomédico de destaque com o curso de Biomedicina da UniAraguaia!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "TRABALHO DE CONCLUSÃO DE CURSO (TCC)"
+    },
+    {
+      "tipo": "texto",
+      "html": "O TCC no curso de Biomedicina é desenvolvido durante os dois últimos períodos da graduação. No sétimo e oitavo períodos, os alunos cursam as disciplinas de Trabalho de Conclusão de Curso I e II, onde recebem orientação para planejar, aplicar o projeto, coletar dados e desenvolver o trabalho. Durante essa etapa, cada aluno conta com a orientação individualizada de um professor com expertise no tema escolhido. O TCC estimula a produção científica, a capacidade de pesquisa, o pensamento crítico, a resolução de problemas e a escrita científica."
+    }
+  ]
+}

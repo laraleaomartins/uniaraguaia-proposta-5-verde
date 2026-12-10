@@ -1,0 +1,178 @@
+{
+  "endereco": "graduacao-semi-presencial/agroecologia-tecnologo-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/agroecologia-tecnologo-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Agroecologia",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Carga horária",
+      "valor": "2.548"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "3 anos - 6 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "SEMIPRESENCIAL"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=371"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O tecnólogo em Agroecologia é um profissional essencial nos tempos em que vivemos. O profissional desta área tem a responsabilidade de estudar a agricultura com um enfoque ecológico, analisando os ecossistemas agrícolas, a fim de otimizar o agroecossistema, desde a maximização da produção até a melhoria de seus"
+    },
+    {
+      "tipo": "texto",
+      "html": "componentes técnicos, econômicos, ecológicos e socioculturais. Ao final do curso, o aluno estará apto a atuar na produção agrária, de forma a reduzir a utilização de recursos naturais e os impactos ao meio ambiente, além de diminuir a concentração das riquezas oriundas do setor agrícola."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Avaliações e Aulas Práticas:</strong> As avaliações e aulas práticas serão realizadas de forma presencial na sede da instituição de ensino, conforme Decreto nº 9.057, de 25/05/2017."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> FERNANDO ERNESTO UCKER - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/5839528500518034\">https://lattes.cnpq.br/5839528500518034</a><br><br> <strong> ANDRÉ LUIZ RODRIGUES DA SILVEIRA</strong><br> <a href=\"https://lattes.cnpq.br/0180354093343502\">https://lattes.cnpq.br/0180354093343502</a><br><br> <strong> ERIKA SEVERINO DE MIRANDA</strong><br> <a href=\"https://lattes.cnpq.br/9158136046521625\">https://lattes.cnpq.br/9158136046521625</a><br><br> <strong> FABIO HENRIQUE CASARINI GERONIMO</strong><br> <a href=\"https://lattes.cnpq.br/4102566785398237\">https://lattes.cnpq.br/4102566785398237</a><br><br> <strong> LEILIANE SANTANA SOUZA</strong><br> <a href=\"https://lattes.cnpq.br/2118275129004013\">https://lattes.cnpq.br/2118275129004013</a><br><br> <strong> LUAN TORRES DE CASTRO</strong><br> <a href=\"https://lattes.cnpq.br/8213706019670200\">https://lattes.cnpq.br/8213706019670200</a><br><br> <strong> MAYARA PAULA SILVA FRANCO CASTILHO</strong><br> <a href=\"https://lattes.cnpq.br/1562032620358225\">https://lattes.cnpq.br/1562032620358225</a><br><br> <strong> MILTON GONÇALVES DA SILVA JUNIOR</strong><br> <a href=\"https://lattes.cnpq.br/7030781160527094\">https://lattes.cnpq.br/7030781160527094</a><br><br> <strong> ROSANE DE PAULA CASTRO</strong><br> <a href=\"https://lattes.cnpq.br/1117103500695625\">https://lattes.cnpq.br/1117103500695625</a><br><br> <strong> TAIRINE ROQUETE ALVES CARNEIRO</strong><br> <a href=\"https://lattes.cnpq.br/4078694970326575\">https://lattes.cnpq.br/4078694970326575</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Avaliação e Perícia Ambiental 72h",
+        "Biofísica 72h",
+        "Biogeografia 108h",
+        "Biologia Celular 72h",
+        "Bioquímica 90h",
+        "Direito e Legislação Ambiental 72h",
+        "Direitos Humanos, Diversidade e Políticas Públicas 72h",
+        "Economia Rural e Cooperativismo 90h",
+        "Educação Ambiental 72h",
+        "Educação das Relações Étnico-Raciais e para o Ensino De História e Cultura Afro-Brasileira, Africana e Indígena 72h",
+        "Educação, Diversidade e Inclusão 72h",
+        "Energias Alternativas 72h",
+        "Entomologia Agrícola 72h",
+        "Extensão Rural e Gestão da Agricultura Familiar 90h",
+        "Fundamentos da Agroecologia 90h",
+        "Gênese, Classificação, Nutrição e Fertilidade de Solos 108h",
+        "Genética E Melhoramento de Plantas 90h",
+        "Geologia Geral 72h",
+        "Hidrologia 72h",
+        "Horticultura de Base Agroecológica 90h",
+        "Libras 72h",
+        "Língua Portuguesa Aplicada 72h",
+        "Manejo Agroecológico de Culturas Anuais e Perenes 108h",
+        "Manejo Agroecológico de Doenças, Pragas e Plantas Espontâneas 108h",
+        "Manejo Agroecológico de Solos e Recuperação de Áreas Degradadas 72h",
+        "Manejo da Irrigação 72h",
+        "Manejo de Criação Animal Agroecológica 90h",
+        "Metodologia Científica 72h",
+        "Microbiologia 72h",
+        "Morfologia Vegetal 72h",
+        "Planejamento e Gestão Ambiental Rural 72h",
+        "Probabilidade e Estatística 90h",
+        "Química Geral e Orgânica 72h",
+        "Sistemas Agroflorestais 72h",
+        "Sociologia 72h",
+        "Tecnologia de Produtos Agropecuários 72h"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O profissional do Curso Superior de Tecnologia em Agroecologia será capaz de processar informações, ter senso crítico e ser capaz de impulsionar o desenvolvimento econômico da região, integrando formação técnica à cidadania. O Egresso do CST em Agroecologia do Centro Universitário Araguaia se configura num profissional com competências, habilidades e atitudes que procuram viabilizar e/ou buscar caminhos, estratégias e soluções tecnológicas, inovadoras e institucionais que reforçam a competitividade e gestão eficiente do meio ambiente. Por este motivo, o CST em Agroecologia formará profissionais com capacidade para:"
+    },
+    {
+      "tipo": "texto",
+      "html": "a) Planejar, executar, monitorar, analisar e certificar sistemas de produção"
+    },
+    {
+      "tipo": "texto",
+      "html": "agroecológicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "b) Planejar e executar atividades de manejo de sistemas de produção"
+    },
+    {
+      "tipo": "texto",
+      "html": "agroecológicos e do ambiente agrícola;"
+    },
+    {
+      "tipo": "texto",
+      "html": "c) Gerenciar o processamento e comercialização da produção agroecológica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "d) Assessorar órgãos públicos e empresas privadas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "e) Implantar sistemas de produção animal e vegetal;"
+    },
+    {
+      "tipo": "texto",
+      "html": "f) Elaborar, planejar, executar e difundir programas e projetos de fomento ao"
+    },
+    {
+      "tipo": "texto",
+      "html": "desenvolvimento rural;"
+    },
+    {
+      "tipo": "texto",
+      "html": "g) Subsidiar a concepção, acompanhar e executar políticas públicas em nível local e"
+    },
+    {
+      "tipo": "texto",
+      "html": "regional."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O profissional graduado em Agroecologia está habilitado para exercer atividades de gestão das diversas empresas rurais ou ligadas à área rural, a exemplo:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Cooperativas e Associações.",
+        "Empresas de certificação.",
+        "Empresas de planejamento, desenvolvimento de projetos, assessoramento",
+        "Técnico e consultoria.",
+        "Empresas, propriedades rurais e empreendimentos de agricultura familiar.",
+        "Organizações não-governamentais.",
+        "Órgãos públicos.",
+        "Institutos e Centros de Pesquisa.",
+        "Instituições de Ensino, mediante formação requerida pela legislação vigente."
+      ]
+    }
+  ]
+}

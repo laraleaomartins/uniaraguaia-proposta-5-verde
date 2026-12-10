@@ -5,7 +5,8 @@ namespace UniAraguaia.Conteudo;
 /// <summary>Lê os arquivos da pasta Dados e os transforma nos tipos do domínio.</summary>
 public sealed class LeitorDeJson
 {
-    private static readonly JsonSerializerOptions Opcoes = new(JsonSerializerDefaults.Web);
+    /// <summary>O "tipo" dos blocos de conteúdo pode vir em qualquer posição do objeto no JSON.</summary>
+    private static readonly JsonSerializerOptions Opcoes = new(JsonSerializerDefaults.Web) { AllowOutOfOrderMetadataProperties = true };
 
     private readonly string _pastaDosDados;
 
@@ -29,5 +30,15 @@ public sealed class LeitorDeJson
         }
 
         return conteudo;
+    }
+
+    /// <summary>Lê todos os arquivos .json de uma subpasta de Dados, em ordem alfabética do nome do arquivo.</summary>
+    public IReadOnlyList<T> LerPasta<T>(string subpasta)
+    {
+        return Directory
+            .EnumerateFiles(Path.Combine(_pastaDosDados, subpasta), "*.json")
+            .Order(StringComparer.Ordinal)
+            .Select(caminho => Ler<T>(Path.GetRelativePath(_pastaDosDados, caminho)))
+            .ToList();
     }
 }

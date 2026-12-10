@@ -1,0 +1,219 @@
+{
+  "endereco": "portal-do-egresso/palavra-do-egresso",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-do-egresso/palavra-do-egresso.php",
+  "area": "Portal do Egresso",
+  "titulo": "PALAVRA DO EGRESSO",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"portal-do-egresso/\">Início</a>",
+        "Palavra do Egresso"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação: <strong>Egresso do curso de Administração em 2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> O curso de Administração da Uniaraguaia me proporcionou uma base sólida e me ensinou a importância da gestão estratégica. Durante a graduação, pude aplicar conceitos teóricos em estágios e projetos reais, o que foi fundamental para minha carreira. Hoje, sou diretor de uma empresa de tecnologia e percebo como a formação me ajudou a alcançar meu cargo atual."
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação: <strong>Egresso do curso de Arquitetura e Urbanismo em 2023</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> O curso me proporcionou uma formação completa, desde a parte teórica até as práticas em projetos reais. Os professores sempre estiveram dispostos a orientar e oferecer suporte. Hoje, trabalho em um escritório de arquitetura renomado, e sou grato pelo conhecimento adquirido."
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação: <strong>Egresso do curso de Direito em 2024</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> O curso de Direito da Uniaraguaia foi fundamental para minha formação como advogado. Tive a oportunidade de estagiar em diversos escritórios e também participar de eventos importantes que ampliaram minha rede de contatos. Atualmente, sou advogado especialista em Direito Penal, e me sinto totalmente preparado para os desafios da profissão."
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação: <strong>Egresso do curso de Educação Física – Licenciatura em 2023</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Minha formação em Educação Física na Uniaraguaia me proporcionou não só uma base sólida de conhecimentos, mas também a prática necessária para atuar no mercado. Hoje, sou professor de Educação Física em uma escola pública, e percebo o impacto positivo da minha formação na vida dos alunos, que se sentem motivados a praticar atividades físicas."
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação: <strong>Egresso do curso de Engenharia Agronômica em 2022</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Os professores incentivaram nossa participação em pesquisas e projetos de extensão, o que ampliou minha visão sobre o agronegócio. Hoje, trabalho com consultoria agrícola e manejo de culturas, aplicando diretamente os conhecimentos adquiridos na graduação."
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação: <strong>Egresso do curso de Jornalismo em 2021</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Desde o primeiro período, fomos incentivados a atuar no mercado, seja por meio de estágios ou produção de conteúdo. O incentivo dos professores e a estrutura do curso foram fundamentais para que eu ingressasse na área. Atualmente, sou repórter em um portal de notícias e devo muito à minha formação na Uniaraguaia."
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação: <strong>Egresso do curso de Marketing à Distância em 2024</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> O curso de Marketing à Distância da Uniaraguaia me deu uma formação completa para atuar no mercado digital. A flexibilidade do ensino a distância me permitiu estudar enquanto trabalhava. Hoje, sou especialista em marketing digital e trabalho em uma agência de publicidade, aplicando as estratégias de marketing que aprendi na graduação."
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação: <strong>Egresso do curso de Pedagogia em 2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Estudar Pedagogia na Uniaraguaia foi uma experiência transformadora. A preparação teórica e prática que recebi me deu as ferramentas necessárias para atuar como professora. Além disso, a instituição sempre incentivou a participação em eventos e seminários, o que me permitiu ampliar minha visão da educação. Hoje, sou professora em uma escola de educação infantil e faço a diferença na vida dos meus alunos."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Luzimar de Sousa e Silva</strong><br> Graduação: <strong>Ciências Contábeis em 2015</strong><br> Data do Depoimento: <strong>28/05/2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Tive o prazer de estudar Ciências Contábeis nesta Instituição e fazer bons amigos. Tenho orgulho da \"minha Faculdade\" e pretendo voltar um dia pra fazer alguma especialização e, quem sabe, ainda dar aulas nesta Faculdade. Hoje trabalho na minha própria empresa e o que posso dizer é que o curso abriu portas e me projetou enquanto profissional. Sou suspeito quando alguém me pergunta se a Instituição é séria, se é boa, se o ensino é bom, etc. Tive a oportunidade de estar em outras instituições e digo que a Faculdade Araguaia, no conjunto da obra, é a MELHOR de Goiânia. Sempre que tiver a oportunidade, honrarei o nome desta Instituição. Fico muito feliz em observar que a faculdade não pára de crescer e espero que ela esteja no topo, não somente para um grupo de pessoas, egressos ou não, mas que o povo goiano conheça e a enxergue com sua própria ótica. Enfim, eu poderia ficar redigindo por horas a fio mas encerro por aqui desejando a todos os alunos, professores, coordenadores e demais funcionários, que todos os projetos desta Instituição sejam de muito sucesso e prosperidade! See you!"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Jéssica Gonçalves dos Santos Silva</strong><br> Graduação: <strong>Engenharia Ambiental em 2017</strong><br> Data do Depoimento: <strong>27/05/2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> A Faculdade Araguaia me proporcionou 4 anos de curso que me fez enxergar tudo diferente, uma oportunidade única. Porém para quem faz o curso de Engenharia Ambiental, no Estado de Goiás não tem valorização, o mercado de trabalho é pequeno. Mas com a Pós-Graduação tenho esperança que tudo possa melhorar.<br><br> <strong>Pós-Graduação em:</strong><br> Engenharia de Segurança do Trabalho em 2019"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Juliano Malheiros Santos</strong><br> Graduação: <strong>Ciências Contábeis em 2016</strong><br> Data do Depoimento: <strong>24/05/2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Sem sombra de dúvida a Faculdade Araguaia foi o antes e o depois em minha vida profissional tendo em vista o que tudo que aprendi na Faculdade foi primordial para ser o profissional que sou hoje, ainda mais com a especialização. Sempre com suporte dos coordenadores e toda equipe do curso. A Faculdade Araguaia faz parte da minha história.<br><br> <strong>Pós-Graduação</strong>:<br> Planejamento Tributário, Auditoria e Controladoria em 2018"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Aucimar de Souza Oliveira</strong><br> Graduação: <strong>Ciências Contábeis em 2015</strong><br> Data do Depoimento: <strong>18/05/2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> A Faculdade Araguaia me propiciou um conhecimento amplo e específico<br><br> <strong>Pós-Graduação:</strong><br> Planejamento Tributário Auditoria e Controladoria em 2017"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Lorrane Dias Rua</strong><br> Graduação: <strong>Pedagogia em 2008</strong><br> Data do Depoimento: <strong>17/05/2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Ingressei na Faculdade Araguaia em 2018 como intuito de começar uma graduação que me agregasse valores e, é claro, me ajudasse na formação e preparação para o mercado de trabalho.<br><br> Como comecei a faculdade muito nova, não sabia ao certo qual curso fazer e acabei tendo a escolha mais assertiva: o curso de Pedagogia. Curso este que me ajudou demais a crescer como ser humano e, ao mesmo tempo, consegui enxergar o cenário atual de trabalho, pois, aliei o estágio que fiz na época da faculdade com as aulas teóricas.<br><br> Assim que me formei, passado apenas um mês da minha colação de grau, iniciei o trabalho na coordenação de Ciências Contábeis da própria Faculdade Araguaia e dali em diante tive (tenho), mais uma vez a oportunidade de colocar em prática tudo que aprendi. Em 2014 iniciei minha Pós - Graduação visando melhorar meu conhecimento e também, meu trabalho.<br><br> Hoje trabalho em nossa nova unidade (Passeio das Águas) e vejo a cada dia uma faculdade mais moderna e que cresce a cada semestre que passa!<br><br> <strong>Pós-Graduação:</strong> MBA Gestão de Pessoas e Coaching em 2014"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Bruna dos Santos Silva</strong><br> Graduação: <strong>Administração de Empresa em 2018</strong><br> Data do Depoimento: <strong>15/05/2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Meu nome é Bruna dos Santos Silva, sou graduada em Administração de Empresa pela Faculdade Araguaia, meu curso teve término no ano de 2018 e em 2019 já ingressei na pós-graduação em MBA em Gestão Comercial e Inteligência de Mercado pela mesma intituição.<br><br> Neste ano de 2019 fui selecionada para participar do projeto de extensão desta instituição, onde tem um excelente proposito na carreira profissional dos participantes. A Faculdade Araguaia vem agregando muito valor na minha vida pessoal e profissional, me faz enxergar como o mercado precisa de profissionais qualificados e bem instruídos. Por isso, venho através deste, dizer o quanto sou grata a esta instituição, a todo seu corpo docente. Em especial, agradeço ao meu coordenador do curso de Administração Ronaldo Rosa ao meu coordenador e professor da pós-graduação o professor André Lindeman e a excelente professora Karla Kellem. O meu muito obrigada!<br><br> <strong>Pós-Graduação:</strong><br> MBA Gestão Comercial e Inteligência de Mercado em 2019"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Cleberson Pereira da Silva</strong><br> Graduação: <strong>Ciências Contábeis em 2017</strong><br> Data do Depoimento: <strong>11/05/2019</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> A Faculdade Araguaia melhor não há. Professores qualificados e bem preparados para nos preparar para o mercado de trabalho.<br><br>Não medem esforços para fazer os alunos se sentirem à vontade para estudar.<br><br> A Coordenação é excepcional, pois conhece cada aluno e se importa com suas dificuldades.<br><br> Eu não poderia ter escolhido melhor<br><br> <strong>Pós-Graduação:</strong> Planejamento Tributário Auditoria e Controladoria em 2019"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Wesley da Silva Alves</strong><br> Graduação: <strong>Administração Faculdade Araguaia 2016/02</strong><br> Data do Depoimento: <strong>22/08/2017</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Após minha formação, estou cursando Ciências Contábeis com aproveitamento de matéria do curso de Administração e cursando também pós graduação em Gestão de Pessoas, quanto ao mercado de trabalho estou trabalhando em indústria, só que na área técnica onde ainda estou adquirindo experiência que agregará aos meus objetivos, vou esperar terminar meu curso de Ciências Contábeis para começar a atuar na área da Administração e Contabilidade.<br><br> A formação em um curso superior abriu minha visão para um mercado amplo que existe na Administração, e fora que esse curso ajudou até na minha vida particular quanto a tomada de decisões, por isso sou grato não só a faculdade Araguaia mais a todos os professores que de certa forma passaram um pouco do conhecimento e da experiência de vida."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Ricardo Olinto Silva</strong><br> Graduação: <strong>Administração Faculdade Araguaia 2016/02</strong><br> Data do Depoimento:"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Recentemente sou graduado em administração e venho através deste relato informar como está minha vida profissional e pessoal, que na verdade ter um diploma é ter um papel com o seu nome. Lógico que este papel pode abrir e surgir diversas oportunidades de trabalho, no meu caso já estou empregado há um bom tempo, mas não quis acomodar procurei crescer e aprender mais. A graduação me ofereceu uma visão geral de uma área do meu trabalho, encontrei novas metodologias e conhecimentos específicos, deixei de ser ingênuo, permaneço no mesmo cargo e salário, mas com “olhares” diferentes dos colegas de trabalho e hierarquia, ou seja, um respeito ao saber que tens capacidade e estudo para tais tarefas diárias.<br><br> Depois de 4 anos eu aprendi um pouco de tudo, vejo tudo de forma diferente e me dou bem nas situações de decisões, depois de formado penso grande e dou enormes passos na minha vida profissional, me sinto preparado para seguir com mais sucesso e realizar meus sonhos.<br><br> Agora minha vida pessoal, tem muito a ver com a profissional pois anda lado a lado, minha situação financeira melhorou, aprendi a controlar minhas dividas, compreendi ao longo desses anos que somos todos diferentes e que tenhamos respeito com as opiniões diversas dos colegas e atualmente no dia a dia. O que mais agregou foi o conhecimento em administrar, me abriu novos horizontes que eu jamais esperaria chegar um dia, estou determinado a colocar tudo em prática, afirmo que sou uma nova pessoa e sou bem mais assim. Pra finalizar pretendia dar continuidade na pós graduação mas infelizmente uma questão financeira e pessoal não pude continuar. Eu amo administração."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Tatyane Pereira de Morais Soares</strong><br> Graduação: <strong>Pedagogia em 2013</strong><br> Data do Depoimento: <strong>04/08/2017</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Estudar na Faculdade Araguaia foi muito importante para meu desenvolvimento intelectual e profissional. Os professores são qualificados e preparados para formar os educandos de maneira crítica e reflexiva, fato este que proporciona ao aluno a possibilidade de constituição autônoma.<br><br> Graças a esta Instituição e aos ensinamentos que me foram transmitidos, assim que finalizei a graduação no ano de 2013, participei do processo seletivo de Mestrado em Educação pela Universidade Federal de Goiás - no mesmo ano 2013, sendo aprovada em minha primeira tentativa.<br><br> Finalizei os mestrado em setembro de 2016 e atualmente, estou como professora no curso de Pedagogia da Universidade Paulista de Goiás. Espero em breve poder devolver a Instituição todos os ensinamentos que me foram transmitidos, mas agora como professora.<br><br> Grata por tudo."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Antonildo Elias Machado</strong><br> Graduação: <strong>Administração em 2017</strong><br> Data do Depoimento: <strong>08/07/2017</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Fiquei muito feliz em ter escolhido a Instituição Faculdade Araguaia para me graduar, tanto é, que já estou me especializando na mesma Instituição."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>João Damasio da Silva Neto</strong><br> Graduação: <strong>Jornalismo em 2013</strong><br> Data do Depoimento: <strong>18/01/2016</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Os estudos na graduação em Jornalismo na Faculdade Araguaia me deram uma excelente base para entrar diretamente no mestrado em Comunicação na UFG.<br><br> Antes, desde quando ainda me graduava, trabalhei no mercado, na área de formação e havia bastante correspondência entre o que estudava e no que trabalhava.<br><br> Atribuo o êxito principalmente ao excelente quadro de professores."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Brunna Marques Duarte</strong><br> Graduação: <strong>Comunicação Social - Jornalismo em 2009</strong><br> Pós-Graduação: <strong>Comunicação e Marketing em 2015</strong> Data do Depoimento: <strong>17/12/2015</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> A Faculdade Araguaia é importante parte da minha história profissional.<br><br> Todo o aprendizado obtido na instituição, as premiações e as excelentes amizades que fiz contribuíram para eu ser, hoje, uma profissional bem posicionada no mercado.<br><br> E, acima de tudo, apaixonada pelo que faço."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Jarbas Henrique Rosa</strong><br> Graduação: <strong>Ciências Contábeis em 2010</strong><br> Data do Depoimento: <strong>28/08/2015</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> A melhor coisa que eu ja fiz foi ter feito esse curso de ciencias contabeis hoje estou bem, e com um futuro promissor."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Alessandro Pires de Carvalho</strong><br> Graduação: <strong>Ciências Contábeis</strong><br> Data do Depoimento: <strong>25/08/2015</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Tenho muito orgulho de ter formado na Faculdade Araguaia, instituição que me deu a oportunidade de conhecer excelentes profissionais e que contribuiu de forma muito significativamente para a minha formação acadêmica. Tive contato com excelentes docentes que me agregaram muito em termos de conhecimento. Sou egresso da Araguaia com muito orgulho..."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>Marcus Vinicius Aguiar Soares</strong><br> Graduação: <strong>Biologia em 2014</strong><br> Data do Depoimento: <strong>23/06/2015</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> Concluir a graduação , e pretendo ingressar no Mestrado em Botânica.<br><br> Consequentemente quero atuar como professor do ensino fundamental e médio.<br><br> Foi de grande importância estudar nesta instituição , onde os desafios foram enormes , e agradeço aos professores que nos deram um suporte muito grande para concluir esta jornada."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nome do(a) Ex-Aluno(a): <strong>José Max Barbosa de Oliveira Junior</strong><br> Graduação: <strong>Ciências Biológicas</strong><br> Data do Depoimento: <strong>11/06/2015</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Depoimento:</strong><br> A ótima estrutura, excelente quadro docente e apoio acadêmico da FARA me possibilitou uma formação solida e de qualidade. <br><br> Após a graduação em Ciências Biológicas pela FARA (2010), conclui o mestrado em Ecologia e Conservação no ano de 2013 pela UNEMAT, e neste ano (2015) estarei concluindo o doutorado em Zoologia pela UFPA e MPEG. No incio de 2014 ingressei como professor assistente efetivo da Universidade Federal do Oeste do Pará-UFOPA."
+    }
+  ]
+}

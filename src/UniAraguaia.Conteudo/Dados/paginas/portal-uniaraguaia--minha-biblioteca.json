@@ -1,0 +1,44 @@
+{
+  "endereco": "portal-uniaraguaia/minha-biblioteca",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/minha-biblioteca.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Minha Biblioteca",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Informe seu CPF cadastrado para acessar a biblioteca. (Somente números)"
+    },
+    {
+      "tipo": "formulario",
+      "acao": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/minha-biblioteca-go.php",
+      "metodo": "post",
+      "id": "",
+      "campos": [
+        {
+          "nome": "enviar",
+          "id": "",
+          "tipo": "hidden",
+          "rotulo": "",
+          "placeholder": "",
+          "obrigatorio": false,
+          "valor": "ok"
+        },
+        {
+          "nome": "cpf",
+          "id": "",
+          "tipo": "text",
+          "rotulo": "",
+          "placeholder": "CPF:",
+          "obrigatorio": true,
+          "valor": ""
+        }
+      ],
+      "textos": [],
+      "envio": "Acessar"
+    }
+  ]
+}

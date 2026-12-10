@@ -1,0 +1,71 @@
+@using UniAraguaia.Dominio.Paginas
+@* Um pedaço do conteúdo oficial de uma página interna: título, parágrafo, lista, imagem, botão, link, tabela ou formulário.
+   O texto vem do site oficial sem mudança; aqui só se decide a aparência. *@
+@switch (Bloco)
+{
+    case BlocoDeTitulo { Nivel: <= 2 } titulo:
+        <h2 class="pi-h2 a">@titulo.Texto</h2>
+        break;
+    case BlocoDeTitulo { Nivel: 3 } titulo:
+        <h3 class="pi-h3 a">@titulo.Texto</h3>
+        break;
+    case BlocoDeTitulo titulo:
+        <h4 class="pi-h4 a">@titulo.Texto</h4>
+        break;
+    case BlocoDeTexto texto:
+        <p class="a">@((MarkupString)texto.Html)</p>
+        break;
+    case BlocoDeLista { Ordenada: true } lista:
+        <ol class="pi-lista a">
+            @foreach (var item in lista.Itens)
+            {
+                <li>@((MarkupString)item)</li>
+            }
+        </ol>
+        break;
+    case BlocoDeLista lista:
+        <ul class="pi-lista a">
+            @foreach (var item in lista.Itens)
+            {
+                <li>@((MarkupString)item)</li>
+            }
+        </ul>
+        break;
+    case BlocoDeImagem { Link: not null } imagem:
+        <figure class="pi-img a"><a href="@imagem.Link"><img src="@imagem.Src" alt="@imagem.Alt" loading="lazy"></a></figure>
+        break;
+    case BlocoDeImagem imagem:
+        <figure class="pi-img a"><img src="@imagem.Src" alt="@imagem.Alt" loading="lazy"></figure>
+        break;
+    case BlocoDeBotao botao:
+        <p class="a"><LinkDoSite Link="new Link(botao.Texto, botao.Endereco)" Classe="bt bt-l">@botao.Texto <Icone Nome="seta" /></LinkDoSite></p>
+        break;
+    case BlocoDeLink link:
+        <p class="pi-link a"><LinkDoSite Link="new Link(link.Texto, link.Endereco)">@link.Texto <Icone Nome="seta" /></LinkDoSite></p>
+        break;
+    case BlocoDeTabela tabela:
+        <div class="pi-tabela a">
+            <table>
+                @foreach (var linha in tabela.Linhas)
+                {
+                    <tr>
+                        @foreach (var celula in linha)
+                        {
+                            <td>@((MarkupString)celula)</td>
+                        }
+                    </tr>
+                }
+            </table>
+        </div>
+        break;
+    case BlocoDeFormulario formulario:
+        <FormularioDaPagina Formulario="formulario" EnderecoOficial="@EnderecoOficial" />
+        break;
+}
+
+@code {
+    [Parameter, EditorRequired] public BlocoDeConteudo Bloco { get; set; } = default!;
+
+    /// <summary>Endereço da página no site oficial: é para lá que vai o formulário sem destino próprio.</summary>
+    [Parameter, EditorRequired] public string EnderecoOficial { get; set; } = "";
+}

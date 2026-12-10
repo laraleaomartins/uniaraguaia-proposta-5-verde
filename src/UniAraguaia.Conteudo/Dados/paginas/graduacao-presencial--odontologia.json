@@ -1,0 +1,89 @@
+{
+  "endereco": "graduacao-presencial/odontologia",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/odontologia.php",
+  "area": "Graduação presencial",
+  "titulo": "Odontologia",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Portaria de autorização",
+      "valor": "Portaria nº 489, de 05 de agosto de 2025"
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coord.odontologia@uniaraguaia.edu.br\">coord.odontologia@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "5 anos - 10 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Matutino (8h às 12h) e Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=399"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Odontologia da UniAraguaia forma profissionais com formação ampla, ética e humanista, com base na Resolução CNE/CES nº 3/2021. A proposta pedagógica alia ciência, prática e sensibilidade social, preparando o aluno para atuar em todos os níveis de atenção à saúde bucal.<br><br> Com sólida formação técnico-científica, os estudantes desenvolvem competências para trabalhar em equipe, atuar em políticas públicas, gerir serviços e liderar com responsabilidade. A vivência prática ocorre em ambientes reais da Odontologia, por meio de estágios supervisionados e parcerias com o SUS, fortalecendo o compromisso com a promoção da saúde."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> TAWAN MANZE SANTANA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/5173319333247953\">http://lattes.cnpq.br/5173319333247953</a><br><br> <strong> CAMILA OOLIVEIRA BARBOSA DE MORAIS</strong><br> <a href=\"http://lattes.cnpq.br/9581075578436516\">http://lattes.cnpq.br/9581075578436516</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"http://lattes.cnpq.br/5860914908316448\">http://lattes.cnpq.br/5860914908316448</a><br><br> <strong> TATYANE GUIMARÃES RIBEIRO DE CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/9368315249439813\">http://lattes.cnpq.br/9368315249439813</a><br><br> <strong> VVIVIANE OVÍDIO DE ALMEIDA</strong><br> <a href=\"http://lattes.cnpq.br/9492470945521883\">http://lattes.cnpq.br/9492470945521883</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O mercado de Odontologia vem se expandindo e se diversificando, com oportunidades cada vez maiores para profissionais com formação sólida e atualizada. Além da atuação tradicional em clínicas e consultórios, o cirurgião-dentista tem ganhado espaço em áreas como odontologia hospitalar, auditoria em saúde, gestão de serviços, docência e pesquisa. Especialidades como ortodontia, implantodontia, endodontia, odontopediatria, odontogeriatria e estética odontológica continuam em alta demanda, refletindo o crescimento constante do setor e o reconhecimento da importância da saúde bucal na qualidade de vida."
+    },
+    {
+      "tipo": "texto",
+      "html": "Na UniAraguaia, o curso de Odontologia oferece uma formação completa, com forte embasamento técnico-científico, integração entre teoria e prática e uma proposta pedagógica centrada no cuidado humanizado e na atuação ética e socialmente responsável. O corpo docente é formado por mestres e doutores com ampla experiência acadêmica e profissional, garantindo uma formação de excelência e alinhada às demandas do mercado. O estudante vivencia experiências práticas desde os primeiros períodos, em clínicas-escola, estágios supervisionados e ações extensionistas, inclusive em parceria com o SUS. Isso amplia sua visão profissional e fortalece seu compromisso com a promoção da saúde pública e com a transformação da realidade social. O curso prepara o egresso para atuar com excelência em diversos cenários, desde a atenção básica até os contextos mais complexos da odontologia contemporânea."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O estágio supervisionado é obrigatório para a conclusão do curso de Odontologia da UniAraguaia, com uma carga horária total de 864 horas, conforme previsto na Resolução CNE/CES nº 3, de 21 de junho de 2021. Os estágios são realizados em instituições conveniadas, como clínicas-escola, unidades de saúde pública, centros de especialidades odontológicas e demais espaços vinculados ao SUS.<br><br> Essa vivência prática proporciona ao estudante a oportunidade de aplicar, de forma progressiva, os conhecimentos adquiridos em sala de aula, desenvolvendo competências clínicas, éticas e humanísticas. A formação se completa com experiências em ambientes reais de cuidado, preparando o futuro cirurgião-dentista para atuar com excelência no mercado de trabalho.<br><br> <strong>Seja um profissional completo com o curso de Odontologia da UniAraguaia!</strong>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "TRABALHO DE CONCLUSÃO DE CURSO (TCC)"
+    },
+    {
+      "tipo": "texto",
+      "html": "O TCC no curso de Odontologia é desenvolvido durante os dois últimos períodos da graduação. No nono e decimo períodos, os alunos cursam as disciplinas de Trabalho de Conclusão de Curso I e II, onde recebem orientação para planejar, aplicar o projeto, coletar dados e desenvolver o trabalho. Durante essa etapa, cada aluno conta com a orientação individualizada de um professor com expertise no tema escolhido. O TCC estimula a produção científica, a capacidade de pesquisa, o pensamento crítico, a resolução de problemas e a escrita científica."
+    }
+  ]
+}

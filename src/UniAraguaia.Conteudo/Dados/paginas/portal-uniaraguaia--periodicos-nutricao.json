@@ -1,0 +1,96 @@
+{
+  "endereco": "portal-uniaraguaia/periodicos-nutricao",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/periodicos-nutricao.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca Carmo Bernardes",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"\">Periódicos - Nutrição</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>1. REVISTA DE SAÚDE PÚBLICA</strong><br> ISSN 1413-389X - CLASSIFICAÇÃO QUALIS/CAPES – A2<br> <a href=\"https://rsp.fsp.usp.br/\">https://rsp.fsp.usp.br/</a><br><br> <strong>2. REVISTA DE ATENÇÃO À SAÚDE - RAS</strong><br> ISSN 2359-4330 - CLASSIFICAÇÃO QUALIS/CAPES - B2<br> <a href=\"http://seer.uscs.edu.br/index.php/revista_ciencias_saude/about\">http://seer.uscs.edu.br/index.php/revista_ciencias_saude/about</a><br><br> <strong>3. REVISTA BIOÉTICA</strong><br> ISSN 1983-8034 - PERIÓDICOS QUALIS/CAPES - B1<br> <a href=\"http://revistabioetica.cfm.org.br/index.php/revista_bioetica\">http://revistabioetica.cfm.org.br/index.php/revista_bioetica</a><br><br> <strong>4. BRAZILIAN JOURNAL OF MEDICAL AND BIOLOCICAL RESEARCH</strong><br> ISSN 1414-431X - PERIÓDICOS QUALIS/CAPES B3<br> <a href=\"https://www.bjournal.org/\">https://www.bjournal.org/</a><br><br> <strong>5. REVISTA BRASILEIRA DE NUTRIÇÃO FUNCIONAL</strong><br> ISSN 2176-4522 - CLASSIFICAÇÃO QUALIS/CAPES – B1<br> <a href=\"https://www.ibnfuncional.com.br/_site/category/artigos-cientificos/\">https://www.ibnfuncional.com.br/_site/category/artigos-cientificos/</a><br><br> <strong>6.REVISTA DIABETES CLÍNICA</strong><br> ISSN 1517-6428 - CLASSIFICAÇÃO QUALIS/CAPES – B3<br> <a href=\"https://www.anad.org.br/nossas-publicacoes/revista-diabetes-clinica/\">https://www.anad.org.br/nossas-publicacoes/revista-diabetes-clinica/</a><br><br> <strong>7. REVISTA BRASILEIRA DE EPIDEMIOLOGIA</strong><br> ISSN 1980-5494 - CLASSIFICAÇÃO QUALIS/CAPES – B2<br> <a href=\"http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=1415- 790X&amp;lng=pt&amp;nrm=iso\">http://www.scielo.br/scielo.php?script=sci_serial&amp;pid=1415- 790X&amp;lng=pt&amp;nrm=iso</a><br><br> <strong>8. ARQUIVO BRASILEIRO DE ENDOCRINOLOGIA E METABOLISMO</strong><br> ISSN 0004-2730 - CLASSIFICAÇÃO QUALIS/CAPES – C1<br> <a href=\"https://www.aem-sbem.com/\">https://www.aem-sbem.com/</a><br><br> <strong>9. REVISTA DA ASSOCIAÇÃO BRASILEIRA DE NUTRIÇÃO</strong><br> ISSN 2357-7894 - CLASSIFICAÇÃO QUALIS/CAPES - B1<br> <a href=\"https://www.rasbran.com.br/rasbran\">https://www.rasbran.com.br/rasbran</a><br><br> <strong>10. REVISTA DE NUTRIÇÃO</strong><br> ISSN 1678-9865 - CLASSIFICAÇÃO QUALIS/CAPES - B2<br> <a href=\"https://periodicos.puc-campinas.edu.br/nutricao\">https://periodicos.puc-campinas.edu.br/nutricao</a><br><br> <strong>11. REVISTA BRASILEIRA DE NUTRIÇÃO ESPORTIVA</strong><br> ISSN 1981-9927 - CLASSIFICAÇÃO QUALIS/CAPES - B3<br> <a href=\"http://www.rbne.com.br/index.php/rbne\">http://www.rbne.com.br/index.php/rbne</a><br><br> <strong>12. REVISTA DE NUTRIÇÃO E VIGILÂNCIA EM SAÚDE</strong><br> ISSN 2357-9617 - CLASSIFICAÇÃO QUALIS/CAPES - B1<br> <a href=\"https://revistas.uece.br/index.php/nutrivisa\">https://revistas.uece.br/index.php/nutrivisa</a><br><br> <strong>13. DEMETRA – ALIMENTAÇÃO, NUTRIÇÃO &amp; SAÚDE</strong><br> ISSN 2338-913X - CLASSIFICAÇÃO QUALIS/CAPES - B2<br> <a href=\"https://www.e-publicacoes.uerj.br/index.php/demetra/index\">https://www.e-publicacoes.uerj.br/index.php/demetra/index</a><br><br> <strong>14. REVISTA CHILENA DE NUTRICION</strong><br> ISSN 0717-7518 - CLASSIFICAÇÃO QUALIS/CAPES - C2<br> <a href=\"https://www.scielo.cl/scielo.php?script=sci_serial&amp;pid=0717-7518&amp;lng=es&amp;nrm=iso\">https://www.scielo.cl/scielo.php?script=sci_serial&amp;pid=0717-7518&amp;lng=es&amp;nrm=iso</a><br><br> <strong>15. REVISTA SAÚDE EM FOCO</strong><br> ISSN 2358-7946 - CLASSIFICAÇÃO QUALIS/CAPES – C1<br> <a href=\"http://www4.unifsa.com.br/revista/index.php/saudeemfoco\">http://www4.unifsa.com.br/revista/index.php/saudeemfoco</a><br><br> <strong>16. REVISTA CIÊNCIA &amp; SAÚDE COLETIVA</strong><br> ISSN 1678-4561 - CLASSIFICAÇÃO QUALIS/CAPES – A1<br> <a href=\"http://www.cienciaesaudecoletiva.com.br\">http://www.cienciaesaudecoletiva.com.br</a><br><br> <strong>17. REVISTA HIGIENE ALIMENTAR</strong><br> ISSN 2675-0260 - CLASSIFICAÇÃO QUALIS/CAPES – C<br> <a href=\"http://higienealimentar.com.br\">http://higienealimentar.com.br</a><br><br> <strong>18. REVISTA BRASILEIRA EM PROMOÇÃO DA SAÚDE</strong><br> ISSN 1806-1230 - CLASSIFICAÇÃO QUALIS/CAPES – B2<br> <a href=\"https://ojs.unifor.br/RBPS/index\">https://ojs.unifor.br/RBPS/index</a><br><br> <strong>19. REVISTA SEGURANÇA ALIMENTAR E NUTRICIONAL</strong><br> ISSN 2316-297X - CLASSIFICAÇÃO QUALIS/CAPES – B2<br> <a href=\"https://periodicos.sbu.unicamp.br/ojs/index.php/san/index\">https://periodicos.sbu.unicamp.br/ojs/index.php/san/index</a><br><br> <strong>20. REVISTA BRASILEIRA DE CIÊNCIAS DO ESPORTE</strong><br> ISSN 2179-3255 - CLASSIFICAÇÃO QUALIS/CAPES – B3<br> <a href=\"https://www.scielo.br/j/rbce/\">https://www.scielo.br/j/rbce/</a><br><br> <strong>21. SEMEAR: REVISTA DE ALIMENTAÇÃO, NUTRIÇÃO E SAÚDE</strong><br> ISSN 2675-1836 - CLASSIFICAÇÃO QUALIS/CAPES – B3<br> <a href=\"http://seer.unirio.br/index.php/ralnuts\">http://seer.unirio.br/index.php/ralnuts</a>"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\"> BIBLIOTECA CARMO BERNARDES</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-biologicas/\"> PERIÓDICOS - CIÊNCIAS BIOLÓGICAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-contabeis-ead/\"> PERIÓDICOS - CIÊNCIAS CONTÁBEIS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-design-de-moda/\"> PERIÓDICOS - DESIGN DE MODA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-engenharia-ambiental-e-sanitaria/\"> PERIÓDICOS - ENGENHARIA AMBIENTAL E SANITÁRIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-fisioterapia/\"> PERIÓDICOS - FISIOTERAPIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-geografia/\"> PERIÓDICOS - GEOGRAFIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-comercial/\"> PERIÓDICOS - GESTÃO COMERCIAL</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-publica/\"> PERIÓDICOS - GESTÃO PÚBLICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-jornalismo/\"> PERIÓDICOS - JORNALISMO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-letras/\"> PERIÓDICOS - LETRAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-marketing-ead/\"> PERIÓDICOS - MARKETING</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-matematica/\"> PERIÓDICOS - MATEMÁTICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-nutricao/\"> PERIÓDICOS - NUTRIÇÃO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-pedagogia/\"> PERIÓDICOS - PEDAGOGIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-publicidade-e-propaganda/\"> PERIÓDICOS - PUBLICIDADE E PROPAGANDA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-periodicos-online-bueno/\"> PERIÓDICOS ONLINE BUENO</a>"
+        ],
+        [
+          "",
+          "<a href=\"https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-sitesimportantes\"> SITES IMPORTANTES</a>"
+        ]
+      ]
+    }
+  ]
+}

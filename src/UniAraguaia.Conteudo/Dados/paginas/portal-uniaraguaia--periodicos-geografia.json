@@ -1,0 +1,96 @@
+{
+  "endereco": "portal-uniaraguaia/periodicos-geografia",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/periodicos-geografia.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca Carmo Bernardes",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"\">Periódicos - Geografia</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Revista Brasileira de Educação em Geografia</strong><br> <a href=\"http://www.revistaedugeo.com.br\">www.revistaedugeo.com.br</a><br><br> <strong>Revista Brasileira de Ciências Agrárias</strong><br> <a href=\"http://www.agraria.pro.br/ojs-2.4.6\">http://www.agraria.pro.br/ojs-2.4.6</a><br><br> <strong>Revista Brasileira de Cartografia</strong><br> <a href=\"http://www.lsie.unb.br/rbc/index.php\">http://www.lsie.unb.br/rbc/index.php</a><br><br> <strong>Revista do Departamento de Geografia da USP</strong><br> <a href=\"http://www.revistas.usp.br/rdg\">http://www.revistas.usp.br/rdg</a><br><br> <strong>Geografia Ensino &amp; Pesquisa</strong><br> <a href=\"https://periodicos.ufsm.br/geografia/user\">https://periodicos.ufsm.br/geografia/user</a><br><br> <strong>Caderno de Geografia</strong><br> <a href=\"http://periodicos.pucminas.br/index.php\">http://periodicos.pucminas.br/index.php</a><br><br> <strong>Revista Brasileira de Ciência e Solo</strong><br> <a href=\"http://www.sbcs.org.br/solos/visao/texto.php?tipo=5\">http://www.sbcs.org.br/solos/visao/texto.php?tipo=5</a><br><br> <strong>Espaço &amp; Geografia</strong><br> <a href=\"http://seer.bce.unb.br/index.php/geografia/index\">http://seer.bce.unb.br/index.php/geografia/index</a><br><br> <strong>Estudos Geográficos: Revista Eletrônica de Geografia</strong><br> <a href=\"http://www.periodicos.rc.biblioteca.unesp.br/index.php/estgeo/index\">http://www.periodicos.rc.biblioteca.unesp.br/index.php/estgeo/index</a><br><br> <strong>Revista de Estudos Ambientais - REA</strong><br> <a href=\"http://proxy.furb.br/ojs/index.php/rea/index\">http://proxy.furb.br/ojs/index.php/rea/index</a><br><br> <strong>Biodiversidade</strong><br> <a href=\"http://periodicoscientificos.ufmt.br/ojs/index.php/\">http://periodicoscientificos.ufmt.br/ojs/index.php/</a><br><br> <strong>Boletim Goiano de Geografia</strong><br> <a href=\"https://www.revistas.ufg.br/bgg\">https://www.revistas.ufg.br/bgg</a><br><br> <strong>Revista Caminhos da Geografia</strong><br> <a href=\"http://www.seer.ufu.br/index.php/caminhosdegeografia\">http://www.seer.ufu.br/index.php/caminhosdegeografia</a><br><br> <strong>Revista Panorama- Revista de Comunicação Social</strong><br> <a href=\"http://seer.pucgoias.edu.br/index.php/panorama\">http://seer.pucgoias.edu.br/index.php/panorama</a><br><br> <strong>Revista Brasileira de Educação em Geografia</strong><br> <br> <strong>Geografia (Londrina)</strong><br> <a href=\"http://www.uel.br/revistas/uel/index.php/geografia\">http://www.uel.br/revistas/uel/index.php/geografia</a><br><br> <strong>Revista Ciência Geográfica</strong><br> <a href=\"http://www.agbbauru.org.br/publicacoes/revista/revista_xxi_2.htm\">http://www.agbbauru.org.br/publicacoes/revista/revista_xxi_2.htm</a><br> <a href=\"http://www.agbbauru.org.br/publicacoes/revista/anoXXI_2/agb_xxi_2_versao_internet/Revista_AGB_xxi_2-completa.pdf\">http://www.agbbauru.org.br/publicacoes/revista/anoXXI_2/agb_xxi_2_versao_internet/Revista_AGB_xxi_2-completa.pdf</a><br><br> <strong>Finisterra – Revista Portuguesa de Geografia</strong><br> <a href=\"http://www.ceg.ulisboa.pt/revistafinisterra/\">http://www.ceg.ulisboa.pt/revistafinisterra/</a><br><br> <strong>Revista Brasileira de Geografia - RBG</strong><br> <a href=\"https://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo\">https://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo</a><br> <a href=\"http://rbg.ibge.gov.br/index.php/rbg/issue/view/8\">http://rbg.ibge.gov.br/index.php/rbg/issue/view/8</a><br><br> <strong>Revista da ANPEGE</strong><br> <a href=\"http://ojs.ufgd.edu.br/index.php/anpege\">http://ojs.ufgd.edu.br/index.php/anpege</a><br><br> <strong>Revista Sociedade e Natureza</strong><br> <a href=\"http://www.seer.ufu.br/index.php/sociedadenatureza\">http://www.seer.ufu.br/index.php/sociedadenatureza</a><br><br> <strong>GEOSUL</strong><br> <a href=\"https://periodicos.ufsc.br/index.php/geosul/user\">https://periodicos.ufsc.br/index.php/geosul/user</a>"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\"> BIBLIOTECA CARMO BERNARDES</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-biologicas/\"> PERIÓDICOS - CIÊNCIAS BIOLÓGICAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-contabeis-ead/\"> PERIÓDICOS - CIÊNCIAS CONTÁBEIS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-design-de-moda/\"> PERIÓDICOS - DESIGN DE MODA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-engenharia-ambiental-e-sanitaria/\"> PERIÓDICOS - ENGENHARIA AMBIENTAL E SANITÁRIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-fisioterapia/\"> PERIÓDICOS - FISIOTERAPIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-geografia/\"> PERIÓDICOS - GEOGRAFIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-comercial/\"> PERIÓDICOS - GESTÃO COMERCIAL</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-publica/\"> PERIÓDICOS - GESTÃO PÚBLICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-jornalismo/\"> PERIÓDICOS - JORNALISMO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-letras/\"> PERIÓDICOS - LETRAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-marketing-ead/\"> PERIÓDICOS - MARKETING</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-matematica/\"> PERIÓDICOS - MATEMÁTICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-nutricao/\"> PERIÓDICOS - NUTRIÇÃO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-pedagogia/\"> PERIÓDICOS - PEDAGOGIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-publicidade-e-propaganda/\"> PERIÓDICOS - PUBLICIDADE E PROPAGANDA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-periodicos-online-bueno/\"> PERIÓDICOS ONLINE BUENO</a>"
+        ],
+        [
+          "",
+          "<a href=\"https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-sitesimportantes\"> SITES IMPORTANTES</a>"
+        ]
+      ]
+    }
+  ]
+}

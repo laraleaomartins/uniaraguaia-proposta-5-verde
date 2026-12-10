@@ -1,0 +1,85 @@
+{
+  "endereco": "graduacao-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/",
+  "area": "Graduação EaD",
+  "titulo": "Graduação EaD",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-administracao-ead.jpg",
+      "alt": "Administração - EaD - UniAraguaia",
+      "link": "graduacao-ead/administracao/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-ciencias-contabeis-ead.jpg",
+      "alt": "Ciências Contábeis - EaD - UniAraguaia",
+      "link": "graduacao-ead/ciencias-contabeis/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-comercial-ead.jpg",
+      "alt": "Gestão Comercial - EaD - UniAraguaia",
+      "link": "graduacao-ead/gestao-comercial-tecnologo-ead/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-de-agronegocios-ead_.png",
+      "alt": "Gestão de Agronegócios - EaD - UniAraguaia",
+      "link": "graduacao-ead/gestao-de-agronegocios-tecnologo-ead/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-de-recursos-humanos-ead.jpg",
+      "alt": "Gestão de Recursos Humanos - EaD - UniAraguaia",
+      "link": "graduacao-ead/gestao-de-recursos-humanos-tecnologo-ead/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-financeira-ead.jpg",
+      "alt": "Gestão Financeira - EaD - UniAraguaia",
+      "link": "graduacao-ead/gestao-financeira-tecnologo-ead/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-publica-ead.jpg",
+      "alt": "Gestão Pública - EaD - UniAraguaia",
+      "link": "graduacao-ead/gestao-publica-tecnologo-ead/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-jornalismo-ead.jpg",
+      "alt": "Jornalismo - EaD - UniAraguaia",
+      "link": "graduacao-ead/jornalismo-ead/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-marketing-ead.jpg",
+      "alt": "Marketing - EaD - UniAraguaia",
+      "link": "graduacao-ead/marketing-tecnologo-ead/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-publicidade-e-propaganda-ead.jpg",
+      "alt": "Publicidade e Propaganda - EaD - UniAraguaia",
+      "link": "graduacao-ead/publicidade-e-propaganda-ead/"
+    },
+    {
+      "tipo": "texto",
+      "html": "SAIBA COMO SE<br> <strong> TORNAR UM ALUNO </strong><br> UNIARAGUAIA"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Clique aqui",
+      "endereco": ""
+    },
+    {
+      "tipo": "botao",
+      "texto": "Falar com o consultor",
+      "endereco": ""
+    }
+  ]
+}

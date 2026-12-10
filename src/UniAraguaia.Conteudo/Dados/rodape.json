@@ -4,23 +4,23 @@
     "links": [
       {
         "texto": "Vestibular",
-        "endereco": "#ingresso"
+        "endereco": "portal-uniaraguaia/processo-seletivo/"
       },
       {
         "texto": "ENEM",
-        "endereco": "#ingresso"
+        "endereco": "portal-uniaraguaia/enem/"
       },
       {
         "texto": "Portador de diploma",
-        "endereco": "#ingresso"
+        "endereco": "portal-uniaraguaia/portador-de-diploma/"
       },
       {
         "texto": "Transferência",
-        "endereco": "#ingresso"
+        "endereco": "portal-uniaraguaia/transferencia/"
       },
       {
         "texto": "Cursos técnicos",
-        "endereco": "https://cursostecnicos.uniaraguaia.edu.br"
+        "endereco": "cursostecnicos/cursos/"
       },
       {
         "texto": "UniAraguaia USA",
@@ -46,11 +46,11 @@
       },
       {
         "texto": "Calendário acadêmico",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/calendario-academico/"
       },
       {
         "texto": "Portal do egresso",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-do-egresso/"
       }
     ]
   },
@@ -59,23 +59,23 @@
     "links": [
       {
         "texto": "Quem somos",
-        "endereco": "#quem-somos"
+        "endereco": "portal-uniaraguaia/quem-somos/"
       },
       {
         "texto": "Unidades",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/unidades/"
       },
       {
         "texto": "Ouvidoria",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/ouvidoria/"
       },
       {
         "texto": "CPA",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/cpa/"
       },
       {
         "texto": "Política de privacidade",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/politica-de-privacidade/"
       },
       {
         "texto": "Contatos e vagas PcD",

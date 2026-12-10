@@ -1,0 +1,133 @@
+{
+  "endereco": "graduacao-presencial/estetica-e-cosmetica",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/estetica-e-cosmetica.php",
+  "area": "Graduação presencial",
+  "titulo": "Estética e Cosmética",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Portaria de Autorização",
+      "valor": "PORTARIA N° 268, de 11 de junho de 2019."
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:esteticaecosmetica@uniaraguaia.edu.br\">esteticaecosmetica@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "tecnólogo"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "2,5 anos - 5 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=359"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O objetivo do curso de Tecnologia em Estética e Cosmética é formar profissionais éticos capazes de atuar no planejamento e execução de procedimentos estéticos e cosmetológicos não-cirúrgicos e nada invasivos, pautando-se de ética, respeito e postura profissional. Além disso, o profissional formado em Estética e Cosmética também deverá ser capaz de desenvolver programas técnicos, científicos e culturais voltado ao meio social em que está inserido, oferecendo à comunidade palestras, cursos, atividades de ensino e extensão. Sempre levando em consideração os aspectos culturais, econômicos e sociais."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> HELTON CELESTINO DE SOUSA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/1776229748825352\">http://lattes.cnpq.br/1776229748825352</a><br><br> <strong> CARLA SIMONE BINZ</strong><br> <a href=\"http://lattes.cnpq.br/1383269474399257\">http://lattes.cnpq.br/1383269474399257</a><br><br> <strong> JULIANA VILA VERDE RIBEIRO</strong><br> <a href=\"http://lattes.cnpq.br/7181420015015036\">http://lattes.cnpq.br/7181420015015036</a><br><br> <strong> RENATA ALMEIDA CAMPOS</strong><br> <a href=\"http://lattes.cnpq.br/3459602096488316\">http://lattes.cnpq.br/3459602096488316</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Anatomia Humana (72h)",
+        "Atividades complementares (40h)",
+        "Biossegurança, ética, bioética e Legislação aplicada à estética (72h)",
+        "Citologia, Histologia e Genética (72h)",
+        "Colorimetria e texturização capilar (36h)",
+        "Design de Sobrancelhas (36h)",
+        "Direitos Humanos, Diversidade e Políticas Públicas (72h)",
+        "Disciplina Optativa (72h)",
+        "Disfunções dermatológicas aplicadas à estética (72h)",
+        "Eletroterapia aplicada à estética (72h)",
+        "Estagio supervisionado (108h)",
+        "Estética aplicada à cirurgia plástica (72h)",
+        "Estética integrada e humanizada (72h)",
+        "Farmacologia, Formulações em cosmetologia e princípios ativos (36h)",
+        "Inovações científicas e tecnológicas em estética e cosmética (72h)",
+        "Introdução e Fundamentos da Estética e Cosmética (72h)"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Língua Portuguesa (36h)",
+        "Marketing, Empreendedorismo e Gestão em serviços de estética e cosmética (108h)",
+        "Massoterapia e Drenagem linfática aplicada à estética (72h)",
+        "Métodos e técnicas de avaliação estética (72h)",
+        "Nutrição, dietética e reeducação alimentar aplicada à estética (72h)",
+        "Podologia (36h)",
+        "Psicologia Aplicada à Estética (72h)",
+        "Recursos estéticos e cosméticos capilares (72h)",
+        "Recursos estéticos e cosméticos corporais (72h)",
+        "Recursos estéticos e cosméticos faciais (72h)",
+        "Saúde Coletiva (72h)",
+        "Terapias alternativas em estética (72h)",
+        "Tópicos em Fisiologia Humana (72h)",
+        "Tópicos em Química e Bioquímica (72h)",
+        "Tópicos integradores em estética e cosmética (72h)",
+        "Visagismo, imagem pessoal, etiqueta e técnicas de maquiagem (72h)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "POR QUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Conhecimento atualizado das demandas educacionais"
+    },
+    {
+      "tipo": "texto",
+      "html": "Equipe docente com qualidade acadêmica (Mestres e Doutores) e do mundo do trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CAMPO DE ATUAÇÃO PROFISSIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "Agências de modelos. Casas de repouso. Clínicas e Centros de estética. Empresas de produtos cosméticos. Estâncias hidrominerais. Salões de beleza. Institutos e Centros de Pesquisa. Instituições de Ensino, mediante formação requerida pela legislação vigente."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "endereco": "graduacao-semi-presencial",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/",
+  "area": "Graduação semipresencial",
+  "titulo": "Graduação Semipresencial",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-agroecologia-semi-b.png",
+      "alt": "Agroecologia - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/agroecologia-tecnologo-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-ciencias-biologicas-semi.png",
+      "alt": "Ciências Biológicas - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/ciencias-biologicas-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-geografia-semi.png",
+      "alt": "Geografia - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/geografia-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-gestao-ambiental-semi.png",
+      "alt": "Gestão Ambiental - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/gestao-ambiental-tecnologo-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-historia-semi.png",
+      "alt": "História - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/historia-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-letras-semi.png",
+      "alt": "Letras - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/letras-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-letras-espanhol-semi.png",
+      "alt": "Letras - Espanhol - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/letras-espanhol-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-letras-ingles-semi.png",
+      "alt": "Letras - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/letras-ingles-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-pedagogia-semi.png",
+      "alt": "Pedagogia - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/pedagogia-semi/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/img/home-semi/uniaraguaia-teologia-semi.png",
+      "alt": "Teologia - Semipresencial - UniAraguaia",
+      "link": "graduacao-semi-presencial/teologia-semi/"
+    },
+    {
+      "tipo": "texto",
+      "html": "SAIBA COMO SE<br> <strong> TORNAR UM ALUNO </strong><br> UNIARAGUAIA"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Clique aqui",
+      "endereco": ""
+    },
+    {
+      "tipo": "botao",
+      "texto": "Falar com o consultor",
+      "endereco": ""
+    }
+  ]
+}

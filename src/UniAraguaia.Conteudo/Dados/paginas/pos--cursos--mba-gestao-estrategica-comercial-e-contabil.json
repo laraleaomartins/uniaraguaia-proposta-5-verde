@@ -1,0 +1,216 @@
+{
+  "endereco": "pos/cursos/mba-gestao-estrategica-comercial-e-contabil",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/mba-gestao-estrategica-comercial-e-contabil.php",
+  "area": "Pós-graduação",
+  "titulo": "MBA Gestão Estratégica Comercial e Contábil",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "12 meses"
+    },
+    {
+      "rotulo": "Carga horária total",
+      "valor": "440h."
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "do Curso"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Presencial - Unidade Setor Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aulas presenciais quinzenais, aos sábados, das 08h10 às 16h50"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso Lato Sensu, MBA Gestão Estratégica Comercial e Contábil visa formar profissionais com competências estratégicas integradas nas áreas comercial e contábil, capazes de atuar de forma crítica, inovadora e ética na gestão de organizações, promovendo resultados sustentáveis e competitivos em um mercado em constante transformação.<br><br> O MBA Gestão Estratégica Comercial e Contábil do Centro Universitário Araguaia; prepara o profissional para se tornar um gestor estratégico completo, capaz de alinhar visão comercial e expertise contábil para enfrentar os desafios de um mercado em transformação."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>TEMPO DE INTEGRALIZAÇÃO DO CURSO:</strong> <strong>12 MESES = <strong>440 horas</strong></strong>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$yoqq49z29i.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Consulte condições especiais com um de nossos consultores"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Falar com um Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "1. Relacionamento Interpessoal, Ética Profissional e a Inteligência Emocional Aplicada",
+        "2. Empreendedorismo, Inovação e Gestão de Startups",
+        "3. Comportamento do Consumidor e Neuromarketing",
+        "4. Auditoria Operacional e Harmonização Contábil",
+        "5. Metodologia do Ensino Superior (EAD)",
+        "6. Projeto de Pesquisa (EAD)",
+        "7. Planejamento e Comunicação Estratégica de Vendas",
+        "8. Gestão de Resultados, Metas e Indicadores de Desempenho",
+        "9. Controladoria e Finanças",
+        "10. Perícia Tributária",
+        "11. Prática de Perícia",
+        "12. Planejamento Tributário",
+        "13. Inteligência de Mercado",
+        "14. Fidelização de Clientes Marketing Digital e Gestão de CRM",
+        "15. Líder Coaching e Gestão de Equipes de Alto Desempenho"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://app.rdstation.com.br/landing-pages/editor\"><strong>Garanta sua vaga agora!</strong></a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aulas presenciais quinzenais<br>Sábados das 08h10min às 16h50min"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Funcionamento e Investimento"
+    },
+    {
+      "tipo": "texto",
+      "html": "* Verifique as condições especiais de desconto com o Consultor. Conheça também nossa campanha de indicação e garanta descontos progressivos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas presenciais quinzenais aos sábados das 08h10min às 16h50min."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Para quem é este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Administradores, contadores e economistas que buscam integrar conhecimentos de gestão comercial e contábil para atuação estratégica em empresas de diferentes portes e setores.<br> • Gestores e líderes empresariais que necessitam aprimorar suas habilidades em planejamento, controle financeiro e estratégias de mercado.<br> • Profissionais da área comercial que desejam fortalecer sua visão analítica e ampliar sua capacidade de alinhar práticas de vendas e marketing com resultados contábeis e financeiros.<br> • Consultores e empreendedores que pretendem desenvolver competências para estruturar negócios sólidos, sustentáveis e competitivos.<br> • Recém-formados em áreas afins (Administração, Ciências Contábeis, Economia, Gestão Financeira, Marketing, entre outras) que buscam especialização para se destacar no mercado de trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Por que fazer este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenvolver habilidades de análise e interpretação de cenários econômicos, financeiros e mercadológicos para apoiar a tomada de decisão estratégica."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Capacitar o profissional para planejar, implementar e avaliar estratégias comerciais alinhadas às práticas contábeis e financeiras."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Estimular a aplicação de ferramentas de gestão e controle que assegurem eficiência operacional e conformidade legal."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Promover a integração entre gestão comercial e contábil, visando maior sinergia nos processos organizacionais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Incentivar a postura crítica, reflexiva e inovadora diante dos desafios contemporâneos da gestão empresarial."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Proporcionar sólida formação científica, pedagógica e cultural que fortaleça a atuação ética e responsável no ambiente corporativo."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Preparar líderes capazes de conduzir equipes e projetos com visão estratégica, foco em resultados e sensibilidade às mudanças do mercado."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Diferenciais"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Integração entre áreas comercial e contábil: abordagem única que conecta estratégias de mercado com práticas financeiras e contábeis, formando gestores completos."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação estratégica e prática: conteúdos voltados para a aplicação imediata em empresas, com estudos de caso e simulações de cenários reais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Corpo docente qualificado: professores com sólida experiência acadêmica e atuação prática no mercado, garantindo equilíbrio entre teoria e prática."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Visão multidisciplinar: disciplinas que abrangem gestão, finanças, marketing, contabilidade e liderança, preparando o aluno para decisões complexas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ênfase em inovação e tecnologia: utilização de ferramentas modernas de gestão e análise de dados para apoiar a tomada de decisão estratégica."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Educação continuada: oportunidade de atualização constante, alinhada às mudanças do mercado e às novas exigências profissionais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenvolvimento humano e cultural: além da formação técnica, o curso promove competências éticas, reflexivas e de liderança."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Networking qualificado: ambiente que favorece a troca de experiências entre profissionais de diferentes áreas e setores."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Preparação para liderança: foco em formar gestores capazes de conduzir equipes e projetos com visão estratégica e resultados sustentáveis."
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$wyture4tzen.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Profa. Ma. Karla Kellem de Lima"
+    },
+    {
+      "tipo": "texto",
+      "html": "Mestra em Desenvolvimento e Planejamento Territorial. Possui graduação em Administração de Empresas e Pedagogia. Especialista em Educação Ambiental, Docência Universitária e MBA em Gestão de Pessoas por Competências e Coaching. Participou como pesquisadora especialista em uma rede de pesquisa financiada pela Fundação de Amparo à Pesquisa do Estado de Goiás (FAPEG). Atuou como Assessora Técnica de Educação e Cultura da Federação Goiana de Municípios. Docente no Centro Universitário Araguaia nos cursos de Administração, Tecnólogo em Gestão Comercial e Ciências Contábeis. Coordenadora dos Cursos da área de negócios EaD da Uniaraguaia; Coordenadora dos cursos de Pós-Graduação MBA Gestão Estratégica Comercial e Contábil; MBA em Gestão Comercial e Inteligência de Mercado; MBA em Gestão de Recursos Humanos, Departamento Pessoal e Relações Trabalhistas da UniAraguaia. Tem experiência no Ensino a distância e presencial."
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    }
+  ]
+}

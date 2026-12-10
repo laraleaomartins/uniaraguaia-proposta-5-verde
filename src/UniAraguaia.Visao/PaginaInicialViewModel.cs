@@ -26,7 +26,6 @@ public sealed class PaginaInicialViewModel
         MarcosHistoricos = conteudo.ListarMarcosHistoricos()
             .Select(marco => marco with { Marca = marco.Marca.Replace(MarcadorDoTotalDeCursos, catalogo.TotalDeCursos.ToString()) })
             .ToList();
-        CursosParaFolha = catalogo.Cursos.Select(CursoParaFolha.De).ToList();
         CartoesDeModalidade = conteudo.ListarModalidadesEmDestaque()
             .Select(destaque => new CartaoDeModalidade(destaque, catalogo.QuantidadeDe(destaque.Modalidade)))
             .ToList();
@@ -45,7 +44,6 @@ public sealed class PaginaInicialViewModel
     public IReadOnlyList<GrupoDeLinks> GruposDoMenu { get; }
     public IReadOnlyList<Portal> Portais { get; }
     public IReadOnlyList<GrupoDeLinks> ColunasDoRodape { get; }
-    public IReadOnlyList<CursoParaFolha> CursosParaFolha { get; }
     public IReadOnlyList<CartaoDeModalidade> CartoesDeModalidade { get; }
 
     /// <summary>Quantas modalidades de graduação existem (presencial, semipresencial e EaD).</summary>

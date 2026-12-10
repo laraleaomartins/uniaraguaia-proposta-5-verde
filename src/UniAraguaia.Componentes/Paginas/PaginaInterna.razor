@@ -1,0 +1,101 @@
+@using UniAraguaia.Dominio.Paginas
+@* Uma página interna (Quem somos, um curso, a Ouvidoria...): o texto do site oficial, com o visual da proposta.
+   O <base> faz os endereços do site (css, js, imagens, outras páginas) partirem da raiz, de qualquer pasta. *@
+<!DOCTYPE html>
+<html lang="@Textos.PaginaIdioma">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <base href="@Conteudo.CaminhoAteARaiz">
+    @* Protótipo: o Google não deve mostrar esta página na busca, para não competir com o site oficial. *@
+    <meta name="robots" content="noindex, nofollow">
+    <title>@string.Format(Textos.PaginaInternaTitulo, Conteudo.Titulo)</title>
+    <meta name="theme-color" content="#02713A">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito:wght@400;600;700&family=Rubik:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="pi">
+    <div class="progresso" aria-hidden="true"></div>
+    <a class="pular" href="@EnderecoDoConteudo">@Textos.PularParaConteudo</a>
+    <div class="faixa" role="note">@Textos.FaixaPrototipo</div>
+    <Cabecalho />
+    <main>
+        <section class="pi-heroi" data-observa>
+            <span class="pi-folha" aria-hidden="true"></span>
+            <nav class="pi-trilha a vis" aria-label="@Textos.TrilhaRotulo">
+                <a href="./">@Textos.TrilhaInicio</a>
+                <span aria-hidden="true">›</span>
+                @if (Pagina.PaginaDaArea is not null)
+                {
+                    <LinkDoSite Link="Pagina.PaginaDaArea" />
+                }
+                @if (Pagina.PaginaDaArea is null)
+                {
+                    <span>@Conteudo.Area</span>
+                }
+            </nav>
+            <h1 class="a vis" style="--d:.12s">@Conteudo.Titulo</h1>
+            @if (Conteudo.Ficha.Count > 0)
+            {
+                <dl class="pi-ficha a vis" style="--d:.24s" aria-label="@Textos.PaginaInternaFicha">
+                    @foreach (var item in Conteudo.Ficha)
+                    {
+                        <div><dt>@item.Rotulo</dt><dd>@((MarkupString)item.Valor)</dd></div>
+                    }
+                </dl>
+            }
+            @if (Conteudo.Acoes.Count > 0)
+            {
+                <div class="bts a vis" style="--d:.34s">
+                    @foreach (var (acao, posicao) in Conteudo.Acoes.ComPosicao())
+                    {
+                        <LinkDoSite Link="acao" Classe="@ClasseDaAcao(posicao)">@acao.Texto <Icone Nome="seta" /></LinkDoSite>
+                    }
+                </div>
+            }
+        </section>
+        <article class="pi-corpo" id="conteudo" data-observa>
+            @foreach (var bloco in Conteudo.Blocos)
+            {
+                <BlocoDaPagina Bloco="bloco" EnderecoOficial="@Conteudo.EnderecoOficial" />
+            }
+        </article>
+        @if (Pagina.Vizinhas.Count > 0)
+        {
+            <nav class="pi-vizinhas sec" aria-labelledby="vizinhas-tit" data-observa>
+                <p class="sobre-t a">@Conteudo.Area</p>
+                <h2 id="vizinhas-tit" class="a">@Textos.PaginaInternaVejaTambem</h2>
+                <ul>
+                    @foreach (var vizinha in Pagina.Vizinhas)
+                    {
+                        <li class="a"><LinkDoSite Link="vizinha">@vizinha.Texto <Icone Nome="seta" /></LinkDoSite></li>
+                    }
+                </ul>
+            </nav>
+        }
+    </main>
+    <Avisos />
+    <Rodape Instituicao="Pagina.Instituicao" Colunas="Pagina.ColunasDoRodape" />
+    <BarraFixa Instituicao="Pagina.Instituicao" />
+    <MenuLateral Grupos="Pagina.GruposDoMenu" Portais="Pagina.Portais" WhatsAppCentral="Pagina.Instituicao.WhatsAppCentral.Link" />
+    <DadosParaScript WhatsAppIngresso="Pagina.Instituicao.WhatsAppIngresso.Link" />
+    <script src="js/site.js"></script>
+</body>
+</html>
+
+@code {
+    /// <summary>O primeiro botão do topo é o principal (laranja); os outros ficam com contorno.</summary>
+    private static readonly string[] ClassesDasAcoes = ["bt bt-l", "bt bt-cb"];
+
+    [Parameter, EditorRequired] public PaginaInternaViewModel Pagina { get; set; } = default!;
+
+    private PaginaDeConteudo Conteudo => Pagina.Pagina;
+
+    /// <summary>Com o &lt;base&gt; na raiz, um "#conteudo" sozinho levaria à página inicial; por isso vai o endereço da própria página.</summary>
+    private string EnderecoDoConteudo => $"{Conteudo.Endereco}/#conteudo";
+
+    private static string ClasseDaAcao(int posicao) => ClassesDasAcoes[Math.Min(posicao, ClassesDasAcoes.Length - 1)];
+}

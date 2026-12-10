@@ -1,0 +1,199 @@
+{
+  "endereco": "graduacao-presencial/ciencias-contabeis",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/ciencias-contabeis.php",
+  "area": "Graduação presencial",
+  "titulo": "Ciências Contábeis",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coordccontabeis@uniaraguaia.edu.br\">coordccontabeis@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharel"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=320"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Bacharelado"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso de Ciências Contábeis tem como objetivo formar profissionais com atuação na área da Ciência Contábil e que tenham capacitações técnicas e humanas. A necessidade social de ter profissionais com conhecimento em constante atualização é a base para utilização de todos os recursos pedagógicos no decorrer do curso para formar um profissional com capacidade de gestão, domínio técnico e com responsabilidade social para atuar como contador de entidades públicas, privadas e organizações do terceiro setor."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Renovado o reconhecimento pela Portaria SERES nº 703 de 18/12/2013 - DOU 19/12/2013."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ALEXANDRE NASCIMENTO PINHEIRO</strong><br> <a href=\"http://lattes.cnpq.br/9694866038308503\">http://lattes.cnpq.br/9694866038308503</a><br><br> <strong> CLÁUDIO FERREIRA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/2432508369320856\">http://lattes.cnpq.br/2432508369320856</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> LUANA MACHADO DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "ANÁLISE DAS DEMONSTRAÇÕES CONTÁBEIS (72 horas)",
+        "AUDITORIA CONTÁBIL (72 horas)",
+        "CONTABILIDADE AVANÇADA (72 horas)",
+        "CONTABILIDADE COMERCIAL (72 horas)",
+        "CONTABILIDADE DO AGRONEGÓCIO (72 horas)",
+        "CONTABILIDADE E ANÁLISE DE CUSTOS (72 horas)",
+        "CONTABILIDADE GERAL I (72 horas)",
+        "CONTABILIDADE GERAL II (72 horas)",
+        "CONTABILIDADE GERAL III (72 horas)",
+        "CONTABILIDADE GERENCIAL (72 horas)",
+        "CONTABILIDADE INTERNACIONAL (72 horas)",
+        "CONTABILIDADE PÚBLICA (72 horas)",
+        "CONTABILIDADE TRIBUTÁRIA (72 horas)",
+        "CONTROLADORIA (72 horas)",
+        "DIREITO EMPRESARIAL – EaD (72 horas)",
+        "DIREITO TRABALHISTA E PREVIDENCIÁRIO (72 horas)",
+        "DIREITO TRIBUTÁRIO (72 horas)",
+        "DISCIPLINA OPTATIVA – EaD (36 horas)",
+        "DISCIPLINA OPTATIVA – EaD (36 horas)",
+        "DISCIPLINA OPTATIVA - TÓPICOS ESPECIAIS EM CIÊNCIAS CONTÁBEIS (36 horas)",
+        "ESTÁGIO EM CONTABILIDADE I (72 horas)",
+        "ESTÁGIO EM CONTABILIDADE II (72 horas)",
+        "ESTÁGIO EM CONTABILIDADE III (72 horas)",
+        "ESTÁGIO EM CONTABILIDADE IV (72 horas)",
+        "ESTATÍSTICA APLICADA (72 horas)",
+        "ÉTICA GERAL E PROFISSIONAL - EaD (36 horas)",
+        "GESTÃO E CONTABILIDADE DO TERCEIRO SETOR (36 horas)",
+        "GESTÃO FINANCEIRA - EaD (72 horas)"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "INSTITUIÇÕES DE DIREITO – EaD (72 horas)",
+        "INTRODUÇÃO À ADMINISTRAÇÃO - EaD (72 horas)",
+        "INTRODUÇÃO À ECONOMIA - EaD (72 horas)",
+        "LÍNGUA PORTUGUESA APLICADA – EaD (72 horas)",
+        "MARKETING APLICADO – EaD (36 horas)",
+        "MATEMÁTICA FINANCEIRA (72 horas)",
+        "MERCADO DE CAPITAIS (72 horas)",
+        "METODOLOGIA CIENTÍFICA – EaD (36 horas)",
+        "MÉTODOS QUANTITATIVOS (72 horas)",
+        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS - EaD (72 horas)",
+        "PERÍCIA CONTÁBIL, MEDIAÇÃO E ARBITRAGEM (72 horas)",
+        "PSICOLOGIA DAS ORGANIZAÇÕES – EaD (36 horas)",
+        "SOCIOLOGIA - EaD (36 horas)",
+        "TCC II (108 horas)",
+        "TECNOLOGIA DA INFORMAÇÃO – EaD (72 horas)",
+        "TEORIAS DA CONTABILIDADE (72 horas)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Disciplinas Optativas"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "EDUCAÇÃO DAS RELAÇÕES ETNICO RACIAIS - EaD (36 horas)",
+        "ENSINO DE HISTÓRIA E CULTURA AFRO BRASILEIRA E AFRICANA - EaD (36 horas)",
+        "GESTÃO AMBIENTAL (36 horas)",
+        "INGLÊS – EaD (36 horas)",
+        "INTRODUÇÃO AO AGRONEGÓCIO – EaD (36 horas)",
+        "LIBRAS - EaD (36 horas)",
+        "POLÍTICA - EaD (36 horas)",
+        "TÓPICOS ESPECIAIS EM CIÊNCIAS CONTÁBEIS (36 horas)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CAMPO DE ATUAÇÃO PROFISSIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "O profissional do egresso do Curso de Ciências Contábeis da UniAraguaia estará habilitado a atuar nas áreas:"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Organização e execução de serviços de contabilidade em geral;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Escrituração dos livros de contabilidade obrigatórios, bem como de todos os necessários no conjunto da organização contábil e levantamento dos respectivos balanços e demonstrações;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Perícias judiciais e extrajudiciais, revisão de balanços e de contas em geral, verificação de haveres, revisão permanente ou periódica de escritas, regulações judiciais ou extrajudiciais;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Contabilidade internacional, principalmente das práticas adotadas pelo InternationalAccounting Standards Board – IASB;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Contabilidade da microempresa à empresa de grande porte; das atividades pastoris ao e-business."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O trabalho de conclusão de curso compõe a matriz Curricular, sendo obrigatório para sua integralização. Representado pelas disciplinas Trabalho de Conclusão de Curso I (TCC I), no sétimo período e Trabalho de conclusão de curso II (TCC II) no oitavo período, totaliza uma carga horária de 144 horas, distribuídas entre orientações presenciais e individuais, pesquisas e produções acadêmicas,acompanhadas por professores do quadro da UniAraguaia que tenham afinidade com o tema."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O trabalho de conclusão de curso compõe a matriz Curricular, sendo obrigatório para sua integralização. Representado pelas disciplinas Trabalho de Conclusão de Curso I (TCC I), no sétimo período e Trabalho de conclusão de curso II (TCC II) no oitavo período, totaliza uma carga horária de 144 horas, distribuídas entre orientações presenciais e individuais, pesquisas e produções acadêmicas,acompanhadas por professores do quadro da UniAraguaia que tenham afinidade com o tema."
+    },
+    {
+      "tipo": "botao",
+      "texto": "(62) 3923-5400",
+      "endereco": ""
+    }
+  ]
+}

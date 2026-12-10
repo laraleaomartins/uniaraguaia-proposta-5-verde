@@ -1,0 +1,182 @@
+{
+  "endereco": "graduacao-semi-presencial/letras-espanhol-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/letras-espanhol-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Letras – Espanhol",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "Licenciatura"
+    },
+    {
+      "rotulo": "Polo",
+      "valor": "Unidade Bueno"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=364"
+    },
+    {
+      "texto": "Falar com consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "LETRAS ESPANHOL"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso tem o objetivo de proporcionar ao acadêmico domínio do uso da língua espanhola, em termos de sua estrutura, funcionamento e manifestações culturais, além de ter consciência das variedades linguísticas e culturais."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ÉRICA SANDOVAL GARCÊZ - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/4844949689984017\">https://lattes.cnpq.br/4844949689984017</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"https://lattes.cnpq.br/0728006090054892\">https://lattes.cnpq.br/0728006090054892</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LORENA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/0147640501096692\">http://lattes.cnpq.br/0147640501096692</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE</strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "ANTROPOLOGIA E CULTURA BRASILEIRA",
+        "ATIVIDADES COMPLEMENTARES",
+        "CURRÍCULO E CULTURAS",
+        "DIDÁTICA FUNDAMENTAL",
+        "EDUCAÇÃO AMBIENTAL",
+        "EDUCAÇÃO EM DIREITOS HUMANOS",
+        "EDUCAÇÃO, DIVERSIDADE E INCLUSÃO",
+        "ENSINO E APRENDIZAGEM DE LÍNGUAS E CONTEXTOS DIGITAIS",
+        "ESTÁGIO CURRICULAR",
+        "ESTUDO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E INDÍGENA",
+        "ESTUDOS LINGUÍSTICOS I: FONÉTICA E FONOLOGIA",
+        "ESTUDOS LINGUÍSTICOS II: SOCIOLINGUÍSTICA E ETNOLINGUÍSTICA",
+        "ESTUDOS LINGUÍSTICOS III: ANÁLISE DO DISCURSO",
+        "ÉTICA NA PRÁTICA PROFISSIONAL",
+        "FILOSOFIA DA EDUCAÇÃO",
+        "FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS - LIBRAS",
+        "HISTÓRIA DA EDUCAÇÃO BRASILEIRA",
+        "HISTÓRIA E CULTURAS DE LÍNGUA ESPANHOLA",
+        "INTRODUÇÃO ÀS TÉCNICAS DE TRADUÇÃO (ESPANHOL INSTRUMENTAL)",
+        "LÍNGUA ESPANHOLA I",
+        "LÍNGUA ESPANHOLA II",
+        "LÍNGUA ESPANHOLA III",
+        "LÍNGUA ESPANHOLA IV"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Avaliação e Perícia Ambiental",
+        "Direito e Legislação Ambiental",
+        "Educação Ambiental, Meio Ambiente e Cidadania",
+        "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena",
+        "Ética na Prática Profissional",
+        "Fundamentos de Gestão Ambiental",
+        "Gestão da Qualidade e Produtividade",
+        "Gestão de Projetos Ambientais",
+        "Gestão de Recursos Hídricos",
+        "Gestão de Resíduos Sólidos",
+        "Gestão de Unidades de Conservação",
+        "Introdução à Economia",
+        "Libras",
+        "Licenciamento Ambiental",
+        "Língua Portuguesa"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "LÍNGUA ESPANHOLAV",
+        "LINGUA PORTUGUESA",
+        "LÍNGUA PORTUGUESA APLICADA",
+        "LITERATURA HISPANO-AMERICANA",
+        "Matriz curricular com TCC",
+        "PESQUISA EDUCACIONAL",
+        "PESQUISAS E ESTUDOS NA ÁREA DE LÍNGUA E LITERATURA ESPANHOLA",
+        "PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO",
+        "POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA",
+        "PRÁTICA COMO COMPONENTE CURRICULAR (PCC)",
+        "PRÁTICAS DE LEITURA E ESCRITA NA EDUCAÇÃO BÁSICA I",
+        "PRÁTICAS DE LEITURA E ESCRITA NA EDUCAÇÃO BÁSICA II",
+        "PSICOLOGIA DA EDUCAÇÃO",
+        "SOCIOLOGIA DA EDUCAÇÃO",
+        "TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO",
+        "TEORIA E CRÍTICA LITERÁRIA",
+        "TRABALHO DE CONCLUSÃO DE CURSO I",
+        "TRABALHO DE CONCLUSÃO DE CURSO II"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Métodos Quantitativos",
+        "Monitoramento da Qualidade Ambiental",
+        "Optativa I",
+        "Optativa II",
+        "Planejamento Estratégico",
+        "Química Geral e Orgânica",
+        "Reciclagem e Novos Materiais",
+        "Recuperação de Áreas Degradadas",
+        "Sistemas de Gestão Ambiental",
+        "Tecnologias Ambientais",
+        "Teorias da Administração",
+        "Toxicologia Ambiental",
+        "Tratamento e Disposição de Efluentes Líquidos"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Atuar no ensino da língua espanhola com a aplicação dos Estudos Linguísticos e Literários;",
+        "Utilizar metodologias pedagógicas para atuarem em sala de aula a respeito dos conhecimentos sobre língua adquiridos, de modo interdisciplinar, contextualizado e levando em consideração novos processos de comunicação por meio do uso das tecnologias digitais;",
+        "Desenvolver metodologias pedagógicas inovadoras que possibilitem a seus futuros alunos uma formação crítica sobre os conhecimentos da língua espanhola, da literatura e das mais diversas manifestações da linguagem no mundo moderno."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Atuar na área da docência em escolas de ensino fundamental e médio no ensino de Língua Espanhola;",
+        "em cursos preparatórios para concursos;",
+        "em escolas de idiomas, com aulas de língua espanhola;",
+        "bem como em faculdades/universidades, com a pós-graduação lato/stricto sensu."
+      ]
+    }
+  ]
+}

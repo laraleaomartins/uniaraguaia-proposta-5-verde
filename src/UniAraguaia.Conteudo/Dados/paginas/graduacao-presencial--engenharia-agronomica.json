@@ -1,0 +1,228 @@
+{
+  "endereco": "graduacao-presencial/engenharia-agronomica",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/engenharia-agronomica.php",
+  "area": "Graduação presencial",
+  "titulo": "Engenharia Agronômica",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coord.engagro@uniaraguaia.edu.br\">coord.engagro@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharelado"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "5 anos - 10 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Matutino (8h às 12h) Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=327"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Engenharia Agronômica da UniAraguaia tem como principal compromisso formar profissionais com qualificações, competências e habilidades que respondam às transformações constantes e crescentes das necessidades humanas. Esses profissionais terão um perfil voltado para a garantia de produtividade agropecuária, visando à manutenção da biodiversidade vegetal e animal de todos os biomas brasileiros, e o uso sustentável dos recursos naturais."
+    },
+    {
+      "tipo": "texto",
+      "html": "PORTARIA Nº 12 DE 27/01/2016"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ANGELINA HARMYANS CIAPPINA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/8317731577368158\">http://lattes.cnpq.br/8317731577368158</a><br><br> <strong> ALINE CRISTIANE KAMIYA</strong><br> <a href=\"http://lattes.cnpq.br/8314328660588970\">http://lattes.cnpq.br/8314328660588970</a><br><br> <strong> ANDRÉ LUIZ RODRIGUES DA SILVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/0180354093343502\">http://lattes.cnpq.br/0180354093343502</a><br><br> <strong> ARNALDO CARDOSO FREIRE</strong><br> <a href=\"http://lattes.cnpq.br/8448917793619185\">http://lattes.cnpq.br/8448917793619185</a><br><br> <strong> DIVINA APARECIDA ANUNCIAÇÃO VILHALVA</strong><br> <a href=\"http://lattes.cnpq.br/4571466252320234\">http://lattes.cnpq.br/4571466252320234</a><br><br> <strong> ELAINE FERNANDA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/4840936725091079\">http://lattes.cnpq.br/4840936725091079</a><br><br> <strong> FABIO HENRIQUE CASARINI GERONIMO</strong><br> <a href=\"http://lattes.cnpq.br/4102566785398237\">http://lattes.cnpq.br/4102566785398237</a><br><br> <strong> FERNANDO ERNESTO UCKER</strong><br> <a href=\"http://lattes.cnpq.br/5839528500518034\">http://lattes.cnpq.br/5839528500518034</a><br><br> <strong> IZABELA CRUVINEL DI CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/1235453369302857\">http://lattes.cnpq.br/1235453369302857</a><br><br> <strong> LARA BARBOSA SPÍNDOLA</strong><br> <a href=\"http://lattes.cnpq.br/2113541298455709\">http://lattes.cnpq.br/2113541298455709</a><br><br> <strong> LEILIANE SANTANA SOUZA</strong><br> <a href=\"https://lattes.cnpq.br/2118275129004013\">https://lattes.cnpq.br/2118275129004013</a><br><br> <strong> LEONNARDO CRUVINEL FURQUIM</strong><br> <a href=\"http://lattes.cnpq.br/3039435780598714\">http://lattes.cnpq.br/3039435780598714</a><br><br> <strong> LUAN TORRES DE CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/8213706019670200\">http://lattes.cnpq.br/8213706019670200</a><br><br> <strong> MAYARA PAULA SILVA FRANCO CASTILHO</strong><br> <a href=\"http://lattes.cnpq.br/1562032620358225\">http://lattes.cnpq.br/1562032620358225</a><br><br> <strong> MILTON GONÇALVES DA SILVA JUNIOR</strong><br> <a href=\"http://lattes.cnpq.br/7030781160527094\">http://lattes.cnpq.br/7030781160527094</a><br><br> <strong> RENAN KRUPOK MATIAS</strong><br> <a href=\"http://lattes.cnpq.br/4576689164161800\">http://lattes.cnpq.br/4576689164161800</a><br><br> <strong> RICARDO NEVES GUIMARÃES MONTEIRO</strong><br> <a href=\"http://lattes.cnpq.br/4920429473912000\">http://lattes.cnpq.br/4920429473912000</a><br><br> <strong> ROBERTA PAULA DE JESUS</strong><br> <a href=\"http://lattes.cnpq.br/1743097288944787\">http://lattes.cnpq.br/1743097288944787</a><br><br> <strong> RODRIGO DE SOUZA SILVA</strong><br> <a href=\"https://lattes.cnpq.br/8214418923193582\">https://lattes.cnpq.br/8214418923193582</a><br><br> <strong> ROSANE DE PAULA CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/1117103500695625\">http://lattes.cnpq.br/1117103500695625</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "AGROMETEOROLOGIA E CLIMATOLOGIA (72 horas)",
+        "ÁLGEBRA LINEAR (36 horas)",
+        "ANATOMIA VEGETAL (72 horas)",
+        "ANATOMIA, FISIOLOGIA E HIGIENE ANIMAL(36 horas)",
+        "BIOLOGIA CELULAR (72 horas)",
+        "BIOQUÍMICA (72 horas)",
+        "CÁLCULO DIFERENCIAL E INTEGRAL I (72 horas)",
+        "CIÊNCIAS DO SOLO (72 horas)",
+        "CONSERVAÇÃO E MANEJO DO SOLO (72 horas)",
+        "CONSTITUIÇÃO, PROPRIEDADES E CLASSIFICAÇÃO DE SOLOS (36 horas)",
+        "CONSTRUÇÕES RURAIS (72 horas)",
+        "DESENHO APLICADO À ENGENHARIA(36 horas)",
+        "ECOLOGIA GERAL (36 horas)",
+        "ECONOMIA RURAL (36 horas)",
+        "ENTOMOLOGIA AGRÍCOLA (72 horas)",
+        "ENTOMOLOGIA GERAL (36 horas)",
+        "ESTAGIO SUPERVISIONADO I (36 horas)",
+        "ESTÁGIO SUPERVISIONADO II (72 horas)",
+        "ESTÁGIO SUPERVISIONADO III (72 horas)",
+        "ÉTICA E LEGISLAÇÃO PROFISSIONAL (36 horas)",
+        "EXPERIMENTAÇÃO E ESTATÍSTICA (108 horas)",
+        "EXTENSÃO E DESENVOLVIMENTO RURAL (36 horas)",
+        "FÍSICA GERAL E EXPERIMENTAL I (72 horas)",
+        "FÍSICA GERAL E EXPERIMENTAL II (72 horas)",
+        "FISIOLOGIA VEGETAL (72 horas)",
+        "FITOPATOLOGIA (72 horas)",
+        "FITOTECNIA I (72 horas)",
+        "TECNOLOGIA DE PRODUTOS AGROPECUÁRIOS (36 horas)",
+        "TOPOGRAFIA (72 horas)"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "FITOTECNIA II (72 horas)",
+        "FRUTICULTURA (72 horas)",
+        "GENÉTICA (72 horas)",
+        "GEOPROCESSAMENTO (36 horas)",
+        "GESTÃO DO AGRONEGÓCIO (36 horas)",
+        "HIDRÁULICA (72 horas)",
+        "HIDROLOGIA (36 horas)",
+        "INFORMÁTICA APLICADA À ENGENHARIA - EaD (36 horas)",
+        "INTRODUÇÃO À AGRONOMIA (36 horas)",
+        "IRRIGAÇÃO E DRENAGEM (72 horas)",
+        "MANEJO E PRODUÇÃO FLORESTAL (36 horas)",
+        "MANEJO NA PRODUÇÃO ANIMAL I (72 horas)",
+        "MANEJO NA PRODUÇÃO ANIMAL II (72 horas)",
+        "MÁQUINAS, MOTORES E MECANIZAÇÃO AGRÍCOLA (72 horas)",
+        "MELHORAMENTO ANIMAL (36 horas)",
+        "MELHORAMENTO VEGETAL (72 horas)",
+        "METODOLOGIA CIENTÍFICA - EaD (36 horas)",
+        "MICROBIOLOGIA (72 horas)",
+        "MORFOLOGIA E TAXONOMIA VEGETAL (72 horas)",
+        "NUTRIÇÃO ANIMAL E FORRAGICULTURA (36 horas)",
+        "NUTRIÇÃO DE PLANTAS E ADUBAÇÃO (72 horas)",
+        "PLANEJAMENTO E GESTÃO NA AGRICULTURA FAMILIAR (36 horas)",
+        "PRODUÇÃO E TECNOLOGIA DE SEMENTES (72 horas)",
+        "QUÍMICA GERAL E ANALÍTICA (72 horas)",
+        "QUÍMICA ORGÂNICA APLICADA (36 horas)",
+        "SOCIOLOGIA - EaD (36 horas)",
+        "TRABALHO DE CONCLUSÃO DE CURSO I (36 horas)",
+        "TRABALHO DE CONCLUSÃO DE CURSO II (72 horas)",
+        "ZOOLOGIA GERAL (72 horas)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREA DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Direcionando o enfoque à fiscalização do exercício profissional das diferentes modalidades de Engenharia, o Conselho Federal de Engenharia, Arquitetura e Agronomia – CONFEA, define as seguintes atividades profissionais descritas na Resolução No 1.010/2005 - CONFEA:"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Gestão, supervisão, coordenação e orientação técnica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Coleta de dados, estudo, planejamento, projeto e especificação;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Estudo de viabilidade técnico-econômica e ambiental;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Assistência, assessoria e consultoria;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Direção de obra ou serviço técnico;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Vistoria, perícia, avaliação, monitoramento, laudo, parecer técnico, auditoria, arbitragem;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Desempenho de cargo ou função técnica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Treinamento, ensino, pesquisa, desenvolvimento, análise, experimentação, ensaio, divulgação técnica, extensão;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Elaboração de orçamento;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Padronização do controle de qualidade;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Fiscalização de obra ou serviço técnico;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Produção técnica e especializada;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Condução de serviço técnico;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Condução de equipe de instalação, montagem, operação, reparo ou manutenção;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Execução de instalação, montagem, operação, reparo ou manutenção;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Operação, manutenção de equipamento ou instalação; e execução de desenho técnico."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Trabalho de Conclusão de Curso é uma das características fundamentais nos cursos de graduação que contribui para aquisição e sistematização dos conhecimentos científicos e de pesquisa por parte do corpo discente. Dada a importância desse processo serão incluídos no regulamento de TCC da UniAraguaia as seguintes modalidades: monografia, projeto de iniciação científica ou artigo científico, relacionados com as áreas de formação, visando o atendimento ao curso de Engenharia Agronômica."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "A carga horária do estágio supervisionado para o curso de graduação em Engenharia Agronômica da UniAraguaia terá sua duração de acordo com o Projeto Pedagógico do Curso, a ser realizado no 7º, 8º e 9º períodos, com denominação de Estágio Supervisionado I (36horas), Estágio Supervisionado II (72horas) e Estágio Supervisionado III (72 horas). No estágio supervisionado, a carga horária a ser cumprida, compatível com a jornada escolar do estagiário, deve observar o máximo de 6 (seis) horas diárias, perfazendo de 30 (trinta) horas semanais, salvo nos casos de cursos que utilizam períodos alternados entre teoria e prática em que não estão programadas aulas presenciais: nesses últimos casos, a jornada semanal do estágio não poderá ser superior a 40 (quarenta) horas semanais, ajustadas de acordo com o termo de compromisso a ser firmado entre as partes."
+    }
+  ]
+}

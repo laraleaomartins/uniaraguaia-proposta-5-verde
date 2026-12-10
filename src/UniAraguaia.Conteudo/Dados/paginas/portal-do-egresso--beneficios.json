@@ -1,0 +1,31 @@
+{
+  "endereco": "portal-do-egresso/beneficios",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-do-egresso/beneficios.php",
+  "area": "Portal do Egresso",
+  "titulo": "PORTAL DO EGRESSO BENEFÍCIOS",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"portal-do-egresso/\">Início</a>",
+        "Benefícios"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "A Centro Universitário UniAraguaia possui programas de apoio ao desenvolvimento acadêmico e profissional para os alunos e ex-alunos. Dentre estes incentivos constam:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Bolsas parciais e integrais para participação de Programas de Pós-Graduação Lato Sensu;<br> • Descontos, ou até Isenções, em Cursos de Extensão Universitária ofertados pelo Centro Universitário UniAraguaia;<br> • Participação em Atividades Científicas, Técnicas e Culturais ofertadas pela Centro Universitário UniAraguaia;<br> • Biblioteca aberta para pesquisa<br> • Laboratório de Informática aberto para acesso<br> • A programação esportiva, que é um projeto do curso de Educação Física da UniAraguaia, mas que se estende para a base Institucional, realizando anualmente os Jogos Internos da UniAraguaia contam com a participação dos alunos, ex-alunos, professores e colaboradores internos. Os Jogos promovem a interação entre ex-alunos e a UniAraguaia além de incentivar a atividade esportiva."
+    },
+    {
+      "tipo": "texto",
+      "html": "Esse programa expressará o compromisso da Instituição com o seu egresso numa relação de mão dupla, em que alunos e a instituição manterão um contato direto para troca de informações das diversas áreas de formação, discutindo sobre informações e inovações técnico-científicas, eventos (jornadas, congressos, cursos de atualização, etc.), atividades de formação continuada por meio de pós-graduação e outras modalidades de aprimoramento e especialização. Tal programação representará um feedback do desempenho acadêmico científico e profissional dos egressos, que é fundamental para a instituição em seu processo dinâmico e contínuo de autoavaliação, inovação e acompanhamento de sua atuação no mercado."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "endereco": "cursostecnicos/contato",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/contato.php",
+  "area": "Cursos técnicos",
+  "titulo": "Cursos Técnicos - Contato",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://wa.me/62991308095?text=Acessei+o+site+e+me+interessei+pelos+cursos+técnicos+e+gostaria++de+mais+informações.\"> <strong>WhatsApp:</strong><br> (62) 99130-8095 </a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.instagram.com/uniaraguaia\"> <strong>Instagram:</strong><br> @uniaraguaia</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.facebook.com/UniAraguaia/\"> <strong>Facebook:</strong><br> @UniAraguaia</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<em>Av. T-10, nº 1.047, Setor Bueno<br>Goiânia - GO, 74223-060 </em>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://wa.me/62991308095?text=Acessei+o+site+e+me+interessei+pelos+cursos+técnicos+e+gostaria++de+mais+informações.\"> <strong>WhatsApp:</strong> (62) 99130-8095 </a><br><br> <a href=\"https://www.instagram.com/uniaraguaia\"> <strong>Instagram:</strong> @uniaraguaia</a><br><br> <a href=\"https://www.facebook.com/UniAraguaia/\"> <strong>Facebook:</strong> @UniAraguaia/</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<em> Av. T-10, nº 1.047, Setor Bueno<br>Goiânia - GO, 74223-060 </em>"
+    }
+  ]
+}

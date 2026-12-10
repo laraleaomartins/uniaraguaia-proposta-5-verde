@@ -1,0 +1,217 @@
+{
+  "endereco": "cursostecnicos/tecnico_traducao_e_interpretacao_de_libras",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_traducao_e_interpretacao_de_libras.php",
+  "area": "Cursos técnicos",
+  "titulo": "Tradução e Interpretação de Libras",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1,5 ano, 3 módulos semestrais (1.200 horas)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 46, de 30 de outubro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Érica Sandoval Garcêz (<a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Traducao_e_Interpretacao_de_Libras.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso para quem quer trabalhar como tradutor e intérprete de Libras, profissão regulamentada por lei, com espaço em escolas, faculdades, órgãos públicos, eventos e meios de comunicação. O aluno aprende Libras do nível básico ao avançado e pratica a interpretação em diferentes contextos.<br><br> <strong>Para quem é:</strong> Quem já tem contato com a Libras e quer se profissionalizar, profissionais da educação e quem pretende prestar concursos públicos para intérprete."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Érica Sandoval Garcêz (coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aline Helena da Silva Cruz"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ariane Carreiro de Sousa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elaine Nicolodi"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Mayra Drogomirecki Dourado"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sandra Maria de Oliveira"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aprendizado progressivo da Libras, do nível básico ao avançado."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Prática de interpretação em contextos reais: educação, comunidade, conferências e mídia."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Laboratório com câmeras para gravação e análise das práticas de tradução."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano e meio. Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instituições de ensino, da educação básica ao ensino superior."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Serviços de saúde."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Órgãos públicos e sistema judiciário."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Eventos, conferências e seminários."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Emissoras, produtoras e espaços artísticos."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cerimônias religiosas."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo I (240h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão Educacional (75h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tecnologia da Informação e Comunicação na Educação (45h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fundamentos da Educação Especial (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aspectos Históricos, Culturais e Identitários dos Surdos (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo II (488h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Textos e Diálogos em Libras em Nível Básico (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Textos e Diálogos em Libras em Nível Pré-Intermediário (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Textos e Diálogos em Libras em Nível Intermediário (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Textos e Diálogos em Libras em Nível Avançado (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aspectos Linguísticos: Nível Fonológico e Morfossintático da Libras (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aspectos Linguísticos: Nível Semântico, Pragmático e Discursivo da Libras (48h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tecnologias de Registro da Libras (44h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tradução e Interpretação em Diferentes Perspectivas, Tipos e Processos (48h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo III (472h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Demandas e Contextos da Atuação Profissional (48h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras no Contexto Comunitário (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras na Educação Básica (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras na Educação Superior (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras em Conferências (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras no Contexto Midiático e Artístico (72h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Oficina de Ações Educativas e Planejamento da Interpretação e Tradução da Libras (88h)"
+    }
+  ]
+}

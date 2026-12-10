@@ -1,0 +1,94 @@
+{
+  "endereco": "pos/cursos/mba-marketing-digital-e-neurociencia-do-consumo",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/mba-marketing-digital-e-neurociencia-do-consumo.php",
+  "area": "Pós-graduação",
+  "titulo": "MBA Marketing Digital e Neurociência do Consumo",
+  "tipo": "curso",
+  "ficha": [],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas on-line com transmissão ao vivo"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aos sábados, das 9h às 12h"
+    },
+    {
+      "tipo": "texto",
+      "html": "As transformações que vem permeando o mundo nos últimos anos evidenciam o dinamismo social. O <strong>MBA em Marketing Digital e Neurociência do Consumo</strong> é um curso inovador e altamente especializado que aborda as tendências e técnicas em marketing e neurociência aplicadas ao mundo dos negócios. Com uma abordagem multidisciplinar, o programa reúne profissionais das áreas de marketing, publicidade, design, psicologia, neurociência, administração, entre outras, para discutir e analisar os desafios que as empresas enfrentam na compreensão e atendimento das demandas dos consumidores. Através do curso, os alunos terão a oportunidade de aprofundar seus conhecimentos em neurociência, psicologia do comportamento humano, ciências do consumo e marketing. Além disso, os alunos irão desenvolver habilidades em estratégias de marketing, branding e storytelling. Um dos destaques do curso é a possibilidade de interação com profissionais do mercado, através de aulas e palestras que trazem uma visão prática e atualizada do que acontece no mundo dos negócios. Ao final do curso os alunos estarão preparados para enfrentar os desafios do mercado de trabalho, com uma visão atualizada e inovadora sobre consumo e marketing. É uma oportunidade única para profissionais que desejam se destacar em suas carreiras e contribuir para o desenvolvimento de empresas mais eficientes e sustentáveis. Nesse contexto, é que se estruturou o MBA em <strong>Marketing Digital e Neurociência do Consumo, </strong>para atender às transformações dos consumidores, seu comportamento e suas ações e o contexto mercadológico."
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso com duração de <strong>6 meses - 440 horas</strong>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$yoqq49z29i.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Condições Especiais com o Consultor"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "texto",
+      "html": "1. Fundamentos de Marketing e o Contexto Digital"
+    },
+    {
+      "tipo": "texto",
+      "html": "2. Neurociência e Tomada de Decisão do Consumidor"
+    },
+    {
+      "tipo": "texto",
+      "html": "3. Design Thinking, Branding e Consciência do Consumidor"
+    },
+    {
+      "tipo": "texto",
+      "html": "4. Neuromarketing e Criatividade: Storytelling e Gamificação"
+    },
+    {
+      "tipo": "texto",
+      "html": "5. UX Writing"
+    },
+    {
+      "tipo": "texto",
+      "html": "6. UX Design"
+    },
+    {
+      "tipo": "texto",
+      "html": "7. Mídia, Mensagens e Percepção dos Consumidores"
+    },
+    {
+      "tipo": "texto",
+      "html": "8. Tendências para o Marketing e o Comportamento dos Consumidores"
+    },
+    {
+      "tipo": "texto",
+      "html": "9. Metodologia do Ensino Superior (EaD)"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "Aulas on-line com transmissão ao vivo"
+    }
+  ]
+}

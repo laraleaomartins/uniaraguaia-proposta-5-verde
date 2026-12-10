@@ -1,0 +1,28 @@
+{
+  "endereco": "portal-uniaraguaia/documentos-institucionais",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/documentos-institucionais.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Documentos Institucionais",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "Acadêmico",
+        "Documentos Institucionais"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 24/01/2025."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/base-tecnologica.pdf\">- Base Tecnológica</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/estatuto-e-regimento-UniAraguaia-A.pdf\">- Estatuto e Regimento - UniAraguaia</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/UniAraguaia-Normatizacoes-Gerais-C.pdf\">- Normas Gerais</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/PDI-2019-2023.pdf\">- PDI</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/plano-de-atualizacao-do-acervo.pdf\">- Plano de Atualização do Acervo</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/plano-de-carreira-docente-2011.pdf\">- Plano de Carreira Docente</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/plano-de-contingencia.pdf\">- Plano de Contingência</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/plano-de-expansao-e-atualizacao-dos-equipamentos.pdf\">- Plano de Expansão e Atualização dos Equipamentos</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/plano-de-gerenciamento-da-manutencao-patrimonial.pdf\">- Plano de Gerenciamento da Manutenção Patrimonial</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/plano-de-redundancia.pdf\">- Plano de Redundância</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/general/UniAraguaia-Pol%C3%ADtica-de-Privacidade-versao-1-0.pdf\">- Política de Privacidade</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/Portaria-002-2017- Documentacao-Necessaria-Para-Registro-de-Diploma.pdf\">- Portaria 002/2017 - Documentação Necessária Para Registro de Diploma</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/regulamentos-de-usos-dos-espacos.pdf\">- Regulamentos de Uso dos Espaços</a><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/docs-institucionais/UniAraguaia-Suma-das-Atas-2018-2022.pdf\">- Síntese das Atas</a></strong>"
+    }
+  ]
+}

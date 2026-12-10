@@ -1,0 +1,251 @@
+{
+  "endereco": "graduacao-presencial/engenharia-civil",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/engenharia-civil.php",
+  "area": "Graduação presencial",
+  "titulo": "Engenharia Civil",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Portaria de Autorização",
+      "valor": "MEC nº 342 de 29/05/2014 – DOU 30/05/2014."
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coordengcivil@uniaraguaia.edu.br\">coordengcivil@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharelado"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "5 anos - 10 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Matutino (8h às 12h) e Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=309"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Engenharia Civil da UniAraguaia tem como principal compromisso formar profissionais comprometidos com as competências e habilidades, traçadas pela Resolução CNE/CES n° 11/03/2002. Esses profissionais terão um perfil de formação generalista, humanista, crítica e reflexiva, capazes de absorver e desenvolver novas tecnologias, motivando a criatividade, visando à competência na resolução de problemas do campo profissional, considerando seus aspectos políticos, econômicos, sociais, ambientais e culturais na construção civil de forma visão ética, em atendimento às necessidades da sociedade."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> TAIRINE ROQUETE ALVES CARNEIRO - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/4078694970326575\">http://lattes.cnpq.br/4078694970326575</a><br><br> <strong> ERIKA SEVERINO DE MIRANDA</strong><br> <a href=\"http://lattes.cnpq.br/9158136046521625\">http://lattes.cnpq.br/9158136046521625</a><br><br> <strong> FABIO HENRIQUE CASARINI GERONIMO</strong><br> <a href=\"http://lattes.cnpq.br/4102566785398237\">http://lattes.cnpq.br/4102566785398237</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"https://lattes.cnpq.br/3616406706232473\">https://lattes.cnpq.br/3616406706232473</a><br><br> <strong> JORDANA LOPES MORAIS</strong><br> <a href=\"https://lattes.cnpq.br/5327998281331359\">https://lattes.cnpq.br/5327998281331359</a><br><br> <strong> LARA MORINAGA MARQUES MATIDA</strong><br> <a href=\"http://lattes.cnpq.br/6037220137164727\">http://lattes.cnpq.br/6037220137164727</a><br><br> <strong> LEILIANE SANTANA SOUZA</strong><br> <a href=\"https://lattes.cnpq.br/2118275129004013\">https://lattes.cnpq.br/2118275129004013</a><br><br> <strong> LUAN TORRES DE CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/8213706019670200\">http://lattes.cnpq.br/8213706019670200</a><br><br> <strong> MAYARA PAULA SILVA FRANCO CASTILHO</strong><br> <a href=\"http://lattes.cnpq.br/1562032620358225\">http://lattes.cnpq.br/1562032620358225</a><br><br> <strong> ROSANE DE PAULA CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/1117103500695625\">http://lattes.cnpq.br/1117103500695625</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Administração financeira e empreendedorimo (EaD) - 36 horas",
+        "Arquitetura e Urbanismo - 36 horas",
+        "Cálculo - 72 horas",
+        "Cálculo II - 72 horas",
+        "Cálculo III - 72 horas",
+        "Concreto Armado I - 72 horas",
+        "Concreto Armado II - 72 horas",
+        "Desenho Aplicado a Engenharia - 72 horas",
+        "Desenho Básico - 72 horas",
+        "Economia Aplicada à Engenharia (EaD) - 36 horas",
+        "Estagio Supervisionado I - 72 horas",
+        "Estagio Supervisionado II - 90 horas",
+        "Estradas - 72 horas",
+        "Estruturas de Madeira - 72 horas",
+        "Estruturas Metálicas - 72 horas",
+        "Fenômenos de Transporte - 72 horas",
+        "Física Geral e Experimental I - 72 horas",
+        "Física Geral e Experimental II - 72 horas",
+        "Fundações e Contenções I - 72 horas",
+        "Fundações e Contenções II - 72 horas",
+        "Geometria Analítica e Álgebra Linear - 72 horas",
+        "Geoprocessamento - 36 horas",
+        "Gestão Ambiental - 36 horas",
+        "Gestão de Qualidade - 36 horas",
+        "Gestão de Projetos - 36 horas",
+        "Hidráulica - 72 horas",
+        "Hidrologia e Drenagem Urbana - 72 horas",
+        "Higiene e Segurança do trabalho - 36 horas",
+        "Instalações Elétricas - 72 horas",
+        "Instalações Hidrossanitárias - 72 horas",
+        "Introdução à Ciência da Computação (EaD) - 36 horas",
+        "Introdução à Engenharia Civil - 36 horas",
+        "Isostática - 36 horas",
+        "Legislação e Ética profissional (EaD) - 36 horas",
+        "Libras – Língua Brasileira de Sinais - 36 horas",
+        "Língua Portuguesa - 36 horas"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Materiais de Construção I - 72 horas",
+        "Materiais de Construção II - 72 horas",
+        "Mecânica dos Solos I - 72 horas",
+        "Mecânica dos Solos II - 72 horas",
+        "Mecânica Vetorial - 72 horas",
+        "Optativa I - 36 horas",
+        "Optativa II - 36 horas",
+        "Planejamento, Orçamento e Controle de Obras - 72 horas",
+        "Pontes e Viadutos - 108 horas",
+        "Probabilidade e Estatística - 36 horas",
+        "Química e Ciências dos Materiais - 36 horas",
+        "Recursos Hídricos - 36 horas",
+        "Resistência dos Materiais I - 72 horas",
+        "Resistência dos Materiais II - 72 horas",
+        "Saneamento I - 72 horas",
+        "Saneamento II - 72 horas",
+        "Sociologia e Cultura (EaD) - 36 horas",
+        "Tecnologia da Construção I - 72 horas",
+        "Tecnologia da Construção II - 36 horas",
+        "Teoria das Estruturas I - 72 horas",
+        "Teoria das Estruturas II - 72 horas",
+        "Topografia - 72 horas",
+        "Trabalho de Conclusão de Curso I - 36 horas",
+        "Trabalho de Conclusão de Curso II - 36 horas"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Optativas"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Direitos humanos e cidadania - 36 horas",
+        "Economia ambiental - 36 horas",
+        "Estabilidade de taludes e estruturas de contenção - 36 horas",
+        "Humanidades, etica e cidadania - 36 horas",
+        "Patologia das construções - 36 horas",
+        "Pavimentação - 36 horas",
+        "Projeto de estruturas de concreto armado - 36 horas",
+        "Projeto de estruturas metálicas - 36 horas",
+        "Tópicos avançados de Engenharia - 36 horas",
+        "Transportes - 36 horas"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREA DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Direcionando o enfoque à fiscalização do exercício profissional das diferentes modalidades de Engenharia, o Conselho Federal de Engenharia, Arquitetura e Agronomia – CONFEA, define as seguintes atividades profissionais descritas na Resolução No 1.010/2005 - CONFEA:"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Gestão, supervisão, coordenação e orientação técnica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Coleta de dados, estudo, planejamento, projeto e especificação;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Estudo de viabilidade técnico-econômica e ambiental;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Assistência, assessoria e consultoria;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Direção de obra ou serviço técnico;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Vistoria, perícia, avaliação, monitoramento, laudo, parecer técnico, auditoria, arbitragem;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Desempenho de cargo ou função técnica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Treinamento, ensino, pesquisa, desenvolvimento, análise, experimentação, ensaio, divulgação técnica, extensão;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Elaboração de orçamento;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Padronização do controle de qualidade;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Fiscalização de obra ou serviço técnico;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Produção técnica e especializada;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Condução de serviço técnico;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Condução de equipe de instalação, montagem, operação, reparo ou manutenção;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Execução de instalação, montagem, operação, reparo ou manutenção;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Operação, manutenção de equipamento ou instalação; e execução de desenho técnico."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "No Curso de Engenharia Civil da UniAraguaia, o trabalho de conclusão de curso (TCC) é desenvolvido nas últimas fases da formação discente, ou seja, os dois últimos períodos apresentarão disciplinas que tenham como objetivo a produção do projeto de pesquisa, levantamento bibliográfico e escrito do trabalho final. No nono e décimo período, cursará a disciplina de Trabalho de Conclusão de Curso I e II, respectivamente, para orientação, planejamento, aplicação do projeto, coleta de dados e desenvolvimento do trabalho.O Trabalho de Conclusão de Curso é uma exigência obrigatória à integralização curricular do acadêmico de graduação da UniAraguaia, sendo acompanhado individualmente por um professor do quadro efetivo da FARA que tenha interesse e afinidade com o tema abordado. Os alunos do Curso de Engenharia Civil podem optar entre as seguintes modalidades de trabalho: monografia, produção de artigo científico e projeto didático-pedagógico, seguindo as normas da ABNT. O TCC visa o aprofundamento dos estudos acadêmicos, com estímulo à produção científica, para o aprimoramento das competências de análise, de redação e de crítica científica e de apresentação e divulgação de resultados de estudos superiores."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Estágio Curricular para o curso de Engenharia Civil é um componente obrigatório para integralização da matriz curricular do curso tal qual exige a Resolução CNE/CES 11, de 11 de março de 2002. A proposta para desenvolvimentodo Estágio Curricular estão previstas no Projeto Pedagógico do Curso, com carga horária mínima de 160 horas. Pretende-se desenvolvê-lo por meio de orientações e atividades praticas dedicadas ao conhecimento e atuação na área de atividade profissional a serexercida em Instituições conveniadas com a UniAraguaia, conforme o regulamento específico de estágio previsto no Projeto fundamentado na lei de estágio nº. 11.788 de 25 de setembro de 2008. As atividades estruturadas para o estágio deverão congregar as diversas práticas correspondentes as inovações no campo da Engenharia Civil relacionadas também às diversasteorias e estudos dessa área de forma interdisciplinar, com o intuito de propiciar ao aluno a reflexão sobre os temas estudados e ao mesmo tempo reavaliar a sua aplicação."
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "endereco": "graduacao-ead/gestao-publica-tecnologo-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/gestao-publica-tecnologo-ead.php",
+  "area": "Graduação EaD",
+  "titulo": "Gestão Pública",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Carga horária",
+      "valor": "1.828"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "2 anos - 4 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "a Distância"
+    },
+    {
+      "rotulo": "Reconhecimento",
+      "valor": "pela Portaria 344 de 12 de julho de 2019"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "tecnólogo"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=353"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O Curso de <strong>Tecnologia em Gestão Pública</strong>, na modalidade a distância, estará voltado ao eixo tecnológico de Gestão e Negócios e compreende o uso de tecnologias associadas a instrumentos, técnicas, estratégias e mecanismos de gestão. Abrange planejamento, avaliação e gestão de pessoas e de processos referentes a negócios e serviços presentes em organizações e instituições públicas ou privadas, de todos os portes e ramos de atuação; busca da qualidade, produtividade e competitividade; utilização de tecnologias organizacionais; comercialização de produtos; e estratégias de marketing, logística e finanças. Assim, possuem complexas competências tão necessárias a competitividade do setor produtivo e também a formação voltada para o empreendedorismo, o que amplia as oportunidades de novos empreendimentos brasileiros. O curso visa contribuir para o desenvolvimento da sociedade e fortalecer a democracia e as instituições, através da formação de profissionais em nível de graduação e pós-graduação em gestão pública, comprometidos com as demandas e questões sociais, com as melhores formas de convivência humana, com a justiça, com a ética, com o desenvolvimento sustentável, com as garantias fundamentais do homem e do cidadão."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ALEXANDRE NASCIMENTO PINHEIRO</strong><br> <a href=\"http://lattes.cnpq.br/9694866038308503\">http://lattes.cnpq.br/9694866038308503</a><br><br> <strong> CLÁUDIO FERREIRA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/2432508369320856\">http://lattes.cnpq.br/2432508369320856</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> LUANA MACHADO DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Contabilidade Geral e Pública"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Controladoria e Accountability"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Direito Administrativo"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Direito Financeiro"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Direito Tributário"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Disciplina Optativa I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Disciplina Optativa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Disciplina Optativa III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Disciplina Optativa IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Economia e Finanças Públicas"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão Aplicada aos Entes Federados"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão de Pessoas"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão Participativa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instituições de Direito e Direito Constitucional"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Introdução à Gestão Pública"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Língua Portuguesa Aplicada"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Mediação e Negociação no Setor Público"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Organização, Sistemas e Métodos"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "OPTATIVAS EIXO I - I TRANSPARÊNCIA NO SERVIÇO PÚBLICO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Administração de Sistemas de Informação"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ética e Responsabilidade no Setor Público"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão Pública e Compliance"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Transparência e Informação Pública"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "OPTATIVAS EIXO II - MEIO AMBIENTE E CIDADANIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Educação Ambiental, Meio Ambiente e Cidadania"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão de Organização do Terceiro Setor"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão de Políticas Públicas"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Curso Superior de <strong>Tecnologia em Gestão Pública</strong> assegurará, no perfil do graduando, sólida formação geral e humanística, possibilitando ao egresso:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Diagnosticar o cenário político, econômico, social e legal na totalidade da gestão pública;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenvolver e aplicar inovações científico-tecnológicas nos processos de gestão pública;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Planejar, implantar, supervisionar e avalia projetos e programas de políticas públicas voltadas para o desenvolvimento local e regional;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aplicar metodologias inovadoras de gestão, baseadas nos princípios da administração pública, legislação vigente, tecnologias gerenciais, aspectos ambientais e ética profissional;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Planejar e implantar ações vinculadas à prestação de serviços públicos que se relacionam aos setores e segmentos dos processos de gestão;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliar e emitir parecer técnico em sua área de formação."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O tecnólogo em Gestão Pública atuará como um gestor, em empresas públicas e privadas, exercendo as seguintes competências:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Interpretar a legislação e aplicar os princípios da administração pública;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Compreender as principais políticas públicas no Brasil;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenvolver programas e políticas sociais;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliar os impactos econômicos perante a gestão pública;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliar os impactos do processo decisório perante o administrado;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliar a aplicação e impacto das leis orçamentárias;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Promover auditoria em órgãos públicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gerir empresas e órgãos públicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Assessorar agentes públicos e políticos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Utilizar ferramentas de tecnologia de informação na esfera pública;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Propor projetos e ações inovadoras nos órgãos públicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Dialogar com os órgãos e empresas públicas; e"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Assessorar empresas privadas no diálogo e relacionamento com órgãos e empresas públicas."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ATIVIDADES COMPLEMENTARES"
+    },
+    {
+      "tipo": "texto",
+      "html": "Estágio Supervisionado, obrigatório e realizado em três etapas: nos 6º, 7º e 8º periodos, por meio das disciplinas de Estagio Supervisionado I, Estagio Supervisionado II e Estágio Supervisionado III. A partir do Estagio Supervisionado II, o aluno terá contato com a área específica de sua habilitação. A UniAraguaia mantém assinados convênios com empresas públicas e privadas."
+    }
+  ]
+}

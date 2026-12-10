@@ -1,0 +1,138 @@
+{
+  "endereco": "pos/cursos/inteligencia-artificial-com-enfase-em-educacao",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/inteligencia-artificial-com-enfase-em-educacao.php",
+  "area": "Pós-graduação",
+  "titulo": "Inteligência Artificial com Ênfase em Educação",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Coordenadora",
+      "valor": "Profa. Ma. Maíra Tangerino"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$b4f8816rmyl.png",
+      "alt": "UniAraguaia"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas on-line com transmissão ao vivo"
+    },
+    {
+      "tipo": "texto",
+      "html": "Todos os Sábados, das 09h às 12h"
+    },
+    {
+      "tipo": "texto",
+      "html": "Oportunize aos seus alunos uma experiência inovadora com o uso da Inteligência Artificial! O Curso de Especialização em Inteligência Artificial com ênfase em Educação tem como objetivo a formação continuada de profissionais da área educacional, aprofundando o conhecimento sobre as diversas aplicações da IA no processo de ensino-aprendizagem."
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso on-line com duração de <strong>6 meses – 720 horas<br><br> Inscreva-se agora e faça parte da revolução da IA na educação! </strong>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$2k05kzx0ntx.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Condições Especiais com o Consultor"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um(a) consultor(a)",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Porque fazer este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Este curso tem como objetivo central apresentar as diversas possibilidades da Inteligência Artificial na área educacional, com o propósito de capacitar profissionais da educação a usar a IA em diversos contextos, promovendo a inovação e a melhoria do processo de ensino-aprendizagem."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong>Compreensão profunda:</strong> Mergulhe nos fundamentos da IA e suas diversas áreas de aplicação na educação, como Machine Learning, Deep Learning e Processamento de Linguagem Natural (PLN).",
+        "<strong>Habilidade específica:</strong> Aprenda a utilizar ferramentas e técnicas de IA para criar soluções inovadoras e personalizadas para o ensino e aprendizagem, como plataformas de ensino adaptativo, sistemas de tutoria inteligente e ferramentas de análise de aprendizagem.",
+        "<strong>Pensamento crítico:</strong> Analise as implicações éticas e sociais da IA na educação e desenvolva habilidades de pesquisa e pensamento crítico para usar a IA de forma responsável e eficiente.",
+        "<strong>Visão abrangente:</strong> Explore as aplicações da IA em diferentes contextos educacionais e prepare-se para o futuro da educação."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Introdução à Inteligência Artificial na Educação",
+        "Machine Learning para a Educação",
+        "Processamento de Linguagem Natural na Educação",
+        "Ferramentas e Plataformas de IA para a Educação",
+        "Design Thinking e UX para Soluções Educacionais com IA",
+        "Realidade Virtual e Aumentada na Educação",
+        "Dominar os fundamentos da IA e suas áreas de aplicação na educação (Machine Learning, Deep Learning, PLN, etc.).",
+        "Criar soluções inovadoras utilizando ferramentas e técnicas de IA, como plataformas de ensino adaptativo, sistemas de tutoria inteligente e análise de dados educacionais.",
+        "Aplicar a IA em diferentes contextos educacionais, promovendo a personalização do ensino e a melhoria da aprendizagem.",
+        "Desenvolver habilidades de pesquisa e pensamento crítico para usar a IA de forma ética e responsável na educação.",
+        "Integrar a IA com outras tecnologias educacionais, como realidade virtual e aumentada, para criar experiências imersivas e engajadoras."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Com este curso, você estará preparado para:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Transformar a sua prática docente com o uso da IA.",
+        "Criar experiências de aprendizagem inovadoras e personalizadas para seus alunos.",
+        "Liderar a implementação da IA na sua instituição de ensino.",
+        "Contribuir para o futuro da educação na era da Inteligência Artificial."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "Aulas on-line com transmissão ao vivo"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$2k05kzx0ntx.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Condições Especiais com o Consultor"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um(a) consultor(a)",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "texto",
+      "html": "É Professora Mestra em Tecnologias Educacionais Emergentes, Pedagoga, Professora de História, especialista em EAD e Tecnologias Educacionais, Atriz e Modelo Profissional. Pós graduada em Design Instrucional e UX Design, Inteligência Artificial e Machine Learning, fez especialização na Harvard University em Strong Relationships and Interactions. Atualmente, é formadora da Associação Nova Escola e Coordenadora de Projetos na Foreducation Edtech. Atuou como professora e tutora na Uniaraguaia, na Pós Graduação de Educação Infantil, Docência no Ensino Superior e Metodologias Ativas para uma Educação Inovadora, além de exercer a coordenação adjunta da Pós Graduação de Ensino Híbrido. É co autora do livro Educação e Afeto pela editora Literare Books e organizadora do livro Metodologias ativas, tecnologias educacionais e ensino híbrido, além de e graduanda em Jornalismo."
+    }
+  ]
+}

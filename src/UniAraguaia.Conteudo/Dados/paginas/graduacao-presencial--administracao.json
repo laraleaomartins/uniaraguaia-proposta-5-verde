@@ -1,0 +1,180 @@
+{
+  "endereco": "graduacao-presencial/administracao",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/administracao.php",
+  "area": "Graduação presencial",
+  "titulo": "Administração",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Reconhecimento",
+      "valor": "pela Portaria SERES nº 651 de 10/12/2013 - DOU 11/12/2013."
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:ronaldo@uniaraguaia.edu.br\">ronaldo@uniaraguaia.edu.br</a>."
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharel"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial e EaD"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=317"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Bacharelado"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso de Administração da UniAraguaia visa formar administradores capacitados para enfrentar as exigências do mercado de trabalho. O curso fornece conhecimentos sólidos que facilitam a aplicação de tecnologias e contribuem para a tomada de decisão. Além disso, o aluno sai apto para pesquisa, definição de ações estratégicas, bem como o desenvolvimento do caráter científico e crítico frente aos obstáculos da carreira e da ciência."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ALEXANDRE NASCIMENTO PINHEIRO</strong><br> <a href=\"http://lattes.cnpq.br/9694866038308503\">http://lattes.cnpq.br/9694866038308503</a><br><br> <strong> CLÁUDIO FERREIRA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/2432508369320856\">http://lattes.cnpq.br/2432508369320856</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> KARLA KELLEM DE LIMA</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> LUANA MACHADO DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "ADMINISTRAÇÃO DE PRODUÇÃO / (72H)",
+        "ADMINISTRAÇÃO DE PRODUÇÃO / (36H)",
+        "ADMINISTRAÇÃO DE RECURSOS HUMANOS / (72H)",
+        "ADMINISTRAÇÃO DE RECURSOS HUMANOS / (72H)",
+        "ADMINISTRAÇÃO DE RECURSOS MATERIAIS E LOGÍSTICA / (72H)",
+        "ADMINISTRAÇÃO DE SISTEMAS DE INFORMAÇÕES / EaD (36H)",
+        "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA / (72H)",
+        "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA / (72H)",
+        "ADMINISTRAÇÃO MERCADOLÓGICA I (72H)",
+        "ADMINISTRAÇÃO MERCADOLÓGICA II / EaD (72H)",
+        "COMÉRCIO EXTERIOR E OPERAÇÕES ADUANEIRAS / (36H)",
+        "COMPORTAMENTO DO CONSUMIDOR / (36H)",
+        "CONSULTORIA EMPRESARIAL / EaD (36H)",
+        "CONTABILIDADE E ANÁLISE DE CUSTOS / EaD (36H)",
+        "CONTABILIDADE GERAL / (72H)",
+        "CONTABILIDADE GERAL / (72H)",
+        "CONTROLADORIA / (72H)",
+        "DIREITO EMPRESARIAL / EaD (72H)",
+        "DIREITO TRABALHISTA E PREVIDENCIÁRIO / EaD (72H)",
+        "EMPREENDEDORISMO / (72H)",
+        "ESTÁGIO SUPERVISIONADO / (36H)",
+        "ESTÁGIO SUPERVISIONADO / (36H)",
+        "ESTATÍSTICA APLICADA / (72H)",
+        "ÉTICA GERAL E PROFISSIONAL / EaD (36H)",
+        "GESTÃO AMBIENTAL / (36H)",
+        "GESTÃO DA QUALIDADE E PRODUTIVIDADE / (72H)",
+        "INSTITUIÇÕES DE DIREITO / EaD (72H)"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "INTRODUÇÃO A ECONOMIA / EaD (72H)",
+        "JOGOS EMPRESARIAIS / (36H)",
+        "LÍNGUA PORTUGUESA APLICADA / EaD (72H)",
+        "MACROECONOMIA / EaD (36H)",
+        "MATEMÁTICA FINANCEIRA / (72H)",
+        "METODOLOGIA CIENTÍFICA / EaD (36H)",
+        "MÉTODOS QUANTITATIVOS / (72H)",
+        "OPTATIVA I - EaD36",
+        "OPTATIVA II – EaD36",
+        "OPTATIVA III - EaD36",
+        "ORÇAMENTO EMPRESARIAL / (36H)",
+        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS / (72H)",
+        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS / (72H)",
+        "PESQUISA OPERACIONAL / EaD (72H)",
+        "PLANEJAMENTO ESTRATÉGICO / EaD (72H)",
+        "PSICOLOGIA DAS ORGANIZAÇÕES / EaD (36H)",
+        "SOCIOLOGIA / EaD (36H)",
+        "TÉCNICAS DE NEGOCIAÇÃO E DECISÃO / (36H)",
+        "TEORIA DA ADMINISTRAÇÃO / (72H)",
+        "TEORIA DA ADMINISTRAÇÃO / (72H)",
+        "TÓPICOS AVANÇADOS EM ADMINISTRAÇÃO / (36H)",
+        "TRABALHO DE CONCLUSÃO DO CURSO / (36H)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Disciplinas Optativas / EaD"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "EDUCAÇÃO DAS RELAÇÕES ETNICO RACIAIS / EaD (36H)",
+        "ENSINO DE HISTÓRIA E CULTURA AFRO BRASILEIRA E AFRICANA / EaD (72H)",
+        "GESTÃO AMBIENTAL / (36H)",
+        "INGLÊS / EaD (36H)",
+        "INTRODUÇÃO AO AGRONEGÓCIO / (36H)",
+        "LIBRAS / EaD (36H)",
+        "POLÍTICA / EaD (72H)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "POR QUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/nucleo-praticas-profissionais\">Laboratórios integrados</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Trabalho de Conclusão de Curso (TCC) é uma das características fundamentais nos cursos de graduação. No curso de Administração da UniAraguaia ele é realizado na modalidade de Artigo Científico."
+    },
+    {
+      "tipo": "texto",
+      "html": "Conhecimento atualizado das demandas educacionais"
+    },
+    {
+      "tipo": "texto",
+      "html": "Equipe docente com qualidade acadêmica (Mestres e Doutores) e do mundo do trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Estágio Supervisionado, obrigatório e realizado em três etapas: nos 6º, 7º e 8º periodos, por meio das disciplinas de Estagio Supervisionado I, Estagio Supervisionado II e Estágio Supervisionado III. A partir do Estagio Supervisionado II, o aluno terá contato com a área específica de sua habilitação. A UniAraguaia mantém assinados convênios com empresas públicas e privadas."
+    }
+  ]
+}

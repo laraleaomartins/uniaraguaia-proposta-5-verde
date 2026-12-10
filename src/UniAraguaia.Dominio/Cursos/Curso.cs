@@ -18,6 +18,9 @@ public sealed record Curso
     /// <summary>Caminho da imagem do emblema do curso, quando o curso tem um.</summary>
     public string? Emblema { get; init; }
 
+    /// <summary>Endereço da página do curso no site (ex.: graduacao-presencial/odontologia), sem a barra do fim.</summary>
+    public required string Pagina { get; init; }
+
     /// <summary>
     /// Linha curta mostrada no cartão do curso: "Bacharelado · 4 anos".
     /// Quando o curso não informa a titulação, usa o nome da modalidade no lugar.

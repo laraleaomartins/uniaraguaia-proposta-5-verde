@@ -1,0 +1,71 @@
+{
+  "endereco": "portal-uniaraguaia/extensao",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/extensao.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Extensão",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "<a href=\"#\">Pesquisa e Extensão</a>",
+        "Extensão"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 29/04/2025."
+    },
+    {
+      "tipo": "texto",
+      "html": "As políticas de extensão da UniAraguaia são concebidas a partir do respeito e cumprimento da Resolução nº 7 de 18 de dezembro de 2018, que estabelece as Diretrizes para a Extensão na Educação Superior Brasileira. Assim, a UniAraguaia como Instituição de Ensino Superior, engajada na sua missão do desenvolvimento acadêmico, trabalha em prol da indissociabilidade do tripé Ensino-Pesquisa-Extensão. Entende-se, no contexto primordial da extensão no ensino superior, o papel da academia voltado para o desenvolvimento da sociedade. E, para o cumprimento dessa missão, é necessária a interpretação das dinâmicas da sociedade civil, junto aos seus anseios e provisões."
+    },
+    {
+      "tipo": "texto",
+      "html": "São consideradas as seguintes modalidades de atividades extensionistas e que poderão ser executadas pelos cursos de graduação e pós-graduação da UniAraguaia:"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>I.</strong> Programas;<br> <strong>II.</strong> Projetos;<br> <strong>III.</strong> Cursos e oficinas;<br> <strong>IV.</strong> Eventos e<br> <strong>V.</strong> Prestação de serviços (assessorias / consultorias)."
+    },
+    {
+      "tipo": "texto",
+      "html": "As propostas de atividades executoras da Extensão da UniAraguaia irão possuir características voltadas ao suprimento das demandas locais, regionais e nacionais que colaborem na formação humana e social do estudante e na vivência do cotidiano dos problemas advindos tornando-o apto na compreensão do mundo do trabalho. Outrora, as atividades de extensão da UniAraguaia irão ser realizadas de forma a garantir a participação da sociedade e abrir espaço ao conhecimento gerado propiciando melhoria de qualidade de vida para todos os envolvidos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "PROJETOS E CURSOS DE EXTENSÃO 2025"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Interdisciplinares"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "⇒ Animais, Sustentabilidade e Compromisso Social: Juntos pelo Equilíbrio Global",
+        "⇒ Ativa Gyn",
+        "⇒ Dia “D” da Saúde",
+        "⇒ Dia de Campo",
+        "⇒ INCLUI",
+        "⇒ Intervalo de Aula<br>",
+        "⇒ Julgados<br>",
+        "⇒ Mãos que vibram<br>",
+        "⇒ Observatório da Mulher",
+        "⇒ PodCast",
+        "⇒ Sala Verde",
+        "⇒ UniAraguaia na Comunidade",
+        "⇒ UniAraguaia nas Escolas",
+        "⇒ Vôlei na Rua",
+        "⇒ Institutos dos Raros"
+      ]
+    }
+  ]
+}

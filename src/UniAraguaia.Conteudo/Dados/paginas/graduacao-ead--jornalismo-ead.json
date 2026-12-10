@@ -1,0 +1,77 @@
+{
+  "endereco": "graduacao-ead/jornalismo-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/jornalismo-ead.php",
+  "area": "Graduação EaD",
+  "titulo": "Jornalismo",
+  "tipo": "curso",
+  "ficha": [],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=350"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O Curso de Jornalismo EaD da UniAraguaia possui objetivo de formar profissionais jornalistas atuantes no mundo do trabalho e na academia de modo a fortalecer a sociedade por meio do exercício profissional, comprometido com as demandas e questões sociais, com a qualidade da informação; com a justiça, com a ética; com o desenvolvimento sustentável; com as garantias fundamentais do homem e do cidadão e com a democracia, gozando de liberdade para escolher entre as diferentes funções jornalísticas ou ser um pesquisador."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Reconhecimento pela PORTARIA N° 566, DE 15 de outubro de 2024.</strong><br> <strong>E-mail: </strong>gestã<a href=\"mailto:o.ead@uniaraguaia.edu.br\">o.ead@uniaraguaia.edu.br</a><br><br> <strong>Polo:</strong> Unidade Bueno<br> <strong>Titulação:</strong> Bacharel<br> <strong>Duração:</strong> 4 anos - 8 semestres<br> <strong>Carga Horária:</strong> 3.008 horas<br> <strong>Modalidade:</strong> à distância"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"http://lattes.cnpq.br/0728006090054892\">http://lattes.cnpq.br/0728006090054892</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE </strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• AGÊNCIA DE NOTÍCIAS – 72 HORAS<br> • ANTROPOLOGIA E CULTURA BRASILEIRA – 36 HORAS<br> • ASSESSORIA DE COMUNICAÇÃO – 72 HORAS<br> • CIDADANIA E DIREITOS HUMANOS – 36 HORAS<br> • COMUNICAÇÃO E CIBERCULTURA – 72 HORAS<br> • COMUNICAÇÃO, MEIO AMBIENTE E DESENVOLVIMENTO SUSTENTÁVEL – 36 HORAS<br> • ECONOMIA – 36 HORAS<br> • EDIÇÃO DE AUDIOVISUAL – 72 HORAS<br> • EDITORAÇÃO E PRODUÇÃO GRÁFICA – 36 HORAS<br> • ESPANHOL INSTRUMENTAL – 36 HORAS<br> • ESTÁGIO SUPERVISIONADO I – 108 HORAS<br> • ESTÁGIO SUPERVISIONADO II – 108 HORAS<br> • ÉTICA E DIREITO DA COMUNICAÇÃO – 144 HORAS<br> • FILOSOFIA – 36 HORAS<br> • FOTOGRAFIA – 108 HORAS<br> • HISTÓRIA CONTEMPORÂNEA – 36 HORAS<br> • HISTÓRIA DA IMPRENSA – 36 HORAS<br> • INGLÊS INSTRUMENTAL – 36 HORAS <br> • JORNALISMO ESPECIALIZADO – 144 HORAS<br> • JORNALISMO IMPRESSO – 144 HORAS<br> • JORNALISMO VISUAL – 72 HORAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LEITURA CRÍTICA DA COMUNICAÇÃO – 72 HORAS<br> • LÍNGUA PORTUGUESA I – 72 HORAS<br> • LÍNGUA PORTUGUESA II – 72 HORAS<br> • MARKETING DIGITAL – 72 HORAS<br> • MARKETING E EMPREENDEDORISMO – 72 HORAS<br> • PLANEJAMENTO E GESTÃO DA COMUNICAÇÃO INTEGRADA – 72 HORAS<br> • POLÍTICA – 36 HORAS<br> • PRODUÇÃO AUDIOVISUAL – 72 HORAS<br> • PRODUÇÃO RADIOFÔNICA – 72 HORAS<br> • PROJETO DE PESQUISA – 72 HORAS<br> • PSICOLOGIA – 36 HORAS<br> • RADIOJORNALISMO – 72 HORAS<br> • REDAÇÃO JORNALÍSTICA – 72 HORAS<br> • SOCIOLOGIA – 36 HORAS<br> • TELEJORNALISMO – 72 HORAS<br> • TEORIA DA COMUNICAÇÃO – 72 HORAS<br> • TEORIA DA IMAGEM – 36 HORAS<br> • TEORIA E MÉTODO DE PESQUISA EM COMUNICAÇÃO – 72 HORAS<br> • TEORIAS DO JORNALISMO – 72 HORAS<br> • TRABALHO DE CONCLUSÃO DE CURSO – 72 HORAS<br> • WEBJORNALISMO – 72 HORAS"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professores Mestres e doutores atuantes e com vasta experiência no mercado de trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PORQUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Os futuros profissionais terão um perfil humanista, com habilidades críticas e reflexivas; capazes de absorver e desenvolver novas tecnologias, novas práticas jornalísticas, motivando a criatividade, visando à competência na resolução de problemas do campo profissional, considerando seus aspectos políticos, econômicos, sociais e processuais.<br><br> As exigências do século XXI marcado pelos avanços tecnológicos e da ciência e suas influências em várias áreas do conhecimento, inclusive no campo jornalístico, reivindicam cada vez mais uma formação sólida e comprometida com o progresso da sociedade. Nesse contexto, o jornalista ocupa o lugar de promotor do diálogo social em diferentes mídias, sejam as tradicionais ou as novas mídias que permitem a difusão da notícia de forma instantânea, interativa em toda a parte do mundo, onde haja acesso à internet. Para além das mídias tradicionais, agora, é possível atuar como jornalistas em espaços outros, como sites, blogs, redes sociais, abrindo um leque de opções para se empreender nas diferentes áreas de atuação dos profissionais formados em jornalismo. Nesse novo panorama, o curso de Bacharelado em Jornalismo EaD da UniAraguaia pode exercer papel fundamental na expansão do campo jornalístico, formando profissionais autônomos, empreendedores e visionários, comprometidos com o desenvolvimento social e da humanidade."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Estágio Supervisionado, obrigatório é realizado em duas etapas: nos 6º e 7º períodos, por meio das disciplinas de Estagio Supervisionado I e Estágio Supervisionado II o estudante colocará em prática todo conhecimento adquirido no decorrer do curso. A UniAraguaia mantém assinados convênios com empresas públicas e privadas."
+    }
+  ]
+}

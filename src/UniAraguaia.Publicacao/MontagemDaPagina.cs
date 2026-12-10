@@ -13,4 +13,13 @@ public static class MontagemDaPagina
 
         return new PaginaInicialViewModel(new RepositorioDeConteudo(leitor), catalogo);
     }
+
+    public static IReadOnlyList<PaginaInternaViewModel> CriarPaginasInternas()
+    {
+        var leitor = LeitorDeJson.DaPastaDoPrograma();
+        var conteudo = new RepositorioDeConteudo(leitor);
+        var paginas = new RepositorioDePaginas(leitor).ListarPaginas();
+
+        return paginas.Select(pagina => new PaginaInternaViewModel(pagina, paginas, conteudo)).ToList();
+    }
 }

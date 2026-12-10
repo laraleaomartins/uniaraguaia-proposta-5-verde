@@ -12,7 +12,7 @@ public sealed class CatalogoDeCursosViewModel
         var cursos = repositorio.ListarCursos();
 
         Cursos = cursos
-            .Select((curso, posicao) => new CursoNoCatalogo(posicao, curso, ModalidadeDo(curso, modalidades)))
+            .Select(curso => new CursoNoCatalogo(curso, ModalidadeDo(curso, modalidades)))
             .ToList();
 
         Modalidades = modalidades

@@ -1,0 +1,142 @@
+{
+  "endereco": "pos/cursos/pos-graduacao-direito-agrario-e-agronegocio",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/pos-graduacao-direito-agrario-e-agronegocio.php",
+  "area": "Pós-graduação",
+  "titulo": "Direito Agrário e Agronegócio",
+  "tipo": "curso",
+  "ficha": [],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "ON-LINE E AO VIVO"
+    },
+    {
+      "tipo": "texto",
+      "html": "● Aulas on-line e ao vivo, aos sábados, das 9h às 12h, com aulas gravadas no AVA;<br> ● Carga horária: 430 horas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Especialização para profissionais do Direito e das ciências agrárias que atuam ou querem atuar no agronegócio. O curso cobre contratos, garantias, crédito e financiamento rural, sucessão e governança, questões ambientais, trabalhistas e notariais e solução de conflitos no campo, sempre ligando a legislação atualizada à prática do setor. Todas as aulas ficam gravadas e há tutoria semanal ao vivo para tirar dúvidas."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><strong>Duração:</strong> 6 meses, totalizando 430 horas</strong>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 1. Teoria geral do direito agrário e do agronegócio;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 2. Biotecnologia, propriedade agroindustrial e direito empresarial no agro;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 3. Cadeias produtivas, comercialização e economia agrícola;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 4. Direitos reais e garantias no agronegócio;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 5. Responsabilidade, fiscalização administrativa e crimes ambientais;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 6. Solução de conflitos, arbitragem e contencioso agro;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 7. Mercado de capitais agropecuário: investimento e financiamento;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 8. Contratos do agronegócio;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 9. Governança e sucessão no agronegócio;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 10. Direito notarial e registral aplicado ao agronegócio;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 11. Relações de trabalho no campo e compliance agrícola;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 12. Metodologia do ensino superior;"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas aos sábados - 09h00min às 12h00min"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas on-line e ao vivo"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=5562991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Informações complementares:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Público: advogados, bacharéis em Direito, engenheiros agrônomos, agrícolas e florestais, gestores ambientais, biólogos e profissionais das ciências agrárias."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Coordenação: Profa. Ma. Ana Carolina de Morais Garcia, mestra em Direito Agrário pela UFG."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Previsão de início: 27/03/2027"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Contato: (62) 3923-5400"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas aos sábados - 09h00min às 12h00min"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas on-line e ao vivo"
+    }
+  ]
+}

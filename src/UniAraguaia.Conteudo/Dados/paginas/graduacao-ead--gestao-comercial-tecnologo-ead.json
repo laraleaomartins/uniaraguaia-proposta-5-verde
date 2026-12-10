@@ -1,0 +1,169 @@
+{
+  "endereco": "graduacao-ead/gestao-comercial-tecnologo-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/gestao-comercial-tecnologo-ead.php",
+  "area": "Graduação EaD",
+  "titulo": "Gestão Comercial",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Reconhecimento",
+      "valor": "PORTARIA Nº 03, DE 18 DE JANEIRO DE 2021"
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "gestã<a href=\"mailto:o.ead@uniaraguaia.edu.br\">o.ead@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "Tecnólogo"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "2 anos - 4 semestres"
+    },
+    {
+      "rotulo": "Carga Horária",
+      "valor": "1.724 horas"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "a Distância"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=383"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Tecnólogo"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso de graduação Superior de Tecnologia em Gestão Comercial tem por objetivo desenvolver conhecimentos e habilidades na área comercial, proporcionando o aperfeiçoamento de técnicas e ferramentas de gestão e vendas, para o atacado, varejo e representação comercial. Prestar consultoria na área comercial no gerenciamento e formação de equipes de vendas e departamentos comerciais, organização e funcionamento organizacional, além de formar gestores comerciais capazes de promover a competitividade no mercado."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ALEXANDRE NASCIMENTO PINHEIRO</strong><br> <a href=\"http://lattes.cnpq.br/9694866038308503\">http://lattes.cnpq.br/9694866038308503</a><br><br> <strong> CLÁUDIO FERREIRA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/2432508369320856\">http://lattes.cnpq.br/2432508369320856</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> LUANA MACHADO DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• COMÉRCIO EXTERIOR E OPERAÇÕES ADUANEIRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE DE CUSTOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE GERAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO E GESTÃO AMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EMPREENDEDORISMO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GESTÃO DE MARCA – BRANDING"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO A ECONOMIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• OPTATIVA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PSICOLOGIA ORGANIZACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TÉCNICAS DE NEGOCIAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEORIA DA ADMINISTRAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES"
+    },
+    {
+      "tipo": "texto",
+      "html": "DISCIPLINAS OPTATIVAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO DAS RELAÇÕES ÉTNICOS RACIAIS PARA O ENSINO DE HISTÓRIA E CULTURA AFROBRASILEIRA AFRICANA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LIBRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• MERCADO FINANCEIRO E DE CAPITAIS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO AO AGRONEGÓCIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO AMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professores Mestres e Doutores atuantes e com vasta experiência no mercado de trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO EGRESSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "I - Articular e decidir sobre as vendas em negócios diversos;<br><br> II - Realizar estudos de viabilidade econômica, financeira e tributária;<br><br> III - Elaborar análises comerciais considerando as demandas e oportunidades do mercado;<br><br> IV - Planejar pesquisas de mercado;<br><br> V - Desenvolver relacionamentos pós-vendas com clientes. Gerencia sistemas de informações comerciais.<br><br> VI - Definir métodos de formação de preços, considerando aspectos tributários, de custos, da concorrência e do valor para o cliente.<br><br> VII - Gerenciar a área comercial de uma organização.<br><br> VIII - Avaliar e emitir parecer técnico em sua área de formação.<br><br> IX– Orientar suas ações e atitudes em princípios éticos, respeitando a pluralidade de ideias, crenças, raças, gênero.<br><br> X - Demonstrar espírito empreendedor e visão sistêmica, identificando oportunidades de mercado."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PORQUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Para contribuir com a formação do Gestor Comercial qualificados no processo de desenvolvimento à compreensão adequada da conjuntura Nacional e Internacional, antecedidos com os temas emergentes; desenvolver uma nova concepção do Gestor Comercial, sintonizado com as políticas econômicas e culturais, atuando como profissionais competentes para tomada de decisões, no momento certo e no meio em que vive; relacionar a formação técnica e científica do acadêmico à realidade das organizações mundial, nacional e regional; promover a formação de líderes e de empreendedores dentro de uma abordagem organizacional, capacitando-os a atuar em equipes interdisciplinares e discutir e promover a compreensão da educação continuada, ampliando e aperfeiçoando cada vez mais as atividades do Gestor Comercial."
+    }
+  ]
+}

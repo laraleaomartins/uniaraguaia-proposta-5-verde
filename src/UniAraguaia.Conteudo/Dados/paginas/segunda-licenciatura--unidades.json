@@ -1,0 +1,32 @@
+{
+  "endereco": "segunda-licenciatura/unidades",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/segunda-licenciatura/unidades.php",
+  "area": "Segunda licenciatura",
+  "titulo": "Unidades",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "Unidades"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno - Goiânia-GO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Av. T-10, nº 1047, St. Bueno, Goiânia-GO<br>(62) 3923-5400"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"graduacao-ead/polos/\">Para visualizar todos os nossos <strong>polos</strong>, clique <strong>aqui</strong>!</a>"
+    }
+  ]
+}

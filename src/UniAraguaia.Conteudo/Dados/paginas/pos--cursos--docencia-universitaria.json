@@ -1,0 +1,138 @@
+{
+  "endereco": "pos/cursos/docencia-universitaria",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/docencia-universitaria.php",
+  "area": "Pós-graduação",
+  "titulo": "Docência Universitária",
+  "tipo": "curso",
+  "ficha": [],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "ON-LINE E AO VIVO"
+    },
+    {
+      "tipo": "texto",
+      "html": "● <strong>Modalidade: Híbrida:</strong> aulas presenciais aos sábados (quinzenal), das 8h10 às 16h50, e disciplinas EAD intercaladas;<br> ● Carga horária: 720 horas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Especialização para graduados que querem dar aula no ensino superior ou aprimorar a prática como professores universitários. O curso trabalha didática, metodologias, avaliação, currículo, legislação e o uso de tecnologias digitais e inteligência artificial em sala de aula, com estágio supervisionado em cursos de graduação da própria UniAraguaia e professores mestres e doutores."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><strong>Duração:</strong> 12 meses + até 3 meses de TCC, totalizando 720 horas</strong>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 1. Fundamentos da docência universitária;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 2. Aprendizagem e desenvolvimento humano;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 3. Ensino superior brasileiro: organização e legislação;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 4. Didática e docência no ensino superior;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 5. Currículo, conhecimento e formação universitária;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 6. Metodologia do ensino superior;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 7. Tecnologias digitais, inteligência artificial e prática pedagógica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 8. Processos de avaliação na educação superior;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 9. Direitos humanos, diversidade e políticas públicas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 10. Pesquisa e produção acadêmica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 11. Estágio supervisionado em docência universitária;"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas presenciais aos sábados (quinzenal), das 8h10 às 16h50, e disciplinas EAD intercaladas"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas on-line e ao vivo"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=5562991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Informações complementares:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Público: graduados em licenciatura, bacharelado ou tecnólogo"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Coordenação: Profa. Dra. Ester Alves Lopes Mendes, pedagoga, doutora e mestre em Educação pela UFG"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Previsão de início: 27/03/2027"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Contato: (62) 3923-5400"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas presenciais aos sábados (quinzenal), das 8h10 às 16h50, e disciplinas EAD intercaladas"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas on-line e ao vivo"
+    }
+  ]
+}

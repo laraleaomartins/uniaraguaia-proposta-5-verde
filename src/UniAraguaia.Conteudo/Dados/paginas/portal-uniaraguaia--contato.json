@@ -1,0 +1,82 @@
+{
+  "endereco": "portal-uniaraguaia/contato",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/contato.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "CONTATO",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/img/about-thumb.jpg",
+      "alt": "thumb"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.faculdadearaguaia.edu.br/imgs/uniaraguia-vestibular-online.jpg",
+      "alt": "Vestibular Online",
+      "link": "portal-uniaraguaia/processo-seletivo/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.faculdadearaguaia.edu.br/images/pg-inicial/2018-vaga-pessoa-com-deficiencia.png",
+      "alt": "Vagas para Pessoa com Deficiência - UniAraguaia"
+    },
+    {
+      "tipo": "formulario",
+      "acao": "",
+      "metodo": "post",
+      "id": "",
+      "campos": [
+        {
+          "nome": "enviard",
+          "id": "",
+          "tipo": "hidden",
+          "rotulo": "",
+          "placeholder": "",
+          "obrigatorio": false,
+          "valor": "ok"
+        },
+        {
+          "nome": "nomed",
+          "id": "named",
+          "tipo": "text",
+          "rotulo": "",
+          "placeholder": "Seu nome: *",
+          "obrigatorio": true,
+          "valor": ""
+        },
+        {
+          "nome": "foned",
+          "id": "foned",
+          "tipo": "fone",
+          "rotulo": "",
+          "placeholder": "Fone: *",
+          "obrigatorio": true,
+          "valor": ""
+        },
+        {
+          "nome": "emaild",
+          "id": "emaild",
+          "tipo": "email",
+          "rotulo": "",
+          "placeholder": "E-mail: *",
+          "obrigatorio": true,
+          "valor": ""
+        },
+        {
+          "nome": "captchad",
+          "id": "",
+          "tipo": "text",
+          "rotulo": "",
+          "placeholder": "Digite o Código:",
+          "obrigatorio": true,
+          "valor": ""
+        }
+      ],
+      "textos": [],
+      "envio": "Enviar"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "endereco": "graduacao-semi-presencial/letras-ingles-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/letras-ingles-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Letras – Inglês",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos – 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "licenciatura"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=363"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "LETRAS - INGLÊS"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso tem o objetivo de proporcionar ao acadêmico domínio do uso da língua inglesa, em termos de sua estrutura, funcionamento e manifestações culturais, além de ter consciência das variedades linguísticas e culturais."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ÉRICA SANDOVAL GARCÊZ - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/4844949689984017\">https://lattes.cnpq.br/4844949689984017</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"https://lattes.cnpq.br/0728006090054892\">https://lattes.cnpq.br/0728006090054892</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LORENA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/0147640501096692\">http://lattes.cnpq.br/0147640501096692</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE</strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES"
+    },
+    {
+      "tipo": "texto",
+      "html": "• DIDÁTICA FUNDAMENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO AMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO EM DIREITOS HUMANOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ENSINO E APRENDIZAGEM DE LÍNGUAS E CONTEXTOS DIGITAIS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTUDO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E INDÍGENA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTUDOS LINGUÍSTICOS I: FONÉTICA E FONOLOGIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTUDOS LINGUÍSTICOS II: SOCIOLINGUÍSTICA E ETNOLINGUÍSTICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTUDOS LINGUÍSTICOS III: ANÁLISE DO DISCURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ÉTICA NA PRÁTICA PROFISSIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FILOSOFIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS - LIBRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA E CULTURAS DE LÍNGUA INGLESA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO ÀS TÉCNICAS DE TRADUÇÃO (INGLÊS INSTRUMENTAL)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA INGLESA I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA INGLESA II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA INGLESA III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA INGLESA IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA INGLESA V"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LINGUA PORTUGUESA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA PORTUGUESA APLICADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LITERATURA ANGLO-AMERICANA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PESQUISA EDUCACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PESQUISAS E ESTUDOS NA ÁREA DE LÍNGUA E LITERATURA INGLESA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICAS DE LEITURA E ESCRITA NA EDUCAÇÃO BÁSICA I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PRÁTICAS DE LEITURA E ESCRITA NA EDUCAÇÃO BÁSICA II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PSICOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• SOCIOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TCC"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEORIA E CRÍTICA LITERÁRIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TRABALHO DE CONCLUSÃO DE CURSO I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TRABALHO DE CONCLUSÃO DE CURSO II"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "No que se refere à condução de suas ações profissionais, a UniAraguaia busca a formação do Licenciado em Letras-Inglês para:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• atuar no ensino da língua inglesa com a aplicação dos Estudos Linguísticos e Literários;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• utilizar metodologias pedagógicas para atuarem em sala de aula a respeito dos conhecimentos sobre língua adquiridos, de modo interdisciplinar, contextualizado e levando em consideração novos processos de comunicação por meio do uso das tecnologias digitais;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• desenvolver metodologias pedagógicas inovadoras que possibilitem a seus futuros alunos uma formação crítica sobre os conhecimentos da língua inglesa, da literatura e das mais diversas manifestações da linguagem no mundo moderno."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O profissional egresso do Curso de Letras-Inglês Licenciatura da UniAraguaia estará habilitado a:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• atuar na área da docência em escolas de ensino fundamental e médio no ensino de Língua Inglesa;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• em cursos preparatórios para concursos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• em escolas de idiomas, com aulas de língua inglesa;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• bem como em faculdades/universidades, com a pós-graduação lato/stricto sensu."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Trabalho de Conclusão de Curso (TCC), componente obrigatório na Matriz Curricular, definido pelas Diretrizes Curriculares do Curso e de formação de professores, com carga horária distribuída entre orientações, pesquisas e produções acadêmicas, para o desenvolvimento de pesquisa científica voltada para a área da educação com temas desenvolvidos em torno de Estudos Linguísticos ou Literários."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Estágio Supervisionado é componente obrigatório na matriz curricular e tem carga horária de 400 horas, cujo projeto está fundamentado na Lei de Estágio nº 11.788, de 25 de setembro de 2008, e Resolução nº 2, de 1º de julho de 2015. Desse modo, serão desenvolvidas ações para a formação de professores para atendimento, prioritariamente, às escolas públicas municipais e estaduais. Os alunos farão estágio no campo dos anos finais do Ensino Fundamental, do Ensino Médio e em espaços não escolares, sendo supervisionados por professores orientadores do curso."
+    }
+  ]
+}

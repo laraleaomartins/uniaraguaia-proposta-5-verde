@@ -1,0 +1,78 @@
+{
+  "endereco": "pos",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/",
+  "area": "Pós-graduação",
+  "titulo": "Pós-Graduação",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/slider/UniAraguaia-Pos-Graduacao-Presencial-2023-B-.jpg",
+      "alt": "UniAraguaia - Pós-Graduação - Presencial",
+      "link": "https://wa.me/5562991308095"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/slider/UniAraguaia-Pos-Graduacao-Online-2023-B-.jpg",
+      "alt": "UniAraguaia - Pós-Graduação - Curso Digital - Online e ao Vivo",
+      "link": "https://wa.me/5562991308095"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/slider/UniAraguaia-QR-CODE-e-MEC-B2-.jpg",
+      "alt": "UNIARAGUAIA - e-MEC",
+      "link": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/MTY2Mw=="
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "PÓS-GRADUAÇÃO ON-LINE E AO VIVO"
+        ],
+        [
+          "<a href=\"pos/cursos/pos-graduacao-direito-agrario-e-agronegocio/\"><strong>» Direito Agrário e Agronegócio</strong></a>"
+        ],
+        [
+          "<a href=\"pos/cursos/pos-graduacao-engenharia-de-seguranca-do-trabalho/\"><strong>» Engenharia de Segurança do Trabalho</strong></a>"
+        ],
+        [
+          "<a href=\"pos/cursos/inteligencia-artificial-com-enfase-em-educacao/\"><strong>» Inteligência Artificial com Ênfase em Educação</strong></a>"
+        ],
+        [
+          "<a href=\"pos/cursos/mba-marketing-digital-e-neurociencia-do-consumo/\"><strong>» MBA Marketing Digital e Neurociência do Consumo</strong></a><br>"
+        ],
+        [
+          "<a href=\"pos/cursos/neuropsicopedagogia/\"><strong>» Neuropsicopedagogia</strong></a><br>"
+        ]
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "PÓS-GRADUAÇÃO PRESENCIAL"
+        ],
+        [
+          "<a href=\"pos/cursos/docencia-universitaria/\"><strong>» Docência Universitária</strong></a>"
+        ],
+        [
+          "<a href=\"pos/cursos/pos-educacao-fisiologia-do-exercicio-aplicada-a-grupos-especiais-e-a-promocao-da-saude/\"><strong>» Fisiologia do Exercício Aplicada a Grupos Especiais e à Promoção da Saúde</strong></a>"
+        ],
+        [
+          "<a href=\"pos/cursos/mba-gestao-estrategica-comercial-e-contabil/\"><strong>» MBA Gestão Estratégica Comercial e Contábil</strong></a>"
+        ],
+        [
+          "<a href=\"pos/cursos/mba-gestao-de-recursos-humanos-departamento-pessoal-e-relacoes-trabalhistas/\"><strong>» MBA Gestão de Recursos Humanos, Departamento Pessoal e Relações Trabalhistas</strong></a>"
+        ],
+        [
+          "<a href=\"pos/cursos/neuropsicologia-e-avaliacao-psicologica/\"><strong>» Neuropsicologia e Avaliação Psicológica</strong></a>"
+        ],
+        [
+          "<a href=\"pos/cursos/psicopedagogia-institucional-e-clinica/\"><strong>» Psicopedagogia - Institucional e Clínica</strong></a>"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "endereco": "portal-uniaraguaia/biblioteca-carmo-bernardes",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-carmo-bernardes.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca Carmo Bernardes",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/img/files/carmo-bernardes.jpg",
+      "alt": "Carmo Bernardes"
+    },
+    {
+      "tipo": "texto",
+      "html": "A Biblioteca Carmo Bernardes foi criada em 2001, em homenagem ao escritor Carmo Bernardes da Costa. Nascido em 1915, foi árduo defensor do cerrado e membro da Academia Goiana de Letras. Sua autenticidade é evidente e amplamente reconhecida pela crítica nacional: suas narrativas trafegam do conto ao romance, da crônica à memória, como um verdadeiro mestre do Regionalismo brasileiro."
+    },
+    {
+      "tipo": "texto",
+      "html": "A Biblioteca Carmo Bernardes mantém espaços físicos para atender aos estudantes tanto na unidade do Centro quanto na do Bueno. Para o conforto dos alunos, os estudos individuais são situados em campos diferentes dos estudos em grupo."
+    },
+    {
+      "tipo": "texto",
+      "html": "Atualmente, conta com mais de 32.000 mil volumes registrados no acervo, entre livros, mídias e periódicos, que se encontram ordenados por assuntos de acordo com a Classificação Decimal Universal (CDU) e inseridos em software específico, facilitando a busca dos usuários."
+    },
+    {
+      "tipo": "texto",
+      "html": "O acervo é semiaberto, existem terminais de consulta e reserva online disponíveis ao usuário e livre acesso às estantes, possibilitando qualidade e rapidez no atendimento."
+    },
+    {
+      "tipo": "texto",
+      "html": "A Biblioteca da UniAraguaia tem uma política de aquisição de obras e atualização permanente, contando com sugestões do corpo docente, discente, funcionários e comunidade."
+    },
+    {
+      "tipo": "texto",
+      "html": "O treinamento de alunos para a correta utilização dos produtos e serviços da Biblioteca, realizado todo semestre, pode ser agendado com os professores, para suas respectivas turmas, em horários de aula ou individualmente."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Bibliotecário Responsável:"
+    },
+    {
+      "tipo": "texto",
+      "html": "Vinicius Brito Vasconcelos - CRB/3674"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "O horário de funcionamento:"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Unidade Bueno:"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Biblioteca Setorial Carmo Bernardes</strong><br> De segunda a sexta, das 07:30h às 22:00h.<br> Sábado das 08:00h às 12:00h.<br> E-Mail: <a href=\"mailto:biblioteca@uniaraguaia.edu.br\">biblioteca@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\"> BIBLIOTECA CARMO BERNARDES</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-biologicas/\"> PERIÓDICOS - CIÊNCIAS BIOLÓGICAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-contabeis-ead/\"> PERIÓDICOS - CIÊNCIAS CONTÁBEIS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-design-de-moda/\"> PERIÓDICOS - DESIGN DE MODA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-engenharia-ambiental-e-sanitaria/\"> PERIÓDICOS - ENGENHARIA AMBIENTAL E SANITÁRIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-fisioterapia/\"> PERIÓDICOS - FISIOTERAPIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-geografia/\"> PERIÓDICOS - GEOGRAFIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-comercial/\"> PERIÓDICOS - GESTÃO COMERCIAL</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-publica/\"> PERIÓDICOS - GESTÃO PÚBLICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-jornalismo/\"> PERIÓDICOS - JORNALISMO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-letras/\"> PERIÓDICOS - LETRAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-marketing-ead/\"> PERIÓDICOS - MARKETING</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-matematica/\"> PERIÓDICOS - MATEMÁTICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-nutricao/\"> PERIÓDICOS - NUTRIÇÃO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-pedagogia/\"> PERIÓDICOS - PEDAGOGIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-publicidade-e-propaganda/\"> PERIÓDICOS - PUBLICIDADE E PROPAGANDA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-periodicos-online-bueno/\"> PERIÓDICOS ONLINE BUENO</a>"
+        ],
+        [
+          "",
+          "<a href=\"https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-sitesimportantes\"> SITES IMPORTANTES</a>"
+        ]
+      ]
+    }
+  ]
+}

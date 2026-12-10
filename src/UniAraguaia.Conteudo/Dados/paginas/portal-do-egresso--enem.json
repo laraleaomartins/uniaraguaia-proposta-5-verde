@@ -1,0 +1,35 @@
+{
+  "endereco": "portal-do-egresso/enem",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-do-egresso/enem.php",
+  "area": "Portal do Egresso",
+  "titulo": "Enem",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Para ingresso no Centro Universitário Araguaia – UniAraguaia, utilizando a nota do ENEM, o(a) interessado(a) deverá dirigir-se diretamente à um Polo de Apoio Presencial ou Unidade Acadêmica, portando os seguintes documentos:"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Nota do Enem impressa pelo site do Participante (https://enem.inep.gov.br/participante/#!/)<br> - Foto 3x4;<br> - Cópia e original do Registro Geral de Identificação (RG);<br> - Cópia e original do Cadastro de Pessoa Física (CPF);<br> - Cópia e original da Certidão de Nascimento;<br> - Cópia e original da Certidão de Dispensa Militar (sexo masculino);<br> - Cópia e original do Certificado e Histórico do Ensino Médio;<br> - Cópia e original de Comprovante de Endereço;<br> - Cópia e original do Título de Eleitor;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Para efetivação da matrícula, utilizando a nota do ENEM, deverão ser respeitados os seguintes critérios:"
+    },
+    {
+      "tipo": "texto",
+      "html": "- A nota deverá ser de 2019 ou anos posteriores;<br> - A nota deverá ser igual ou superior a 450 pontos;<br> - O(a) interessado(a) não poderá ter zerado a redação."
+    },
+    {
+      "tipo": "texto",
+      "html": "Dúvidas e maiores informações sobre o ingresso no Centro Universitário Araguaia – UniAraguaia:"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"mailto:atendimento@uniaraguaia.edu.br\">atendimento@uniaraguaia.edu.br</a><br><br> <a href=\"mailto:vestibulares@uniaraguaia.edu.br\">vestibulares@uniaraguaia.edu.br</a><br><br> <a href=\"https://enem.inep.gov.br/\">Exame Nacional do Ensino Médio - ENEM - GOV.BR</a>"
+    }
+  ]
+}

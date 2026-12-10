@@ -1,0 +1,273 @@
+{
+  "endereco": "graduacao-ead/gestao-de-agronegocios-tecnologo-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/gestao-de-agronegocios-tecnologo-ead.php",
+  "area": "Graduação EaD",
+  "titulo": "Gestão de Agronegócios",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Titulação",
+      "valor": "tecnólogo"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "noturno (18h30h às 22h)"
+    },
+    {
+      "rotulo": "Carga horária",
+      "valor": "2.596"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "2 anos - 4 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "a Distância"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=362"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Gestão de Agronegócios da UniAraguaia está voltado para formar profissionais aptos a desenvolverem tarefas de cunho administrativo e de gestão em empresas da área da agricultura e pecuária. Ele observa, planeja, desenvolve e põe em prática estratégias que aumentem o lucro do negócio, desde o seu plantio até a comercialização. O curso de Gestão de Agronegócios tem o objetivo de melhorar a qualidade de vida da sociedade pelo fortalecimento do agronegócio brasileiro, formando profissionais comprometidos com a valorização dos recursos naturais, com a dignidade da pessoa humana, com a valorização da agricultura, com a perpetuação da produção agrícola, com o cooperativismo e com o desenvolvimento sustentável."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ALEXANDRE NASCIMENTO PINHEIRO</strong><br> <a href=\"http://lattes.cnpq.br/9694866038308503\">http://lattes.cnpq.br/9694866038308503</a><br><br> <strong> CLÁUDIO FERREIRA DA SILVA</strong><br> <a href=\"http://lattes.cnpq.br/2432508369320856\">http://lattes.cnpq.br/2432508369320856</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> LUANA MACHADO DOS SANTOS</strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> TAREK CHAHER KALAOUN</strong><br> <a href=\"http://lattes.cnpq.br/2015809986667933\">http://lattes.cnpq.br/2015809986667933</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Administração da Produção"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Administração Mercadológica"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Agricultura Familiar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Antropologia e Cultura"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cadeias Produtivas I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cadeias Produtivas II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Comercialização Agrícola"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Contabilidade de Custos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cooperativismo"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenvolvimento Sustentável e Agronegócio"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Economia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Empreendedorismo"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Estatística"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gerenciamento de Tisco"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão Aplicada ao Agronegócio"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão da Qualidade e Produtividade"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão de Arranjos Produtivos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão de Recursos Humanos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão de Recursos Naturais e Agroecologia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão e Elaboração de Projetos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão Financeira"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Inglês Instrumental"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Introdução ao Agronegócio"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Legislação Aplicada ao Agronegócio"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Língua Portuguesa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Logística e Administração de Materiais"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Matemática Financeira"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Mercado Internacional"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Optativa I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Optativa II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Optativa III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Planejamento Estratégico"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Política Agrícola"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Produção de Commodities"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Turismo Rural"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Tecnólogo em Gestão de Agronegócios da UniAraguaia será o profissional que viabilizará soluções tecnológicas competitivas para o desenvolvimento de negócios na agropecuária a partir do domínio dos processos de gestão e das cadeias produtivas do setor; realizará o estudo e prospecção de novos mercados, análise de viabilidade econômica, identificação de alternativas de captação de recursos, beneficiamento, logística e comercialização são atividades gerenciadas por este profissional."
+    },
+    {
+      "tipo": "texto",
+      "html": "Este profissional terá uma orientação com ênfase no gerenciamento das cadeias produtivas, elaboração de projetos e programas relacionados às cadeias produtivas locais/regionais (estaduais e/ou nacionais), destacando, de forma específica, os aspectos relacionados aos insumos, processo produtivo, gestão inovadora, estratégias empreendedoras e distribuição ou comercialização de produtos agropecuários, respeitando uma visão gerencial profissional e sistêmica do agronegócio."
+    },
+    {
+      "tipo": "texto",
+      "html": "Os egressos poderão, também, participar nas pesquisas tecnológicas visando o aumento da competitividade das cadeias produtivas e, com isso, reforçando o acréscimo de valor nos produtos e processos produtivos, além de contribuir para o desenvolvimento local, regional e nacional. O Egresso do CST em Gestão de Agronegócios se configurará num profissional com competências, habilidades e atitudes que procuram viabilizar e/ou buscar caminhos, estratégias e soluções tecnológicas, inovadoras e institucionais que reforçam a competitividade e gestão eficiente nas cadeias produtivas do agronegócio na economia. Por este motivo, o CST em Gestão de Agronegócios pretende formar profissionais com o seguinte perfil:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Planejar, projetar e executar empreendimentos voltados para o agronegócio."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Projetar mercados estratégicos para o agronegócio."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Analisar indicadores de mercado."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aferir o desempenho da produção no agronegócio."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Analisar e controla custos de produção do agronegócio."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Caracterizar e interpretar as diversas cadeias produtivas do agronegócio."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Planejar e executar a implantação de arranjos produtivos locais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gerenciar empresas/propriedades rurais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliar e emitir parecer técnico em sua área de formação."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ter formação humanística, voltada para a educação ambiental, educação em direitos humanos e educação das relações étnico-raciais e ensino de história e cultura afro-brasileira, africana e indígena."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Estágio Supervisionado, obrigatório e realizado em três etapas: nos 6º, 7º e 8º periodos, por meio das disciplinas de Estagio Supervisionado I, Estagio Supervisionado II e Estágio Supervisionado III. A partir do Estagio Supervisionado II, o aluno terá contato com a área específica de sua habilitação. A UniAraguaia mantém assinados convênios com empresas públicas e privadas."
+    }
+  ]
+}

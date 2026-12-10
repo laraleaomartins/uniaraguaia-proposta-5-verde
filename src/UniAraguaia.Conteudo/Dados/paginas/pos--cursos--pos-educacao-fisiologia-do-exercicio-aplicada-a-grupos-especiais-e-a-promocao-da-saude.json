@@ -1,0 +1,122 @@
+{
+  "endereco": "pos/cursos/pos-educacao-fisiologia-do-exercicio-aplicada-a-grupos-especiais-e-a-promocao-da-saude",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/pos-educacao-fisiologia-do-exercicio-aplicada-a-grupos-especiais-e-a-promocao-da-saude.php",
+  "area": "Pós-graduação",
+  "titulo": "Fisiologia do Exercício Aplicada a Grupos Especiais e à Promoção da Saúde",
+  "tipo": "curso",
+  "ficha": [],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Presencial"
+    },
+    {
+      "tipo": "texto",
+      "html": "aulas presenciais quinzenais, aos sábados, das 08h10 às 16h50."
+    },
+    {
+      "tipo": "texto",
+      "html": "A atuação do profissional de Educação Física e profissionais da área da saúde é caracterizada pelo dinamismo em diversas áreas ligadas ao desenvolvimento e aperfeiçoamento humano. Assim, a especialização em Fisiologia do Exercício Aplicada a Grupos Especiais e à Promoção da Saúde, por meio do conhecimento aprofundado sobre as respostas do organismo humano em situações de estresse físico e ambiental, capacitará seu corpo discente em suas propostas de intervenção, com tomadas de decisões mais efetivas, sejam elas relacionadas ao treinamento, como também em situações em que o exercício é necessário como parte de um programa de reabilitação funcional e física. O curso visa fomentar embasamento teórico e prático, necessários para capacitar o especialista na utilização do conhecimento adquirido, em situações que exijam a sua aplicação efetiva, aprimorando a qualidade do serviço oferecido por esse profissional."
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso com duração de <strong>12 meses - 478 horas</strong>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$yoqq49z29i.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Condições Especiais com o Consultor"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um(a) consultor(a)",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso propiciará experiências teóricas e práticas, para capacitar o especialista em Fisiologia do Exercício Aplicada a Grupos Especiais e Promoção da Saúde, a realizar e interpretar avaliações funcionais e clínicas, que permitam otimizar a prescrição de exercícios nas mais diversas condições e faixas etárias ou condições de saúde, assim como estimular o profissional da Educação Física e áreas afins, ao ensino continuado para promover um melhor padrão de qualidade no seu cotidiano e na gestão de sua carreira, tanto no nível acadêmico, quanto clínico, na aptidão e performance humana."
+    },
+    {
+      "tipo": "texto",
+      "html": "O egresso da especialização em Fisiologia do Exercício Aplicada a Grupos Especiais e à Promoção da Saúde está apto a atuar como orientador de atividades físicas com atenção adequada às necessidades dos grupos especiais. As características biopsicossociais e as especificidades dos pacientes são a prioridade destes profissionais, que podem atender individualmente ou grupos de pessoas."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Para quem é este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso de pós-graduação em Fisiologia do Exercício Aplicada Grupos Especiais e à Promoção da Saúde é voltado para profissionais graduados em Educação Física e outros profissionais interessados na área da saúde, atividade física e performance humana."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Por que fazer este curso?"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Capacitar profissionais de Educação Física e de diferentes áreas da saúde, na utilização do conhecimento sobre o exercício físico, como ferramenta de prevenção e tratamento de doenças, promoção da saúde e melhora da qualidade de vida, seja na prática cotidiana, ou na reabilitação.",
+        "Propiciar ao profissional conhecimentos específicos e indispensáveis para que possa compreender, avaliar, orientar, desenvolver, prescrever e executar estratégias e exercícios físicos com ênfase nas necessidades, características e especificidades de diferentes populações, chamadas de grupos especiais (crianças, idosos, gestantes, pessoas com doenças crônicas não transmissíveis, ou ainda com características estruturais e fisiológicas limitantes ou em fases da vida que demandam cuidados e atenção especial).",
+        "Especializar profissionais para aplicação dos avanços científicos em programas de exercícios físicos de forma terapêutica e preventiva.",
+        "Aprofundar conhecimentos para desenvolver uma visão interdisciplinar dos exercícios físicos voltados para a prevenção de doenças e seus agravos."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Diferenciais:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Aulas presenciais com professores renomados e elevada qualidade acadêmica, mestres e doutores, e grande conhecimento na área;",
+        "Atividades práticas;",
+        "Prática direcionada às demandas do discente (projetos, estudos e pesquisa)."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "texto",
+      "html": "1. Exercício Físico Aplicado à diabetes e doenças metabólicas<br> 2. Prescrição de exercícios para gestantes, crianças e adolescentes<br> 3. Treinamento Resistido e funcional na hipertensão<br> 4. Exercício físico aplicado para o envelhecimento e idosos<br> 5. Prescrição de Exercícios Físicos para prevenção e tratamento do Câncer<br> 6. Exercícios de força e aeróbios para doenças cardiovasculares<br> 7. Treinamento Funcional Aplicado à Grupos Especiais: pouco equipamento e alta eficiência<br> 8. Tópicos especiais em fisiologia do exercício clínico: doenças imunológicas<br> 9. Sobrepeso e obesidade: estratégias para um emagrecimento saudável<br> 10. Metodologia do Ensino Superior<br> 11. Suporte básico de vida aplicado à grupos especiais<br> 12. Prevenção e Recuperação de lesões/patologias osteomusculares<br> 13. Cinesiologia e biomecânica na promoção da saúde"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Coordenador"
+    },
+    {
+      "tipo": "texto",
+      "html": "Prof. Dr. Célio Antônio de Paula Júnior<br> Possui graduação em Educação Física pela Universidade Estadual de Goiás, Mestrado e Doutorado em Ciências da Saúde pela Faculdade de Medicina da Universidade Federal de Goiás. Coordenador dos cursos presenciais e a distância em Educação Física do Centro Universitário Araguaia - UniAraguaia, onde atua como professor titular nas disciplinas de Treinamento Esportivo, Fisiologia do Exercício e Metodologia do Treinamento da Musculação. Tem experiência na área de Educação Física, atuando principalmente nos seguintes temas: treinamento esportivo; atividade física e saúde; bem-estar e qualidade de vida; fisiologia do exercício; Exercício físico para grupos especiais (câncer, doenças imunológicas, hipertensão, diabetes, obesidade). Membro titular da Comissão Científica do Conselho Regional de Educação Física (CREF14). Comprovada experiência na área de gestão e incorporação de cursos de graduação e pós-graduação."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "Presencial no Campus Bueno"
+    }
+  ]
+}

@@ -11,7 +11,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=317"
     },
     "professores": 10,
-    "emblema": "img/emblemas/presencial-administracao.webp"
+    "emblema": "img/emblemas/presencial-administracao.webp",
+    "pagina": "graduacao-presencial/administracao"
   },
   {
     "nome": "Arquitetura e Urbanismo",
@@ -25,7 +26,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=276"
     },
     "professores": 11,
-    "emblema": "img/emblemas/presencial-arquitetura-e-urbanismo.webp"
+    "emblema": "img/emblemas/presencial-arquitetura-e-urbanismo.webp",
+    "pagina": "graduacao-presencial/arquitetura-e-urbanismo"
   },
   {
     "nome": "Biomedicina",
@@ -39,7 +41,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=398"
     },
     "professores": 15,
-    "emblema": "img/emblemas/presencial-biomedicina.webp"
+    "emblema": "img/emblemas/presencial-biomedicina.webp",
+    "pagina": "graduacao-presencial/biomedicina"
   },
   {
     "nome": "Ciências Contábeis",
@@ -53,7 +56,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=320"
     },
     "professores": 10,
-    "emblema": "img/emblemas/presencial-ciencias-contabeis.webp"
+    "emblema": "img/emblemas/presencial-ciencias-contabeis.webp",
+    "pagina": "graduacao-presencial/ciencias-contabeis"
   },
   {
     "nome": "Direito",
@@ -67,7 +71,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=324"
     },
     "professores": 22,
-    "emblema": "img/emblemas/presencial-direito.webp"
+    "emblema": "img/emblemas/presencial-direito.webp",
+    "pagina": "graduacao-presencial/direito"
   },
   {
     "nome": "Educação Física",
@@ -81,7 +86,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=280"
     },
     "professores": 5,
-    "emblema": "img/emblemas/presencial-educacao-fisica.webp"
+    "emblema": "img/emblemas/presencial-educacao-fisica.webp",
+    "pagina": "graduacao-presencial/educacao-fisica-bacharelado"
   },
   {
     "nome": "Enfermagem",
@@ -95,7 +101,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=387"
     },
     "professores": 22,
-    "emblema": "img/emblemas/presencial-enfermagem.webp"
+    "emblema": "img/emblemas/presencial-enfermagem.webp",
+    "pagina": "graduacao-presencial/enfermagem"
   },
   {
     "nome": "Engenharia Agronômica",
@@ -109,7 +116,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=327"
     },
     "professores": 21,
-    "emblema": "img/emblemas/presencial-engenharia-agronomica.webp"
+    "emblema": "img/emblemas/presencial-engenharia-agronomica.webp",
+    "pagina": "graduacao-presencial/engenharia-agronomica"
   },
   {
     "nome": "Engenharia Ambiental e Sanitária",
@@ -123,7 +131,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=314"
     },
     "professores": 10,
-    "emblema": "img/emblemas/presencial-engenharia-ambiental-e-sanitaria.webp"
+    "emblema": "img/emblemas/presencial-engenharia-ambiental-e-sanitaria.webp",
+    "pagina": "graduacao-presencial/engenharia-ambiental-e-sanitaria"
   },
   {
     "nome": "Engenharia Civil",
@@ -137,7 +146,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=309"
     },
     "professores": 10,
-    "emblema": "img/emblemas/presencial-engenharia-civil.webp"
+    "emblema": "img/emblemas/presencial-engenharia-civil.webp",
+    "pagina": "graduacao-presencial/engenharia-civil"
   },
   {
     "nome": "Estética e Cosmética",
@@ -151,7 +161,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=359"
     },
     "professores": 4,
-    "emblema": "img/emblemas/presencial-estetica-e-cosmetica.webp"
+    "emblema": "img/emblemas/presencial-estetica-e-cosmetica.webp",
+    "pagina": "graduacao-presencial/estetica-e-cosmetica"
   },
   {
     "nome": "Fisioterapia",
@@ -164,7 +175,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=373"
     },
-    "emblema": "img/emblemas/presencial-fisioterapia.webp"
+    "emblema": "img/emblemas/presencial-fisioterapia.webp",
+    "pagina": "graduacao-presencial/fisioterapia"
   },
   {
     "nome": "Nutrição",
@@ -178,7 +190,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=349"
     },
     "professores": 12,
-    "emblema": "img/emblemas/presencial-nutricao.webp"
+    "emblema": "img/emblemas/presencial-nutricao.webp",
+    "pagina": "graduacao-presencial/nutricao"
   },
   {
     "nome": "Odontologia",
@@ -192,7 +205,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=399"
     },
     "professores": 5,
-    "emblema": "img/emblemas/presencial-odontologia.webp"
+    "emblema": "img/emblemas/presencial-odontologia.webp",
+    "pagina": "graduacao-presencial/odontologia"
   },
   {
     "nome": "Psicologia",
@@ -206,7 +220,8 @@
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=385"
     },
     "professores": 23,
-    "emblema": "img/emblemas/presencial-psicologia.webp"
+    "emblema": "img/emblemas/presencial-psicologia.webp",
+    "pagina": "graduacao-presencial/psicologia"
   },
   {
     "nome": "Agroecologia",
@@ -219,7 +234,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=371"
     },
-    "professores": 10
+    "professores": 10,
+    "pagina": "graduacao-semi-presencial/agroecologia-tecnologo-semi"
   },
   {
     "nome": "Ciências Biológicas",
@@ -232,7 +248,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=336"
     },
-    "professores": 6
+    "professores": 6,
+    "pagina": "graduacao-semi-presencial/ciencias-biologicas-semi"
   },
   {
     "nome": "Geografia",
@@ -244,7 +261,8 @@
     "inscricao": {
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=347"
-    }
+    },
+    "pagina": "graduacao-semi-presencial/geografia-semi"
   },
   {
     "nome": "Gestão Ambiental",
@@ -257,7 +275,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=368"
     },
-    "professores": 10
+    "professores": 10,
+    "pagina": "graduacao-semi-presencial/gestao-ambiental-tecnologo-semi"
   },
   {
     "nome": "História",
@@ -269,7 +288,8 @@
     "inscricao": {
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=341"
-    }
+    },
+    "pagina": "graduacao-semi-presencial/historia-semi"
   },
   {
     "nome": "Letras",
@@ -281,7 +301,8 @@
     "inscricao": {
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=351"
-    }
+    },
+    "pagina": "graduacao-semi-presencial/letras-semi"
   },
   {
     "nome": "Letras – Espanhol",
@@ -293,7 +314,8 @@
     "inscricao": {
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=364"
-    }
+    },
+    "pagina": "graduacao-semi-presencial/letras-espanhol-semi"
   },
   {
     "nome": "Letras – Inglês",
@@ -305,7 +327,8 @@
     "inscricao": {
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=363"
-    }
+    },
+    "pagina": "graduacao-semi-presencial/letras-ingles-semi"
   },
   {
     "nome": "Pedagogia",
@@ -317,7 +340,8 @@
     "inscricao": {
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=395"
-    }
+    },
+    "pagina": "graduacao-semi-presencial/pedagogia-semi"
   },
   {
     "nome": "Teologia",
@@ -329,7 +353,8 @@
     "inscricao": {
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=352"
-    }
+    },
+    "pagina": "graduacao-semi-presencial/teologia-semi"
   },
   {
     "nome": "Administração",
@@ -342,7 +367,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=270"
     },
-    "professores": 7
+    "professores": 7,
+    "pagina": "graduacao-ead/administracao"
   },
   {
     "nome": "Ciências Contábeis",
@@ -355,7 +381,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=365"
     },
-    "professores": 7
+    "professores": 7,
+    "pagina": "graduacao-ead/ciencias-contabeis"
   },
   {
     "nome": "Gestão Comercial",
@@ -368,7 +395,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=383"
     },
-    "professores": 10
+    "professores": 10,
+    "pagina": "graduacao-ead/gestao-comercial-tecnologo-ead"
   },
   {
     "nome": "Gestão Financeira",
@@ -381,7 +409,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=369"
     },
-    "professores": 10
+    "professores": 10,
+    "pagina": "graduacao-ead/gestao-financeira-tecnologo-ead"
   },
   {
     "nome": "Gestão Pública",
@@ -394,7 +423,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=353"
     },
-    "professores": 10
+    "professores": 10,
+    "pagina": "graduacao-ead/gestao-publica-tecnologo-ead"
   },
   {
     "nome": "Gestão de Agronegócios",
@@ -407,7 +437,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=362"
     },
-    "professores": 10
+    "professores": 10,
+    "pagina": "graduacao-ead/gestao-de-agronegocios-tecnologo-ead"
   },
   {
     "nome": "Gestão de Recursos Humanos",
@@ -420,7 +451,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=358"
     },
-    "professores": 10
+    "professores": 10,
+    "pagina": "graduacao-ead/gestao-de-recursos-humanos-tecnologo-ead"
   },
   {
     "nome": "Jornalismo",
@@ -433,7 +465,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=350"
     },
-    "professores": 4
+    "professores": 4,
+    "pagina": "graduacao-ead/jornalismo-ead"
   },
   {
     "nome": "Marketing Tecnológico",
@@ -446,7 +479,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=370"
     },
-    "professores": 10
+    "professores": 10,
+    "pagina": "graduacao-ead/marketing-tecnologo-ead"
   },
   {
     "nome": "Publicidade e Propaganda",
@@ -459,7 +493,8 @@
       "texto": "Inscrever-se",
       "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=361"
     },
-    "professores": 4
+    "professores": 4,
+    "pagina": "graduacao-ead/publicidade-e-propaganda-ead"
   },
   {
     "nome": "Direito Agrário e Agronegócio",
@@ -471,7 +506,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/pos-graduacao-direito-agrario-e-agronegocio"
   },
   {
     "nome": "Docência Universitária",
@@ -483,7 +519,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/docencia-universitaria"
   },
   {
     "nome": "Engenharia de Segurança do Trabalho",
@@ -495,7 +532,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/pos-graduacao-engenharia-de-seguranca-do-trabalho"
   },
   {
     "nome": "Fisiologia do Exercício Aplicada a Grupos Especiais e à Promoção da Saúde",
@@ -507,7 +545,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/pos-educacao-fisiologia-do-exercicio-aplicada-a-grupos-especiais-e-a-promocao-da-saude"
   },
   {
     "nome": "Inteligência Artificial com Ênfase em Educação",
@@ -519,7 +558,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/inteligencia-artificial-com-enfase-em-educacao"
   },
   {
     "nome": "MBA Gestão Estratégica Comercial e Contábil",
@@ -531,7 +571,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/mba-gestao-estrategica-comercial-e-contabil"
   },
   {
     "nome": "MBA Gestão de Recursos Humanos, Departamento Pessoal e Relações Trabalhistas",
@@ -543,7 +584,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/mba-gestao-de-recursos-humanos-departamento-pessoal-e-relacoes-trabalhistas"
   },
   {
     "nome": "MBA Marketing Digital e Neurociência do Consumo",
@@ -555,7 +597,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/mba-marketing-digital-e-neurociencia-do-consumo"
   },
   {
     "nome": "Neuropsicologia e Avaliação Psicológica",
@@ -567,7 +610,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/neuropsicologia-e-avaliacao-psicologica"
   },
   {
     "nome": "Neuropsicopedagogia",
@@ -579,7 +623,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/neuropsicopedagogia"
   },
   {
     "nome": "Psicopedagogia Institucional e Clínica",
@@ -591,7 +636,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "pos/cursos/psicopedagogia-institucional-e-clinica"
   },
   {
     "nome": "Formação Pedagógica",
@@ -603,7 +649,8 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "segunda-licenciatura/formacao-pedagogica"
   },
   {
     "nome": "Pedagogia",
@@ -615,6 +662,7 @@
     "inscricao": {
       "texto": "Quero me inscrever",
       "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
-    }
+    },
+    "pagina": "segunda-licenciatura/segunda-licenciatura-pedagogia"
   }
 ]

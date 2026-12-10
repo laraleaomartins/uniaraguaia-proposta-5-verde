@@ -1,0 +1,78 @@
+{
+  "endereco": "portal",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal/",
+  "area": "Portal UniAraguaia",
+  "titulo": "UniAraguaia",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Acesse nossos portais para detalhes sobre<br>cursos, convênios e mais informações!!"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"graduacao-presencial/\">INSCRIÇÃO 2027 - Graduação Presencial</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"graduacao-ead/\">INSCRIÇÃO 2027 - Graduação EaD</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"graduacao-semi-presencial/\">INSCRIÇÃO 2027 - Graduação Semipresencial</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"portal-uniaraguaia/processo-seletivo/\">Portador de Diploma e Transferência</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"pos/\">Pós-Graduação</a>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/portal/img/usa-icon.png",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.uniaraguaiausa.com\">UniAraguaia USA </a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"portal-uniaraguaia/quem-somos/\">Portal UniAraguaia</a>"
+    },
+    {
+      "tipo": "botao",
+      "texto": "×",
+      "endereco": ""
+    },
+    {
+      "tipo": "botao",
+      "texto": "EaD",
+      "endereco": ""
+    },
+    {
+      "tipo": "botao",
+      "texto": "Aluno Online",
+      "endereco": ""
+    },
+    {
+      "tipo": "botao",
+      "texto": "Biblioteca Online",
+      "endereco": ""
+    },
+    {
+      "tipo": "botao",
+      "texto": "Biblioteca: Acervo Online",
+      "endereco": ""
+    },
+    {
+      "tipo": "botao",
+      "texto": "Professor Online",
+      "endereco": ""
+    }
+  ]
+}

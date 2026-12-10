@@ -1,0 +1,201 @@
+{
+  "endereco": "cursostecnicos/tecnico_agente_comunitario_de_saude",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_agente_comunitario_de_saude.php",
+  "area": "Cursos técnicos",
+  "titulo": "Agente Comunitário de Saúde",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1,5 ano, 3 módulos semestrais (1.200 horas)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 51, de 29 de dezembro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Célio Antônio de Paula Júnior (<a href=\"mailto:celio.junior@uniaraguaia.edu.br\">celio.junior@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Agente_Comunitario_de_Saude.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso para quem quer trabalhar na saúde pública, acompanhando famílias e comunidades junto às equipes do SUS. Em 1 ano e meio, o aluno aprende a fazer visitas domiciliares, cadastrar e acompanhar a população do território e atuar na prevenção de doenças e na vigilância em saúde.<br><br> <strong>Para quem é:</strong> Quem já atua ou quer atuar como agente comunitário de saúde, quem pretende participar de processos seletivos públicos na área e estudantes do Ensino Médio que querem entrar na área da saúde."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Célio Antônio de Paula Júnior (coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Camila Graciele Araújo de Oliveira"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Caroline Christine Pincela da Costa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cristina Galdino de Alencar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Débora Juliana dos Santos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elisa Silva Correia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fabiana Divina Mendanha de Mattos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Iel Marciano de Moraes Filho"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Jordana Campos Martins de Oliveira"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Juliana Vila Verde Ribeiro"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Paulo Henrique Asfora"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Raphael Silva da Cruz"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tauana de Souza Amaral"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos e às diretrizes do SUS."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Equipe docente com mestres e doutores na área da saúde e experiência prática no SUS."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Atividades práticas em Unidades Básicas de Saúde e nos laboratórios de anatomia, microscopia e metodologia ativa."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano e meio, com possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Unidades Básicas de Saúde (UBS)."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Equipes da Estratégia Saúde da Família."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Secretarias municipais e estaduais de saúde."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Serviços de vigilância epidemiológica e ambiental."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Programas sociais e de saúde pública."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Organizações e projetos comunitários voltados à promoção da saúde."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo I: Fundamentos e Promoção da Saúde (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• O Sistema Único de Saúde e a Atenção Primária (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Território, informação e planejamento (150h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Processo de trabalho e Atenção Primária à Saúde (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Família, promoção da saúde e comunicação (170h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo II: Cuidado e Promoção da Saúde da Família e do Indivíduo (600h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instrumentalização geral (50h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cuidado, educação e promoção da saúde (100h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Bases e instrumentos para o cuidado e a promoção da saúde da família e do indivíduo no seu ciclo vital (450h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo III: Vigilância em Saúde (200h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Saúde e ambiente: bases conceituais e normativas (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ações integradas de promoção e vigilância em saúde (160h)"
+    }
+  ]
+}

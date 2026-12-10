@@ -1,0 +1,246 @@
+{
+  "endereco": "cursostecnicos/tecnico_brinquedoteca",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_brinquedoteca.php",
+  "area": "Cursos técnicos",
+  "titulo": "Curso Técnico Brinquedoteca",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1 ano - 3 módulos"
+    },
+    {
+      "rotulo": "Carga horária",
+      "valor": "800 horas"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Unidade Bueno - Goiânia"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "Técnico em Brinquedoteca"
+    },
+    {
+      "tipo": "texto",
+      "html": "Transforme o brincar em uma profissão!"
+    },
+    {
+      "tipo": "texto",
+      "html": "O objetivo do Curso Técnico em Brinquedoteca é formar profissionais aptos a planejar, organizar e gerir brinquedotecas e ludotecas, promovendo o desenvolvimento integral de crianças e adolescentes por meio do brincar, da ludicidade e de atividades recreativas, de forma ética e inclusiva."
+    },
+    {
+      "tipo": "texto",
+      "html": "O técnico formado planeja e conduz jogos e recreações, confecciona brinquedos e materiais pedagógicos e utiliza linguagens artísticas como teatro, música, dança e contação de histórias. O curso também desenvolve competências empreendedoras, preparando o aluno para estruturar o próprio negócio ou projetos na área do brincar."
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://wa.me/62991308095?text=Olá!%20Tenho%20interesse%20no%20Curso%20Técnico%20em%20Brinquedoteca.\"> QUERO SABER MAIS </a>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Brinquedoteca.jpg",
+      "alt": "Curso Técnico em Brinquedoteca - UniAraguaia"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aprender, brincar e transformar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que fazer este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Uma formação prática, dinâmica e voltada para o mercado de trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Formação técnica"
+    },
+    {
+      "tipo": "texto",
+      "html": "Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Aulas práticas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aulas práticas na brinquedoteca pedagógica, no espaço de contação de histórias, no espaço maker e no estúdio de TV e rádio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Mão na massa"
+    },
+    {
+      "tipo": "texto",
+      "html": "Oficina de brinquedos, jogos e recreações, teatro, música, dança e literatura infantil."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Conclusão rápida"
+    },
+    {
+      "tipo": "texto",
+      "html": "Conclusão em 1 ano. Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Escolas de educação infantil e ensino fundamental.",
+        "Brinquedotecas e ludotecas.",
+        "Hospitais e clínicas.",
+        "Centros de lazer e recreação.",
+        "Projetos sociais.",
+        "Atuação autônoma."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Informações do curso"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong>Modalidade:</strong> Presencial, na Unidade Bueno.",
+        "<strong>Endereço:</strong> Av. T-10, nº 1.047, Setor Bueno, Goiânia.",
+        "<strong>Requisito:</strong> Estar cursando ou ter concluído o Ensino Médio.",
+        "<strong>Autorização:</strong> Portaria SETEC/MEC Nº 51, de 29 de dezembro de 2025.",
+        "<strong>Coordenação:</strong> Érica Sandoval Garcêz."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Nossa equipe de professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "Érica Sandoval Garcêz (Coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aline Helena da Silva Cruz"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ariane Carreiro de Sousa"
+    },
+    {
+      "tipo": "texto",
+      "html": "Elaine Nicolodi"
+    },
+    {
+      "tipo": "texto",
+      "html": "Mayra Drogomirecki Dourado"
+    },
+    {
+      "tipo": "texto",
+      "html": "Sandra Maria de Oliveria"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Conheça a estrutura curricular do curso."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulo I: Fundamentos do Desenvolvimento e da Educação"
+    },
+    {
+      "tipo": "texto",
+      "html": "240 horas"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Gestão Educacional (75h)",
+        "Tecnologia da Informação e Comunicação na Educação (45h)",
+        "Fundamentos da Educação Especial (60h)",
+        "Língua Brasileira de Sinais (Libras) (60h)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulo II: Gestão e Criação Lúdica"
+    },
+    {
+      "tipo": "texto",
+      "html": "280 horas"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Ética e Relações Humanas (45h)",
+        "Psicologia do Desenvolvimento e da Aprendizagem (60h)",
+        "Gestão de Brinquedotecas e Ludotecas (40h)",
+        "Oficina de Brinquedos (60h)",
+        "Jogos e Recreações (75h)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulo III: Expressão e Sustentabilidade no Brincar"
+    },
+    {
+      "tipo": "texto",
+      "html": "280 horas"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Literatura Infantil (60h)",
+        "Educação para Sustentabilidade (60h)",
+        "Teatro, Música e Dança (80h)",
+        "Oficina de Atividades Lúdicas (80h)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Seu futuro profissional começa aqui!"
+    },
+    {
+      "tipo": "texto",
+      "html": "Venha conhecer o Curso Técnico em Brinquedoteca da UniAraguaia. Entre em contato e saiba mais informações."
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale conosco pelo WhatsApp",
+      "endereco": "https://wa.me/62991308095?text=Olá!%20Tenho%20interesse%20no%20Curso%20Técnico%20em%20Brinquedoteca."
+    }
+  ]
+}

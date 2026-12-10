@@ -67,8 +67,6 @@ function criarCarrossel({ trilho, quantidade, larguraDoPasso, aoMudar }) {
   marcar(0);
   return { irPara, avancar: () => irPara(atual + 1), voltar: () => irPara(atual - 1), parar, rodar };
 }
-const CURSOS = lerJson('dados-cursos');
-
 /* ---------- menu lateral ---------- */
 function prepararMenu() {
   const menu = buscar('#menu');
@@ -145,49 +143,6 @@ function prepararCatalogo() {
     filtrar();
   }));
   filtrar();
-}
-
-/* ---------- folha de detalhes do curso ---------- */
-function prepararFolhaDoCurso() {
-  const folha = buscar('#folha');
-  const corpo = buscar('.folha-corpo');
-
-  const linhaDaFicha = (rotulo, valor) => seHouver(valor, texto => `<li><span>${rotulo}</span><strong>${protegerHtml(texto)}</strong></li>`);
-  const emblema = curso => seHouver(curso.emblema, imagem => `<img src="${imagem}" alt="" width="64" height="64">`);
-  const apresentacao = curso => seHouver(curso.apresentacao, texto => `<p class="f-txt">${protegerHtml(texto)}</p>`);
-  const professores = curso => seHouver(curso.professores, total => `<p class="f-prof">${formatar(TEXTOS.folhaProfessores, total)}</p>`);
-
-  const abrir = posicao => {
-    const curso = CURSOS[posicao];
-    const ficha = linhaDaFicha(TEXTOS.folhaTitulacao, curso.titulacao)
-      + linhaDaFicha(TEXTOS.folhaDuracao, curso.duracao)
-      + linhaDaFicha(TEXTOS.folhaLocal, curso.local);
-
-    corpo.innerHTML = `
-      <div class="f-topo">${emblema(curso)}<div><span class="f-chip">${protegerHtml(curso.modalidade)}</span><h2 id="folha-tit">${protegerHtml(curso.nome)}</h2></div></div>
-      <ul class="f-ficha">${ficha}</ul>${apresentacao(curso)}${professores(curso)}
-      <div class="f-acoes">
-        <a class="f-bt f-bt1" href="${curso.enderecoDaInscricao}" target="_blank" rel="noopener">${protegerHtml(curso.textoDaInscricao)}</a>
-        <a class="f-bt f-bt2" href="${TEXTOS.enderecoWhatsApp}" target="_blank" rel="noopener">${TEXTOS.folhaWhatsApp}</a>
-        <a class="f-link" href="#nao-prototipada">${TEXTOS.folhaPaginaCompleta}</a>
-      </div>`;
-    folha.showModal();
-    document.body.classList.add('trava');
-  };
-
-  folha.addEventListener('close', () => document.body.classList.remove('trava'));
-  folha.addEventListener('click', evento => {
-    if (evento.target === folha) {
-      folha.close();
-    }
-  });
-  buscar('[data-folha-fecha]').addEventListener('click', () => folha.close());
-  document.addEventListener('click', evento => {
-    const botao = evento.target.closest('[data-curso]');
-    if (botao) {
-      abrir(Number(botao.dataset.curso));
-    }
-  });
 }
 
 /* ---------- carrossel de notícias do topo ---------- */
@@ -292,7 +247,7 @@ function prepararTituloPorPalavras() {
   if (preferePoucoMovimento()) {
     return;
   }
-  buscarTodos('.heroi h1').forEach(titulo => {
+  buscarTodos('.heroi h1,.pi-heroi h1').forEach(titulo => {
     titulo.setAttribute('aria-label', titulo.textContent.trim());
     const pedacosDeTexto = [];
     const caminhante = document.createTreeWalker(titulo, NodeFilter.SHOW_TEXT);
@@ -399,7 +354,6 @@ prepararSombraDoCabecalho();
 prepararCascata();
 prepararMenu();
 prepararCatalogo();
-prepararFolhaDoCurso();
 prepararNoticias();
 prepararAvisoDePaginaNaoPrototipada();
 prepararBarraFixa();

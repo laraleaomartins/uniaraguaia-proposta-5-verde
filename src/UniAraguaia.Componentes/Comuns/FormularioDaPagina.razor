@@ -1,0 +1,69 @@
+@using UniAraguaia.Dominio.Paginas
+@* Formulário de uma página interna, com o visual do site. Ele envia para o MESMO endereço do site oficial,
+   então quem recebe a mensagem continua sendo a faculdade. *@
+<form class="pi-form a" action="@Destino" method="@Formulario.Metodo">
+    @foreach (var campo in Formulario.Campos.Where(campo => campo.Tipo == TipoOculto))
+    {
+        <input type="hidden" name="@campo.Nome" value="@campo.Valor">
+    }
+    @foreach (var (campo, posicao) in Visiveis.ComPosicao())
+    {
+        <label>
+            <span>@RotuloDe(campo, posicao)</span>
+            @if (campo.Tipo == TipoTextoLongo)
+            {
+                <textarea name="@campo.Nome" required="@campo.Obrigatorio" rows="5"></textarea>
+            }
+            @if (campo.Tipo != TipoTextoLongo)
+            {
+                <input type="@TipoDoNavegador(campo.Tipo)" name="@campo.Nome" required="@campo.Obrigatorio" value="@campo.Valor">
+            }
+        </label>
+    }
+    <button type="submit" class="bt bt-l">@TextoDoEnvio</button>
+</form>
+
+@code {
+    private const string TipoOculto = "hidden";
+    private const string TipoTextoLongo = "textarea";
+
+    /// <summary>O site oficial usa "fone" para telefone; o navegador entende "tel".</summary>
+    private static readonly Dictionary<string, string> TiposDoNavegador = new() { ["fone"] = "tel" };
+
+    [Parameter, EditorRequired] public BlocoDeFormulario Formulario { get; set; } = default!;
+
+    [Parameter, EditorRequired] public string EnderecoOficial { get; set; } = "";
+
+    private IReadOnlyList<CampoDeFormulario> Visiveis => Formulario.Campos.Where(campo => campo.Tipo != TipoOculto).ToList();
+
+    /// <summary>Formulário que no oficial envia para a própria página passa a enviar para a página oficial.</summary>
+    private string Destino => OuSeVazio(Formulario.Acao, EnderecoOficial);
+
+    private string TextoDoEnvio => OuSeVazio(Formulario.Envio, Textos.FormularioEnviar);
+
+    private static string TipoDoNavegador(string tipo) => TiposDoNavegador.GetValueOrDefault(tipo, tipo);
+
+    /// <summary>
+    /// O nome do campo. Em algumas páginas oficiais ele fica num texto solto ao lado do campo, e não no próprio campo;
+    /// quando há um texto solto para cada campo, usa-se o da mesma posição.
+    /// </summary>
+    private string RotuloDe(CampoDeFormulario campo, int posicao)
+    {
+        if (!string.IsNullOrEmpty(campo.TextoDoRotulo) || Formulario.Textos.Count != Visiveis.Count)
+        {
+            return campo.TextoDoRotulo;
+        }
+
+        return Formulario.Textos[posicao].TrimEnd(':', ' ');
+    }
+
+    private static string OuSeVazio(string valor, string substituto)
+    {
+        if (string.IsNullOrEmpty(valor))
+        {
+            return substituto;
+        }
+
+        return valor;
+    }
+}

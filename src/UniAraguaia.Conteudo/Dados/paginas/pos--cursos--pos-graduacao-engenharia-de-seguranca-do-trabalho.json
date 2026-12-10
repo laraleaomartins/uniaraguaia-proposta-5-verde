@@ -1,0 +1,233 @@
+{
+  "endereco": "pos/cursos/pos-graduacao-engenharia-de-seguranca-do-trabalho",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/pos-graduacao-engenharia-de-seguranca-do-trabalho.php",
+  "area": "Pós-graduação",
+  "titulo": "Engenharia de Segurança do Trabalho",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Tempo de integralização",
+      "valor": "12 meses - 700 horas"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "do Curso"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "<em>Unidade Bueno</em>"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "ON-LINE E AO VIVO"
+    },
+    {
+      "tipo": "texto",
+      "html": "● Aulas on-line com transmissões ao vivo pela plataforma digital;<br> ● Atividades práticas presenciais;<br> ● Visitas técnicas presenciais; <br> ● Estudos de casos de insalubridade, periculosidade e elaboração de laudos e pareceres técnicos.<br> ● Laboratórios virtuais."
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/Selo-Excelencia-Ouro-2027–28.png",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Único curso no Brasil que possui o Selo de Excelência concedido pela Associação Nacional de Docentes de Engenharia de Segurança do Trabalho - ANDEST do Brasil"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso capacita profissionais das áreas de engenharia, arquitetura e agronomia a atuarem na área de Segurança e Higiene do Trabalho, aptos a prevenir os riscos nas atividades de trabalho com vistas à defesa da integridade física e mental dos trabalhadores. O aluno irá se deparar com matérias específicas sobre a integração do homem ao ambiente de trabalho, normas e legislação, prevenção de riscos, ética e cidadania, relação com o <strong>Conselho Regional de Engenharia e Agronomia (CREA)</strong> e <strong>Conselho de Arquitetura e Urbanismo (CAU)</strong>, dentre outras."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Curso com duração de 12 meses - 700 horas"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Introdução a Engenharia de Segurança do Trabalho;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Legislação, Regulamentos e Normas Técnicas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações - Civil;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações – Elétrica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações – Mecânica e Produção;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Higiene do Trabalho – agentes físicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Higiene do Trabalho – agentes químicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ergonomia;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Higiene do Trabalho – agentes biológicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Psicologia na Engenharia de Segurança, Comunicação e Treinamento;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Metodologia do Ensino Superior;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Proteção do Meio Ambiente – Preservação do Meio Ambiente, Saneamento Ambiental e Gestão de Resíduos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Proteção contra incêndio e explosões;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• O ambiente e as doenças do trabalho;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gerência de Riscos – Controle de Perdas e Análise de Acidentes e Métodos de Gerência de Riscos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Perícia;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Administração aplicada à Engenharia de Segurança."
+    },
+    {
+      "tipo": "texto",
+      "html": "•Metodologia do Ensino Superior"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "2 encontros mensais - 8h10min às 16h50min"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas on-line e ao vivo"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um(a) consultor(a)",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Funcionamento"
+    },
+    {
+      "tipo": "texto",
+      "html": "2 encontros mensais - 8h10min às 16h50min"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Para quem é este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso é voltado aos portadores de diploma em curso superior reconhecido nas áreas da Engenharia (em suas diversas vertentes) e Arquitetura."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Por que fazer este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aprendizado prático com visitas técnicas guiadas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Estudos de casos de insalubridade, periculosidade e elaboração de laudos e pareceres técnicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professores com experiência de mercado, como consultores, peritos, profissionais de SESMT (Serviços Especializados em Segurança e Medicina do Trabalho);"
+    },
+    {
+      "tipo": "texto",
+      "html": "Atribuições profissionais junto aos Conselhos de Classe (CREA e CAU);"
+    },
+    {
+      "tipo": "texto",
+      "html": "Conferência Internacional do Trabalho acrescenta segurança e saúde aos Princípios e Direitos Fundamentais no Trabalho;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Programa de Escrituração Digital do governo federal – e-Social – exige informações pertinentes à Saúde e Segurança do Trabalho;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Normas Regulamentadoras atualizadas que se aplicam a toda e qualquer empresa que admitam empregados (independente do ramo de atividade e porte empresarial)."
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$u20fq80b8ld.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Profª. Ma. Isabelle Arão"
+    },
+    {
+      "tipo": "texto",
+      "html": "Possui graduação em Fisioterapia e em Engenharia de Produção. Pós-graduada em Docência Universitária, em Ergonomia, em Engenharia de Segurança do Trabalho e em Metodologias Ativas e Ensino On-line. Mestra em Ciências Ambientais e Saúde, com ênfase em Saúde Pública/Saúde do Trabalhador. Doutoranda em Psicologia. Fisioterapeuta do Trabalho pela ABRAFIT (Associação Brasileira de Fisioterapia do Trabalho) e Ergonomista sênior certificada pela ABERGO (Associação Brasileira de Ergonomia). Atua atualmente como consultora na área de Engenharia de Segurança do Trabalho e Fisioterapia do Trabalho/Ergonomia. Além de atuar como docente nos cursos de pós-graduação em Engenharia de Segurança do Trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "2 encontros mensais - 8h10min às 16h50min"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PRESENCIAL"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "endereco": "pos/cursos/mba-gestao-de-recursos-humanos-departamento-pessoal-e-relacoes-trabalhistas",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/mba-gestao-de-recursos-humanos-departamento-pessoal-e-relacoes-trabalhistas.php",
+  "area": "Pós-graduação",
+  "titulo": "MBA Gestão de Recursos Humanos, Departamento Pessoal e Relações Trabalhistas",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Carga horária total",
+      "valor": "430h."
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "do Curso"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Presencial - Unidade Setor Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aulas presenciais quinzenais - Sábados das 08h10min às 16h50min"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso Lato Sensu, MBA Gestão de Recursos Humanos, Departamento Pessoal e Relações Trabalhistas tem por objetivo ampliar as competências e habilidades, qualificando, desenvolvendo e capacitando profissionais das diferentes áreas a respeito do ambiente organizacional, operacionalizando na área de Talentos Humanos."
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso com duração de <strong>12 MESES - 430 horas</strong>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Departamento Pessoal Estratégico e os Novos Modelos de Gestão",
+        "Recrutamento, Seleção, Treinamento e Dinâmica de Grupo",
+        "Relacionamento Interpessoal, Ética Profissional e a Inteligência Emocional Aplicada",
+        "Gestão da Remuneração Estratégica e a Avaliação de Desempenho",
+        "Comunicação, Marketing Pessoal e a Gestão da Captação e Retenção de Talentos",
+        "Direito Constitucional do Trabalho e a Reforma Trabalhista",
+        "Legislação Trabalhista e Previdenciária Aplicada às Relações de Trabalho",
+        "Gestão da Folha de Pagamento: Práticas e Cálculos Trabalhistas",
+        "Gestão de Negócios e o Impacto da Folha de Pagamento nos Resultados Organizacionais",
+        "Visão Estratégica da Segurança, Saúde Ocupacional e as Rotinas Trabalhistas",
+        "Metodologia do Ensino Superior (EAD)",
+        "Métodos e Técnica de Pesquisa Científica (EaD)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aulas presenciais quinzenais<br> Sábados, das 08h10min às 16h50min"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+estudar+na+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Funcionamento"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aulas presenciais quinzenais<br>Sábados das 08h10min às 16h50min"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Diferenciais"
+    },
+    {
+      "tipo": "texto",
+      "html": "Atividades e vivencias práticas em sala de aula com o uso de metodologias ativas"
+    },
+    {
+      "tipo": "texto",
+      "html": "de ensino aprendizagem;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Práticas direcionada às demandas do estudante;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Professores experientes no mercado de atuação profissional;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ampla rede de contatos e network;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aplicabilidade prática dos conteúdos teóricos;"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Para quem é este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "O MBA é destinado aos graduados que tenham interesse em atuar no mercado de"
+    },
+    {
+      "tipo": "texto",
+      "html": "trabalho como especialista; aos gestores de pessoas que buscam atualização e"
+    },
+    {
+      "tipo": "texto",
+      "html": "aprimoramento; administradores, contadores e áreas afins que desejam complementar"
+    },
+    {
+      "tipo": "texto",
+      "html": "sua formação e atuar no campo estratégico dos Recursos humanos; profissionais do"
+    },
+    {
+      "tipo": "texto",
+      "html": "Direito que pretendem atuar na área trabalhista das organizações; aos psicólogos que"
+    },
+    {
+      "tipo": "texto",
+      "html": "atuam no departamento pessoal e queiram aprimorar seus saberes para a área de"
+    },
+    {
+      "tipo": "texto",
+      "html": "direito e administrativa; e a todos os profissionais em geral que exerçam suas atividades"
+    },
+    {
+      "tipo": "texto",
+      "html": "nas tomadas de decisões organizacionais."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Por que fazer este curso?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Conhecer os fundamentos e diferentes estratégias para liderar pessoas e gerir equipes de sucesso, desenvolvendo habilidades inerentes ao processo de gestão de pessoas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aperfeiçoar as habilidades de gestão e comunicação;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Planejar, executar e avaliar atividades relacionadas à gestão dos recursos"
+    },
+    {
+      "tipo": "texto",
+      "html": "humanos e a saúde e segurança no trabalho;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Desenvolver dinâmicas de relações interpessoais e para o trabalho em equipe;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Analisar as legislações trabalhistas e os direitos e deveres dos colaboradores;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Avaliar a importância de uma gestão eficiente em relação as questões"
+    },
+    {
+      "tipo": "texto",
+      "html": "trabalhistas e administrativas para as organizações;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Verificar os processos das rotinas de administração de pessoal com base na"
+    },
+    {
+      "tipo": "texto",
+      "html": "legislação trabalhista e previdenciária;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Organizar processos administrativos inerentes às relações trabalhistas."
+    },
+    {
+      "tipo": "texto",
+      "html": "Compreender a gestão de remuneração, benefícios, segurança e saúde do"
+    },
+    {
+      "tipo": "texto",
+      "html": "trabalhador com conhecimentos financeiros e econômicos à organização;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Conhecer as ferramentas de gestão em seus aspectos contábeis e trabalhistas"
+    },
+    {
+      "tipo": "texto",
+      "html": "referentes as folhas de pagamento."
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$wyture4tzen.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Profa. Ma. Karla Kellem de Lima"
+    },
+    {
+      "tipo": "texto",
+      "html": "Mestra em Desenvolvimento e Planejamento Territorial, graduada em Administração de Empresas e Pedagogia. Especialista em Educação Ambiental, Docência Universitária e em Gestão de Pessoas por Competências e Coaching. Professora no Centro de Ensino Pesquisa e Extensão da Universidade Federal do Goiás. Docente na Faculdade Araguaia nos cursos de Administração, Gestão Comercial e Ciências Contábeis. Coordenadora dos cursos de pós-graduação em Planejamento Tributário, Auditoria e Controladoria e do curso de Perícia Auditoria e Direito Tributário."
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+estudar+na+UniAraguaia.+&type=phone_number&app_absent=0"
+    }
+  ]
+}

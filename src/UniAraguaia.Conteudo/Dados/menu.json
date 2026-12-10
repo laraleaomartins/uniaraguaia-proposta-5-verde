@@ -24,7 +24,7 @@
       },
       {
         "texto": "Cursos técnicos",
-        "endereco": "https://cursostecnicos.uniaraguaia.edu.br"
+        "endereco": "cursostecnicos/cursos/"
       },
       {
         "texto": "UniAraguaia USA",
@@ -38,19 +38,19 @@
     "links": [
       {
         "texto": "Vestibular (inscrição simplificada)",
-        "endereco": "#ingresso"
+        "endereco": "portal-uniaraguaia/processo-seletivo/"
       },
       {
         "texto": "Nota do ENEM",
-        "endereco": "#ingresso"
+        "endereco": "portal-uniaraguaia/enem/"
       },
       {
         "texto": "Portador de diploma",
-        "endereco": "#ingresso"
+        "endereco": "portal-uniaraguaia/portador-de-diploma/"
       },
       {
         "texto": "Transferência",
-        "endereco": "#ingresso"
+        "endereco": "portal-uniaraguaia/transferencia/"
       },
       {
         "texto": "FIES",
@@ -62,7 +62,7 @@
       },
       {
         "texto": "Unidades e polos",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/unidades/"
       }
     ]
   },
@@ -71,31 +71,31 @@
     "links": [
       {
         "texto": "Quem somos",
-        "endereco": "#quem-somos"
+        "endereco": "portal-uniaraguaia/quem-somos/"
       },
       {
         "texto": "Dirigentes e coordenadores",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/dirigentes-e-coordenadores/"
       },
       {
         "texto": "Documentos institucionais",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/documentos-institucionais/"
       },
       {
         "texto": "Secretaria geral",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/secretaria-geral/"
       },
       {
         "texto": "CPA – Comissão Própria de Avaliação",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/cpa/"
       },
       {
         "texto": "Ouvidoria",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/ouvidoria/"
       },
       {
         "texto": "Atendimento ao discente – INCLUI",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/inclui/"
       },
       {
         "texto": "Laboratórios",
@@ -107,7 +107,7 @@
       },
       {
         "texto": "Política de privacidade",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/politica-de-privacidade/"
       },
       {
         "texto": "Termos de uso do e-mail institucional",
@@ -120,19 +120,19 @@
     "links": [
       {
         "texto": "Calendário acadêmico",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/calendario-academico/"
       },
       {
         "texto": "Diplomas registrados",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/diplomas-registrados/"
       },
       {
         "texto": "Trabalho de conclusão de curso",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/trabalho-de-conclusao-de-curso/"
       },
       {
         "texto": "Portal do egresso",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-do-egresso/"
       },
       {
         "texto": "Araguaia On-line",
@@ -149,11 +149,11 @@
     "links": [
       {
         "texto": "Biblioteca Carmo Bernardes",
-        "endereco": "#quem-somos"
+        "endereco": "portal-uniaraguaia/biblioteca-carmo-bernardes/"
       },
       {
         "texto": "Consulta ao acervo físico",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/biblioteca-acervo-online/"
       },
       {
         "texto": "Minha Biblioteca",
@@ -166,27 +166,27 @@
     "links": [
       {
         "texto": "Iniciação científica",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/iniciacao-cientifica/"
       },
       {
         "texto": "Produções acadêmicas",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/producoes-academicas-uniaraguaia/"
       },
       {
         "texto": "Extensão",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/extensao/"
       },
       {
         "texto": "Revistas científicas",
-        "endereco": "#nao-prototipada"
+        "endereco": "portal-uniaraguaia/revistas-cientificas/"
       },
       {
         "texto": "Jornada científica",
-        "endereco": "#pesquisa"
+        "endereco": "portal-uniaraguaia/jornada-cientifica/"
       },
       {
         "texto": "Editais",
-        "endereco": "#pesquisa"
+        "endereco": "portal-uniaraguaia/editais-uniaraguaia/"
       },
       {
         "texto": "Programa Intervalo de Aula",

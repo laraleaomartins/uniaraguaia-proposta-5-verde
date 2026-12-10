@@ -16,6 +16,7 @@ public sealed class GeradorDoSite
     {
         RecriarPastaDeSaida();
         await GerarPaginaInicialAsync();
+        await GerarPaginasInternasAsync();
         CopiarArquivosEstaticos();
         GerarArquivosDeHospedagem();
     }
@@ -37,6 +38,20 @@ public sealed class GeradorDoSite
         var html = await renderizador.RenderizarAsync<PaginaInicial>(new Dictionary<string, object?> { ["Pagina"] = pagina });
 
         await File.WriteAllTextAsync(Path.Combine(_pastaDeSaida, "index.html"), html);
+    }
+
+    /// <summary>Cada página interna vira uma pasta com o próprio index.html (ex.: portal-uniaraguaia/quem-somos/index.html).</summary>
+    private async Task GerarPaginasInternasAsync()
+    {
+        await using var renderizador = new RenderizadorDePaginas();
+
+        foreach (var pagina in MontagemDaPagina.CriarPaginasInternas())
+        {
+            var html = await renderizador.RenderizarAsync<PaginaInterna>(new Dictionary<string, object?> { ["Pagina"] = pagina });
+            var pasta = Path.Combine(_pastaDeSaida, pagina.Pagina.Endereco);
+            Directory.CreateDirectory(pasta);
+            await File.WriteAllTextAsync(Path.Combine(pasta, "index.html"), html);
+        }
     }
 
     private void CopiarArquivosEstaticos()

@@ -1,0 +1,71 @@
+{
+  "endereco": "segunda-licenciatura/formacao-pedagogica",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/segunda-licenciatura/formacao-pedagogica.php",
+  "area": "Segunda licenciatura",
+  "titulo": "Formação Pedagógica",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1 ano e meio - 3 semestres"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong>Graduação EaD</strong><br> <br> A Formação Pedagógica da UniAraguaia, ofertada na modalidade a distância, é destinada a graduados e graduadas em cursos de Bacharelado e Tecnólogos portadores e portadoras de diplomas de graduação não licenciados ou licenciadas. Por meio dele, você estará habilitado e habilitada para o exercício do magistério nos anos iniciais do ensino fundamental. Ao final do curso, cumprindo de forma satisfatória todas as atividades propostas, você receberá um diploma."
+      ]
+    },
+    {
+      "tipo": "link",
+      "texto": "Objetivos do curso",
+      "endereco": "#collapseobj"
+    },
+    {
+      "tipo": "texto",
+      "html": "A Formação Pedagógica da UniAraguaia é destinada a graduados e graduadas em cursos de Bacharelado e Superior de Tecnologia, portadores e portadoras de diplomas de graduação não licenciados ou licenciadas. Por meio dele, você estará habilitado e habilitada para o exercício do magistério nos anos iniciais do ensino fundamental. Ao final do curso, cumprindo de forma satisfatória todas as atividades propostas, você receberá um diploma.<br><br> O curso é ofertado na modalidade a distância e atende à Resolução do Conselho Nacional de Educação no. 2, de 20 de dezembro de 2019, que define as Diretrizes Curriculares Nacionais para a Formação Inicial de Professores para a Educação Básica e institui a Base Nacional Comum para a Formação Inicial de Professores da Educação Básica (BNC-Formação).<br><br> A Formação Pedagógica tem como objetivo formar um e uma profissional que entenda os novos parâmetros da cultura e compreenda a dinâmica da realidade, sendo capaz de identificar os processos pedagógicos que ocorrem nas instituições escolares e também fora delas, nos movimentos sociais, a fim de assumir o compromisso de transformar a educação e as condições sociais sobre as quais ela se dá, contribuindo assim para a transformação da sociedade. Para isso terá oportunidade de vivenciar a prática profissional por meio dos estágios e projetos a serem realizados presencialmente em unidades escolares.<br><br> Um pedagogo e uma pedagoga podem fazer mais do que dar aulas. Além de atuar nos estabelecimentos de ensino público e privado, o profissional e a profissional encontram espaços para trabalhar nas áreas de treinamento de recursos humanos em empresas, no setor de produção didática das editoras e de outros meios de comunicação, na pesquisa do ensino em geral, na educação especial, na orientação educacional, na supervisão escolar e na educação à distância, um segmento em expansão graças à internet."
+    },
+    {
+      "tipo": "link",
+      "texto": "Matriz Curricular",
+      "endereco": "#collapse2"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "Disciplinas"
+        ],
+        [
+          "<strong>PRIMEIRO PERÍODO</strong><br><br> • Didática Fundamental<br><br> • Filosofia<br><br> • Fundamentos da Educação<br><br> • Fundamentos da Educação Infantil<br><br> • Política e Legislação da Educação Básica<br><br> • Psicologia da Educação<br><br> • Tecnologias da Educação e da comunicação<br><br> <strong>SEGUNDO PERÍODO</strong><br><br> • Educação, Diversidade e Inclusão I<br><br> • Estágio Supervisionado na Educação Infantil<br><br> • Fundamentos da Alfabetização e Letramento<br><br> • Pesquisa e Prática na Educação Infantil (PCC)<br><br> • Pesquisa e Prática na Educação de Jovens e Adultos (PCC)<br><br> • Pesquisa e Prática no Ensino Fundamental<br><br> • Planejamento e Organização do Trabalho Pedagógico<br><br> <strong>TERCEIRO PERÍODO</strong><br><br> • Estágio supervisionado em Ensino Fundamental I<br><br> • Teoria, Métodos e Práticas de Ciências da Natureza<br><br> • Teoria, Métodos e Práticas de História<br><br> • Teoria, Métodos e Práticas de Geografia<br><br> • Teoria, Métodos e Práticas de Língua Portuguesa<br><br> • Teoria, Métodos e Práticas de Matemática<br><br>"
+        ]
+      ]
+    },
+    {
+      "tipo": "link",
+      "texto": "Perfil do Aluno",
+      "endereco": "#collapse4"
+    },
+    {
+      "tipo": "texto",
+      "html": "No que se refere à condução de suas ações profissionais a UniAraguaia busca a formação de pedagogos e pedagogas que:<br><br> • reconheçam a prática educativa como prática social e política que contribui para a transformação da sociedade;<br> • assumam uma postura ética e solidária em suas ações profissionais e questões sociais;<br> • reconheçam e respeitem as manifestações e necessidades físicas, cognitivas, emocionais e afetivas dos educandos nas suas relações individuais e coletivas;<br> • tenham um pensamento crítico e analítico diante das questões que envolvem a ação docente e os problemas apresentados pela sociedade atual;<br> • sejam capazes de perceber a relação entre escola e sociedade, nos seus aspectos políticos, pedagógicos e epistemológicos;<br> • demonstrem consciência da diversidade, respeitando as diferenças de natureza étnico-racial, de gêneros, faixas geracionais, classes sociais, religiões, necessidades educativas especiais, escolhas sexuais, dentre outras.<br> • Sejam profissionais éticos, com ação profissional imbuída de competência, humildade, qualidade, responsabilidade, honestidade, prudência, perseverança e compreensão.<br> • Que tenham adquirido uma formação integral com novas possibilidades de desenvolvimento pessoal; novos conhecimentos, habilidades, atitudes e valores éticos.<br> • Desenvolvam conhecimentos e habilidades para a gestão pedagógica de recursos e produção na modalidade a distância."
+    },
+    {
+      "tipo": "link",
+      "texto": "Áreas de Atuação",
+      "endereco": "#collapse5"
+    },
+    {
+      "tipo": "texto",
+      "html": "O profissional egresso e a profissional egressa do Curso de Formação Pedagógica da UniAraguaia estarão habilitados e habilitadas a atuar nas áreas:<br><br> • docência na Educação Infantil e anos iniciais do Ensino Fundamental;<br> • organização e gestão de sistemas e instituições educativas formais e não-formais;<br> • coordenação e planejamento do trabalho pedagógico em instituições escolares, em diferentes níveis e modalidades de ensino;<br> • elaboração, planejamento e execução de projetos educacionais e na produção e difusão de conhecimentos, em diversas áreas da educação, tendo a docência como base de sua formação e identidade profissional."
+    }
+  ]
+}

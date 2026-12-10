@@ -1,0 +1,60 @@
+{
+  "endereco": "portal-uniaraguaia/inclui",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/inclui.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "INCLUI - Núcleo de Estudos sobre o Ensino para a Pessoa com Deficiência",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "<a href=\"#\">A UniAraguaia</a>",
+        "INCLUI"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 08/10/2025"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/editais/EDITAL-5-LIVRO-INCLUI.pdf\">EDITAL Nº5 de 2025<br> - CHAMADA DE CAPÍTULOS PARA O QUINTO VOLUME DO LIVRO DO INCLUI COM O TEMA: INOVAÇÕES E PRÁTICAS INTERDISCIPLINARES PARA A INCLUSÃO</a> (Clique no título para download do Edital: em PDF)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Sobre o INCLUI"
+    },
+    {
+      "tipo": "texto",
+      "html": "O tema da inclusão se faz urgente em nossa sociedade. É fundamental pensar o processo em que todo ser humano possa estar inserido participando plenamente da sociedade e fazendo parte de todas as situações que ele deseja participar com igualdade de condições e direitos.<br> Pensando a essas questões, o Centro Universitário Araguaia – UNIARAGUAIA cria o INCLUI – Núcleo de Estudos sobre o Ensino para a Pessoa com Deficiência.<br> Esse Núcleo tem como objetivo a realização de pesquisas sobre o ensino da pessoa com deficiência e dar suporte para a atuação do professor e da escola frente aos desafios da inclusão.<br> A partir de formações e grupos de estudos, pretende-se criar um protocolo de atendimento à pessoa com deficiência e publicações científicas para dar suporte ao trabalho do professor.<br> A participação nas formações e grupos de estudos do INCLUI é gratuita e aberta a toda comunidade."
+    },
+    {
+      "tipo": "texto",
+      "html": "Cronograma das Atividades"
+    },
+    {
+      "tipo": "texto",
+      "html": "As reuniões do grupo de estudos vão ocorrer as quintas-feiras nas seguintes datas: 21/09, 19/10, 09/11, 23/11 e 14/12 na sala 423.<br> Oferecemos também as formações que ocorrem uma vez no mês aos sábados, nas seguintes datas: 07/10, 11/11 e 09/12, onde estarão presentes profissionais de referência na área de inclusão para condução da formação a comunidade.<br> Todas as atividades serão realizadas no Centro Universitário Araguaia – UNIARAGUAIA Unidade Bueno (av. T-10, n° 1047, Setor Bueno)."
+    },
+    {
+      "tipo": "texto",
+      "html": "Público-alvo"
+    },
+    {
+      "tipo": "texto",
+      "html": "O público-alvo é formado por estudantes e profissionais da educação e da saúde, assim como, demais profissionais que se interessem pelo assunto da educação inclusiva."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><br>Em caso de dúvidas, entre em contato conosco através dos nossos canais de atendimento:</strong><br> Telefone: (62) 3923-5400<br> E-mail: <a href=\"mailto:inclui@uniaraguaia.edu.br\">inclui@uniaraguaia.edu.br</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "A sua presença é muito importante para nós!<br><br> <strong>“Somos todos iguais na diferença”</strong><br><br> Coordenação: Professora Ma. Gabriela Carvalho Mizuno Alves ."
+    }
+  ]
+}

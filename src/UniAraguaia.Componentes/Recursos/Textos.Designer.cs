@@ -628,5 +628,35 @@ namespace UniAraguaia.Componentes.Recursos {
         ///   Lista de cursos
         /// </summary>
         public static string ListaDeCursos => ResourceManager.GetString("ListaDeCursos", resourceCulture)!;
+
+        /// <summary>
+        ///   Enviar
+        /// </summary>
+        public static string FormularioEnviar => ResourceManager.GetString("FormularioEnviar", resourceCulture)!;
+
+        /// <summary>
+        ///   Início
+        /// </summary>
+        public static string TrilhaInicio => ResourceManager.GetString("TrilhaInicio", resourceCulture)!;
+
+        /// <summary>
+        ///   Você está em
+        /// </summary>
+        public static string TrilhaRotulo => ResourceManager.GetString("TrilhaRotulo", resourceCulture)!;
+
+        /// <summary>
+        ///   {0} | UniAraguaia
+        /// </summary>
+        public static string PaginaInternaTitulo => ResourceManager.GetString("PaginaInternaTitulo", resourceCulture)!;
+
+        /// <summary>
+        ///   Veja também
+        /// </summary>
+        public static string PaginaInternaVejaTambem => ResourceManager.GetString("PaginaInternaVejaTambem", resourceCulture)!;
+
+        /// <summary>
+        ///   Sobre o curso
+        /// </summary>
+        public static string PaginaInternaFicha => ResourceManager.GetString("PaginaInternaFicha", resourceCulture)!;
     }
 }

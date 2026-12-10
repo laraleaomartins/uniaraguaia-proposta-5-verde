@@ -1,0 +1,191 @@
+{
+  "endereco": "graduacao-presencial/fisioterapia",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/fisioterapia.php",
+  "area": "Graduação presencial",
+  "titulo": "Fisioterapia",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coord.fisioterapia@uniaraguaia.edu.br\">coord.fisioterapia@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharelado"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4,5 anos - 9 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Matutino (8h às 12h) e Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=373"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O Curso de Fisioterapia do Centro Universitário Araguaia – UniAraguaia, busca através de uma concepção moderna e abrangente em consonância com as mais recentes inovações e desenvolvimento da área, formar profissionais Fisioterapeutas com capacidade teórica, prática, humanista, clínica, reflexiva e argumentativa de excelência capazes de atuar em todos os níveis de atenção à saúde, sejam elas de promoção, manutenção, prevenção e recuperação da saúde. O perfil que se propõe é de um profissional capaz de elaborar um diagnóstico cinético funcional e definir a execução dos procedimentos fisioterapêuticos através do estudo da funcionalidade humana em todas as suas formas de expressão e potencialidades, sejam patológicas, cinético-funcionais, psíquicas ou orgânicas, objetivando preservar, desenvolver, restaurar a integridade de órgãos, sistemas e funções."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> Me. Gustavo Gonçalves Teixeira - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/9273605761986906\">https://lattes.cnpq.br/9273605761986906</a><br><br> <strong> Dra. Ana Luiza Righetto Grecco</strong><br> <a href=\"https://lattes.cnpq.br/8178156391245721\">https://lattes.cnpq.br/8178156391245721</a><br><br> <strong> Dr. Célio Antônio de Paula Júnior</strong><br> <a href=\"https://lattes.cnpq.br/3703828349276877\">https://lattes.cnpq.br/3703828349276877</a><br><br> <strong> Dra. Diandra Bossi Favoretto </strong><br> <a href=\"https://lattes.cnpq.br/7816926402697971\">https://lattes.cnpq.br/7816926402697971</a><br><br> <strong> Dra. Isabelle Rocha Arão</strong><br> <a href=\"https://lattes.cnpq.br/3616406706232473\">https://lattes.cnpq.br/3616406706232473</a><br><br> <strong> Dra. Jordana Campos Martins de Oliveira </strong><br> <a href=\"https://lattes.cnpq.br/0475222765257639\">https://lattes.cnpq.br/0475222765257639</a><br><br> <strong> Dra. Juliana Vila Verde Ribeiro </strong><br> <a href=\"https://lattes.cnpq.br/7181420015015036\">https://lattes.cnpq.br/7181420015015036</a><br><br> <strong> Dr. Mosiah Araújo Silva</strong><br> <a href=\"https://lattes.cnpq.br/2961251288336220\">https://lattes.cnpq.br/2961251288336220</a><br><br> <strong> Ma. Natália Guimarães Melo</strong><br> <a href=\"https://lattes.cnpq.br/2523705672415717\">https://lattes.cnpq.br/2523705672415717</a><br><br> <strong> Dra. Nayara Rodrigues Gomes de Oliveira</strong><br> <a href=\"https://lattes.cnpq.br/6902051955792503\">https://lattes.cnpq.br/6902051955792503</a><br><br> <strong> Dr. Paulo Henrique Asfora Lopes Peres </strong><br> <a href=\"https://lattes.cnpq.br/1691284242443037\">https://lattes.cnpq.br/1691284242443037</a><br><br> <strong> Dr. Raphael Silva Cruz </strong><br> <a href=\"https://lattes.cnpq.br/5514494392088679\">https://lattes.cnpq.br/5514494392088679</a><br><br> <strong> Ma. Tauana Callais Franco do Nascimento </strong><br> <a href=\"https://lattes.cnpq.br/1039722509138426\">https://lattes.cnpq.br/1039722509138426</a><br><br> <strong> Ma. Thalissa Cristine de Melo</strong><br> <a href=\"https://lattes.cnpq.br/0672325664247693\">https://lattes.cnpq.br/0672325664247693</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "ANATOMIA I",
+        "ANATOMIA II",
+        "ANATOMIA PALPATÓRIA",
+        "BIOESTATÍSTICA (EAD)",
+        "BIOFÍSICA",
+        "CINESIOLOGIA E BIOMECÂNICA",
+        "CINESIOTERAPIA",
+        "BIOQUÍMICA",
+        "ELETROTERMOFOTOTERAPIA",
+        "EPIDEMIOLOGIA E SAÚDE PÚBLICA (EAD)",
+        "ESTÁGIO SUPERVISIONADO I",
+        "ESTÁGIO SUPERVISIONADO II",
+        "ESTÁGIO SUPERVISIONADO III",
+        "ESTÁGIO SUPERVISIONADO IV",
+        "ESTÁGIO SUPERVISIONADO V",
+        "ESTÁGIO SUPERVISIONADO VI",
+        "ÉTICA E DEONTOLOGIA (EAD)",
+        "EXAMES E AVALIAÇÃO CINETICOFUNCIONAL",
+        "FARMACOLOGIA PARA FISIOTERAPIA (EAD)",
+        "FISIOLOGIA DO EXERCÍCIO",
+        "FISIOLOGIA HUMANA",
+        "FISIOTERAPIA AQUÁTICA",
+        "FISIOTERAPIA CARDIOVASCULAR",
+        "FISIOTERAPIA DERMATO-FUNCIONAL (EAD)"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "FISIOTERAPIA DO TRABALHO (EAD)",
+        "FISIOTERAPIA EM ORTOPEDIA, TRAUMATOLOGIA E ESPORTIVA",
+        "FISIOTERAPIA NA ATENÇÃO PRIMÁRIA",
+        "FISIOTERAPIA NA SAÚDE DO IDOSO (EAD)",
+        "FISIOTERAPIA NEUROFUNCIONAL",
+        "FISIOTERAPIA RESPIRATÓRIA",
+        "FISIOTERAPIA UROGINECOLOGICA",
+        "FUNDAMENTOS DA BIOLOGIA",
+        "HISTÓRIA E FUNDAMENTOS DA FISIOTERAPIA",
+        "HOMEM E SOCIEDADE (EAD)",
+        "LÍNGUA PORTUGUESA APLICADA (EAD)",
+        "MARKETING E EMPREENDEDORISMO (EAD)",
+        "METODOLOGIA CIENTÍFICA (EAD)",
+        "NEUROANATOMOFISIOLOGIA",
+        "NUTRIÇÃO (EAD)",
+        "OPTATIVA (EAD)",
+        "PATOLOGIA GERAL (EAD)",
+        "PRIMEIROS SOCORROS",
+        "PRÓTESES E ÓRTESES",
+        "PSICOLOGIA E DESENVOLVIMENTO (EAD)",
+        "RECURSOS TERAPÊUTICOS MANUAIS",
+        "SAÚDE BASEADA EM EVIDÊNCIAS",
+        "TÓPICOS ESPECIAIS EM FISIOTERAPIA",
+        "TRABALHO DE CONCLUSÃO DE CURSO I",
+        "TRABALHO DE CONCLUSÃO DE CURSO II"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "POR QUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "Conhecimento atualizado das demandas educacionais"
+    },
+    {
+      "tipo": "texto",
+      "html": "Equipe docente com qualidade acadêmica (Mestres e Doutores) e do mundo do trabalho."
+    },
+    {
+      "tipo": "texto",
+      "html": "Os alunos do Curso de Fisioterapia podem optar entre as seguintes modalidades de trabalho: monografia, produção de artigo, seguindo as normas da ABNT."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "LABORATÓRIOS APLICADOS"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Laboratórios de Informática"
+    },
+    {
+      "tipo": "texto",
+      "html": "A UniAraguaia apresenta sala de informática, para utilização de alunos e professores, com plenas condições no que diz respeito à qualidade e atualização tecnológica dos equipamentos, com acesso à internet em banda larga e softwares aplicados à Nutrição de última geração, em quantidade e proporção que permitem facilidade de uso aos alunos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Laboratórios de Informática"
+    },
+    {
+      "tipo": "texto",
+      "html": "A UniAraguaia apresenta sala de informática, para utilização de alunos e professores, com plenas condições no que diz respeito à qualidade e atualização tecnológica dos equipamentos, com acesso à internet em banda larga e softwares aplicados à Fisioterapia de última geração, em quantidade e proporção que permitem facilidade de uso aos alunos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Laboratório de Anatomia"
+    },
+    {
+      "tipo": "texto",
+      "html": "Apoio ao aprendizado morfológico macroscópico dos órgãos dos diferentes Sistemas do Organismo. O laboratório possui acervo de modelos didáticos anatômicos e diferentes títulos de Atlas referentes à Anatomia Humana para consulta dos alunos durante as aulas práticas. Além disso, está equipado com uma tela interativa, por onde é possível estudar com imagens 3D, que podem inclusive simular o funcionamento orgânico dos sistemas."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Laboratório de Biologia Celular"
+    },
+    {
+      "tipo": "texto",
+      "html": "Laboratório equipado com aparelhos modernos para estudos de proporção micro e macro, que possibilita o desenvolvimento de procedimentos de Biologia Molecular e Genética, a compreensão e tratamento de condições fisiopatológicas, além de projetos de professores e alunos na área."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Laboratório de medidas e avaliação"
+    },
+    {
+      "tipo": "texto",
+      "html": "Laboratório equipado com instrumentos de medidas antropométricas, cardiorrespiratórias, neurológicas e musculares. Além disto o laboratório dispõe de ergômetros para prática de treinamentos físicos aeróbios e mecanismos de avaliação postural."
+    }
+  ]
+}

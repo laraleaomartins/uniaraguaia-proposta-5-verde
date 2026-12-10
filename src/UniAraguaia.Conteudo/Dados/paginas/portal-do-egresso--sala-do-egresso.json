@@ -1,0 +1,59 @@
+{
+  "endereco": "portal-do-egresso/sala-do-egresso",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-do-egresso/sala-do-egresso.php",
+  "area": "Portal do Egresso",
+  "titulo": "SALA DO EGRESSO",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"portal-do-egresso/\">Início</a>",
+        "Sala do Egresso"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "No objetivo de oferecer suporte ao início de sua carreira como um egresso do Centro Universitário Araguaia criamos a SALA DO EGRESSO, um espaço físico em nossa Unidade Bueno para que você possa realizar atendimentos profissionais de forma gratuita e com todas as ferramentas necessárias para isso.<br><br> O espaço é equipado com um escritório completo, mesa para reuniões e impressora para que você possa desenvolver suas atividades profissionais de maneira confortável e você poderá utilizá-lo pelo período de 1 hora ao dia, de segunda a sexta (conforme disponibilidade).<br><br> Para utilizar o espaço, basta efetuar um agendamento prévio preenchendo o formulário abaixo e aguardar a confirmação de sua reserva pelo email."
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://uniaraguaia.edu.br/cdn/files/saladoegresso/sala-do-egresso-entrada.jpg",
+      "alt": "UniAraguaia - Sala do Egresso - Entrada"
+    },
+    {
+      "tipo": "texto",
+      "html": "UniAraguaia - Sala do Egresso - Entrada"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://uniaraguaia.edu.br/cdn/files/saladoegresso/sala-do-egresso-escritorio.jpg",
+      "alt": "UniAraguaia - Sala do Egresso - Escritório"
+    },
+    {
+      "tipo": "texto",
+      "html": "UniAraguaia - Sala do Egresso - Escritório"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://uniaraguaia.edu.br/cdn/files/saladoegresso/sala-do-egresso-vista-ampla.jpg",
+      "alt": "UniAraguaia - Sala do Egresso - Vista Ampla"
+    },
+    {
+      "tipo": "texto",
+      "html": "UniAraguaia - Sala do Egresso - Vista Ampla"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://uniaraguaia.edu.br/cdn/files/saladoegresso/sala-do-egresso-mesa-para-reunioes.jpg",
+      "alt": "UniAraguaia - Sala do Egresso - Sala para reuniões"
+    },
+    {
+      "tipo": "texto",
+      "html": "UniAraguaia - Sala do Egresso - Sala para reuniões"
+    }
+  ]
+}

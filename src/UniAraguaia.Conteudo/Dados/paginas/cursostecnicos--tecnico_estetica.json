@@ -1,0 +1,193 @@
+{
+  "endereco": "cursostecnicos/tecnico_estetica",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_estetica.php",
+  "area": "Cursos técnicos",
+  "titulo": "Estética",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1,5 ano, 3 módulos semestrais (1.200 horas)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 46, de 30 de outubro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Helton Celestino de Sousa (<a href=\"mailto:helton.celestino@uniaraguaia.edu.br\">helton.celestino@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Estetica.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso para quem quer trabalhar com estética facial, corporal e capilar, em clínicas, salões ou no próprio negócio. O aluno aprende avaliação estética, protocolos de tratamento, uso de equipamentos e cosméticos, maquiagem, design de sobrancelhas, terapia capilar e também gestão e marketing.<br><br> <strong>Para quem é:</strong> Quem quer entrar na área da beleza, profissionais que já atendem e querem a certificação técnica e quem pretende abrir o próprio espaço."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Helton Celestino de Sousa (coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Adriana Passos Martins Alves"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Carla Simone Binz"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Mosiah Araújo Silva"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Raphael Silva da Cruz"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Renata Almeida Campos"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação completa em estética facial, corporal e capilar, com disciplinas de gestão e marketing para quem quer empreender."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aulas práticas em laboratório de estética com equipamentos profissionais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano e meio. Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Clínicas e centros de estética"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Salões de beleza."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Spas"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Empreendimento próprio"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo I: Fundamentos da Estética e Cosmética (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Anatomia e Fisiologia Humana (70h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Introdução e Fundamentos da Estética e Cosmética (50h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tópicos em Citologia, Histologia e Genética (70h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Visagismo e Técnicas de Maquiagem (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Design de Sobrancelhas (50h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cosmetologia Aplicada à Estética (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo II: Estética Facial, Corporal e Gestão (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Estética Facial (100h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Estética Corporal (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Eletrotermofototerapia (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Biossegurança, Legislação e Primeiros Socorros (70h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Administração Mercadológica (70h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo III: Estética Integrativa e Capilar (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fundamentos da Tricologia e Terapia Capilar (100h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Colorimetria, Corte e Visagismo (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Terapias Integrativas e Spazianas (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Marketing Mercadológico (70h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Projeto Integrador/Trabalho de Conclusão (70h)"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "endereco": "portal-uniaraguaia/jornada-cientifica",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/jornada-cientifica.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Jornada Científica",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "<a href=\"#\">Pesquisa e Extensão</a>",
+        "Jornada Científica"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 07/05/2021"
+    },
+    {
+      "tipo": "texto",
+      "html": "A Jornada de Iniciação Científica foi criada no intuito de inserir o estudante no enquadramento dos métodos científicos, como a busca e leitura de trabalhos científicos, e a redação científica. Desde dos períodos iniciais dos cursos de graduação os estudantes são estimulados à trabalharem junto ao professor orientador na elaboração de resumos simples e expandidos e apresentação do trabalho na forma oral, pôster ou outro material prático, como maquetes e ensaios."
+    }
+  ]
+}

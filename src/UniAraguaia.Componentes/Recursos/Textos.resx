@@ -366,4 +366,22 @@
   <data name="ListaDeCursos" xml:space="preserve">
     <value>Lista de cursos</value>
   </data>
+  <data name="FormularioEnviar" xml:space="preserve">
+    <value>Enviar</value>
+  </data>
+  <data name="TrilhaInicio" xml:space="preserve">
+    <value>Início</value>
+  </data>
+  <data name="TrilhaRotulo" xml:space="preserve">
+    <value>Você está em</value>
+  </data>
+  <data name="PaginaInternaTitulo" xml:space="preserve">
+    <value>{0} | UniAraguaia</value>
+  </data>
+  <data name="PaginaInternaVejaTambem" xml:space="preserve">
+    <value>Veja também</value>
+  </data>
+  <data name="PaginaInternaFicha" xml:space="preserve">
+    <value>Sobre o curso</value>
+  </data>
 </root>

@@ -1,0 +1,30 @@
+{
+  "endereco": "portal-uniaraguaia/diplomas-registrados",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/diplomas-registrados.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Diplomas Registrados",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "Acadêmico",
+        "Diplomas Registrados"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Atualizado em 04/04/2022"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/diplomas/uniaraguaia-buscar-diplomas.png",
+      "alt": "Pesquisar Diplomas - UniAraguaia",
+      "link": "https://diploma.uniaraguaia.edu.br/DiplomaOnline/UniAraguaia/"
+    }
+  ]
+}

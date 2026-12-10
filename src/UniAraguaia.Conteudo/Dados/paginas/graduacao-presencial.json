@@ -1,0 +1,121 @@
+{
+  "endereco": "graduacao-presencial",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/",
+  "area": "Graduação presencial",
+  "titulo": "Graduação Presencial",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cdn/files/slider/UniAraguaia-Cursos-2026-2027-A.png",
+      "alt": "UniAraguaia - INSCREVA-SE - Processo Seletivo",
+      "link": "portal-uniaraguaia/processo-seletivo/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/odontologia-presencial.png",
+      "alt": "Odontologia - UniAraguaia",
+      "link": "graduacao-presencial/odontologia/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/psicologia-presencial.png",
+      "alt": "Psicologia",
+      "link": "graduacao-presencial/psicologia/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/biomedicina-presencial.jpg",
+      "alt": "Biomedicina",
+      "link": "graduacao-presencial/biomedicina/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/enfermagem-bacharelado.png",
+      "alt": "Enfermagem",
+      "link": "graduacao-presencial/enfermagem/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/direito.png",
+      "alt": "Direito",
+      "link": "graduacao-presencial/direito/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/engenharia-agronomica.png",
+      "alt": "Engenharia Agronômica",
+      "link": "graduacao-presencial/engenharia-agronomica/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/uniaraguaia-eng-amb-sanitaria.png",
+      "alt": "Engenharia Ambiental e Sanitária",
+      "link": "graduacao-presencial/engenharia-ambiental-e-sanitaria/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/fisioterapia.png",
+      "alt": "Fisioterapia",
+      "link": "graduacao-presencial/fisioterapia/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/nutricao.png",
+      "alt": "Nutrição",
+      "link": "graduacao-presencial/nutricao/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/administracao-presencial.png",
+      "alt": "Administração",
+      "link": "graduacao-presencial/administracao/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/ciencias-contabeis.png",
+      "alt": "Ciências Contábeis",
+      "link": "graduacao-presencial/ciencias-contabeis/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/arquitetura-e-urbanismo-presencial.png",
+      "alt": "Arquitetura e Urbanismo - Presencial - UniAraguaia",
+      "link": "graduacao-presencial/arquitetura-e-urbanismo/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/educacao-fisica-bacharelado.png",
+      "alt": "Educação Física - Presencial - UniAraguaia",
+      "link": "graduacao-presencial/educacao-fisica-bacharelado/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/engenharia-civil.png",
+      "alt": "Engenharia Civil - Presencial - UniAraguaia",
+      "link": "graduacao-presencial/engenharia-civil/"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/graduacao-presencial/img/files/uniaraguaia-estetica-cosmetica-2-5-anos.png",
+      "alt": "Estética e Cosmética - Presencial - UniAraguaia",
+      "link": "graduacao-presencial/estetica-e-cosmetica/"
+    },
+    {
+      "tipo": "texto",
+      "html": "SAIBA COMO SE<br> <strong> TORNAR UM ALUNO </strong><br> UNIARAGUAIA"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Clique aqui",
+      "endereco": ""
+    },
+    {
+      "tipo": "botao",
+      "texto": "Falar com o consultor",
+      "endereco": ""
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "endereco": "graduacao-semi-presencial/geografia-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/geografia-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Geografia",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "Licenciatura"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=347"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Geografia tem como objetivo possibilitar aos futuros docentes em Geografia uma formação generalista, crítica, pautada nos princípios éticos, com sólida formação pedagógica e humanística. Além disso, o curso proporcionará profunda fundamentação teórica e prática relacionada com compreender os elementos e processos concernentes ao meio natural e ao construído, com base nos fundamentos filosóficos, teóricos e metodológicos da Geografia; e dominar e aprimorar as abordagens científicas pertinentes aos processos de produção e aplicação do conhecimento geográfico, para que consigam atuar de forma coerente na Educação Básica em consonância com as Diretrizes Curriculares Nacionais para Educação Básica."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ÉRICA SANDOVAL GARCÊZ - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/4844949689984017\">https://lattes.cnpq.br/4844949689984017</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"https://lattes.cnpq.br/0728006090054892\">https://lattes.cnpq.br/0728006090054892</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LORENA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/0147640501096692\">http://lattes.cnpq.br/0147640501096692</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE</strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• BIOGEOGRAFIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• CARTOGRAFIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• CLIMATOLOGIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• COMUNICAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• CURRÍCULO E CULTURAS"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• DIDÁTICA FUNDAMENTAL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• EDUCAÇÃO AMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>• EDUCAÇÃO DAS RELAÇÕES ÉTNICO- RACIAIS E O ENSINO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E AFRICANA</strong>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• EDUCAÇÃO EM DIREITOS HUMANOS"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• ESTÁGIO SUPERVISIONADO I"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• ESTÁGIO SUPERVISIONADO II"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• ESTÁGIO SUPERVISIONADO III"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• ESTÁGIO SUPERVISIONADO IV"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• ÉTICA NA PRÁTICA PROFISSIONAL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• FILOSOFIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• FUNDAMENTOS DA LÍNGUA BRASILEIRA DE SINAIS - LIBRAS"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• FUNDAMENTOS DO GEOPROCESSAMENTO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOESTATÍSTICA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA CULTURAL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA DA INDÚSTRIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA DA POPULAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA DOS TRANSPORTES"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA ECONÔMICA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA POLÍTICA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA REGIONAL DO BRASIL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA RURAL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOGRAFIA URBANA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOLOGIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• GEOMORFOLOGIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• HIDROGRAFIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• HISTÓRIA DO PENSAMENTO GEOGRÁFICO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• LÍNGUA PORTUGUESA APLICADA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• MUDANÇAS AMBIENTAIS, NATURAIS E ANTRÓPICAS"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• OPTATIVA I"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• OPTATIVA II"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• PESQUISA EDUCACIONAL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• PSICOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• REGIÃO E REGIONALIZAÇÃO DO ESPAÇO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• REGIONALIZAÇÃO DO ESPAÇO MUNDIAL"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• SOCIOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• TECNOLOGIAS DA EDUCAÇÃO E DA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "• TRABALHO DE CONCLUSÃO DE CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "&gt;"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "OBJETIVO DO CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Desenvolver formação básica e consistente, que capacite o egresso a atuar multi e interdisciplinarmente de acordo com as necessidades de maior relevância à sociedade, pertinente a formação do professor dos Ensinos Fundamental e Médio;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Preparar, desenvolver e planejar ideias inovadoras e estratégias pedagógicometodológicas capazes de transformar sua realidade como docente. Além disso, o curso possibilita ao licenciado em Geografia pautar-se na ética para desenvolver responsabilidade social e ambiental e respeito à diversidade;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Relacionar ciência, tecnologia e sociedade a partir do entendimento do processo histórico de produção do conhecimento da Geografia para direcionar o ensino;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Desenvolver a iniciação científica relacionada à elaboração e implementação de projetos relacionados aos conteúdos de Geografia;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Habilitar o graduado para o competente domínio teórico, metodológico, técnico e tecnológico dos processos geográficos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Consolidar um programa de graduação, visando à educação continuada do aluno."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "endereco": "portal-uniaraguaia/termos-de-uso-email-institucional",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/termos-de-uso-email-institucional.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Termos de Uso de E-Mail Institucional",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/general/UniAraguaia-Termos-de-Uso-Email-Institucional.pdf\">⇒ Termos de Uso de E-Mail Institucional - Completo (PDF)</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Termos de Uso de E-Mail Institucional"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "1. Introdução"
+    },
+    {
+      "tipo": "texto",
+      "html": "A UniAraguaia Centro Universitário oferece um e-mail institucional para todos os alunos matriculados em seus cursos presenciais e de Ensino a Distâ ncia (EAD). Este e-mail é uma ferramenta oϐicial de comunicação entre a instituição e o aluno, sendo fundamental para o recebimento de informaçõ es acadêmicas, administrativas e de suporte. O uso do email institucional deve seguir as diretrizes estabelecidas nestes Termos de Uso, respeitando a legislação vigente, em especial a Lei Geral de Proteção de Dados Pessoais (LGPD), e as polı́ticas internas da Faculdade Uniaraguaia. <br><br> Ao utilizar o e-mail institucional, o aluno concorda com os presentes termos, bem como com as polı́ticas de privacidade e segurança da informação da Faculdade Uniaraguaia."
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.uniaraguaia.edu.br/cdn/files/general/UniAraguaia-Termos-de-Uso-Email-Institucional.pdf\">⇒ Termos de Uso de E-Mail Institucional - Completo (PDF)</a>"
+    }
+  ]
+}

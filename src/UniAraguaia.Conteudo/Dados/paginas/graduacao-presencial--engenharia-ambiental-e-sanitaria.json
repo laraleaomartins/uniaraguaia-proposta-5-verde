@@ -1,0 +1,401 @@
+{
+  "endereco": "graduacao-presencial/engenharia-ambiental-e-sanitaria",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/engenharia-ambiental-e-sanitaria.php",
+  "area": "Graduação presencial",
+  "titulo": "Engenharia Ambiental e Sanitária",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Carga horária",
+      "valor": "4.094"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "5 anos - 10 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Presencial"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharelado"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=314"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Engenharia Ambiental e Sanitária do Centro Universitário Araguaia tem como principal objetivo tratar os problemas ambientais, adotando o conceito da sustentabilidade para propor soluções mediante as urgências atuais nesse campo. Para tanto, pretende contribuir com formação de futuros profissionais que sejam capazes e conscientes de oferecerem à comunidade suas habilidades para antever, solucionar e gerenciar os problemas relacionados ao desenvolvimento sustentável de todo o país. Assim, esses profissionais, poderão atuar nas áreas de direção de obra e serviço técnico; vistoria, perícia, avaliação, arbitramento, laudo e parecer técnico; desempenho de cargo e função técnica; ensino, pesquisa, análise, experimentação, ensaio, divulgação técnica e extensão; elaboração de orçamento; padronização, mensuração e controle de qualidade; execução de obra e serviço técnico; fiscalização de obra e serviço técnico; produção técnica e especializada; condução de trabalho técnico e execução de desenho técnico."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Avaliações e Aulas Práticas:</strong> As avaliações e aulas práticas serão realizadas de forma presencial na sede da instituição de ensino, conforme Decreto nº 9.057, de 25/05/2017."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> FERNANDO ERNESTO UCKER - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/5839528500518034\">http://lattes.cnpq.br/5839528500518034</a><br><br> <strong> ANDRÉ LUIZ RODRIGUES DA SILVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/0180354093343502\">http://lattes.cnpq.br/0180354093343502</a><br><br> <strong> ERIKA SEVERINO DE MIRANDA</strong><br> <a href=\"http://lattes.cnpq.br/9158136046521625\">http://lattes.cnpq.br/9158136046521625</a><br><br> <strong> FABIO HENRIQUE CASARINI GERONIMO</strong><br> <a href=\"http://lattes.cnpq.br/4102566785398237\">http://lattes.cnpq.br/4102566785398237</a><br><br> <strong> LEILIANE SANTANA SOUZA</strong><br> <a href=\"https://lattes.cnpq.br/2118275129004013\">https://lattes.cnpq.br/2118275129004013</a><br><br> <strong> LUAN TORRES DE CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/8213706019670200\">http://lattes.cnpq.br/8213706019670200</a><br><br> <strong> MAYARA PAULA SILVA FRANCO CASTILHO</strong><br> <a href=\"http://lattes.cnpq.br/1562032620358225\">http://lattes.cnpq.br/1562032620358225</a><br><br> <strong> MILTON GONÇALVES DA SILVA JUNIOR</strong><br> <a href=\"http://lattes.cnpq.br/7030781160527094\">http://lattes.cnpq.br/7030781160527094</a><br><br> <strong> ROSANE DE PAULA CASTRO</strong><br> <a href=\"http://lattes.cnpq.br/1117103500695625\">http://lattes.cnpq.br/1117103500695625</a><br><br> <strong> TAIRINE ROQUETE ALVES CARNEIRO</strong><br> <a href=\"http://lattes.cnpq.br/4078694970326575\">http://lattes.cnpq.br/4078694970326575</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Auditoria e Perícia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliação de Impactos Ambientais e Licenciamento"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cálculo Diferencial e Integral"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ciência e Tecnologia de Materiais"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Climatologia, Meteorologia e Poluição Atmosférica"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conforto, Planejamento e Desenvolvimento Ambiental"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Controle Sanitário em Meio Urbano e Rural"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenho e Expressão Gráfica"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Direito e Legislação Ambiental"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ecologia Geral"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Economia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Educação Ambiental e Cidadania"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Empreendedorismo"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Engenharia de Segurança e Ergonomia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Estágio Supervisionado em Engenharia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ética e Legislação Profissional"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fenômenos de Transporte"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Física Geral e Experimental"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fundações e Contenções"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Geologia e Mecânica dos Solos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Geometria Analítica e Álgebra Linear"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gerenciamento e Tratamento de Resíduos Sólidos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão Ambiental"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Hidráulica"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Hidrologia e Drenagem Urbana"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instalações Prediais Hidrossanitárias"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Introdução à Ciência da Computação"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Introdução à Engenharia Ambiental e Sanitária"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Libras"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Língua Portuguesa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Mecânica e Resistência dos Materiais"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Metodologia Científica"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Microbiologia Ambiental"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Modelagem de Sistemas Ambientais"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Optativa I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Optativa II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Planejamento, Orçamento e Controle de Obras"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Probabilidade e Estatística"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Química Geral e Experimental"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Química Orgânica e Bioquímica"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Reciclagem e Novos Materiais"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Recuperação de Áreas Degradadas"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Recursos Energéticos e Fontes Renováveis"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Recursos Hídricos: Gestão e Qualidade"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Saneamento de Alimentos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sensoriamento Remoto e Sistemas de Informações Geográficas"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sistemas de Tratamento de Águas Residuárias"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sistemas de Tratamento e Abastecimento de Água"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sociologia e Cultura"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Técnicas Avançadas de Tratamento de Águas e Efluentes"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tópicos Avançados em Engenharia Ambiental e Sanitária"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Topografia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Toxicologia Ambiental"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Trabalho de Conclusão de Curso I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Trabalho de Conclusão de Curso II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tratamento de Resíduos Gasosos e Perigosos"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Engenheiro Ambiental e Sanitário é o profissional capaz de preservar os recursos naturais e proteger a saúde humana, reduzindo os danos causados ao meio ambiente pelas atividades humanas. Este profissional é responsável pelo diagnóstico, avaliação e prevenção da poluição do solo, do ar ou da água."
+    },
+    {
+      "tipo": "texto",
+      "html": "Por isso, O curso de Engenharia Ambiental e Sanitária do Centro Universitário Araguaia está estruturado para formar um profissional que ultrapasse a visão centralizada e restrita ao nível técnico-operacional e a compreenda num campo transdisciplinar, ou seja, o nível máximo de integração entre as disciplinas em constante articulação com outras áreas do conhecimento. Além disso, o curso proporciona o desenvolvimento das seguintes competências e habilidades gerais para o bacharel:"
+    },
+    {
+      "tipo": "texto",
+      "html": "a) aplicar conhecimentos matemáticos, científicos, tecnológicos e instrumentais na identificação, análise, avaliação e minimização ou solução de problemas de saneamento básico e ambientais; utilizar tecnologias de informação como ferramentas de pesquisa e atuação profissional;"
+    },
+    {
+      "tipo": "texto",
+      "html": "b) caracterizar os sistemas e ecossistemas, os elementos que os compõem e suas respectivas funções;"
+    },
+    {
+      "tipo": "texto",
+      "html": "c) correlacionar a qualidade da água, do ar e do solo com a qualidade de vida do homem e de outros elementos da natureza como a fauna e flora;"
+    },
+    {
+      "tipo": "texto",
+      "html": "d) identificar os parâmetros de qualidade ambiental do meio físico (ar, água e solo);"
+    },
+    {
+      "tipo": "texto",
+      "html": "e) identificar e analisar situações problemas que afetam o equilíbrio ambiental, definir os seus impactos, positivos e negativos e propor medidas mitigadoras para os impactos negativos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "f) conceber e desenvolver ações de diagnóstico e caracterização do meio ambiente, monitoramento e controle da qualidade ambiental, de recuperação do ambiente degradado e ações estruturais e não estruturais, visando preservar a qualidade ambiental através de metodologias de gerenciamento e planejamento ambiental; realizar estudos e pesquisas nas diversas áreas de atuação do engenheiro ambiental e sanitarista;"
+    },
+    {
+      "tipo": "texto",
+      "html": "g) compreender as metodologias e tecnologias de projeto, de construção, de operação e manutenção de sistemas de Engenharia Ambiental e Sanitária;"
+    },
+    {
+      "tipo": "texto",
+      "html": "h) elaborar levantamentos em indústrias e propor instrumentos de gestão, apontando possibilidades e meios de minimização da geração de resíduos e da utilização de recursos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "i) elaborar projetos dos itens de processos relativos a instalações e sistemas de controle ambiental, tais como estações de tratamento de águas residuárias domésticas e industriais, aterros de resíduos sólidos domésticos e industriais e equipamentos de controle da emissão de poluentes gasosos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "j) elaborar projetos de sistemas de infraestrutura de saneamento, tais como sistemas hidráulicos prediais, sistemas de abastecimento de água, sistemas de esgotamento sanitário, sistemas de drenagem pluvial e sistemas de gerenciamento de resíduos sólidos urbanos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "k) participar em trabalhos de gestão ambiental, gestão de recursos hídricos e gestão de saneamento;"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Devido à sua formação abrangente, o mercado de trabalho reserva diversas áreas de atuação para a Engenharia Ambiental e Sanitária. No geral, os campos em que o Engenheiro Ambiental e Sanitarista atua são:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• <strong>Bioprocessos e biotecnologia</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Engenheiro poderá tratar dos processos industriais que envolvam substâncias produzidas pelos seres vivos, aplicando suas técnicas na fabricação dos mais diversos componentes industriais. Além disso, o profissional é responsável pelo gerenciamento do impacto ambiental gerado por cada processo realizado e por cada produto final gerado."
+    },
+    {
+      "tipo": "texto",
+      "html": "• <strong>Controle de poluição</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "O profissional poderá estimar e diminuir os danos causados ao meio ambiente por atividades industriais, urbanas e rurais. O Engenheiro Ambiental e Sanitarista também deve realizar o controle da qualidade da água e do solo, além de se responsabilizar pela fiscalização da emissão de gases das indústrias, que podem afetar a qualidade do ar."
+    },
+    {
+      "tipo": "texto",
+      "html": "• <strong>Geoprocessamento</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "A área de Geoprocessamento compreende o processamento de informações geográficas, ou de dados georreferenciados, a partir de softwares especializados, com a finalidade de mapear espaços e realizar levantamentos geográficos, que ajudarão no controle de diversos tipos de impactos ambientais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• <strong>Planejamento e gestão ambiental</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Realiza o planejamento do uso de recursos naturais e elabora relatórios com informações relativas ao impacto ambiental causado por certa atividade. Pode trabalhar assessorando ONGs, empresas e até órgãos públicos. Além disso, pesquisa técnicas para reutilizar resíduos, reduzir gastos e otimizar processos."
+    },
+    {
+      "tipo": "texto",
+      "html": "• <strong>Recuperação de áreas</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nessa área, o engenheiro deve desenvolver e implantar projetos voltados para a recuperação de áreas degradadas ou afetadas pela poluição, fazendo com que o local tenha seus aspectos naturais reconstituídos."
+    },
+    {
+      "tipo": "texto",
+      "html": "• <strong>Saneamento e Recursos Hídricos</strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "O saneamento é uma das principais áreas de atuação dentro do campo ambiental, e justamente por isso acompanha o nome dessa Engenharia. Esse meio compreende o projeto, construção e operação de sistemas de abastecimento de água e de coleta, além do transporte e tratamento de esgoto, resíduos industriais e o lixo doméstico. Realiza projetos para prevenção de inundações e enchentes, a partir de sistemas de drenagem. Além disso, possui aprimoramento técnico para trabalhar em atividades de racionalização e exploração de todos os recursos hídricos nacionais e mundiais."
+    }
+  ]
+}

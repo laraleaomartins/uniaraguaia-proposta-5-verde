@@ -1,0 +1,107 @@
+{
+  "endereco": "pos/cursos/neuropsicopedagogia",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/neuropsicopedagogia.php",
+  "area": "Pós-graduação",
+  "titulo": "Neuropsicopedagogia",
+  "tipo": "curso",
+  "ficha": [],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$b4f8816rmyl.png",
+      "alt": "UniAraguaia"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas on-line com transmissão ao vivo"
+    },
+    {
+      "tipo": "texto",
+      "html": "Sábados, das 09h às 12h"
+    },
+    {
+      "tipo": "texto",
+      "html": "Você sabia que a neurociência pode transformar sua prática pedagógica? A pós-graduação em Neuropedagogia oferece a oportunidade única de integrar os avanços da neurociência com metodologias inovadoras de ensino. Este curso foi pensado para educadores que desejam aprimorar suas abordagens, entendendo como o cérebro aprende, processa emoções e desenvolve habilidades. Ao longo da formação, você não só aprenderá a criar estratégias mais eficazes e personalizadas para cada aluno, mas também ganhará experiência prática em sala de aula, aplicando o conhecimento em situações reais de aprendizagem. No curso você estudará sobre os processos cognitivos e emocionais envolvidos na aprendizagem, como a memória, atenção e motivação, e como aplicar essas descobertas para otimizar o ensino. Além disso, o curso aborda as dificuldades de aprendizagem e as melhores estratégias para lidar com elas, promovendo uma abordagem inclusiva. Prepare-se para transformar a educação, oferecendo um ensino mais inclusivo, motivador e fundamentado nas mais recentes descobertas científicas!"
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso com duração de <strong>Total de horas: 720</strong>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$2k05kzx0ntx.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Condições Especiais com um Consultor"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Porque fazer este curso?"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Conhecer como os processos cognitivos e emocionais influenciam na aprendizagem;",
+        "Oportunizar ao pós-graduando uma experiência prática para uma aprendizagem mais aplicada e enriquecedora;",
+        "Criar métodos de ensino adaptados às necessidades e características cognitivas dos alunos;",
+        "Estimular a reflexão crítica sobre as práticas educacionais e o impacto da neurociência na formação de novas metodologias pedagógicas."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "• Fundamentos de Neuropsicopedagogia",
+        "• Neurociência Aplicada à Aprendizagem",
+        "• Psicologia do Desenvolvimento e Aprendizagem",
+        "• Avaliação Neuropsicopedagógica",
+        "• Intervenções Neuropsicopedagógicas",
+        "• Transtornos Neurológicos e suas Implicações Educacionais",
+        "• Neuropsicopedagogia e Inclusão Escolar",
+        "• Projeto de Pesquisa em Neuropsicopedagogia (EaD)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "Aulas on-line com transmissão ao vivo"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$2k05kzx0ntx.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Condições Especiais com um Consultor"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    }
+  ]
+}

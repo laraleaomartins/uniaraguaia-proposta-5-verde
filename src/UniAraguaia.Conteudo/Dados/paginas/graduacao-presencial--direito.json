@@ -1,0 +1,184 @@
+{
+  "endereco": "graduacao-presencial/direito",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/direito.php",
+  "area": "Graduação presencial",
+  "titulo": "Direito",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Portaria de autorização",
+      "valor": "nº 329, de 11 de maio de 2018"
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coord.direito@uniaraguaia.edu.br\">coord.direito@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharel"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "5 anos - 10 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Matutino (8h às 12h) e Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=324"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=324\"> INSCRIÇÃO SIMPLIFICADA</a><br><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=324\"> ENEM</a><br><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=324\"> TRANSFERÊNCIA</a><br><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=324\"> PORTADOR DE DIPLOMA</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso de Direito da UniAraguaia é inovador e foi idealizado para promover o acesso à educação e graduar pessoas com autonomia para seguir em uma das carreiras jurídicas ou se tornar um pesquisador e promover o material científico necessário para o desenvolvimento e aprimoramento da justiça. A UniAraguaia, Instituição de Ensino genuinamente goiana, possui valores e princípios voltados para a defesa da democracia, da ciência, da sociedade e do meio ambiente, estando em consonância com os elementos necessários para oferecer um curso de Direito diferenciado e que inclua o estudante no universo jurídico e social."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> LUCIANA MOURA LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2158682373075504\">http://lattes.cnpq.br/2158682373075504</a><br><br> <strong> KELLY TEIXEIRA NORÕES - Coordenação Adjunta de Curso</strong><br> <a href=\"http://lattes.cnpq.br/9238242815615961\">http://lattes.cnpq.br/9238242815615961</a><br><br> <strong> ALEXANDRE NASCIMENTO PINHEIRO</strong><br> <a href=\"http://lattes.cnpq.br/0728006090054892\">http://lattes.cnpq.br/0728006090054892</a><br><br> <strong> ANA CAROLINA DE MORAIS GARCIA</strong><br> <a href=\"http://lattes.cnpq.br/0522225152135692\">http://lattes.cnpq.br/0522225152135692</a><br><br> <strong> ANDRÉ VINICIUS DIAS CARNEIRO</strong><br> <a href=\"http://lattes.cnpq.br/5572112540751834\">http://lattes.cnpq.br/5572112540751834</a><br><br> <strong> AURELIO MARCOS SILVEIRA DE FREITAS</strong><br> <a href=\"http://lattes.cnpq.br/8824036033242801\">http://lattes.cnpq.br/8824036033242801</a><br><br> <strong> DIEGO SANDER FREIRE</strong><br> <a href=\"http://lattes.cnpq.br/1381673258334532\">http://lattes.cnpq.br/1381673258334532</a><br><br> <strong> DOLIMARCIO SOUZA PEREIRA</strong><br> <a href=\"http://lattes.cnpq.br/9246363934600504\">http://lattes.cnpq.br/9246363934600504</a><br><br> <strong> EDUARDO MARTINS DE CAMARGO</strong><br> <a href=\"http://lattes.cnpq.br/7621211005518131\">http://lattes.cnpq.br/7621211005518131</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"http://lattes.cnpq.br/5860914908316448\">http://lattes.cnpq.br/5860914908316448</a><br><br> <strong> FERNANDO ANTÔNIO TURCHETTO FILHO</strong><br> <a href=\"http://lattes.cnpq.br/7483017470735736\">http://lattes.cnpq.br/7483017470735736</a><br><br> <strong> FREDERICO DUARTE PIRES DE SOUSA</strong><br> <a href=\"http://lattes.cnpq.br/9694866038308503\">http://lattes.cnpq.br/9694866038308503</a><br><br> <strong> GREICE KELLY LOURENÇO PORFÍRIO DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/4719346285007938\">http://lattes.cnpq.br/4719346285007938</a><br><br> <strong> GUILHERME AUGUSTO BATISTA CARVALHO</strong><br> <a href=\"http://lattes.cnpq.br/4850029029622463\">http://lattes.cnpq.br/4850029029622463</a><br><br> <strong> HAMILCAR PEREIRA E COSTA</strong><br> <a href=\"http://lattes.cnpq.br/5925757091119801\">http://lattes.cnpq.br/5925757091119801</a><br><br> <strong> HEVERTON EUSTAQUIO PINTO</strong><br> <a href=\"http://lattes.cnpq.br/1272490367341830\">http://lattes.cnpq.br/1272490367341830</a><br><br> <strong> IVNA OLÍMPIO LAURIA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LUCIANA DE REZENDE</strong><br> <a href=\"http://lattes.cnpq.br/2856419436359203\">http://lattes.cnpq.br/2856419436359203</a><br><br> <strong> MONYELE CAMARGO GRACIANO</strong><br> <a href=\"http://lattes.cnpq.br/0365772990897284\">http://lattes.cnpq.br/0365772990897284</a><br><br> <strong> RENATA REIS DE LIMA</strong><br> <a href=\"http://lattes.cnpq.br/6890671799589006\">http://lattes.cnpq.br/6890671799589006</a><br><br> <strong> RICARDO OLIVEIRA DA SILVA JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/0956716590956862\">http://lattes.cnpq.br/0956716590956862</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/8641447698162172\">http://lattes.cnpq.br/8641447698162172</a><br><br> <strong> WISLEM RICARDO ALVES CAVALCANTE</strong><br> <a href=\"http://lattes.cnpq.br/6343518221162543\">http://lattes.cnpq.br/6343518221162543</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Antropologia Jurídica",
+        "Atualização Jurídica I",
+        "Atualização Jurídica II",
+        "Ciência Política e Teoria Geral do Estado",
+        "Criminologia",
+        "Direito Administrativo I",
+        "Direito Administrativo II",
+        "Direito Agrário",
+        "Direito Ambiental e Direitos Coletivos",
+        "Direito Aplicado ao Agronegócio e ao Cooperativismo",
+        "Direito Civil I",
+        "Direito Civil II",
+        "Direito Civil III",
+        "Direito Civil IV",
+        "Direito Civil V",
+        "Direito Civil VI",
+        "Direito Civil VII",
+        "Direito Constitucional I",
+        "Direito Constitucional II",
+        "Direito da Criança e do Idoso",
+        "Direito do Consumidor",
+        "Direito do Trabalho I",
+        "Direito do Trabalho II",
+        "Direito Empresarial I",
+        "Direito Empresarial II",
+        "Direito Internacional Público e Privado",
+        "Direito Penal I",
+        "Direito Penal II",
+        "Direito Penal III",
+        "Direito Penal IV",
+        "Direito Previdenciário e Seguridade Social",
+        "Direito Processual Penal I"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Direito Processual Penal II",
+        "Direito Processual Penal III",
+        "Direito Processual Trabalhista",
+        "Direito Tributário",
+        "Direitos Humanos",
+        "Disciplina Optativa II",
+        "Economia",
+        "Ética Profissional",
+        "Execuções Penais",
+        "Filosofia do Direito",
+        "Filosofia Geral",
+        "História do Direito",
+        "História e Cultura Afrobrasileira, Africana e Indígena",
+        "Introdução ao Estudo do Direito",
+        "Linguagem e Argumentação",
+        "Metodologia da Pesquisa",
+        "Negociação, Mediação, Conciliação e Arbitragem",
+        "Optativa I",
+        "Prática Jurídica I",
+        "Prática Jurídica II",
+        "Prática Jurídica III",
+        "Processo Civil I",
+        "Processo Civil II",
+        "Processo Civil III",
+        "Psicologia Jurídica",
+        "Responsabilidade Civil",
+        "Sociologia Geral e Jurídica",
+        "Teoria da Constituição",
+        "Teoria Geral do Direito e Hermenêutica",
+        "Teoria Geral do Processo",
+        "Trabalho de Conclusão de Curso I",
+        "Trabalho de Conclusão de Curso II"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CONCEPÇÃO DO CURSO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Na estruturação da matriz curricular do Curso de Direito foram consideradas as alterações sofridas pelo mundo das profissões, a demanda por profissionais com qualificações, competências e habilidades que respondam às transformações constantes e crescentes das necessidades humanas. Para atingir os objetivos do curso, a UniAraguaia operacionalizará instrumentos pedagógicos, em atendimento às diretrizes curriculares, com a finalidade de propiciar o desenvolvimento de habilidades e competências que permitam ao discente compreender aspectos locais, regionais e nacionais da área do comércio. A matriz curricular está dividida em três eixos, a saber:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong> I - Eixo de Formação Fundamental:</strong> tem por objetivo integrar o estudante no campo, estabelecendo as relações do Direito com outras áreas do saber, abrangendo, entre outros, estudos que envolvam conteúdos essenciais sobre Antropologia; Ciência Política; Economia; Ética; Filosofia; História; Psicologia; Sociologia; História e Cultura Afro-brasileira, Africana e Indígena; e Libras."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong> II - Eixo de Formação Profissional:</strong> abrangendo, além do enfoque dogmático, o conhecimento e a aplicação, observadas as peculiaridades dos diversos ramos do Direito, de qualquer natureza, estudados sistematicamente e contextualizados segundo a evolução da Ciência do Direito e sua aplicação às mudanças sociais, econômicas, políticas e culturais do Brasil e suas relações internacionais, incluindo-se, necessariamente, conteúdos essenciais sobre Direito Constitucional; Direito Administrativo; Direito Tributário; Direito Penal; Direito Civil; Direito Empresarial; Direito do Trabalho; Direito Internacional; Direito Processual; Direito Previdenciário; Direito Ambiental; Direitos Coletivos; Negociação, Mediação, Conciliação e Arbitragem; Direito Agrário; Direito aplicado ao Agronegócio e ao Cooperativismo; além das disciplinas optativas que são divididas em dois eixos: Eixo I - Direitos Humanos e Cidadania - com as seguintes disciplinas: Direitos Políticos e Direito Eleitoral; Direitos e Políticas Públicas; Meio Ambiente e Cidadania; Direitos da Mulher; Direito da Pessoa com Deficiência e; Libras; Eixo II - Meio Ambiente, Desenvolvimento Sustentável e Atividades Econômicas - com as seguintes disciplinas: Gestão e Educação Ambiental; Direito e Tecnologia da Informação; Meio Ambiente e Cidadania; Desenvolvimento regional sustentável; e Libras."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong> III - Eixo de Formação Prática:</strong> objetiva a integração entre a prática e os conteúdos teóricos desenvolvidos nos demais Eixos, especialmente nas atividades relacionadas ao Estágio Curricular Supervisionado, Trabalho de Curso e Atividades Complementares. Tais eixos estão expressos na Resolução CNE/CES número 9, de 2004, com acréscimos realizados no PPC, e objetiva a formação de um profissional livre para escolher entre as carreiras jurídicas existentes e também para seguir na formação e tornar-se um pesquisador. É importante considerar que o curso não visa formar advogados, mas bacharéis em Direito que gozarão da liberdade para escolher entre as várias carreiras jurídicas, entre as quais a do advogado, magistrado, procurador, analista, entre outras, e ainda a carreira de pesquisador. Esse perfil libertário do curso é importante para dar autonomia ao estudante e também para inseri-lo no processo de formação continuada, fazendo do egresso um estudante em potencial."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong>IV - Atas das Reuniões de Colegiado e NDE:</strong><br><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/cursos-docs/ATAS-NDE.pdf\">ATAS - NDE (em .PDF)</a><br><br> <a href=\"https://www.uniaraguaia.edu.br/cdn/files/cursos-docs/ATAS-COLEGIADO.pdf\">ATAS - COLEGIADO (em .PDF)</a>"
+      ]
+    }
+  ]
+}

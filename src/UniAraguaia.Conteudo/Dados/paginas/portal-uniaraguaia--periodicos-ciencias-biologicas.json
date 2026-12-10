@@ -1,0 +1,96 @@
+{
+  "endereco": "portal-uniaraguaia/periodicos-ciencias-biologicas",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/periodicos-ciencias-biologicas.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca Carmo Bernardes",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"\">Periódicos - Ciências Biológicas</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>CERNE (UFLA)<br> - CLASSIFICAÇÃO QUALIS/CAPES – A2</strong><br> <a href=\"https://cerne.ufla.br/site/index.php/CERNE\">https://cerne.ufla.br</a><br><br> <strong>REVISTA CIÊNCIA RURAL<br> - CLASSIFICAÇÃO QUALIS/CAPES - A2</strong><br> <a href=\"http://coral.ufsm.br/ccr/cienciarural/artigos.htm\">http://coral.ufsm.br/ccr/cienciarural</a><br><br> <strong>REVISTA ÁRVORE<br> - CLASSIFICAÇÃO QUALIS/CAPES - A2</strong><br> <a href=\"http://revistaarvore.org.br/\">http://revistaarvore.org.br</a><br><br> <strong>REVISTA DE SAÚDE PÚBLICA<br> - CLASSIFICAÇÃO QUALIS/CAPES – A2</strong><br> <a href=\"https://rsp.fsp.usp.br/\">https://rsp.fsp.usp.br</a><br><br> <strong>SOCIEDADE &amp; NATUREZA<br> - CLASSIFICAÇÃO QUALIS/CAPES – A2</strong><br> <a href=\"https://seer.ufu.br/index.php/sociedadenatureza\">https://seer.ufu.br/index.php/sociedadenatureza</a><br><br> <strong>CADERNO PRUDENTINO DE GEOGRAFIA<br> - CLASSIFICAÇÃO QUALIS/CAPES – A3</strong><br> <a href=\"https://revista.fct.unesp.br/index.php/cpg/index\">https://revista.fct.unesp.br</a><br><br> <strong>REVISTA AMBIENTE CONSTRUÍDO<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> <a href=\"https://seer.ufrgs.br/ambienteconstruido\">https://seer.ufrgs.br/ambienteconstruido</a><br><br> <strong>CADERNOS SAÚDE COLETIVA<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> <a href=\"http://www.iesc.ufrj.br/index.php?option=com_content&amp;view=article&amp;id=166:inicio&amp;catid=42&amp;Itemid=418\">http://www.iesc.ufrj.br</a><br><br> <strong>BIOSCIENCE JOURNAL<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> <a href=\"https://seer.ufu.br/index.php/biosciencejournal\">https://seer.ufu.br/index.php/biosciencejournal</a><br><br> <strong>REVISTA DESENVOLVIMENTO E MEIO AMBIENTE<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> <a href=\"https://revistas.ufpr.br/made/article/view/85886/49018\">https://revistas.ufpr.br/made/article</a><br><br> <strong>Novos Cadernos NAEA<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> <a href=\"https://periodicos.ufpa.br/index.php/ncn/issue/view/720/showToc\">https://periodicos.ufpa.br/index.php</a><br><br> <strong>CIÊNCIA E NATURA – UFSM<br> - CLASSIFICAÇÃO QUALIS/CAPES – B2</strong><br> <a href=\"https://periodicos.ufsm.br/cienciaenatura\">https://periodicos.ufsm.br/cienciaenatura</a><br><br> <strong>REVISTA EDUCAÇÃO BRASILEIRA DE EDUCAÇÃO AMBIENTAL<br> - CLASSIFICAÇÃO QUALIS/CAPES – B2</strong><br> <a href=\"https://periodicos.unifesp.br/index.php/revbea\">https://periodicos.unifesp.br/index.php/revbea</a><br><br> <strong>REVISTA ÁGUAS SUBTERRÂNEAS<br> - CLASSIFICAÇÃO QUALIS/CAPES – B2</strong><br> <a href=\"https://aguassubterraneas.abas.org/asubterraneas\">https://aguassubterraneas.abas.org/asubterraneas</a><br><br> <strong>REVISTA PESQUISAS BOTÂNICA<br> - CLASSIFICAÇÃO QUALIS/CAPES – B3</strong><br> <a href=\"https://www.anchietano.unisinos.br/publicacoes/botanica/botanica.htm\">https://www.anchietano.unisinos.br/publicacoes/botanica/botanica.htm</a><br><br> <strong>REVISTA VERDE DE AGROECOLOGIA E DESENVOLVIMENTO SUSTENTÁVEL<br> - CLASSIFICAÇÃO QUALIS/CAPES – B3</strong><br> <a href=\"https://www.gvaa.com.br/revista/index.php/RVADS\">https://www.gvaa.com.br</a>"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\"> BIBLIOTECA CARMO BERNARDES</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-biologicas/\"> PERIÓDICOS - CIÊNCIAS BIOLÓGICAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-contabeis-ead/\"> PERIÓDICOS - CIÊNCIAS CONTÁBEIS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-design-de-moda/\"> PERIÓDICOS - DESIGN DE MODA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-engenharia-ambiental-e-sanitaria/\"> PERIÓDICOS - ENGENHARIA AMBIENTAL E SANITÁRIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-fisioterapia/\"> PERIÓDICOS - FISIOTERAPIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-geografia/\"> PERIÓDICOS - GEOGRAFIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-comercial/\"> PERIÓDICOS - GESTÃO COMERCIAL</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-publica/\"> PERIÓDICOS - GESTÃO PÚBLICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-jornalismo/\"> PERIÓDICOS - JORNALISMO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-letras/\"> PERIÓDICOS - LETRAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-marketing-ead/\"> PERIÓDICOS - MARKETING</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-matematica/\"> PERIÓDICOS - MATEMÁTICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-nutricao/\"> PERIÓDICOS - NUTRIÇÃO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-pedagogia/\"> PERIÓDICOS - PEDAGOGIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-publicidade-e-propaganda/\"> PERIÓDICOS - PUBLICIDADE E PROPAGANDA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-periodicos-online-bueno/\"> PERIÓDICOS ONLINE BUENO</a>"
+        ],
+        [
+          "",
+          "<a href=\"https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-sitesimportantes\"> SITES IMPORTANTES</a>"
+        ]
+      ]
+    }
+  ]
+}

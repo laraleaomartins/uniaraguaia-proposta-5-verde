@@ -1,0 +1,217 @@
+{
+  "endereco": "cursostecnicos/tecnico_design_grafico",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_design_grafico.php",
+  "area": "Cursos técnicos",
+  "titulo": "Design Gráfico",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1,5 ano, 3 módulos semestrais (1.000 horas)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 46, de 30 de outubro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Tatiana Carilly Oliveira Andrade (<a href=\"mailto:tatiana@uniaraguaia.edu.br\">tatiana@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_em_Design_Grafico.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "O objetivo do Curso Técnico em Design Gráfico é formar profissionais capazes de planejar, criar e executar projetos gráficos impressos e digitais, de forma criativa, ética e inovadora. O técnico formado desenvolve identidades visuais, campanhas publicitárias, layouts digitais, ilustrações, peças editoriais e projetos multimídia, unindo fundamentos artísticos e domínio das principais ferramentas digitais. O curso também prepara o aluno para atuar em mídias sociais, marketing digital e design de interfaces, e desenvolve competências empreendedoras para quem quer trabalhar de forma autônoma ou abrir o próprio estúdio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tatiana Carilly Oliveira Andrade (Coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Daniela Gonçalves"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elaine Nicolodi"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Karla Kellem de Lima"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Lara Spíndola"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Luana Machado dos Santos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ronaldo Rosa dos Santos Junior"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Domínio das ferramentas usadas no mercado, como Photoshop, Illustrator, CorelDRAW e InDesign."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conteúdos atuais, como UX/UI, motion graphics, mídias sociais e inteligência artificial aplicada ao design."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aulas práticas nos laboratórios de informática e de desenho e no estúdio de TV, com portfólio profissional ao final do curso."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano e meio. Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Agências de publicidade e marketing."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Estúdios de design."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Editoras e gráficas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Setores de comunicação e marketing de empresas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Produção de conteúdo para mídias sociais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Atuação autônoma."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo I: Fundamentos do Design (320h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• História do Design e Fundamentos Estéticos (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Teoria da Cor e Percepção Visual (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenho Artístico e Ilustração (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tipografia e Caligrafia (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ética, Sustentabilidade e Cidadania no Design (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Projeto Integrador I (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo II: Ferramentas e Produção Gráfica (340h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fotografia, Composição e Tratamento de Imagens (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Computação Gráfica e Ferramentas Digitais I (Photoshop, Illustrator, CorelDRAW, GIMP e outros) (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Computação Gráfica II (InDesign e softwares de editoração e diagramação) (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Design Editorial e Diagramação (livros, revistas e mídias digitais) (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Produção Gráfica, Pré-impressão e Processos de Impressão (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Projeto Integrador II (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo III: Aplicações Profissionais em Design (340h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Identidade Visual, Branding e Design de Embalagens (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Animação Digital, Motion Graphics e Multimídia (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Design para Web, UX/UI e Mídias Sociais (50h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Inteligência Artificial Aplicada ao Design (30h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Empreendedorismo e Inovação no Design (40h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Projeto Integrador III (Portfólio Profissional e Projeto Final) (80h)"
+    }
+  ]
+}

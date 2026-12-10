@@ -1,0 +1,209 @@
+{
+  "endereco": "graduacao-presencial/arquitetura-e-urbanismo",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/arquitetura-e-urbanismo.php",
+  "area": "Graduação presencial",
+  "titulo": "Arquitetura e Urbanismo",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coord.arqurb@faculdadearaguaia.edu.br\">coord.arqurb@faculdadearaguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharelado"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "5 anos - 10 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "Matutino (8h às 12h) e Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=276"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso visa desenvolver conhecimento para que o futuro profissional atue de forma eficiente no mercado de trabalho, tanto no âmbito do Macro (urbano) como no Micro (edifício), através de uma sólida formação de profissional generalista. Também visa garantir conhecimento e domínio dos processos tecnológicos e construtivos, bem como a utilização destes como instrumento na produção arquitetônica e urbanística, lembrando-se sempre de proteger o equilíbrio do ambiente natural e utilização racional dos recursos disponíveis. Ainda intui tornar o profissional capaz de compreender e traduzir as necessidades dos indivíduos, grupos sociais e comunidade, com relação à concepção, organização e construção do espaço interior e exterior, abrangendo o urbanismo, a edificação e o paisagismo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PORTARIA Nº 12 DE 27/01/2016"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> DANIELA JOSÉ DA SILVA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/1061511268904538\">http://lattes.cnpq.br/1061511268904538</a><br><br> <strong> CARLOS HENRIQUE RIBEIRO</strong><br> <a href=\"http://lattes.cnpq.br/5135028239425111\">http://lattes.cnpq.br/5135028239425111</a><br><br> <strong> CAROLINA VIVAS DA COSTA MILAGRE</strong><br> <a href=\"http://lattes.cnpq.br/3191829670771100\">http://lattes.cnpq.br/3191829670771100</a><br><br> <strong> CRISTINA MARIA COSTA PRADO</strong><br> <a href=\"http://lattes.cnpq.br/3840170424865507\">http://lattes.cnpq.br/3840170424865507</a><br><br> <strong> FERNANDA ANTONIA FONTES MENDONÇA</strong><br> <a href=\"http://lattes.cnpq.br/6701620296168815\">http://lattes.cnpq.br/6701620296168815</a><br><br> <strong> HAVANIO SILVA SOARES</strong><br> <a href=\"http://lattes.cnpq.br/6166282985615692\">http://lattes.cnpq.br/6166282985615692</a><br><br> <strong> IASMIN DE SOUSA JAIME</strong><br> <a href=\"http://lattes.cnpq.br/1527908978473507\">http://lattes.cnpq.br/1527908978473507</a><br><br> <strong> LAYARA ALVES CRUZ</strong><br> <a href=\"http://lattes.cnpq.br/9243382539574174\">http://lattes.cnpq.br/9243382539574174</a><br><br> <strong> LEILIANE SANTANA SOUZA</strong><br> <a href=\"https://lattes.cnpq.br/2118275129004013\">https://lattes.cnpq.br/2118275129004013</a><br><br> <strong> RENATA LIMA BARROS</strong><br> <a href=\"http://lattes.cnpq.br/7104727811796024\">http://lattes.cnpq.br/7104727811796024</a><br><br> <strong> SANDRA APARECIDA PILOTO LOPES</strong><br> <a href=\"http://lattes.cnpq.br/2397764544138618\">http://lattes.cnpq.br/2397764544138618</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Análise e Composição de Projeto 72",
+        "Arquitetura de Interiores 72",
+        "Compatibilização de Projeto e Orçamento 36",
+        "Conforto Ambiental I - Acústico 72",
+        "Conforto Ambiental I - Térmico 72",
+        "Construção I 72",
+        "Construção II 36",
+        "Desenho Aplicado I 72",
+        "Desenho Aplicado II 72",
+        "Desenho Aplicado III 72",
+        "Desenho Básico 72",
+        "Desenho Projetivo 72",
+        "Estágio Supervisionado I",
+        "Estágio Supervisionado II 72",
+        "Estágio Supervisionado III 72",
+        "Estética e História da Arte 72",
+        "Estrutura Aplicada a Arquitetura I 72",
+        "Estrutura Aplicada a Arquitetura II 36",
+        "Expressão Gráfica I 72",
+        "Expressão Gráfica II 72",
+        "Física Experimental 72",
+        "Fundamentos Sociais da Arquitetura e Urbanismo",
+        "Instalações Elétricas",
+        "Instalações Hidrossanitárias 72",
+        "Introdução ao Cálculo 72",
+        "Legislação e Exercício Profissional 36",
+        "Língua Portuguesa 36"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Metodologia Científica 36",
+        "Optativa I 36",
+        "Optativa II 36",
+        "Paisagismo 36",
+        "Patrimônio Histórico e Técnicas Retrospectivas 72",
+        "Planejamento e Controle de Obras 72",
+        "Políticas de Planejamento e Gestão Urbana 72",
+        "Projeto de Arquitetura I 72",
+        "Projeto de Arquitetura II 108",
+        "Projeto de Arquitetura III 108",
+        "Projeto de Arquitetura IV 108",
+        "Projeto de Arquitetura V 108",
+        "Projeto de Arquitetura VI 108",
+        "Projeto de Arquitetura VII",
+        "Projeto de Arquitetura VIII 108",
+        "Tecnologias Sustentáveis",
+        "Teoria e História da Arquitetura e do Urbanismo I 36",
+        "Teoria e História da Arquitetura e do Urbanismo II 36",
+        "Teoria e História da Arquitetura e do Urbanismo III 36",
+        "Teoria e História da Arquitetura e do Urbanismo IV 36",
+        "Teoria e História da Arquitetura e do Urbanismo V 36",
+        "Topografia 72",
+        "Trabalho de Conclusão de Curso I 72",
+        "Trabalho de Conclusão de Curso II 72",
+        "Urbano I 72",
+        "Urbano II 72",
+        "Urbano II 72"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "LABORATÓRIOS APLICADOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "Laboratórios de Informática: visa atender as disciplinas de Informática Básica, Comércio Eletrônico além de atender a qualquer disciplina que eventualmente necessite usar recursos computacionais e disponibiliza: computadores, servidores, impressoras, software e acessórios de informática que servem às aulas práticas."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CAMPOS DE ATUAÇÃO PROFISSIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "Direcionando o enfoque à regulamentação profissional, o CAU/BR – Conselho de Arquitetura e Urbanismo do Brasil, tendo como base legal a LEI 12.378/2010 de 31.12.2010, define em sua RESOLUÇÃO Nº21, DE 05 DE ABRIL DE 2012, as seguintes atribuições para os profissionais de Arquitetura e Urbanismo:"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Supervisão, coordenação, gestão e orientação técnica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Coleta de dados, estudo, planejamento, projeto e especificação;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Estudo de viabilidade técnica e ambiental;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Assistência técnica, assessoria e consultoria;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Direção de obras e de serviço técnico;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Vistoria, perícia, avaliação, monitoramento, laudo, parecer técnico, auditoria e arbitragem;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Desempenho de cargo e função técnica;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Treinamento, ensino, pesquisa e extensão universitária;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Desenvolvimento, análise, experimentação, ensaio, padronização, mensuração e controle de qualidade;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Elaboração de orçamento;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Produção e divulgação técnica especializada;"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Execução, fiscalização e condução de obra, instalação e serviço técnico."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Sendo um componente obrigatório na matriz curricular tem carga horária prevista de 90 horas, cujo projeto está fundamentado na lei nº. 11.788 de 25/09/2008. As atividades a serem estruturadas pelo estágio congregarão as diversas práticas correspondentes aos diversos campos de atuação profissional, de forma interdisciplinar propiciando ao aluno a reflexão sobre os temas a serem estudados e ao mesmo tempo reavaliando a sua aplicação. O estágio deve ser um dos componentes a orientar o aluno no final do curso na elaboração do trabalho de conclusão de curso. Os locais para estágio serão credenciados pela Coordenação de Estágios, obedecendo à legislação pertinente e verificadas as conveniências oferecidas. Esses locais poderão ser: Empresas, Prestadoras de Serviços e Órgãos Públicos que atuam na área comercial. A proposta é de que a partir do 3º período, o discente já inicie um processo de participação em exercícios de gestão na área comercial, tendo a oportunidade de compreender como se organizam empreendimentos em conjunto com uma equipe de profissionais da área."
+    }
+  ]
+}

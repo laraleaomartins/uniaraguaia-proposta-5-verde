@@ -1,0 +1,79 @@
+{
+  "endereco": "pos/cursos/psicopedagogia-institucional-e-clinica",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/psicopedagogia-institucional-e-clinica.php",
+  "area": "Pós-graduação",
+  "titulo": "Psicopedagogia Institucional e Clínica",
+  "tipo": "curso",
+  "ficha": [],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Presencial"
+    },
+    {
+      "tipo": "texto",
+      "html": "Aulas presenciais quinzenais - Sábados das 08h10min às 16h50min"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso de especialização em Psicopedagogia oferece os conteúdos interdisciplinares que se articulam e se integram por meio da realização de estudos, pesquisas e atividades prático-metodológicas, culminando com a elaboração e apresentação de uma monografia ou trabalho científico de final de curso. Temos como objeto de estudo o processo de ensino e aprendizagem, focalizando os impasses que nele ocorrem, bem como a possibilidade de sua superação por meio do uso de estratégias específicas para apoiar crianças, adolescentes e adultos em suas com dificuldades de aprendizagem além de acompanhar diferentes questões pertinentes às deficiências, criando protocolos de atendimento e apoio à família e a escola."
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso com duração de <strong>12 meses - 720 horas</strong>"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/pos/cursos/cdn/$yoqq49z29i.png",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Condições Especiais com o Consultor"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um(a) consultor(a)",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Fundamentos Teóricos da Psicopedagogia",
+        "Ética, Profissão e Práticas Psicopedagógicas",
+        "Aprendizagem, Desenvolvimento Humano e Inteligência Emocional (EaD)",
+        "Inclusão e Dificuldades na Aprendizagem",
+        "Metodologia do Ensino Superior (EaD)",
+        "Fundamentos da Neurociência aplicada à Psicopedagogia",
+        "Psicomotricidade, Jogos, Brincadeiras na Prática Psicopedagógica",
+        "Direitos Humanos, Diversidade e Políticas Públicas (EaD)",
+        "Andragogia aplicada a Psicopedagogia: O Aprender do Adulto",
+        "Diagnóstico, Intervenção Psicopedagógica e Estágio: Teoria e Prática (90 horas de orientação direta + 30 horas de estudos individuais e produção de relatórios)"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "Presencial no Campus Bueno"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "endereco": "cursostecnicos/tecnico_nutricao_e_dietetica",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_nutricao_e_dietetica.php",
+  "area": "Cursos técnicos",
+  "titulo": "Nutrição e Dietética",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1,5 ano, 3 módulos semestrais (1.200 horas)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 46, de 30 de outubro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Elisa Silva Correia (<a href=\"mailto:elisa.correia@uniaraguaia.edu.br\">elisa.correia@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Nutricao_e_Dietetica.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso para quem quer trabalhar com alimentação e saúde, ao lado do nutricionista, em cozinhas industriais, restaurantes, hospitais, escolas e indústrias de alimentos. O aluno aprende controle de qualidade, elaboração de cardápios, avaliação nutricional, educação alimentar e gestão de unidades de alimentação.<br><br> <strong>Para quem é:</strong> Quem trabalha ou quer trabalhar com alimentação, cozinha industrial e restaurantes, e quem quer entrar na área da saúde com um curso de 1 ano e meio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elisa Silva Correia (coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Alana Marcelino Ribeiro Freitas"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Karla Kellem de Lima"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Lorena Morais Costa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Maria Irene de Castro Barbosa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Mariana Martins Moreira"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Vitor Hugo Pacheco Jardim"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação de acordo com as normas do Conselho Federal de Nutricionistas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aulas práticas em laboratórios e na clínica-escola de nutrição da UniAraguaia."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano e meio."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Unidades de Alimentação e Nutrição"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cozinhas industriais e restaurantes comerciais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Hospitais e clínicas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instituições de longa permanência."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Escolas e creches."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Unidades Básicas de Saúde e programas de saúde pública."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Indústrias de alimentos e redes supermercadistas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Consultoria autônoma."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo I (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ética, Cidadania e Responsabilidade Social (40h, a distância)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fundamentos de Anatomia e Fisiologia (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Nutrição nos Ciclos de Vida (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fundamentos da Nutrição Humana (60h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliação Nutricional de Indivíduos e Coletividades (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fundamentos de Técnica e Dietética (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo II (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Controle de Qualidade e Legislação de Alimentos (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tecnologia de Alimentos e Rotulagem (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão de Unidades de Alimentação e Nutrição (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Educação Alimentar e Promoção da Saúde (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Nutrição e Saúde Coletiva (80h, a distância)"
+    },
+    {
+      "tipo": "texto",
+      "html": "Módulo III (400h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Organização e Planejamento Físico em Unidades de Alimentação e Nutrição (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Bases da Dietoterapia (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elaboração e Execução de Cardápios (80h)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Gestão e Empreendedorismo Aplicados à Nutrição e Dietética (80h, a distância)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Projeto Integrador (80h)"
+    }
+  ]
+}

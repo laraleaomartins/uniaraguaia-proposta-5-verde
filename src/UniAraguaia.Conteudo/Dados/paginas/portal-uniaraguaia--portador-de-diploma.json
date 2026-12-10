@@ -1,0 +1,41 @@
+{
+  "endereco": "portal-uniaraguaia/portador-de-diploma",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/portador-de-diploma.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Portador de Diploma",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"portal-uniaraguaia/transferencia/\">⇒ Transferências - Veja condições</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Para ingresso no Centro Universitário Araguaia – UniAraguaia como Portador de Diploma, o(a) interessado(a) deverá dirigir-se diretamente à um Polo de Apoio Presencial ou Unidade Acadêmica, portando os seguintes documentos:"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Certificado ou Diploma do Ensino Médio;<br> - Histórico Escolar do Ensino Médio;<br> - Carteira de Identificação com foto;<br> - Certidão de Nascimento ou de Casamento;<br> - Título de Eleitor;<br> - Documentação do Serviço Militar (sexo masculino);<br> - Comprovante de residência atual;<br> - CPF (para menores de 18 anos, o responsável assinará o contrato com a apresentação do CPF e Carteira de Identidade)."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Documentos da Instituição de Origem"
+    },
+    {
+      "tipo": "texto",
+      "html": "- Diploma da Graduação;<br> - Histórico Escolar de Graduação;<br> - Conteúdos Programáticos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Entrar em contato"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://wa.me/62992899408?text=Fiz+minha+inscrição+na+UniAraguaia+e+gostaria+de+concluir+minha+matrícula.\"> <strong>(62) 99289-9408 - WhatsApp</strong></a><br> Segunda/Sexta: 08h às 21h<br> Sábado: 08h às 12h<br><br> <strong>(62) 3923-5400 - Central de Atendimento</strong><br> Segunda/Sexta: 08h às 21h<br> Sábado: 08h às 12h"
+    }
+  ]
+}

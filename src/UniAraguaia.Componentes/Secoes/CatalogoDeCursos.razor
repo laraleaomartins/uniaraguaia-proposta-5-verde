@@ -1,4 +1,4 @@
-@* Lista de cursos com busca pelo nome e abas por modalidade. Tocar num curso abre a folha de detalhes. *@
+@* Lista de cursos com busca pelo nome e abas por modalidade. Tocar num curso abre a página dele. *@
 <section class="sec lista-sec" id="lista" aria-label="@Textos.ListaDeCursos">
     <label class="busca a">
         <Icone Nome="busca" />
@@ -16,7 +16,7 @@
         @foreach (var item in Catalogo.Cursos)
         {
             <li class="c" data-mod="@item.Curso.Modalidade" data-nome="@item.Curso.NomeParaBusca">
-                <button type="button" data-curso="@item.Posicao">
+                <a href="@item.EnderecoDaPagina">
                     @if (item.Curso.Emblema is not null)
                     {
                         <img class="em" src="@item.Curso.Emblema" alt="" width="48" height="48">
@@ -27,7 +27,7 @@
                     }
                     <span class="ct"><strong>@item.Curso.Nome</strong><small>@item.Resumo</small></span>
                     <Icone Nome="proximo" Classe="sx" />
-                </button>
+                </a>
             </li>
         }
     </ul>

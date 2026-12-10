@@ -1,0 +1,35 @@
+{
+  "endereco": "portal-do-egresso",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-do-egresso/",
+  "area": "Portal do Egresso",
+  "titulo": "PORTAL DO EGRESSO SEJA BEM-VINDO",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"portal-do-egresso/\">Início</a>"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PREZADO EGRESSO, ESTE ESPAÇO É SEU!"
+    },
+    {
+      "tipo": "texto",
+      "html": "Criado para ser um canal permanente e dinâmico de comunicação entre o Centro Universitário Araguaia e seus Antigos Alunos, o Espaço do Egresso pretende estabelecer com você um vínculo contínuo, buscando estender e estreitar a relação de confiança já estabelecida em outros momentos de sua formação.<br><br> Para o Centro Universitário Araguaia, o sucesso de seus egressos no mercado de trabalho representa o cumprimento Educar com excelência e produzir conhecimento, formando profissionais competentes e comprometidos com valores éticos e com a construção de uma sociedade justa e democrática”, assim como as dificuldades encontradas por seus Antigos Alunos representam motivo de preocupação e ação.<br><br> Da mesma forma e em consonância com sua visão de futuro, o Centro Universitário Araguaia evidencia a importância de ser reconhecida nos vários segmentos “pela formação de profissionais competentes, em sintonia com as necessidades da sociedade e pela produção de conhecimento” e, para isso, o acompanhamento do seu egresso é atividade fundamental.<br><br> Neste espaço, você e o Centro Universitário Araguaia manterão um relacionamento de troca:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Você, avaliando seu curso em função da prática profissional, oferecendo o Centro Universitário Araguaia subsídios para a sempre necessária atualização dos seus projetos pedagógicos, resultando na melhoria da qualidade dos seus cursos;<br><br> • O Centro Universitário Araguaia, promovendo ações que visem à sua atualização acadêmica e profissional, bem como a integração entre egressos e alunos em curso.<br><br> Participe! Ajude-nos a construir esse Espaço!"
+    },
+    {
+      "tipo": "texto",
+      "html": "Mantenha seus dados atualizados e contribua com informações."
+    }
+  ]
+}

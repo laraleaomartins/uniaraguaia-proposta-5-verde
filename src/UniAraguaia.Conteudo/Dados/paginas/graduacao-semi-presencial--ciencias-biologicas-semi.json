@@ -1,0 +1,259 @@
+{
+  "endereco": "graduacao-semi-presencial/ciencias-biologicas-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/ciencias-biologicas-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Ciências Biológicas",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Carga horária",
+      "valor": "4.094"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "licenciatura"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=336"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Ciências Biológicas tem como objetivo possibilitar aos futuros docentes de Ciências Biológicas uma formação generalista, crítica, pautada nos princípios éticos, com sólida formação pedagógica e humanística. Além disso, o curso proporcionará profunda fundamentação teórica e prática relacionada com a diversidade dos seres vivos, suas relações filogenéticas e evolutivas, saúde e meio ambiente, para que consigam atuar de forma coerente na Educação Básica em consonância com as Diretrizes Curriculares Nacionais para Educação Básica."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ÉRICA SANDOVAL GARCÊZ - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/4844949689984017\">https://lattes.cnpq.br/4844949689984017</a><br><br> <strong> ALINE HELENA DA SILVA CRUZ</strong><br> <a href=\"https://lattes.cnpq.br/1273137151063484\">https://lattes.cnpq.br/1273137151063484</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"https://lattes.cnpq.br/0728006090054892\">https://lattes.cnpq.br/0728006090054892</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LORENA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/0147640501096692\">http://lattes.cnpq.br/0147640501096692</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE</strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANATOMIA HUMANA E COMPARADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ATIVIDADES COMPLEMENTARES V"
+    },
+    {
+      "tipo": "texto",
+      "html": "• BIOESTATÍSTICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• BIOFÍSICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• BIOGEOGRAFIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• BIOLOGIA CELULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• BIOLOGIA MOLECULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• BIOQUÍMICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CURRÍCULO E CULTURAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• DIDÁTICA FUNDAMENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ECOLOGIA GERAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO AMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO EM DIREITOS HUMANOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO III"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO IV"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ÉTICA NA PRÁTICA PROFISSIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EVOLUÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FILOSOFIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FISIOLOGIA HUMANA E COMPARADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FISIOLOGIA VEGETAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• FUNDAMENTOS DA LÍNGUA BRASILEIRA DE SINAIS - LIBRAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GENÉTICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GEOLOGIA GERAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTOLOGIA E EMBRIOLOGIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA PORTUGUESA APLICADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• MICROBIOLOGIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• MORFOLOGIA VEGETAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PALEONTOLOGIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PESQUISA E PRÁTICA DE ENSINO DE CIÊNCIAS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PESQUISA E PRÁTICA PARA O ENSINO DE BIOLOGIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PESQUISA EDUCACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PSICOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• QUÍMICA GERAL E ORGÂNICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• SISTEMÁTICA VEGETAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• SOCIOLOGIA DA EDUCAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TRABALHO DE CONCLUSÃO DE CURSO I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TRABALHO DE CONCLUSÃO DE CURSO II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ZOOLOGIA DE INVERTEBRADOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ZOOLOGIA DE VERTEBRADOS"
+    }
+  ]
+}

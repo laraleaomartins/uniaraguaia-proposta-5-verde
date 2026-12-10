@@ -1,0 +1,138 @@
+{
+  "endereco": "pos/cursos/neuropsicologia-e-avaliacao-psicologica",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/pos/cursos/neuropsicologia-e-avaliacao-psicologica.php",
+  "area": "Pós-graduação",
+  "titulo": "Neuropsicologia e Avaliação Psicológica",
+  "tipo": "curso",
+  "ficha": [],
+  "acoes": [
+    {
+      "texto": "Quero me inscrever",
+      "endereco": "https://wa.me/62992899408?text=Acessei+o+site+da+UniAraguaia+e+estou+interessado(a)+em+obter+mais+informações."
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 1,
+      "texto": "AULA PRESENCIAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "● <strong>Modalidade: Presencial,</strong> aos sábados (quinzenal), das 8h10 às 16h50, com prática supervisionada na Clínica Escola UniAraguaia<br> ● Carga horária: 480 horas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Especialização para psicólogos que querem dominar a avaliação psicológica e neuropsicológica na prática: aplicação e interpretação de testes reconhecidos pelo SATEPSI, raciocínio clínico para diagnóstico diferencial, elaboração de laudos e relatórios conforme as diretrizes do CFP e planejamento de reabilitação. O curso inclui atendimentos reais à comunidade na Clínica Escola UniAraguaia, com supervisão de professores que atuam na área."
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><strong>Duração:</strong> 12 meses, totalizando 480 horas</strong>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "O que você vai aprender?"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 1. Fundamentos de neuroanatomia e neurofisiologia;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 2. Neuropsicologia do desenvolvimento e transtornos do neurodesenvolvimento;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 3. Neuropsicologia do adulto e do envelhecimento;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 4. Avaliação da inteligência e cognição (WISC-IV, WAIS-III e WASI);"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 5. Avaliação das funções executivas, atenção, linguagem e memória;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 6. Avaliação psicológica da personalidade;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 7. Avaliação dos transtornos de aprendizagem e altas habilidades;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 8. Ética e elaboração de documentos psicológicos (laudos, pareceres e relatórios);"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 9. Reabilitação neuropsicológica e intervenção multidisciplinar;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 10. Avaliação psicológica nos contextos hospitalar, jurídico, organizacional, de porte de armas e de orientação profissional;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• 11. Prática clínica supervisionada na Clínica Escola UniAraguaia;"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas aos sábados (quinzenal), das 8h10 às 16h50"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas Presenciais"
+    },
+    {
+      "tipo": "botao",
+      "texto": "Fale com um consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=5562991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia.+&type=phone_number&app_absent=0"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Informações complementares:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Público: graduados em Psicologia com registro no CRP ou bacharéis em Psicologia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Coordenação: Profa. Nayuce Jacob, especialista em Neuropsicologia"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Previsão de início: 27/03/2027"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Contato: (62) 3923-5400"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Garanta sua vaga agora!"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas aos sábados (quinzenal), das 8h10 às 16h50"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Aulas Presenciais"
+    }
+  ]
+}

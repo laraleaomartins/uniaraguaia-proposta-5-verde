@@ -1,0 +1,96 @@
+{
+  "endereco": "portal-uniaraguaia/periodicos-ciencias-contabeis-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/periodicos-ciencias-contabeis-ead.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca Carmo Bernardes",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"\">Periódicos - Ciências Contábeis</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>ADVANCES IN SCIENTIFIC AND APPLIED ACCOUNTING (ASAA JOURNAL)<br> - PERIODICOS QUALIS/CAPES – A2</strong><br> ISSN 1983-8611<br> <a href=\"https://asaa.anpcont.org.br/index.php/asaa/index\">https://asaa.anpcont.org.br/index.php/asaa/index</a><br><br> <strong>BBR - BRAZILIAN BUSINESS REVIEW<br> - PERIODICOS QUALIS/CAPES – A2</strong><br> ISSN 1807-734X<br> <a href=\"https://www.bbronline.com.br/index.php/bbr\">https://www.bbronline.com.br/index.php/bbr</a><br><br> <strong>CONTABILIDADE VISTA &amp; REVISTA<br> - PERIODICOS QUALIS/CAPES – A2</strong><br> ISSN 0103-734X<br> <a href=\"https://revistas.face.ufmg.br/index.php/contabilidadevistaerevista/index\">https://revistas.face.ufmg.br/index.php/contabilidadevistaerevista/index</a><br><br> <strong>REVISTA BRASILEIRA DE GESTÃO DE NEGÓCIOS – RBGN<br> - PERIODICOS QUALIS/CAPES – A2</strong><br> ISSN 1983-0807<br> <a href=\"https://rbgn.fecap.br/RBGN/index\">https://rbgn.fecap.br/RBGN/index</a><br><br> <strong>REVISTA CONTABILIDADE &amp; FINANÇAS (USP)<br> - PERIODICOS QUALIS/CAPES – A2</strong><br> ISSN 1808-057X<br> <a href=\"https://www.revistas.usp.br/rcf\">https://www.revistas.usp.br/rcf</a><br><br> <strong>REVISTA CONTEMPORÂNEA DE CONTABILIDADE – RCC<br> - PERIODICOS QUALIS/CAPES – A2</strong><br> ISSN 2175-8069<br> <a href=\"https://periodicos.ufsc.br/index.php/contabilidade\">https://periodicos.ufsc.br/index.php/contabilidade</a><br><br> <strong>REVISTA DE CONTABILIDADE E ORGANIZAÇÕES – RCO<br> - PERIODICOS QUALIS/CAPES – A2</strong><br> ISSN 1982-6486<br> <a href=\"https://www.revistas.usp.br/rco\">https://www.revistas.usp.br/rco</a><br><br> <strong>REVISTA UNIVERSO CONTÁBIL<br> - PERIODICOS QUALIS/CAPES – A2</strong><br> ISSN 1809-3337<br> <a href=\"https://proxy.furb.br/ojs/index.php/universocontabil/index\">https://proxy.furb.br/ojs/index.php/universocontabil/index</a><br><br> <strong>BASE (UNISINOS)<br> - PERIODICOS QUALIS/CAPES – B1</strong><br> ISSN 1984-8196<br> <a href=\"https://revistas.unisinos.br/index.php/base\">https://revistas.unisinos.br/index.php/base</a><br><br> <strong>CONTABILIDADE, GESTÃO E GOVERNANÇA – CGG<br> - PERIODICOS QUALIS/CAPES – A3</strong><br> ISSN 1984-3925<br> <a href=\"https://revistacgg.org/index.php/contabil/index\">https://revistacgg.org/index.php/contabil/index</a><br><br> <strong>REVISTA DE EDUCAÇÃO E PESQUISA EM CONTABILIDADE – REPEC<br> - PERIODICOS QUALIS/CAPES – B1</strong><br> ISSN 1981-8610<br> <a href=\"https://www.repec.org.br/repec\">https://www.repec.org.br/repec</a><br><br> REVISTA ENFOQUE: REFLEXÃO CONTÁBIL<strong><br> - PERIODICOS QUALIS/CAPES – A3</strong><br> ISSN 1984-882X<br> <a href=\"http://www.periodicos.uem.br/ojs/index.php/Enfoque\">http://www.periodicos.uem.br/ojs/index.php/Enfoque</a><br><br> <strong>PENSAR CONTÁBIL<br> - PERIODICOS QUALIS/CAPES – A4</strong><br> ISSN 2177-417X<br> <a href=\"http://www.atena.org.br/revista/ojs-2.2.3-06/index.php/pensarcontabil/index\">http://www.atena.org.br/revista/ojs-2.2.3-06/index.php/pensarcontabil/index</a><br><br> <strong>REVISTA CATARINENSE DA CIÊNCIA CONTÁBIL<br> - PERIODICOS QUALIS/CAPES – A3</strong><br> ISSN 2237-7662<br> <a href=\"https://revista.crcsc.org.br/index.php/CRCSC\">https://revista.crcsc.org.br/index.php/CRCSC</a><br><br> <strong>REVISTA DE ADMINISTRAÇÃO, CONTABILIDADE E SUSTENTABILIDADE – REUNIR<br> - PERIODICOS QUALIS/CAPES – A4</strong><br> ISSN 2237-3667<br> <a href=\"https://reunir.revistas.ufcg.edu.br/index.php/uacc\">https://reunir.revistas.ufcg.edu.br/index.php/uacc</a><br><br> <strong>REVISTA DE CONTABILIDADE DO MESTRADO EM CIÊNCIAS CONTÁBEIS<br> - PERIODICOS QUALIS/CAPES – A3</strong><br> ISSN 1984-3291<br> <a href=\"http://www.atena.org.br/revista/ojs-2.2.3-08/index.php/UERJ\">http://www.atena.org.br/revista/ojs-2.2.3-08/index.php/UERJ</a>"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\"> BIBLIOTECA CARMO BERNARDES</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-biologicas/\"> PERIÓDICOS - CIÊNCIAS BIOLÓGICAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-contabeis-ead/\"> PERIÓDICOS - CIÊNCIAS CONTÁBEIS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-design-de-moda/\"> PERIÓDICOS - DESIGN DE MODA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-engenharia-ambiental-e-sanitaria/\"> PERIÓDICOS - ENGENHARIA AMBIENTAL E SANITÁRIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-fisioterapia/\"> PERIÓDICOS - FISIOTERAPIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-geografia/\"> PERIÓDICOS - GEOGRAFIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-comercial/\"> PERIÓDICOS - GESTÃO COMERCIAL</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-publica/\"> PERIÓDICOS - GESTÃO PÚBLICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-jornalismo/\"> PERIÓDICOS - JORNALISMO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-letras/\"> PERIÓDICOS - LETRAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-marketing-ead/\"> PERIÓDICOS - MARKETING</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-matematica/\"> PERIÓDICOS - MATEMÁTICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-nutricao/\"> PERIÓDICOS - NUTRIÇÃO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-pedagogia/\"> PERIÓDICOS - PEDAGOGIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-publicidade-e-propaganda/\"> PERIÓDICOS - PUBLICIDADE E PROPAGANDA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-periodicos-online-bueno/\"> PERIÓDICOS ONLINE BUENO</a>"
+        ],
+        [
+          "",
+          "<a href=\"https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-sitesimportantes\"> SITES IMPORTANTES</a>"
+        ]
+      ]
+    }
+  ]
+}

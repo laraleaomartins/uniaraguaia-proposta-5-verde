@@ -1,0 +1,96 @@
+{
+  "endereco": "portal-uniaraguaia/periodicos-fisioterapia",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/periodicos-fisioterapia.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca Carmo Bernardes",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"\">Periódicos - Fisioterapia</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>REVISTA BRASILEIRA DE PRESCRIÇÃO E FISIOLOGIA DO EXERCÍCIO<br> - CLASSIFICAÇÃO QUALIS/CAPES – B2</strong><br> ISSN 1981-9900<br> <a href=\"http://www.rbpfex.com.br/index.php/rbpfex\">http://www.rbpfex.com.br/index.php/rbpfex</a><br><br> <strong>REVISTA BRASILEIRA DE MEDICINA DO ESPORTE<br> - CLASSIFICAÇÃO QUALIS/ CAPES – B1</strong><br> ISSN 1806-9940<br> <a href=\"https://rbme.org/\">https://rbme.org/</a><br><br> <strong>REVISTA FT<br> - CLASSIFICAÇÃO QUALIS/ CAPES – B2</strong><br> ISSN 1678-0817<br> <a href=\"https://revistaft.com.br/\">https://revistaft.com.br/</a><br><br> <strong>SEMINA – CIÊNCIAS BIOLOGICAS E DA SAÚDE<br> - CLASSIFICAÇÃO QUALIS/CAPES – B3</strong><br> ISSN 1676-5435<br> <a href=\"https://ojs.uel.br/revistas/uel/index.php/seminabio\">https://ojs.uel.br/revistas/uel/index.php/seminabio</a><br><br> <strong>ARQUIVOS DE CIÊNCIAS DA SAÚDE DA UNIPAR<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> ISSN 1982-114X<br> <a href=\"https://ojs.revistasunipar.com.br/index.php/saude\">https://ojs.revistasunipar.com.br/index.php/saude</a><br><br> <strong>JORNAL BRASILEIRO DE PNEUMOLOGIA<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> ISSN 1806-3756<br> <a href=\"https://www.jornaldepneumologia.com.br/#\">https://www.jornaldepneumologia.com.br/#</a><br><br> <strong>MOTRIVIVÊNCIA – REVISTA DE EDUCAÇÃO FÍSICA, ESPORTE E LAZER<br> - CLASSIFICAÇÃO QUALIS/ CAPES – B2</strong><br> ISSN – 0103-4111<br> <a href=\"https://periodicos.ufsc.br/index.php/motrivivencia\">https://periodicos.ufsc.br/index.php/motrivivencia</a><br><br> <strong>CIÊNCIA, CUIDADO E SAÚDE<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> ISSN 1984-7513<br> <a href=\"https://periodicos.uem.br/ojs/index.php/CiencCuidSaude\">https://periodicos.uem.br/ojs/index.php/CiencCuidSaude</a><br><br> <strong>REVISTA BRASILEIRA DE REABILITAÇÃO E ATIVIDADE FÍSICA<br> - CLASSIFICAÇÃO CAPES/ QUALIS – B5</strong><br> ISSN 2238-5428<br> <a href=\"https://estacio.periodicoscientificos.com.br/index.php/rbraf\">https://estacio.periodicoscientificos.com.br/index.php/rbraf</a><br><br> <strong>BVS BRASIL – BIBLIOTECA VIRTUAL EM SAÚDE</strong><br> <a href=\"https://brasil.bvs.br/\">https://brasil.bvs.br/</a><br><br> <strong>REVISTA ACTA FISIÁTRICA<br> - CLASSIFICAÇÃO QUALIS/CAPES – A3</strong><br> ISSN - 2317-0190<br> <a href=\"https://www.revistas.usp.br/actafisiatrica\">https://www.revistas.usp.br/actafisiatrica</a><br><br> <strong>REVISTA ACTA ORTOPÉDICA BRASILEIRA<br> - CLASSIFICAÇÃO QUALIS/CAPES – B2</strong><br> ISSN - 1809-4406<br> <a href=\"https://www.actaortopedica.com/\">https://www.actaortopedica.com/</a><br><br> <strong>BRAZILIAN JOURNAL OF PHYSICAL THERAPY<br> - CLASSIFICAÇÃO QUALIS/CAPES – A2</strong><br> ISSN - 1413-3555<br> <a href=\"https://www.rbf-bjpt.org.br/\">https://www.rbf-bjpt.org.br/</a><br><br> <strong>FISIOTERAPIA E PESQUISA<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> ISSN - 2316-9117<br> <a href=\"https://www.scielo.br/j/fp/\">https://www.scielo.br/j/fp/</a><br><br> <strong>FISIOTERAPIA EM MOVIMENTO<br> - CLASSIFICAÇÃO QUALIS/CAPES – A2</strong><br> ISSN - 1980-5918<br> <a href=\"https://www.scielo.br/j/fm/\">https://www.scielo.br/j/fm/</a><br><br> <strong>REVISTA BRASILEIRA DE ORTOPEDIA<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> ISSN - 1982-4378<br> <a href=\"https://www.rbo.org.br/\">https://www.rbo.org.br/</a><br><br> <strong>REVISTA DE TERAPIA OCUPACIONAL DA UNIVERSIDADE DE SÃO PAULO<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> ISSN - 2238-6149<br> <a href=\"https://www.revistas.usp.br/rto/\">https://www.revistas.usp.br/rto/</a><br><br> <strong>FISIOTERAPIA &amp; SAÚDE FUNCIONAL<br> - CLASSIFICAÇÃO QUALIS/CAPES – B2</strong><br> ISSN - 2238-8028<br> <a href=\"http://periodicos.ufc.br/fisioterapiaesaudefuncional/index\">http://periodicos.ufc.br/fisioterapiaesaudefuncional/index</a><br><br> <strong>REVISTA BRASILEIRA DE CINEANTROPOMETRIA E DESEMPENHO HUMANO<br> - CLASSIFICAÇÃO QUALIS/CAPES – B1</strong><br> ISSN - 1415-8426<br> <a href=\"https://periodicos.ufsc.br/index.php/rbcdh/index\">https://periodicos.ufsc.br/index.php/rbcdh/index</a><br><br> <strong>JOURNAL OF PHYSIOTHERAPY<br> - CLASSIFICAÇÃO QUALIS/CAPES – A1</strong><br> ISSN - 1836-9553<br> <a href=\"https://www.sciencedirect.com/journal/journal-of-physiotherapy\">https://www.sciencedirect.com/journal/journal-of-physiotherapy</a>"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\"> BIBLIOTECA CARMO BERNARDES</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-biologicas/\"> PERIÓDICOS - CIÊNCIAS BIOLÓGICAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-contabeis-ead/\"> PERIÓDICOS - CIÊNCIAS CONTÁBEIS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-design-de-moda/\"> PERIÓDICOS - DESIGN DE MODA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-engenharia-ambiental-e-sanitaria/\"> PERIÓDICOS - ENGENHARIA AMBIENTAL E SANITÁRIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-fisioterapia/\"> PERIÓDICOS - FISIOTERAPIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-geografia/\"> PERIÓDICOS - GEOGRAFIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-comercial/\"> PERIÓDICOS - GESTÃO COMERCIAL</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-publica/\"> PERIÓDICOS - GESTÃO PÚBLICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-jornalismo/\"> PERIÓDICOS - JORNALISMO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-letras/\"> PERIÓDICOS - LETRAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-marketing-ead/\"> PERIÓDICOS - MARKETING</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-matematica/\"> PERIÓDICOS - MATEMÁTICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-nutricao/\"> PERIÓDICOS - NUTRIÇÃO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-pedagogia/\"> PERIÓDICOS - PEDAGOGIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-publicidade-e-propaganda/\"> PERIÓDICOS - PUBLICIDADE E PROPAGANDA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-periodicos-online-bueno/\"> PERIÓDICOS ONLINE BUENO</a>"
+        ],
+        [
+          "",
+          "<a href=\"https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-sitesimportantes\"> SITES IMPORTANTES</a>"
+        ]
+      ]
+    }
+  ]
+}

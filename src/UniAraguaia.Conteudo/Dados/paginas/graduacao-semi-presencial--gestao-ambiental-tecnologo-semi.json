@@ -1,0 +1,253 @@
+{
+  "endereco": "graduacao-semi-presencial/gestao-ambiental-tecnologo-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/gestao-ambiental-tecnologo-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Gestão Ambiental",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Carga horária",
+      "valor": "1.792 horas"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "2 anos - 4 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "tecnólogo"
+    },
+    {
+      "rotulo": "Polo",
+      "valor": "Unidade Bueno"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=368"
+    },
+    {
+      "texto": "Falar com consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O tecnólogo em Gestão Ambiental é um profissional essencial nos tempos em que vivemos. O profissional desta área tem a responsabilidade de pensar, planejar, executar e acompanhar as atividades de preservação e recuperação do meio ambiente, além de buscar caminhos, estratégias e soluções tecnológicas inovadoras para a gestão ambiental."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> LEILIANE SANTANA SOUZA - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/2118275129004013\">https://lattes.cnpq.br/2118275129004013</a><br><br> <strong> ANDRÉ LUIZ RODRIGUES DA SILVEIRA</strong><br> <a href=\"https://lattes.cnpq.br/0180354093343502\">https://lattes.cnpq.br/0180354093343502</a><br><br> <strong> ERIKA SEVERINO DE MIRANDA</strong><br> <a href=\"https://lattes.cnpq.br/9158136046521625\">https://lattes.cnpq.br/9158136046521625</a><br><br> <strong> FABIO HENRIQUE CASARINI GERONIMO</strong><br> <a href=\"https://lattes.cnpq.br/4102566785398237\">https://lattes.cnpq.br/4102566785398237</a><br><br> <strong> FERNANDO ERNESTO UCKER</strong><br> <a href=\"https://lattes.cnpq.br/5839528500518034\">https://lattes.cnpq.br/5839528500518034</a><br><br> <strong> LUAN TORRES DE CASTRO</strong><br> <a href=\"https://lattes.cnpq.br/8213706019670200\">https://lattes.cnpq.br/8213706019670200</a><br><br> <strong> MAYARA PAULA SILVA FRANCO CASTILHO</strong><br> <a href=\"https://lattes.cnpq.br/1562032620358225\">https://lattes.cnpq.br/1562032620358225</a><br><br> <strong> MILTON GONÇALVES DA SILVA JUNIOR</strong><br> <a href=\"https://lattes.cnpq.br/7030781160527094\">https://lattes.cnpq.br/7030781160527094</a><br><br> <strong> ROSANE DE PAULA CASTRO</strong><br> <a href=\"https://lattes.cnpq.br/1117103500695625\">https://lattes.cnpq.br/1117103500695625</a><br><br> <strong> TAIRINE ROQUETE ALVES CARNEIRO</strong><br> <a href=\"https://lattes.cnpq.br/4078694970326575\">https://lattes.cnpq.br/4078694970326575</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Avaliação e Perícia Ambiental",
+        "Direito e Legislação Ambiental",
+        "Educação Ambiental, Meio Ambiente e Cidadania",
+        "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena",
+        "Ética na Prática Profissional",
+        "Fundamentos de Gestão Ambiental",
+        "Gestão da Qualidade e Produtividade",
+        "Gestão de Projetos Ambientais",
+        "Gestão de Recursos Hídricos",
+        "Gestão de Resíduos Sólidos",
+        "Gestão de Unidades de Conservação",
+        "Introdução à Economia",
+        "Libras",
+        "Licenciamento Ambiental",
+        "Língua Portuguesa"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Avaliação e Perícia Ambiental",
+        "Direito e Legislação Ambiental",
+        "Educação Ambiental, Meio Ambiente e Cidadania",
+        "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena",
+        "Ética na Prática Profissional",
+        "Fundamentos de Gestão Ambiental",
+        "Gestão da Qualidade e Produtividade",
+        "Gestão de Projetos Ambientais",
+        "Gestão de Recursos Hídricos",
+        "Gestão de Resíduos Sólidos",
+        "Gestão de Unidades de Conservação",
+        "Introdução à Economia",
+        "Libras",
+        "Licenciamento Ambiental",
+        "Língua Portuguesa"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Métodos Quantitativos",
+        "Monitoramento da Qualidade Ambiental",
+        "Optativa I",
+        "Optativa II",
+        "Planejamento Estratégico",
+        "Química Geral e Orgânica",
+        "Reciclagem e Novos Materiais",
+        "Recuperação de Áreas Degradadas",
+        "Sistemas de Gestão Ambiental",
+        "Tecnologias Ambientais",
+        "Teorias da Administração",
+        "Toxicologia Ambiental",
+        "Tratamento e Disposição de Efluentes Líquidos"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Métodos Quantitativos",
+        "Monitoramento da Qualidade Ambiental",
+        "Optativa I",
+        "Optativa II",
+        "Planejamento Estratégico",
+        "Química Geral e Orgânica",
+        "Reciclagem e Novos Materiais",
+        "Recuperação de Áreas Degradadas",
+        "Sistemas de Gestão Ambiental",
+        "Tecnologias Ambientais",
+        "Teorias da Administração",
+        "Toxicologia Ambiental",
+        "Tratamento e Disposição de Efluentes Líquidos"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O profissional do Curso Superior de Tecnologia em Gestão Ambiental será capaz de processar informações, ter senso crítico e ser capaz de impulsionar o desenvolvimento econômico da região, integrando formação técnica à cidadania. O Egresso do CST em Gestão Ambiental do Centro Universitário Araguaia se configura num profissional com competências, habilidades e atitudes que procuram viabilizar e/ou buscar caminhos, estratégias e soluções tecnológicas, inovadoras e institucionais que reforçam a competitividade e gestão eficiente do meio ambiente. Por este motivo, o CST em Gestão Ambiental formará profissionais com o seguinte perfil:"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ter um comportamento ético e moral nas coisas relativas à atuação do homem e seus projetos no meio ambiente;"
+    },
+    {
+      "tipo": "texto",
+      "html": "Propor e executar a educação ambiental, visando o desenvolvimento sustentável;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conhecer, interpretar, aplicar, defender e propagar a legislação ambiental em vigor;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conhecer as formas de organização da sociedade e suas relações entre saúde pública, segurança alimentar e meio ambiente;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conhecer os fundamentos da dinâmica do meio ambiente relacionando-os com outras áreas do saber;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Saber da importância da biodiversidade, do significado de flora e fauna e da preservação e conservação da natureza, além de conhecer a complexidade e fragilidade dos ecossistemas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aplicar tecnologias alternativas de prevenção, mitigação e recuperação ambiental;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliar os processos de produção no intuito de reduzir os rejeitos, aumentando a eficiência do consumo de energia e recursos naturais, propondo reciclagem;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elaborar e implantar sistemas de gestão ambiental em todos os setores das empresas públicas e privadas;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Organizar e coordenar campanhas, cursos e treinamentos nas áreas de educação ambiental, poluição ambiental e saúde ambiental;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Desenvolver a capacidade empreendedora;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Identificar, monitorar e interpretar os parâmetros de qualidade ambiental dos recursos naturais (solo, água e ar);"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Identificar os potenciais usos dos recursos naturais de maneira sustentável;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Identificar as fontes e o processo de degradação ambiental e aplicar métodos de eliminação ou de redução de impactos ambientais;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Avaliar os processos produtivos e propor medidas visando a implementação da produção mais limpa;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Planejar, executar e avaliar estudos, planos e relatórios ambientais previstos na legislação brasileira, e a análise de risco;"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Colaborar no planejamento urbano e industrial."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O tecnólogo em Gestão Ambiental terá condições de atuar nas diversas áreas e segmentos de mercado, sendo capaz de gerir a parte ambiental de empresas e atuar em diferentes cenários do mundo globalizado e em crescimento, tais como: organizações privadas, empresas de varejo, atacado, serviços e representações, nas quais poderá exercer a função relacionada à minimização dos impactos ambientais, além de poder exercer funções mais globais como gerenciamento integrado e da empresa por completo."
+    },
+    {
+      "tipo": "texto",
+      "html": "Nas organizações públicas e não-governamentais, o gestor ambiental exercerá funções em nível tático e estratégico, desenvolvendo atividades ligadas a gerenciamento e direção de setores ambientais, e da organização em sua totalidade. Portanto, algumas das áreas de atuação são:"
+    },
+    {
+      "tipo": "texto",
+      "html": "· Cooperativas e associações;"
+    },
+    {
+      "tipo": "texto",
+      "html": "· Órgãos públicos;"
+    },
+    {
+      "tipo": "texto",
+      "html": "· Organizações Não Governamentais (ONGs);"
+    },
+    {
+      "tipo": "texto",
+      "html": "· Indústrias em geral;"
+    },
+    {
+      "tipo": "texto",
+      "html": "· Empresas de consultoria;"
+    },
+    {
+      "tipo": "texto",
+      "html": "· Instituições de Ensino, mediante formação requerida pela legislação vigente."
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "endereco": "cursostecnicos/cursos",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/cursos.php",
+  "area": "Cursos técnicos",
+  "titulo": "Cursos Técnicos com formação rápida e excelente colocação no mercado de trabalho.",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "Confira o nossos cursos:"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Agente_Comunitario_de_Saude.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Agente Comunitário de Saúde"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_agente_comunitario_de_saude/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Brinquedoteca.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Brinquedoteca"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_brinquedoteca/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Cuidador_de_Idosos.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Cuidador de Idosos"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_cuidador_de_idosos/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_em_Design_Grafico.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Design Gráfico"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_design_grafico/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Enfermagem.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Enfermagem"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_enfermagem/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Estetica.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Estética"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_estetica/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Multimeios_Didaticos.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Técnico Multimeios Didáticos"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_multimeios_didaticos/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Nutricao_e_Dietetica.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Nutrição e Dietética"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_nutricao_e_dietetica/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Secretaria_Escolar.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Secretaria Escolar"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_secretaria_escolar/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    },
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Traducao_e_Interpretacao_de_Libras.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Tradução e Interpretação de Libras"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong><a href=\"cursostecnicos/tecnico_traducao_e_interpretacao_de_libras/\">Mais informações</a></strong>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Clique acima para mais informações sobre o curso"
+    }
+  ]
+}

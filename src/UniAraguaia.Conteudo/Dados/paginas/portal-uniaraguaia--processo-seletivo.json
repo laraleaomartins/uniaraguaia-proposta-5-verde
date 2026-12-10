@@ -1,0 +1,808 @@
+{
+  "endereco": "portal-uniaraguaia/processo-seletivo",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/processo-seletivo.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Processo Seletivo",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "INSCRIÇÃO SIMPLIFICADA"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "<strong>Olá, seja bem-vindo(a) ao sistema de inscrição da UniAraguaia<br><br> Você possui 4 formas de ingresso:<br> - Inscrição simplificada (Carta de Apresentação)<br> - Nota do ENEM (válido os últimos 10 anos)<br> - Transferência<br> - Portador de Diploma.<br><br> Escolha uma das opções abaixo:</strong>"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Faça sua inscrição"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "INSCRIÇÃO SIMPLIFICADA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação Presencial"
+    },
+    {
+      "tipo": "link",
+      "texto": "Administração",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=317"
+    },
+    {
+      "tipo": "link",
+      "texto": "Arquitetura e Urbanismo",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=276"
+    },
+    {
+      "tipo": "link",
+      "texto": "Biomedicina",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=398"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Contábeis",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=320"
+    },
+    {
+      "tipo": "link",
+      "texto": "Direito",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=324"
+    },
+    {
+      "tipo": "link",
+      "texto": "Educação Física",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=280"
+    },
+    {
+      "tipo": "link",
+      "texto": "Enfermagem",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=387"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Agronômica",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=327"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Ambiental e Sanitária",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=314"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Civil",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=309"
+    },
+    {
+      "tipo": "link",
+      "texto": "Estética e Cosmética - Tecnológico",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=359"
+    },
+    {
+      "tipo": "link",
+      "texto": "Fisioterapia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=373"
+    },
+    {
+      "tipo": "link",
+      "texto": "Nutrição",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=349"
+    },
+    {
+      "tipo": "link",
+      "texto": "Odontologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=399"
+    },
+    {
+      "tipo": "link",
+      "texto": "Psicologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=385"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação Semipresencial"
+    },
+    {
+      "tipo": "link",
+      "texto": "Agroecologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=371"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Biológicas",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=336"
+    },
+    {
+      "tipo": "link",
+      "texto": "Geografia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=347"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Ambiental",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=368"
+    },
+    {
+      "tipo": "link",
+      "texto": "História",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=341"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=351"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras - Espanhol",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=364"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras - Inglês",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=363"
+    },
+    {
+      "tipo": "link",
+      "texto": "Pedagogia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=395"
+    },
+    {
+      "tipo": "link",
+      "texto": "Teologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=352"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação EaD"
+    },
+    {
+      "tipo": "link",
+      "texto": "Administração - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=270"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Contábeis - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=365"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Comercial - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=383"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão de Agronegócio - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=362"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão de Recursos Humanos - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=358"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Financeira - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=369"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Pública - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=353"
+    },
+    {
+      "tipo": "link",
+      "texto": "Jornalismo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=350"
+    },
+    {
+      "tipo": "link",
+      "texto": "Marketing - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=370"
+    },
+    {
+      "tipo": "link",
+      "texto": "Publicidade e Propaganda - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=361"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "ENEM"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação Presencial"
+    },
+    {
+      "tipo": "link",
+      "texto": "Administração",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=317"
+    },
+    {
+      "tipo": "link",
+      "texto": "Arquitetura e Urbanismo",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=319"
+    },
+    {
+      "tipo": "link",
+      "texto": "Biomedicina",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=398"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Contábeis",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=320"
+    },
+    {
+      "tipo": "link",
+      "texto": "Direito",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=324"
+    },
+    {
+      "tipo": "link",
+      "texto": "Educação Física",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=325"
+    },
+    {
+      "tipo": "link",
+      "texto": "Enfermagem",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=387"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Agronômica",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=327"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Ambiental e Sanitária",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=314"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Civil",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=273"
+    },
+    {
+      "tipo": "link",
+      "texto": "Estética e Cosmética - Tecnológico",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=360"
+    },
+    {
+      "tipo": "link",
+      "texto": "Fisioterapia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=373"
+    },
+    {
+      "tipo": "link",
+      "texto": "Nutrição",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=349"
+    },
+    {
+      "tipo": "link",
+      "texto": "Odontologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=399"
+    },
+    {
+      "tipo": "link",
+      "texto": "Psicologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-ENEM.php?codevento=385"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação Semipresencial"
+    },
+    {
+      "tipo": "link",
+      "texto": "Agroecologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=371"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Biológicas",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=336"
+    },
+    {
+      "tipo": "link",
+      "texto": "Geografia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=347"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Ambiental",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=368"
+    },
+    {
+      "tipo": "link",
+      "texto": "História",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=341"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=351"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras - Espanhol",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=364"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras - Inglês",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=363"
+    },
+    {
+      "tipo": "link",
+      "texto": "Pedagogia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=395"
+    },
+    {
+      "tipo": "link",
+      "texto": "Teologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-ENEM.php?codevento=352"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação EaD"
+    },
+    {
+      "tipo": "link",
+      "texto": "Administração - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=270"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Contábeis - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=365"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Comercial - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=383"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão de Agronegócio - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=362"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão de Recursos Humanos - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=358"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Financeira - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=369"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Pública - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=353"
+    },
+    {
+      "tipo": "link",
+      "texto": "Jornalismo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=350"
+    },
+    {
+      "tipo": "link",
+      "texto": "Marketing - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=370"
+    },
+    {
+      "tipo": "link",
+      "texto": "Publicidade e Propaganda - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-ENEM.php?codevento=361"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "TRANSFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação Presencial"
+    },
+    {
+      "tipo": "link",
+      "texto": "Administração",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=317"
+    },
+    {
+      "tipo": "link",
+      "texto": "Arquitetura e Urbanismo",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=319"
+    },
+    {
+      "tipo": "link",
+      "texto": "Biomedicina",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=398"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Contábeis",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=320"
+    },
+    {
+      "tipo": "link",
+      "texto": "Direito",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=324"
+    },
+    {
+      "tipo": "link",
+      "texto": "Educação Física",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=325"
+    },
+    {
+      "tipo": "link",
+      "texto": "Enfermagem",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=387"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Agronômica",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=327"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Ambiental e Sanitária",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=314"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Civil",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=273"
+    },
+    {
+      "tipo": "link",
+      "texto": "Estética e Cosmética - Tecnológico",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=360"
+    },
+    {
+      "tipo": "link",
+      "texto": "Fisioterapia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=373"
+    },
+    {
+      "tipo": "link",
+      "texto": "Nutrição",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=349"
+    },
+    {
+      "tipo": "link",
+      "texto": "Odontologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=399"
+    },
+    {
+      "tipo": "link",
+      "texto": "Psicologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-transferencia.php?codevento=385"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação Semipresencial"
+    },
+    {
+      "tipo": "link",
+      "texto": "Agroecologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=371"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Biológicas",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=336"
+    },
+    {
+      "tipo": "link",
+      "texto": "Geografia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=347"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Ambiental",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=368"
+    },
+    {
+      "tipo": "link",
+      "texto": "História",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=341"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=351"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras - Espanhol",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=364"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras - Inglês",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=363"
+    },
+    {
+      "tipo": "link",
+      "texto": "Pedagogia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=395"
+    },
+    {
+      "tipo": "link",
+      "texto": "Teologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-transferencia.php?codevento=352"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação EaD"
+    },
+    {
+      "tipo": "link",
+      "texto": "Administração - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=270"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Contábeis - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=365"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Comercial - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=383"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão de Agronegócio - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=362"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão de Recursos Humanos - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=358"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Financeira - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=369"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Pública - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=353"
+    },
+    {
+      "tipo": "link",
+      "texto": "Jornalismo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=350"
+    },
+    {
+      "tipo": "link",
+      "texto": "Marketing - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=370"
+    },
+    {
+      "tipo": "link",
+      "texto": "Publicidade e Propaganda - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-transferencia.php?codevento=361"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "PORTADOR DE DIPLOMA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação Presencial"
+    },
+    {
+      "tipo": "link",
+      "texto": "Administração",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=317"
+    },
+    {
+      "tipo": "link",
+      "texto": "Arquitetura e Urbanismo",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=319"
+    },
+    {
+      "tipo": "link",
+      "texto": "Biomedicina",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=398"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Contábeis",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=320"
+    },
+    {
+      "tipo": "link",
+      "texto": "Direito",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=324"
+    },
+    {
+      "tipo": "link",
+      "texto": "Educação Física",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=325"
+    },
+    {
+      "tipo": "link",
+      "texto": "Enfermagem",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=387"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Agronômica",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=327"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Ambiental e Sanitária",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=314"
+    },
+    {
+      "tipo": "link",
+      "texto": "Engenharia Civil",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=273"
+    },
+    {
+      "tipo": "link",
+      "texto": "Estética e Cosmética - Tecnológico",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=360"
+    },
+    {
+      "tipo": "link",
+      "texto": "Fisioterapia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=373"
+    },
+    {
+      "tipo": "link",
+      "texto": "Nutrição",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=349"
+    },
+    {
+      "tipo": "link",
+      "texto": "Odontologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=399"
+    },
+    {
+      "tipo": "link",
+      "texto": "Psicologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial-portador-de-diploma.php?codevento=385"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação Semipresencial"
+    },
+    {
+      "tipo": "link",
+      "texto": "Agroecologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=371"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Biológicas",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=336"
+    },
+    {
+      "tipo": "link",
+      "texto": "Geografia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=347"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Ambiental",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=368"
+    },
+    {
+      "tipo": "link",
+      "texto": "História",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=341"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=351"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras - Espanhol",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=364"
+    },
+    {
+      "tipo": "link",
+      "texto": "Letras - Inglês",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=363"
+    },
+    {
+      "tipo": "link",
+      "texto": "Pedagogia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=395"
+    },
+    {
+      "tipo": "link",
+      "texto": "Teologia",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial-portador-de-diploma.php?codevento=352"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Graduação EaD"
+    },
+    {
+      "tipo": "link",
+      "texto": "Administração - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=270"
+    },
+    {
+      "tipo": "link",
+      "texto": "Ciências Contábeis - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=365"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Comercial - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=383"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão de Agronegócio - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=362"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão de Recursos Humanos - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=358"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Financeira - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=369"
+    },
+    {
+      "tipo": "link",
+      "texto": "Gestão Pública - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=353"
+    },
+    {
+      "tipo": "link",
+      "texto": "Jornalismo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=350"
+    },
+    {
+      "tipo": "link",
+      "texto": "Marketing - Tecnólogo - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=370"
+    },
+    {
+      "tipo": "link",
+      "texto": "Publicidade e Propaganda - EaD",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead-portador-de-diploma.php?codevento=361"
+    }
+  ]
+}

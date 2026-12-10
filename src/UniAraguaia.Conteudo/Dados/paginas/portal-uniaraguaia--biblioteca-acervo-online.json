@@ -1,0 +1,48 @@
+{
+  "endereco": "portal-uniaraguaia/biblioteca-acervo-online",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-acervo-online.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca - Acervo Físico",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "<a href=\"#\">Início</a>",
+        "<a href=\"#\">A UniAraguaia</a>",
+        "Biblioteca - Consulta ao Acervo Físico"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Biblioteca - Consulta ao Acervo Físico"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Bibliotecária Responsável:"
+    },
+    {
+      "tipo": "texto",
+      "html": "Leidiany Cruz Melo - CRB/2963"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "O horário de funcionamento:"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Unidade Bueno:"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>Biblioteca Setorial Carmo Bernardes</strong><br> De segunda a sexta, das 07:00h às 22:00h.<br> Sábado das 08:00h às 12:00h.<br> E-Mail: <a href=\"mailto:biblioteca@uniaraguaia.edu.br\">biblioteca@uniaraguaia.edu.br</a>"
+    }
+  ]
+}

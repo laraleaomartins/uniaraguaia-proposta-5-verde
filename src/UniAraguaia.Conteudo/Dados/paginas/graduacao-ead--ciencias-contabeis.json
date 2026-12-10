@@ -1,0 +1,262 @@
+{
+  "endereco": "graduacao-ead/ciencias-contabeis",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/ciencias-contabeis.php",
+  "area": "Graduação EaD",
+  "titulo": "Ciências Contábeis",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coordccontabeis@uniaraguaia.edu.br\">coordccontabeis@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharel"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "EaD"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=365"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de Ciências Contábeis tem como objetivo formar profissionais com atuação na área da Ciência Contábil e que tenham capacitações técnicas e humanas. A necessidade social de ter profissionais com conhecimento em constante atualização é a base para utilização de todos os recursos pedagógicos no decorrer do curso para formar um profissional com capacidade de gestão, domínio técnico e com responsabilidade social para atuar como contador de entidades públicas, privadas e organizações do terceiro setor."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Renovado o reconhecimento pela Portaria SERES nº 703 de 18/12/2013 - DOU 19/12/2013."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> GUSTAVO CINTRA BRASIL</strong><br> <a href=\"http://lattes.cnpq.br/0488408260311128\">http://lattes.cnpq.br/0488408260311128</a><br><br> <strong> ISABELLE ROCHA ARÃO</strong><br> <a href=\"http://lattes.cnpq.br/3616406706232473\">http://lattes.cnpq.br/3616406706232473</a><br><br> <strong> LUANA MACHADO DOS SANTOS </strong><br> <a href=\"http://lattes.cnpq.br/0300853094425016\">http://lattes.cnpq.br/0300853094425016</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> ROSICLER APARECIDA PINTO</strong><br> <a href=\"http://lattes.cnpq.br/6954539645680208\">http://lattes.cnpq.br/6954539645680208</a><br><br> <strong> WILSON CARLOS ALARCON</strong><br> <a href=\"http://lattes.cnpq.br/0838227417259950\">http://lattes.cnpq.br/0838227417259950</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "MATRIZ CURRICULAR"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ANÁLISE DAS DEMONSTRAÇÕES CONTÁBEIS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• AUDITORIA CONTÁBIL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE APLICADA AO SETOR PÚBLICO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE AVANÇADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE E PLANEJAMENTO TRIBUTÁRIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE EMPRESARIAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE GERAL I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE GERAL II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE INTERNACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE NO AGRONEGÓCIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTABILIDADE SOCIOAMBIENTAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• CONTROLADORIA E ACCOUNTABILITY"
+    },
+    {
+      "tipo": "texto",
+      "html": "• DIREITO EMPRESARIAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• DIREITO TRABALHISTA E PREVIDENCIÁRIO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO EM CONTABILIDADE I"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTÁGIO SUPERVISIONADO EM CONTABILIDADE II"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ESTATÍSTICA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ÉTICA GERAL E PROFISSIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• EVOLUÇÃO DO PENSAMENTO CONTÁBIL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GESTÃO DE CUSTOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GESTÃO DE E-COMMERCE"
+    },
+    {
+      "tipo": "texto",
+      "html": "• GESTÃO DE INOVAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INSTITUIÇÕES DE DIREITO"
+    },
+    {
+      "tipo": "texto",
+      "html": "• INTRODUÇÃO A ECONOMIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• LÍNGUA PORTUGUESA APLICADA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• MARKETING CONTÁBIL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• MATEMÁTICA FINANCEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• OPTATIVA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• ORGANIZAÇÃO, SISTEMAS E MÉTODOS"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PERÍCIA CONTÁBIL, MEDIAÇÃO E ARBITRAGEM"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PLANEJAMENTO E GESTÃO FINANCEIRA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• PSICOLOGIA ORGANIZACIONAL"
+    },
+    {
+      "tipo": "texto",
+      "html": "• SOCIOLOGIA"
+    },
+    {
+      "tipo": "texto",
+      "html": "• TEORIA DA ADMINISTRAÇÃO"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "PERFIL DO ALUNO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O egresso do curso de <strong>Ciências Contábeis da UniAraguaia</strong> deverá ter um perfil de profissional crítico, que ultrapasse a visão centralizada e restrita ao nível técnico-operacional. Deverá compreender a informação como um instrumento de gestão, além de ser um cidadão comprometido com a ética profissional, capaz de colocar a técnica a serviço de seus usuários."
+    },
+    {
+      "tipo": "texto",
+      "html": "As ações teórico-práticas do curso devem formar o profissional com amplo domínio da área em que irá atuar, conforme a CNE/CES nº. 10/2004, estando apto a:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Analisar e refletir sobre a realidade política, econômica, social e cultural nacional / regional e internacional;",
+        "Desenvolver a necessidade de sempre buscar ensino continuado, considerando inclusive os cursos de pós-graduação que tem coerência com a formação;",
+        "Demonstrar visão sistêmica e interdisciplinar da atividade contábil;",
+        "Contextualizar no tempo e espaço a fundamentação teórica por meio dos estágios e atividades complementares;",
+        "Compreender questões inerentes à formação para as entidades do setor privado, público e demais organizações econômicas;",
+        "Aplicar a legislação, normas e princípios contábeis de forma ética;",
+        "Utilizar sua formação humanística, voltada para compreender e respeitar temas como educação ambiental, inclusão, acessibilidade, educação em direitos humanos, educação das relações étnico-raciais e ensino de história e cultura afro-brasileira, africana e indígena para contribuir com a construção de uma sociedade melhor."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ÁREAS DE ATUAÇÃO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O campo de atuação do Profissional contábil é muito vasto, sua atuação está inserida da microempresa à empresa de grande porte; das atividades pastoris ao e-business. Abaixo, são citadas algumas áreas de atuação do profissional contábil:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Em empresas: planejador tributário, analista financeiro, contador geral, cargos administrativos, auditor interno, contador de custos, contador gerencial, atuário, controller;",
+        "Como profissional independente (autônomo): auditor independente, consultor, empresário contábil, perito contábil, investigador de fraudes;",
+        "No ensino: professor, coordenador, pesquisador, escritor, parecerista, conferencista, entre outros;",
+        "Em órgãos públicos: contador público, agente de fiscalização, diversos cargos de controladoria e finanças, tribunal de contas, oficial contador (forças armadas e polícia), etc."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Vale ressaltar, também, que no campo de atuação a NBC T 13 no item 13.1.2 define que a pericial contábil, tanto a judicial quanto a extrajudicial e a arbitral é de competência exclusiva de Contador registrado em Conselho Regional de Contabilidade e a NBC P2 define as normas profissionais do Perito Contador."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "O Estágio Curricular é componente obrigatório direcionado para a consolidação dos desempenhos profissionais desejados de acordo com o perfil do egresso, propicia a complementação do ensino e da aprendizagem acumulados ao longo do curso, a fim de constituir um instrumento de integração, em termos de contextualização, de aperfeiçoamento técnico-cultural, científico e de relacionamento humano, congregando os diversos pensamentos das Ciências Contábeis."
+    },
+    {
+      "tipo": "texto",
+      "html": "O mercado de trabalho exige profissionais cada vez mais capacitados, que dominem a teoria e prática, o que torna o estágio supervisionado imprescindível à formação, pois coloca o discente em contato direto com a prática contábil."
+    }
+  ]
+}

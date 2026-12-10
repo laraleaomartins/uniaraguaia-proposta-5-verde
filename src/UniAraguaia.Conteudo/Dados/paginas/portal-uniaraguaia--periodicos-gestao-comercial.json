@@ -1,0 +1,96 @@
+{
+  "endereco": "portal-uniaraguaia/periodicos-gestao-comercial",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/portal-uniaraguaia/periodicos-gestao-comercial.php",
+  "area": "Portal UniAraguaia",
+  "titulo": "Biblioteca Carmo Bernardes",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<a href=\"\">Periódicos - Gestão Comercial</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong>A Economia em Revista - ARE</strong><br> <a href=\"http://www.periodicos.uem.br/laboratorio/ojs/index.php/EconRev/login\">http://www.periodicos.uem.br/laboratorio/ojs/index.php/EconRev/login</a><br><br> <strong>Administração de Empresas em Revista</strong><br> <a href=\"http://revista.unicuritiba.edu.br/index.php/admrevista/login\">http://revista.unicuritiba.edu.br/index.php/admrevista/login</a><br><br> <strong>Administração em Diálogo</strong><br> <a href=\"https://revistas.pucsp.br/index.php/rad/login\">https://revistas.pucsp.br/index.php/rad/login</a><br><br> <strong>Administração Pública e Gestão Social</strong><br> <a href=\"https://www.apgs.ufv.br/index.php/apgs/login\">https://www.apgs.ufv.br/index.php/apgs/login</a><br><br> <strong>BAR. Brazilian Administration Review</strong><br> <a href=\"http://anpad.org.br/periodicos/content/frame_base.php?revista=2\">http://anpad.org.br/periodicos/content/frame_base.php?revista=2</a><br><br> <strong>Conjuntura Econômica</strong><br> <a href=\"http://bibliotecadigital.fgv.br/ojs/index.php/rce\">http://bibliotecadigital.fgv.br/ojs/index.php/rce</a><br><br> <strong>G&amp;P. Gestão &amp; Planejamento (Salvador)</strong><br> <a href=\"https://revistas.unifacs.br/index.php/rgb/login\">https://revistas.unifacs.br/index.php/rgb/login</a><br><br> <strong>Harvard Business Review Brasil (HBR)</strong><br> <a href=\"http://www.br.org/magazine\">http://www.br.org/magazine</a><br><br> <strong>HSM-Management</strong><br> <a href=\"http://www.hsm.com.br/revista\">http://www.hsm.com.br/revista</a><br><br> <strong>JISTEM – Journal of Information Systems and Technology</strong><br> <a href=\"http://www.jistem.fea.usp.br/index.php/jistem/login\">http://www.jistem.fea.usp.br/index.php/jistem/login</a><br><br> <strong>Jornal O Hoje</strong><br> <a href=\"http://www.jornalohoje.com.br\">www.jornalohoje.com.br</a><br><br> <strong>Jornal O Popular</strong><br> <a href=\"http://www.opopular.com.br\">www.opopular.com.br</a><br><br> <strong>JOSCM. Journal of Operations and Supply Chain Management</strong><br> <a href=\"http://bibliotecadigital.fgv.br/ojs/index.php/joscm/login\">http://bibliotecadigital.fgv.br/ojs/index.php/joscm/login</a><br><br> <strong>RAM- Revista de Administração da Mackenzie </strong><br> <a href=\"http://editorarevistas.mackenzie.br/index.php/RAM/login\">http://editorarevistas.mackenzie.br/index.php/RAM/login</a><br><br> <strong>RBGN- Revista Brasileira de Gestão de Negócios</strong><br> <a href=\"https://rbgn.fecap.br/RBGN/login\">https://rbgn.fecap.br/RBGN/login</a><br><br> <strong>RCA- Revista de Controle e Administração</strong><br> <a href=\"http://www7.rio.rj.gov.br/cgm/comunicacao/publicacoes/\">http://www7.rio.rj.gov.br/cgm/comunicacao/publicacoes/</a><br><br> <strong>REA- Revista Eletrônica de Administração</strong><br> <a href=\"http://periodicos.unifacef.com.br/index.php/rea/login\">http://periodicos.unifacef.com.br/index.php/rea/login</a><br><br> <strong>REAd- Revista Eletrônica de Administração</strong><br> <a href=\"https://seer.ufrgs.br/read/login\">https://seer.ufrgs.br/read/login</a><br><br> <strong>REC– Revista Eletrônica de Comunicação</strong><br> <a href=\"http://periodicos.unifacef.com.br/index.php/rec/login\">http://periodicos.unifacef.com.br/index.php/rec/login</a><br><br> <strong>Revista Brasileira de Administração – CFA</strong><br> <a href=\"http://revistarba.org.br/\">http://revistarba.org.br/</a><br><br> <strong>Revista Brasileira de Administração Científica</strong><br> <a href=\"http://sustenere.co/journals/index.php/rbadm/login\">http://sustenere.co/journals/index.php/rbadm/login</a><br><br> <strong>Revista Brasileira de Economia – RBE</strong><br> <a href=\"http://bibliotecadigital.fgv.br/ojs/index.php/rbe/login\">http://bibliotecadigital.fgv.br/ojs/index.php/rbe/login</a><br><br> <strong>Revista Brasileira de Gestão de Negócios</strong><br> <a href=\"https://rbgn.fecap.br/RBGN/login\">https://rbgn.fecap.br/RBGN/login</a><br><br> <strong>Revista Brasileira de Gestão e Desenvolvimento Regional</strong><br> <a href=\"http://www.rbgdr.net/revista/index.php/rbgdr/login\">http://www.rbgdr.net/revista/index.php/rbgdr/login</a><br><br> <strong>Revista de Administração – RAUSP</strong><br> <a href=\"http://rausp.usp.br/\">http://rausp.usp.br/</a><br><br> <strong>Revista de Administração da Unimep</strong><br> <a href=\"http://www.raunimep.com.br/ojs/index.php/regen/login\">http://www.raunimep.com.br/ojs/index.php/regen/login</a><br><br> <strong>Revista de Administração IMED</strong><br> <a href=\"https://seer.imed.edu.br/index.php/raimed/login\">https://seer.imed.edu.br/index.php/raimed/login</a><br><br> <strong>Revista de Ciências da Administração</strong><br> <a href=\"https://periodicos.ufsc.br/index.php/adm/login\">https://periodicos.ufsc.br/index.php/adm/login</a><br><br> <strong>Organizações e Sociedades</strong><br> <a href=\"https://portalseer.ufba.br/index.php/revistaoes/login\">https://portalseer.ufba.br/index.php/revistaoes/login</a><br><br> <strong>Revista de Administração Pública</strong><br> <a href=\"http://bibliotecadigital.fgv.br/ojs/index.php/rap/issue/archive\">http://bibliotecadigital.fgv.br/ojs/index.php/rap/issue/archive</a><br><br> <strong>Revista de Economia Mackenzie</strong><br> <a href=\"http://editorarevistas.mackenzie.br/index.php/rem/login\">http://editorarevistas.mackenzie.br/index.php/rem/login</a><br><br> <strong>Revista Gestão e Regionalidade</strong><br> <a href=\"http://seer.uscs.edu.br/index.php/revista_gestao/login\">http://seer.uscs.edu.br/index.php/revista_gestao/login</a><br><br> <strong>Revista Gestão e Tecnologia</strong><br> <a href=\"http://revistagt.fpl.edu.br/get/login\">http://revistagt.fpl.edu.br/get/login</a><br><br> <strong>Revista Histedbr</strong><br> <a href=\"https://periodicos.sbu.unicamp.br/ojs/index.php/histedbr/login\">https://periodicos.sbu.unicamp.br/ojs/index.php/histedbr/login</a><br><br> <strong>RGO. Revista Gestão Organizacional</strong><br> <a href=\"https://bell.unochapeco.edu.br/revistas/index.php/rgo/login\">https://bell.unochapeco.edu.br/revistas/index.php/rgo/login</a><br><br> <strong>RMPE - Revista da Micro e Pequena Empresa</strong><br> <a href=\"http://www.cc.faccamp.br/ojs-2.4.8-2/index.php/RMPE/login\">http://www.cc.faccamp.br/ojs-2.4.8-2/index.php/RMPE/login</a><br><br> <strong>Venda mais</strong><br> <a href=\"https://www.vendamais.com.br\">www.vendamais.com.br</a><br><br> <strong>Você S/A</strong><br> <a href=\"https://vocesa.abril.com.br/\">https://vocesa.abril.com.br/</a>"
+    },
+    {
+      "tipo": "tabela",
+      "linhas": [
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-carmo-bernardes/\"> BIBLIOTECA CARMO BERNARDES</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-biologicas/\"> PERIÓDICOS - CIÊNCIAS BIOLÓGICAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-ciencias-contabeis-ead/\"> PERIÓDICOS - CIÊNCIAS CONTÁBEIS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-design-de-moda/\"> PERIÓDICOS - DESIGN DE MODA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-engenharia-ambiental-e-sanitaria/\"> PERIÓDICOS - ENGENHARIA AMBIENTAL E SANITÁRIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-fisioterapia/\"> PERIÓDICOS - FISIOTERAPIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-geografia/\"> PERIÓDICOS - GEOGRAFIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-comercial/\"> PERIÓDICOS - GESTÃO COMERCIAL</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-gestao-publica/\"> PERIÓDICOS - GESTÃO PÚBLICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-jornalismo/\"> PERIÓDICOS - JORNALISMO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-letras/\"> PERIÓDICOS - LETRAS</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-marketing-ead/\"> PERIÓDICOS - MARKETING</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-matematica/\"> PERIÓDICOS - MATEMÁTICA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-nutricao/\"> PERIÓDICOS - NUTRIÇÃO</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-pedagogia/\"> PERIÓDICOS - PEDAGOGIA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/periodicos-publicidade-e-propaganda/\"> PERIÓDICOS - PUBLICIDADE E PROPAGANDA</a>"
+        ],
+        [
+          "",
+          "<a href=\"portal-uniaraguaia/biblioteca-periodicos-online-bueno/\"> PERIÓDICOS ONLINE BUENO</a>"
+        ],
+        [
+          "",
+          "<a href=\"https://www.uniaraguaia.edu.br/portal-uniaraguaia/biblioteca-periodicos-sitesimportantes\"> SITES IMPORTANTES</a>"
+        ]
+      ]
+    }
+  ]
+}
