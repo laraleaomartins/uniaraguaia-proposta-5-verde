@@ -4,23 +4,23 @@
     "links": [
       {
         "texto": "Graduação presencial",
-        "endereco": "#cursos"
+        "endereco": "graduacao-presencial/"
       },
       {
         "texto": "Graduação semipresencial",
-        "endereco": "#cursos"
+        "endereco": "graduacao-semi-presencial/"
       },
       {
         "texto": "Graduação EaD",
-        "endereco": "#cursos"
+        "endereco": "graduacao-ead/"
       },
       {
         "texto": "Pós-graduação",
-        "endereco": "#cursos"
+        "endereco": "pos/"
       },
       {
         "texto": "Segunda licenciatura",
-        "endereco": "#cursos"
+        "endereco": "segunda-licenciatura/"
       },
       {
         "texto": "Cursos técnicos",
@@ -103,7 +103,7 @@
       },
       {
         "texto": "Termos de uso do e-mail institucional",
-        "endereco": "https://www.uniaraguaia.edu.br/cdn/files/general/UniAraguaia-Termos-de-Uso-Email-Institucional.pdf"
+        "endereco": "portal-uniaraguaia/termos-de-uso-email-institucional/"
       }
     ]
   },
@@ -146,6 +146,10 @@
       {
         "texto": "Consulta ao acervo físico",
         "endereco": "portal-uniaraguaia/biblioteca-acervo-online/"
+      },
+      {
+        "texto": "Biblioteca On-line",
+        "endereco": "portal-uniaraguaia/minha-biblioteca/"
       },
       {
         "texto": "Minha Biblioteca",
