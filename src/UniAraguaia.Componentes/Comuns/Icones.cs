@@ -26,6 +26,8 @@ public static class Icones
         ["documento"] = "<path d=\"M6 3h8l4 4v14H6z\"/><path d=\"M14 3v4h4M9 13l2 2 4-4\"/>",
         ["fone"] = "<path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"/>",
         ["whatsapp"] = "<path d=\"M4 20l1.4-4.2A8 8 0 1 1 8.4 19z\"/><path d=\"M9 9.5c.4 2 2.1 3.9 4.5 4.6l1-1.2 1.8.8-.4 1.6c-3.7.3-7.3-3.3-7-7l1.6-.4.8 1.8z\"/>",
+        ["prancheta"] = "<rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4h6v3H9zM8.5 12l2.5 2.5 4.5-4.5\"/>",
+        ["acessibilidade"] = "<circle cx=\"12\" cy=\"4.5\" r=\"2\"/><path d=\"M5 8.5l7 1.5 7-1.5M12 10v5l-3.5 6M12 15l3.5 6\"/>",
         ["capelo"] = "<path d=\"M2 9l10-5 10 5-10 5z\"/><path d=\"M6 11v5c0 1.6 2.7 3 6 3s6-1.4 6-3v-5\"/>",
     };
 

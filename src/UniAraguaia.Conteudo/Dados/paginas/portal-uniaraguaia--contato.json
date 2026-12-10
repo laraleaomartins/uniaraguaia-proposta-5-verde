@@ -13,14 +13,16 @@
       "alt": "thumb"
     },
     {
-      "tipo": "botao",
+      "tipo": "cartao",
+      "icone": "prancheta",
       "texto": "Vestibular Online",
       "endereco": "portal-uniaraguaia/processo-seletivo/"
     },
     {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "Vagas para Pessoa com Deficiência"
+      "tipo": "cartao",
+      "icone": "acessibilidade",
+      "texto": "Vagas para Pessoa com Deficiência",
+      "endereco": null
     },
     {
       "tipo": "formulario",

@@ -1,5 +1,5 @@
 @using UniAraguaia.Dominio.Paginas
-@* Um pedaço do conteúdo oficial de uma página interna: título, parágrafo, lista, imagem, botão, link, tabela, matriz curricular ou formulário.
+@* Um pedaço do conteúdo oficial de uma página interna: título, parágrafo, lista, imagem, botão, cartão com ícone, link, tabela, matriz curricular ou formulário.
    O texto vem do site oficial sem mudança; aqui só se decide a aparência. *@
 @switch (Bloco)
 {
@@ -38,7 +38,16 @@
         <figure class="pi-img a"><img src="@imagem.Src" alt="@imagem.Alt" loading="lazy"></figure>
         break;
     case BlocoDeBotao botao:
-        <p class="a"><LinkDoSite Link="new Link(botao.Texto, botao.Endereco)" Classe="bt bt-l">@botao.Texto <Icone Nome="seta" /></LinkDoSite></p>
+        <p class="a"><LinkDoSite Link="new Link(botao.Texto, botao.Endereco)" Classe="bt bt-l">@if (LinkDeWhatsApp.Eh(botao.Endereco))
+                {
+                    <Icone Nome="whatsapp" />
+                }@botao.Texto <Icone Nome="seta" /></LinkDoSite></p>
+        break;
+    case BlocoDeCartao { Endereco: null } cartao:
+        <h3 class="pi-cartao a"><span class="pi-cartao-i"><Icone Nome="@cartao.Icone" /></span>@cartao.Texto</h3>
+        break;
+    case BlocoDeCartao { Endereco: string endereco } cartao:
+        <p class="a"><LinkDoSite Link="new Link(cartao.Texto, endereco)" Classe="pi-cartao"><span class="pi-cartao-i"><Icone Nome="@cartao.Icone" /></span>@cartao.Texto <Icone Nome="seta" Classe="pi-cartao-s" /></LinkDoSite></p>
         break;
     case BlocoDeLink link:
         <p class="pi-link a"><LinkDoSite Link="new Link(link.Texto, link.Endereco)">@link.Texto <Icone Nome="seta" /></LinkDoSite></p>

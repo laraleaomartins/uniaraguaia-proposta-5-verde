@@ -34,7 +34,10 @@
             <div class="bts a vis" style="--d:.34s">
                 @foreach (var (acao, posicao) in Conteudo.Acoes.ComPosicao())
                 {
-                    <LinkDoSite Link="acao" Classe="@ClasseDaAcao(posicao)">@acao.Texto <Icone Nome="seta" /></LinkDoSite>
+                    <LinkDoSite Link="acao" Classe="@ClasseDaAcao(posicao)">@if (LinkDeWhatsApp.Eh(acao.Endereco))
+                        {
+                            <Icone Nome="whatsapp" />
+                        }@acao.Texto <Icone Nome="seta" /></LinkDoSite>
                 }
             </div>
         }
