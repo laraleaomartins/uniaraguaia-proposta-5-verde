@@ -134,5 +134,37 @@
   {
     "pagina": "graduacao-semi-presencial/letras-semi",
     "video": "video/cursos/letras.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/marketing-tecnologo-ead",
+    "video": "video/cursos/marketing.mp4"
+  },
+  {
+    "pagina": "graduacao-ead/publicidade-e-propaganda-ead",
+    "video": "video/cursos/publicidade.mp4"
+  },
+  {
+    "pagina": "pos/cursos/pos-graduacao-direito-agrario-e-agronegocio",
+    "video": "video/cursos/direito-agrario.mp4"
+  },
+  {
+    "pagina": "pos/cursos/docencia-universitaria",
+    "video": "video/cursos/docencia-universitaria.mp4"
+  },
+  {
+    "pagina": "pos/cursos/pos-graduacao-engenharia-de-seguranca-do-trabalho",
+    "video": "video/cursos/seguranca-do-trabalho.mp4"
+  },
+  {
+    "pagina": "pos/cursos/pos-educacao-fisiologia-do-exercicio-aplicada-a-grupos-especiais-e-a-promocao-da-saude",
+    "video": "video/cursos/fisiologia-do-exercicio.mp4"
+  },
+  {
+    "pagina": "pos/cursos/mba-gestao-estrategica-comercial-e-contabil",
+    "video": "video/cursos/mba-comercial-contabil.mp4"
+  },
+  {
+    "pagina": "pos/cursos/mba-gestao-de-recursos-humanos-departamento-pessoal-e-relacoes-trabalhistas",
+    "video": "video/cursos/mba-rh.mp4"
   }
 ]
