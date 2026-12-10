@@ -36,15 +36,185 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• AGÊNCIA DE NOTÍCIAS – 72 HORAS<br> • ANTROPOLOGIA E CULTURA BRASILEIRA – 36 HORAS<br> • ASSESSORIA DE COMUNICAÇÃO – 72 HORAS<br> • CIDADANIA E DIREITOS HUMANOS – 36 HORAS<br> • COMUNICAÇÃO E CIBERCULTURA – 72 HORAS<br> • COMUNICAÇÃO, MEIO AMBIENTE E DESENVOLVIMENTO SUSTENTÁVEL – 36 HORAS<br> • ECONOMIA – 36 HORAS<br> • EDIÇÃO DE AUDIOVISUAL – 72 HORAS<br> • EDITORAÇÃO E PRODUÇÃO GRÁFICA – 36 HORAS<br> • ESPANHOL INSTRUMENTAL – 36 HORAS<br> • ESTÁGIO SUPERVISIONADO I – 108 HORAS<br> • ESTÁGIO SUPERVISIONADO II – 108 HORAS<br> • ÉTICA E DIREITO DA COMUNICAÇÃO – 144 HORAS<br> • FILOSOFIA – 36 HORAS<br> • FOTOGRAFIA – 108 HORAS<br> • HISTÓRIA CONTEMPORÂNEA – 36 HORAS<br> • HISTÓRIA DA IMPRENSA – 36 HORAS<br> • INGLÊS INSTRUMENTAL – 36 HORAS <br> • JORNALISMO ESPECIALIZADO – 144 HORAS<br> • JORNALISMO IMPRESSO – 144 HORAS<br> • JORNALISMO VISUAL – 72 HORAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LEITURA CRÍTICA DA COMUNICAÇÃO – 72 HORAS<br> • LÍNGUA PORTUGUESA I – 72 HORAS<br> • LÍNGUA PORTUGUESA II – 72 HORAS<br> • MARKETING DIGITAL – 72 HORAS<br> • MARKETING E EMPREENDEDORISMO – 72 HORAS<br> • PLANEJAMENTO E GESTÃO DA COMUNICAÇÃO INTEGRADA – 72 HORAS<br> • POLÍTICA – 36 HORAS<br> • PRODUÇÃO AUDIOVISUAL – 72 HORAS<br> • PRODUÇÃO RADIOFÔNICA – 72 HORAS<br> • PROJETO DE PESQUISA – 72 HORAS<br> • PSICOLOGIA – 36 HORAS<br> • RADIOJORNALISMO – 72 HORAS<br> • REDAÇÃO JORNALÍSTICA – 72 HORAS<br> • SOCIOLOGIA – 36 HORAS<br> • TELEJORNALISMO – 72 HORAS<br> • TEORIA DA COMUNICAÇÃO – 72 HORAS<br> • TEORIA DA IMAGEM – 36 HORAS<br> • TEORIA E MÉTODO DE PESQUISA EM COMUNICAÇÃO – 72 HORAS<br> • TEORIAS DO JORNALISMO – 72 HORAS<br> • TRABALHO DE CONCLUSÃO DE CURSO – 72 HORAS<br> • WEBJORNALISMO – 72 HORAS"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Agência de Notícias",
+              "carga": "72h"
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": "36h"
+            },
+            {
+              "nome": "Assessoria de Comunicação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Cidadania e Direitos Humanos",
+              "carga": "36h"
+            },
+            {
+              "nome": "Comunicação e Cibercultura",
+              "carga": "72h"
+            },
+            {
+              "nome": "Comunicação, Meio Ambiente e Desenvolvimento Sustentável",
+              "carga": "36h"
+            },
+            {
+              "nome": "Economia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Edição de Audiovisual",
+              "carga": "72h"
+            },
+            {
+              "nome": "Editoração e Produção Gráfica",
+              "carga": "36h"
+            },
+            {
+              "nome": "Espanhol Instrumental",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": "108h"
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": "108h"
+            },
+            {
+              "nome": "Ética e Direito da Comunicação",
+              "carga": "144h"
+            },
+            {
+              "nome": "Filosofia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Fotografia",
+              "carga": "108h"
+            },
+            {
+              "nome": "História Contemporânea",
+              "carga": "36h"
+            },
+            {
+              "nome": "História da Imprensa",
+              "carga": "36h"
+            },
+            {
+              "nome": "Inglês Instrumental",
+              "carga": "36h"
+            },
+            {
+              "nome": "Jornalismo Especializado",
+              "carga": "144h"
+            },
+            {
+              "nome": "Jornalismo Impresso",
+              "carga": "144h"
+            },
+            {
+              "nome": "Jornalismo Visual",
+              "carga": "72h"
+            },
+            {
+              "nome": "Leitura Crítica da Comunicação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Língua Portuguesa I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Língua Portuguesa II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Marketing Digital",
+              "carga": "72h"
+            },
+            {
+              "nome": "Marketing e Empreendedorismo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Planejamento e Gestão da Comunicação Integrada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Política",
+              "carga": "36h"
+            },
+            {
+              "nome": "Produção Audiovisual",
+              "carga": "72h"
+            },
+            {
+              "nome": "Produção Radiofônica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Projeto de Pesquisa",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Radiojornalismo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Redação Jornalística",
+              "carga": "72h"
+            },
+            {
+              "nome": "Sociologia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Telejornalismo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria da Comunicação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria da Imagem",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teoria e Método de Pesquisa em Comunicação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teorias do Jornalismo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso",
+              "carga": "72h"
+            },
+            {
+              "nome": "Webjornalismo",
+              "carga": "72h"
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

@@ -134,64 +134,71 @@
       "texto": "Módulos e disciplinas"
     },
     {
-      "tipo": "texto",
-      "html": "Módulo I: Fundamentos do Cuidado ao Idoso (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Anatomia e Fisiologia Humana (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Processo de Envelhecimento (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Legislação e Políticas Públicas para a Pessoa Idosa (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Ética e Bioética no Cuidado ao Idoso (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Nutrição e Alimentação na Terceira Idade (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Inclusão e Diversidade no Envelhecimento (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo II: Práticas de Cuidado e Atenção ao Idoso (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Higiene, Conforto e Suporte Nutricional ao Idoso (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Assistência ao Idoso e Administração de Medicamentos (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Primeiros Socorros e Prevenção de Acidentes (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Desenvolvimento Psicossocial da Pessoa Idosa (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atenção Domiciliar e Cuidados Paliativos (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Saúde Mental e Qualidade de Vida na Terceira Idade (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Projeto Integrador (40h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: Fundamentos do Cuidado ao Idoso (400h)",
+          "disciplinas": [
+            {
+              "nome": "Anatomia e Fisiologia Humana",
+              "carga": "80h"
+            },
+            {
+              "nome": "Processo de Envelhecimento",
+              "carga": "60h"
+            },
+            {
+              "nome": "Legislação e Políticas Públicas para a Pessoa Idosa",
+              "carga": "60h"
+            },
+            {
+              "nome": "Ética e Bioética no Cuidado ao Idoso",
+              "carga": "40h"
+            },
+            {
+              "nome": "Nutrição e Alimentação na Terceira Idade",
+              "carga": "80h"
+            },
+            {
+              "nome": "Inclusão e Diversidade no Envelhecimento",
+              "carga": "80h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II: Práticas de Cuidado e Atenção ao Idoso (400h)",
+          "disciplinas": [
+            {
+              "nome": "Higiene, Conforto e Suporte Nutricional ao Idoso",
+              "carga": "80h"
+            },
+            {
+              "nome": "Assistência ao Idoso e Administração de Medicamentos",
+              "carga": "60h"
+            },
+            {
+              "nome": "Primeiros Socorros e Prevenção de Acidentes",
+              "carga": "60h"
+            },
+            {
+              "nome": "Desenvolvimento Psicossocial da Pessoa Idosa",
+              "carga": "60h"
+            },
+            {
+              "nome": "Atenção Domiciliar e Cuidados Paliativos",
+              "carga": "40h"
+            },
+            {
+              "nome": "Saúde Mental e Qualidade de Vida na Terceira Idade",
+              "carga": "60h"
+            },
+            {
+              "nome": "Projeto Integrador",
+              "carga": "40h"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

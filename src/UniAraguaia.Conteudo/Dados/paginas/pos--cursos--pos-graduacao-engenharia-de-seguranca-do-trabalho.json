@@ -58,76 +58,86 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "texto",
-      "html": "• Introdução a Engenharia de Segurança do Trabalho;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Legislação, Regulamentos e Normas Técnicas;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações - Civil;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações – Elétrica;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações – Mecânica e Produção;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Higiene do Trabalho – agentes físicos;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Higiene do Trabalho – agentes químicos;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Ergonomia;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Higiene do Trabalho – agentes biológicos;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Psicologia na Engenharia de Segurança, Comunicação e Treinamento;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Metodologia do Ensino Superior;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Proteção do Meio Ambiente – Preservação do Meio Ambiente, Saneamento Ambiental e Gestão de Resíduos;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Proteção contra incêndio e explosões;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• O ambiente e as doenças do trabalho;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gerência de Riscos – Controle de Perdas e Análise de Acidentes e Métodos de Gerência de Riscos;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Perícia;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Administração aplicada à Engenharia de Segurança."
-    },
-    {
-      "tipo": "texto",
-      "html": "•Metodologia do Ensino Superior"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Introdução a Engenharia de Segurança do Trabalho",
+              "carga": ""
+            },
+            {
+              "nome": "Legislação, Regulamentos e Normas Técnicas",
+              "carga": ""
+            },
+            {
+              "nome": "Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações - Civil",
+              "carga": ""
+            },
+            {
+              "nome": "Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações – Elétrica",
+              "carga": ""
+            },
+            {
+              "nome": "Prevenção e Controle de Riscos em Máquinas, Equipamentos e Instalações – Mecânica e Produção",
+              "carga": ""
+            },
+            {
+              "nome": "Higiene do Trabalho – agentes físicos",
+              "carga": ""
+            },
+            {
+              "nome": "Higiene do Trabalho – agentes químicos",
+              "carga": ""
+            },
+            {
+              "nome": "Ergonomia",
+              "carga": ""
+            },
+            {
+              "nome": "Higiene do Trabalho – agentes biológicos",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia na Engenharia de Segurança, Comunicação e Treinamento",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do Ensino Superior",
+              "carga": ""
+            },
+            {
+              "nome": "Proteção do Meio Ambiente – Preservação do Meio Ambiente, Saneamento Ambiental e Gestão de Resíduos",
+              "carga": ""
+            },
+            {
+              "nome": "Proteção contra incêndio e explosões",
+              "carga": ""
+            },
+            {
+              "nome": "O ambiente e as doenças do trabalho",
+              "carga": ""
+            },
+            {
+              "nome": "Gerência de Riscos – Controle de Perdas e Análise de Acidentes e Métodos de Gerência de Riscos",
+              "carga": ""
+            },
+            {
+              "nome": "Perícia",
+              "carga": ""
+            },
+            {
+              "nome": "Administração aplicada à Engenharia de Segurança",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do Ensino Superior",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

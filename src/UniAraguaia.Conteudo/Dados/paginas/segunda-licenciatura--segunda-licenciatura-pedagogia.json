@@ -34,14 +34,81 @@
       "texto": "Matriz Curricular"
     },
     {
-      "tipo": "tabela",
-      "linhas": [
-        [
-          "Disciplinas"
-        ],
-        [
-          "• Administração e Gestão Escolar<br><br> • Currículo e Culturas<br><br> • Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira, Africana e Indígena<br><br> • Educação, Diversidade e Inclusão<br><br> • Estágio Supervisionado na Educação Infantil<br><br> • Estágio Supervisionado no Ensino Fundamental e na Educação de Jovens e Adultos<br><br> • Fundamentos da Educação de Jovens e Adultos<br><br> • Fundamentos da Educação Infantil<br><br> • Introdução à Educação a Distância<br><br> • Pesquisa e Prática na Educação Infantil<br><br> • Pesquisa e Prática na Educação de Jovens e Adultos<br><br> • Projeto Integrador: BNCC – introdução fundamentos e estrutura<br><br> • Tecnologias da Educação e da Comunicação<br><br> • Teoria, Métodos e Práticas de Língua Portuguesa<br><br> • Teoria, Métodos e Práticas de Ciências da Natureza<br><br> • Teoria, Métodos e Práticas de História e Geografia<br><br> • Teoria, Métodos e Práticas de Matemática"
-        ]
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração e Gestão Escolar",
+              "carga": ""
+            },
+            {
+              "nome": "Currículo e Culturas",
+              "carga": ""
+            },
+            {
+              "nome": "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira, Africana e Indígena",
+              "carga": ""
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado na Educação Infantil",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado no Ensino Fundamental e na Educação de Jovens e Adultos",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Educação de Jovens e Adultos",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Educação Infantil",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução à Educação a Distância",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa e Prática na Educação Infantil",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa e Prática na Educação de Jovens e Adultos",
+              "carga": ""
+            },
+            {
+              "nome": "Projeto Integrador: BNCC – introdução fundamentos e estrutura",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias da Educação e da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de Língua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de Ciências da Natureza",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de História e Geografia",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de Matemática",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

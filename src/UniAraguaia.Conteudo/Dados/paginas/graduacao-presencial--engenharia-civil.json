@@ -61,78 +61,256 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Administração financeira e empreendedorimo (EaD) - 36 horas",
-        "Arquitetura e Urbanismo - 36 horas",
-        "Cálculo - 72 horas",
-        "Cálculo II - 72 horas",
-        "Cálculo III - 72 horas",
-        "Concreto Armado I - 72 horas",
-        "Concreto Armado II - 72 horas",
-        "Desenho Aplicado a Engenharia - 72 horas",
-        "Desenho Básico - 72 horas",
-        "Economia Aplicada à Engenharia (EaD) - 36 horas",
-        "Estagio Supervisionado I - 72 horas",
-        "Estagio Supervisionado II - 90 horas",
-        "Estradas - 72 horas",
-        "Estruturas de Madeira - 72 horas",
-        "Estruturas Metálicas - 72 horas",
-        "Fenômenos de Transporte - 72 horas",
-        "Física Geral e Experimental I - 72 horas",
-        "Física Geral e Experimental II - 72 horas",
-        "Fundações e Contenções I - 72 horas",
-        "Fundações e Contenções II - 72 horas",
-        "Geometria Analítica e Álgebra Linear - 72 horas",
-        "Geoprocessamento - 36 horas",
-        "Gestão Ambiental - 36 horas",
-        "Gestão de Qualidade - 36 horas",
-        "Gestão de Projetos - 36 horas",
-        "Hidráulica - 72 horas",
-        "Hidrologia e Drenagem Urbana - 72 horas",
-        "Higiene e Segurança do trabalho - 36 horas",
-        "Instalações Elétricas - 72 horas",
-        "Instalações Hidrossanitárias - 72 horas",
-        "Introdução à Ciência da Computação (EaD) - 36 horas",
-        "Introdução à Engenharia Civil - 36 horas",
-        "Isostática - 36 horas",
-        "Legislação e Ética profissional (EaD) - 36 horas",
-        "Libras – Língua Brasileira de Sinais - 36 horas",
-        "Língua Portuguesa - 36 horas"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Materiais de Construção I - 72 horas",
-        "Materiais de Construção II - 72 horas",
-        "Mecânica dos Solos I - 72 horas",
-        "Mecânica dos Solos II - 72 horas",
-        "Mecânica Vetorial - 72 horas",
-        "Optativa I - 36 horas",
-        "Optativa II - 36 horas",
-        "Planejamento, Orçamento e Controle de Obras - 72 horas",
-        "Pontes e Viadutos - 108 horas",
-        "Probabilidade e Estatística - 36 horas",
-        "Química e Ciências dos Materiais - 36 horas",
-        "Recursos Hídricos - 36 horas",
-        "Resistência dos Materiais I - 72 horas",
-        "Resistência dos Materiais II - 72 horas",
-        "Saneamento I - 72 horas",
-        "Saneamento II - 72 horas",
-        "Sociologia e Cultura (EaD) - 36 horas",
-        "Tecnologia da Construção I - 72 horas",
-        "Tecnologia da Construção II - 36 horas",
-        "Teoria das Estruturas I - 72 horas",
-        "Teoria das Estruturas II - 72 horas",
-        "Topografia - 72 horas",
-        "Trabalho de Conclusão de Curso I - 36 horas",
-        "Trabalho de Conclusão de Curso II - 36 horas"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração financeira e empreendedorismo",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Arquitetura e Urbanismo",
+              "carga": "36h"
+            },
+            {
+              "nome": "Cálculo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Cálculo II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Cálculo III",
+              "carga": "72h"
+            },
+            {
+              "nome": "Concreto Armado I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Concreto Armado II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Desenho Aplicado a Engenharia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Desenho Básico",
+              "carga": "72h"
+            },
+            {
+              "nome": "Economia Aplicada à Engenharia",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Estagio Supervisionado I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estagio Supervisionado II",
+              "carga": "90h"
+            },
+            {
+              "nome": "Estradas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estruturas de Madeira",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estruturas Metálicas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fenômenos de Transporte",
+              "carga": "72h"
+            },
+            {
+              "nome": "Física Geral e Experimental I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Física Geral e Experimental II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundações e Contenções I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundações e Contenções II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Geometria Analítica e Álgebra Linear",
+              "carga": "72h"
+            },
+            {
+              "nome": "Geoprocessamento",
+              "carga": "36h"
+            },
+            {
+              "nome": "Gestão Ambiental",
+              "carga": "36h"
+            },
+            {
+              "nome": "Gestão de Qualidade",
+              "carga": "36h"
+            },
+            {
+              "nome": "Gestão de Projetos",
+              "carga": "36h"
+            },
+            {
+              "nome": "Hidráulica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Hidrologia e Drenagem Urbana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Higiene e Segurança do trabalho",
+              "carga": "36h"
+            },
+            {
+              "nome": "Instalações Elétricas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Instalações Hidrossanitárias",
+              "carga": "72h"
+            },
+            {
+              "nome": "Introdução à Ciência da Computação",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Introdução à Engenharia Civil",
+              "carga": "36h"
+            },
+            {
+              "nome": "Isostática",
+              "carga": "36h"
+            },
+            {
+              "nome": "Legislação e Ética profissional",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Libras – Língua Brasileira de Sinais",
+              "carga": "36h"
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": "36h"
+            },
+            {
+              "nome": "Materiais de Construção I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Materiais de Construção II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Mecânica dos Solos I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Mecânica dos Solos II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Mecânica Vetorial",
+              "carga": "72h"
+            },
+            {
+              "nome": "Optativa I",
+              "carga": "36h"
+            },
+            {
+              "nome": "Optativa II",
+              "carga": "36h"
+            },
+            {
+              "nome": "Planejamento, Orçamento e Controle de Obras",
+              "carga": "72h"
+            },
+            {
+              "nome": "Pontes e Viadutos",
+              "carga": "108h"
+            },
+            {
+              "nome": "Probabilidade e Estatística",
+              "carga": "36h"
+            },
+            {
+              "nome": "Química e Ciências dos Materiais",
+              "carga": "36h"
+            },
+            {
+              "nome": "Recursos Hídricos",
+              "carga": "36h"
+            },
+            {
+              "nome": "Resistência dos Materiais I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Resistência dos Materiais II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Saneamento I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Saneamento II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Sociologia e Cultura",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Tecnologia da Construção I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Tecnologia da Construção II",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teoria das Estruturas I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria das Estruturas II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Topografia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": "36h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": "36h"
+            }
+          ]
+        }
       ]
     },
     {

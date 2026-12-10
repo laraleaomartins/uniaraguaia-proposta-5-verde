@@ -122,88 +122,96 @@
       "texto": "Módulos e disciplinas"
     },
     {
-      "tipo": "texto",
-      "html": "Módulo I: (240h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão Educacional (75h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tecnologia da Informação e Comunicação na Educação (45h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fundamentos da Educação Especial (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Língua Brasileira de Sinais (Libras) (60h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo II (420h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Práticas de Linguagem (60h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Introdução à Psicologia para Técnicos em Educação (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Sociedade e Tecnologia (48h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Diversidade e Inclusão (60h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Multimeios na Educação (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Segurança, Meio Ambiente e Saúde (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tecnologias Educacionais (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo III (540h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Jogos Educacionais e Gamificação (88h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Práticas Curriculares e Metodológicas (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Legislação e Ética (60h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Produção de Material Digital (88h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Acessibilidade e Tecnologia (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Espaços Educativos Formais e Não Formais (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Metodologias Ativas (88h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: (240h)",
+          "disciplinas": [
+            {
+              "nome": "Gestão Educacional",
+              "carga": "75h"
+            },
+            {
+              "nome": "Tecnologia da Informação e Comunicação na Educação",
+              "carga": "45h"
+            },
+            {
+              "nome": "Fundamentos da Educação Especial",
+              "carga": "60h"
+            },
+            {
+              "nome": "Língua Brasileira de Sinais (Libras)",
+              "carga": "60h, EaD"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II (420h)",
+          "disciplinas": [
+            {
+              "nome": "Práticas de Linguagem",
+              "carga": "60h, EaD"
+            },
+            {
+              "nome": "Introdução à Psicologia para Técnicos em Educação",
+              "carga": "60h"
+            },
+            {
+              "nome": "Sociedade e Tecnologia",
+              "carga": "48h"
+            },
+            {
+              "nome": "Diversidade e Inclusão",
+              "carga": "60h, EaD"
+            },
+            {
+              "nome": "Multimeios na Educação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Segurança, Meio Ambiente e Saúde",
+              "carga": "60h"
+            },
+            {
+              "nome": "Tecnologias Educacionais",
+              "carga": "60h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III (540h)",
+          "disciplinas": [
+            {
+              "nome": "Jogos Educacionais e Gamificação",
+              "carga": "88h"
+            },
+            {
+              "nome": "Práticas Curriculares e Metodológicas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Legislação e Ética",
+              "carga": "60h, EaD"
+            },
+            {
+              "nome": "Produção de Material Digital",
+              "carga": "88h"
+            },
+            {
+              "nome": "Acessibilidade e Tecnologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Espaços Educativos Formais e Não Formais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologias Ativas",
+              "carga": "88h"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -57,207 +57,217 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atividades complementares (iniciação científica, iniciação à Docência, da extensão e da monitoria, participação em eventos internos e externos)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES V"
-    },
-    {
-      "tipo": "texto",
-      "html": "• AVALIAÇÃO EDUCACIONAL EM HISTÓRIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CURRÍCULO E CULTURAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• DIDÁTICA FUNDAMENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO AMBIENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO EM DIREITOS HUMANOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTUDO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E INDÍGENA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ÉTICA NA PRÁTICA PROFISSIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FILOSOFIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS - LIBRAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA ANTIGA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA CONTEMPORÂNEA I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA CONTEMPORÂNEA II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DA ÁFRICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DA AMÉRICA I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DA AMÉRICA II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DA OCEANIA E ÁSIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DO BRASIL COLÔNIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DO BRASIL CONTEMPORÂNEO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DO BRASIL IMPÉRIO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DO BRASIL REPUBLICANO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA MEDIEVAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA MODERNA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA REGIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INTRODUÇÃO AOS ESTUDOS HISTÓRICOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA PORTUGUESA APLICADA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• METODOLOGIAS DO ENSINO DE HISTÓRIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PENSAMENTO POLÍTICO AMERICANO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PENSAMENTO POLÍTICO BRASILEIRO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PESQUISA EDUCACIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• POLITICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PSICOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• SOCIOLOGIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• SOCIOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA DA HISTÓRIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TRABALHO DE CONCLUSÃO DE CURSO"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades complementares (iniciação científica, iniciação à Docência, da extensão e da monitoria, participação em eventos internos e externos)",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares I",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares II",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares III",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares IV",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares V",
+              "carga": ""
+            },
+            {
+              "nome": "Avaliação Educacional em História",
+              "carga": ""
+            },
+            {
+              "nome": "Currículo e Culturas",
+              "carga": ""
+            },
+            {
+              "nome": "Didática Fundamental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação em Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado III",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado IV",
+              "carga": ""
+            },
+            {
+              "nome": "Estudo de História e Cultura Afro-Brasileira e Indígena",
+              "carga": ""
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Lingua Brasileira de Sinais - LIBRAS",
+              "carga": ""
+            },
+            {
+              "nome": "História Antiga",
+              "carga": ""
+            },
+            {
+              "nome": "História Contemporânea I",
+              "carga": ""
+            },
+            {
+              "nome": "História Contemporânea II",
+              "carga": ""
+            },
+            {
+              "nome": "História da África",
+              "carga": ""
+            },
+            {
+              "nome": "História da América I",
+              "carga": ""
+            },
+            {
+              "nome": "História da América II",
+              "carga": ""
+            },
+            {
+              "nome": "História da Educação Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "História da Oceania e Ásia",
+              "carga": ""
+            },
+            {
+              "nome": "História do Brasil Colônia",
+              "carga": ""
+            },
+            {
+              "nome": "História do Brasil Contemporâneo",
+              "carga": ""
+            },
+            {
+              "nome": "História do Brasil Império",
+              "carga": ""
+            },
+            {
+              "nome": "História do Brasil Republicano",
+              "carga": ""
+            },
+            {
+              "nome": "História Medieval",
+              "carga": ""
+            },
+            {
+              "nome": "História Moderna",
+              "carga": ""
+            },
+            {
+              "nome": "História Regional",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução aos Estudos Históricos",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologias do Ensino de História",
+              "carga": ""
+            },
+            {
+              "nome": "Pensamento Político Americano",
+              "carga": ""
+            },
+            {
+              "nome": "Pensamento Político Brasileiro",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa Educacional",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Organização do Trabalho Pedagógico",
+              "carga": ""
+            },
+            {
+              "nome": "Politicas e Legislação da Educação Básica",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias da Educação e da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da História",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

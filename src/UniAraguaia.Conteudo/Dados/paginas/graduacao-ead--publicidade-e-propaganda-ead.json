@@ -45,175 +45,185 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• AGÊNCIA EXPERIMENTAL E ADMINISTRAÇÃO PUBLICITÁRIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ASSESSORIA DE COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATENDIMENTO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CIDADANIA E DIREITOS HUMANOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• COMPORTAMENTO DO CONSUMIDOR, PESQUISA DE OPINIÃO E MERCADO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• COMUNICAÇÃO E CIBERCULTURA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• COMUNICAÇÃO VISUAL E PRODUÇÃO GRÁFICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• COMUNICAÇÃO, MEIO AMBIENTE E DESENVOLVIMENTO SUSTENTÁVEL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CRIAÇÃO PUBLICITÁRIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• DIREÇÃO DE ARTE"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ECONOMIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EMPREENDEDORISMO E MARKETING"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESPANHOL INSTRUMENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ÉTICA E DIREITO DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FILOSOFIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FOTOGRAFIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GESTÃO DE MARCA (BRANDING)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA CONTEMPORÃNEA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INGLÊS INSTRUMENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LEITURA CRÍTICA DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA PORTUGUESA I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA PORTUGUESA II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• MÍDIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• OPTATIVA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PLANEJAMENTO DE CAMPANHA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PLANEJAMENTO E GESTÃO DA COMUNICAÇÃO INTEGRADA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• POLÍTICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRODUÇÃO AUDIOVISUAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRODUÇÃO PUBLICITÁRIA PARA RÁDIO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRODUÇÃO PUBLICITÁRIA PARA TV E CINEMA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRODUÇÃO PUBLICITÁRIA PARA WEB"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRODUÇÃO RADIOFÔNICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PROJETO DE PESQUISA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PSICOLOGIA DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• REDAÇÃO PUBLICITÁRIA (IMPRESSO E ELETRÔNICA)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• SOCIOLOGIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA DA IMAGEM"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA E MÉTODOS DE PESQUISA EM COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TRABALHO DE CONCLUSÃO DE CURSO"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Agência Experimental e Administração Publicitária",
+              "carga": ""
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Assessoria de Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Atendimento",
+              "carga": ""
+            },
+            {
+              "nome": "Cidadania e Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Comportamento do Consumidor, Pesquisa de Opinião e Mercado",
+              "carga": ""
+            },
+            {
+              "nome": "Comunicação e Cibercultura",
+              "carga": ""
+            },
+            {
+              "nome": "Comunicação Visual e Produção Gráfica",
+              "carga": ""
+            },
+            {
+              "nome": "Comunicação, Meio Ambiente e Desenvolvimento Sustentável",
+              "carga": ""
+            },
+            {
+              "nome": "Criação Publicitária",
+              "carga": ""
+            },
+            {
+              "nome": "Direção de Arte",
+              "carga": ""
+            },
+            {
+              "nome": "Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Empreendedorismo e Marketing",
+              "carga": ""
+            },
+            {
+              "nome": "Espanhol Instrumental",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado",
+              "carga": ""
+            },
+            {
+              "nome": "Ética e Direito da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia",
+              "carga": ""
+            },
+            {
+              "nome": "Fotografia",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Marca (branding)",
+              "carga": ""
+            },
+            {
+              "nome": "História Contemporãnea",
+              "carga": ""
+            },
+            {
+              "nome": "Inglês Instrumental",
+              "carga": ""
+            },
+            {
+              "nome": "Leitura Crítica da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa I",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa II",
+              "carga": ""
+            },
+            {
+              "nome": "Mídia",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento de Campanha",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Gestão da Comunicação Integrada",
+              "carga": ""
+            },
+            {
+              "nome": "Política",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Audiovisual",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Publicitária para Rádio",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Publicitária para Tv e Cinema",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Publicitária para Web",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Radiofônica",
+              "carga": ""
+            },
+            {
+              "nome": "Projeto de Pesquisa",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Redação Publicitária (impresso e Eletrônica)",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Imagem",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria e Métodos de Pesquisa em Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

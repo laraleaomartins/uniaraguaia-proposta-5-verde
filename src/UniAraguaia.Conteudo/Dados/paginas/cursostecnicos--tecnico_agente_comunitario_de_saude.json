@@ -150,52 +150,60 @@
       "texto": "Módulos e disciplinas"
     },
     {
-      "tipo": "texto",
-      "html": "Módulo I: Fundamentos e Promoção da Saúde (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• O Sistema Único de Saúde e a Atenção Primária (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Território, informação e planejamento (150h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Processo de trabalho e Atenção Primária à Saúde (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Família, promoção da saúde e comunicação (170h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo II: Cuidado e Promoção da Saúde da Família e do Indivíduo (600h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Instrumentalização geral (50h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Cuidado, educação e promoção da saúde (100h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Bases e instrumentos para o cuidado e a promoção da saúde da família e do indivíduo no seu ciclo vital (450h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo III: Vigilância em Saúde (200h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Saúde e ambiente: bases conceituais e normativas (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Ações integradas de promoção e vigilância em saúde (160h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: Fundamentos e Promoção da Saúde (400h)",
+          "disciplinas": [
+            {
+              "nome": "O Sistema Único de Saúde e a Atenção Primária",
+              "carga": "40h"
+            },
+            {
+              "nome": "Território, informação e planejamento",
+              "carga": "150h"
+            },
+            {
+              "nome": "Processo de trabalho e Atenção Primária à Saúde",
+              "carga": "40h"
+            },
+            {
+              "nome": "Família, promoção da saúde e comunicação",
+              "carga": "170h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II: Cuidado e Promoção da Saúde da Família e do Indivíduo (600h)",
+          "disciplinas": [
+            {
+              "nome": "Instrumentalização geral",
+              "carga": "50h"
+            },
+            {
+              "nome": "Cuidado, educação e promoção da saúde",
+              "carga": "100h"
+            },
+            {
+              "nome": "Bases e instrumentos para o cuidado e a promoção da saúde da família e do indivíduo no seu ciclo vital",
+              "carga": "450h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III: Vigilância em Saúde (200h)",
+          "disciplinas": [
+            {
+              "nome": "Saúde e ambiente: bases conceituais e normativas",
+              "carga": "40h"
+            },
+            {
+              "nome": "Ações integradas de promoção e vigilância em saúde",
+              "carga": "160h"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

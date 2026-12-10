@@ -57,67 +57,212 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "ANATOMIA I",
-        "ANATOMIA II",
-        "ANATOMIA PALPATÓRIA",
-        "BIOESTATÍSTICA (EAD)",
-        "BIOFÍSICA",
-        "CINESIOLOGIA E BIOMECÂNICA",
-        "CINESIOTERAPIA",
-        "BIOQUÍMICA",
-        "ELETROTERMOFOTOTERAPIA",
-        "EPIDEMIOLOGIA E SAÚDE PÚBLICA (EAD)",
-        "ESTÁGIO SUPERVISIONADO I",
-        "ESTÁGIO SUPERVISIONADO II",
-        "ESTÁGIO SUPERVISIONADO III",
-        "ESTÁGIO SUPERVISIONADO IV",
-        "ESTÁGIO SUPERVISIONADO V",
-        "ESTÁGIO SUPERVISIONADO VI",
-        "ÉTICA E DEONTOLOGIA (EAD)",
-        "EXAMES E AVALIAÇÃO CINETICOFUNCIONAL",
-        "FARMACOLOGIA PARA FISIOTERAPIA (EAD)",
-        "FISIOLOGIA DO EXERCÍCIO",
-        "FISIOLOGIA HUMANA",
-        "FISIOTERAPIA AQUÁTICA",
-        "FISIOTERAPIA CARDIOVASCULAR",
-        "FISIOTERAPIA DERMATO-FUNCIONAL (EAD)"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "FISIOTERAPIA DO TRABALHO (EAD)",
-        "FISIOTERAPIA EM ORTOPEDIA, TRAUMATOLOGIA E ESPORTIVA",
-        "FISIOTERAPIA NA ATENÇÃO PRIMÁRIA",
-        "FISIOTERAPIA NA SAÚDE DO IDOSO (EAD)",
-        "FISIOTERAPIA NEUROFUNCIONAL",
-        "FISIOTERAPIA RESPIRATÓRIA",
-        "FISIOTERAPIA UROGINECOLOGICA",
-        "FUNDAMENTOS DA BIOLOGIA",
-        "HISTÓRIA E FUNDAMENTOS DA FISIOTERAPIA",
-        "HOMEM E SOCIEDADE (EAD)",
-        "LÍNGUA PORTUGUESA APLICADA (EAD)",
-        "MARKETING E EMPREENDEDORISMO (EAD)",
-        "METODOLOGIA CIENTÍFICA (EAD)",
-        "NEUROANATOMOFISIOLOGIA",
-        "NUTRIÇÃO (EAD)",
-        "OPTATIVA (EAD)",
-        "PATOLOGIA GERAL (EAD)",
-        "PRIMEIROS SOCORROS",
-        "PRÓTESES E ÓRTESES",
-        "PSICOLOGIA E DESENVOLVIMENTO (EAD)",
-        "RECURSOS TERAPÊUTICOS MANUAIS",
-        "SAÚDE BASEADA EM EVIDÊNCIAS",
-        "TÓPICOS ESPECIAIS EM FISIOTERAPIA",
-        "TRABALHO DE CONCLUSÃO DE CURSO I",
-        "TRABALHO DE CONCLUSÃO DE CURSO II"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Anatomia I",
+              "carga": ""
+            },
+            {
+              "nome": "Anatomia II",
+              "carga": ""
+            },
+            {
+              "nome": "Anatomia Palpatória",
+              "carga": ""
+            },
+            {
+              "nome": "Bioestatística",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Biofísica",
+              "carga": ""
+            },
+            {
+              "nome": "Cinesiologia e Biomecânica",
+              "carga": ""
+            },
+            {
+              "nome": "Cinesioterapia",
+              "carga": ""
+            },
+            {
+              "nome": "Bioquímica",
+              "carga": ""
+            },
+            {
+              "nome": "Eletrotermofototerapia",
+              "carga": ""
+            },
+            {
+              "nome": "Epidemiologia e Saúde Pública",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado III",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado IV",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado V",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado VI",
+              "carga": ""
+            },
+            {
+              "nome": "Ética e Deontologia",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Exames e Avaliação Cineticofuncional",
+              "carga": ""
+            },
+            {
+              "nome": "Farmacologia para Fisioterapia",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Fisiologia do Exercício",
+              "carga": ""
+            },
+            {
+              "nome": "Fisiologia Humana",
+              "carga": ""
+            },
+            {
+              "nome": "Fisioterapia Aquática",
+              "carga": ""
+            },
+            {
+              "nome": "Fisioterapia Cardiovascular",
+              "carga": ""
+            },
+            {
+              "nome": "Fisioterapia Dermato-Funcional",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Fisioterapia do Trabalho",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Fisioterapia em Ortopedia, Traumatologia e Esportiva",
+              "carga": ""
+            },
+            {
+              "nome": "Fisioterapia na Atenção Primária",
+              "carga": ""
+            },
+            {
+              "nome": "Fisioterapia na Saúde do Idoso",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Fisioterapia Neurofuncional",
+              "carga": ""
+            },
+            {
+              "nome": "Fisioterapia Respiratória",
+              "carga": ""
+            },
+            {
+              "nome": "Fisioterapia Uroginecologica",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Biologia",
+              "carga": ""
+            },
+            {
+              "nome": "História e Fundamentos da Fisioterapia",
+              "carga": ""
+            },
+            {
+              "nome": "Homem e Sociedade",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Marketing e Empreendedorismo",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Neuroanatomofisiologia",
+              "carga": ""
+            },
+            {
+              "nome": "Nutrição",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Optativa",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Patologia Geral",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Primeiros Socorros",
+              "carga": ""
+            },
+            {
+              "nome": "Próteses e Órteses",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia e Desenvolvimento",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Recursos Terapêuticos Manuais",
+              "carga": ""
+            },
+            {
+              "nome": "Saúde Baseada em Evidências",
+              "carga": ""
+            },
+            {
+              "nome": "Tópicos Especiais em Fisioterapia",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

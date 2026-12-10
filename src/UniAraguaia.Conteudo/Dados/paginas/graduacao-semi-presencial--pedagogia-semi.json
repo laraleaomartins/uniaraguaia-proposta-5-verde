@@ -66,69 +66,220 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "ADMINISTRAÇÃO E GESTÃO ESCOLAR / EaD (72H)",
-        "ANTROPOLOGIA E CULTURA BRASILEIRA / EaD (36H)",
-        "ATIVIDADES COMPLEMENTARES / (40H)",
-        "ATIVIDADES COMPLEMENTARES / (40H)",
-        "ATIVIDADES COMPLEMENTARES / (40H)",
-        "ATIVIDADES COMPLEMENTARES / (40H)",
-        "ATIVIDADES COMPLEMENTARES / (40H)",
-        "AVALIAÇÃO NA EDUCAÇÃO BÁSICA / (72H)",
-        "CURRÍCULO E CULTURAS / EaD (72H)",
-        "DIDÁTICA FUNDAMENTAL / (72H)",
-        "EDUCAÇÃO A DISTÂNCIA: ORGANIZAÇÃO E GESTÃO / EaD (72H)",
-        "EDUCAÇÃO AMBIENTAL / EaD (36H)",
-        "EDUCAÇÃO E TRABALHO / EaD (36H)",
-        "EDUCAÇÃO EM DIREITOS HUMANOS / EaD (36H)",
-        "EDUCAÇÃO, DIVERSIDADE E INCLUSÃO I / EaD (36H)",
-        "EDUCAÇÃO, DIVERSIDADE E INCLUSÃO / (72H)",
-        "ESTÁGIO SUPERVISIONADO EM EDUCAÇÃO INFANTIL / (100H)",
-        "ESTÁGIO SUPERVISIONADO NA EDUCAÇÃO DE JOVENS E ADULTOS / (100H)",
-        "ESTÁGIO SUPERVISIONADO NO ENSINO FUNDAMENTAL / (100H)",
-        "ESTÁGIO SUPERVISIONADO NO ENSINO FUNDAMENTAL / (108H)",
-        "ESTATÍSTICA APLICADA À EDUCAÇÃO / (72H)",
-        "ÉTICA NA PRÁTICA PROFISSIONAL / EaD (36H)",
-        "FILOSOFIA / (72H)",
-        "FUNDAMENTOS DA ALFABETIZAÇÃO E LETRAMENTO / (72H)",
-        "FUNDAMENTOS DA ARTE-EDUCAÇÃO / EaD (72H)",
-        "FUNDAMENTOS DA EDUCAÇÃO / (72H)",
-        "FUNDAMENTOS DA EDUCAÇÃO DE JOVENS E ADULTOS / (72H)",
-        "FUNDAMENTOS DA EDUCAÇÃO INFANTIL / (72H)"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS – LIBRAS / (72H)",
-        "HISTÓRIA DA EDUCAÇÃO BRASILEIRA / EaD (72H)",
-        "LINGUA PORTUGUESA / EaD (72H)",
-        "LINGUA PORTUGUESA APLICADA / (72H)",
-        "PESQUISA E PRÁTICA EM EDUCAÇÃO DE JOVENS E ADULTOS / (36H)",
-        "PESQUISA E PRÁTICA EM EDUCAÇÃO INFANTIL / (36H)",
-        "PESQUISA E PRÁTICA NO ENSINO FUNDAMENTAL / (72H)",
-        "PESQUISA EDUCACIONAL / EaD (36H)",
-        "PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO / (72H)",
-        "POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA / EaD (72H)",
-        "PROJETOS E GESTÃO EM ESPAÇOS NÃO ESCOLARES / (72H)",
-        "PSICOLOGIA / EaD (72H)",
-        "PSICOLOGIA DA EDUCAÇÃO / (72H)",
-        "SOCIOLOGIA / (72H)",
-        "SOCIOLOGIA DA EDUCAÇÃO / EaD (72H)",
-        "TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO / (72H)",
-        "TEORIA, METODOS E PRÁTICAS DO ENSINO DE CIÊNCIAS DA NATUREZA / (72H)",
-        "TEORIA, MÉTODOS E PRÁTICAS DO ENSINO DE GEOGRAFIA / (72H)",
-        "TEORIA, MÉTODOS E PRÁTICAS DO ENSINO DE HISTÓRIA / (72H)",
-        "TEORIA, MÉTODOS E PRÁTICAS DO ENSINO DE LÍNGUA PORTUGUESA / (72H)",
-        "TEORIA, MÉTODOS E PRÁTICAS DO ENSINO DE MATEMÁTICA / (72H)",
-        "TRABALHO DE CONCLUSÃO DE CURSO I / EaD (36H)",
-        "TRABALHO DE CONCLUSÃO DE CURSO / (36H)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração e Gestão Escolar",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Avaliação na Educação Básica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Currículo e Culturas",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Didática Fundamental",
+              "carga": "72h"
+            },
+            {
+              "nome": "Educação a Distância: Organização e Gestão",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Educação e Trabalho",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Educação em Direitos Humanos",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão I",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio Supervisionado em Educação Infantil",
+              "carga": "100h"
+            },
+            {
+              "nome": "Estágio Supervisionado na Educação de Jovens e Adultos",
+              "carga": "100h"
+            },
+            {
+              "nome": "Estágio Supervisionado no Ensino Fundamental",
+              "carga": "100h"
+            },
+            {
+              "nome": "Estágio Supervisionado no Ensino Fundamental",
+              "carga": "108h"
+            },
+            {
+              "nome": "Estatística Aplicada à Educação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Filosofia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Alfabetização e Letramento",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Arte-Educação",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Fundamentos da Educação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Educação de Jovens e Adultos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Educação Infantil",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Lingua Brasileira de Sinais – LIBRAS",
+              "carga": "72h"
+            },
+            {
+              "nome": "História da Educação Brasileira",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Lingua Portuguesa",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Lingua Portuguesa Aplicada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Pesquisa e Prática em Educação de Jovens e Adultos",
+              "carga": "36h"
+            },
+            {
+              "nome": "Pesquisa e Prática em Educação Infantil",
+              "carga": "36h"
+            },
+            {
+              "nome": "Pesquisa e Prática no Ensino Fundamental",
+              "carga": "72h"
+            },
+            {
+              "nome": "Pesquisa Educacional",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Planejamento e Organização do Trabalho Pedagógico",
+              "carga": "72h"
+            },
+            {
+              "nome": "Políticas e Legislação da Educação Básica",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Projetos e Gestão em Espaços Não Escolares",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Sociologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Sociologia da Educação",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Tecnologias da Educação e da Comunicação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Metodos e Práticas do Ensino de Ciências da Natureza",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas do Ensino de Geografia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas do Ensino de História",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas do Ensino de Língua Portuguesa",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas do Ensino de Matemática",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso",
+              "carga": "36h"
+            }
+          ]
+        }
       ]
     },
     {

@@ -50,19 +50,53 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Fundamentos Teóricos da Psicopedagogia",
-        "Ética, Profissão e Práticas Psicopedagógicas",
-        "Aprendizagem, Desenvolvimento Humano e Inteligência Emocional (EaD)",
-        "Inclusão e Dificuldades na Aprendizagem",
-        "Metodologia do Ensino Superior (EaD)",
-        "Fundamentos da Neurociência aplicada à Psicopedagogia",
-        "Psicomotricidade, Jogos, Brincadeiras na Prática Psicopedagógica",
-        "Direitos Humanos, Diversidade e Políticas Públicas (EaD)",
-        "Andragogia aplicada a Psicopedagogia: O Aprender do Adulto",
-        "Diagnóstico, Intervenção Psicopedagógica e Estágio: Teoria e Prática (90 horas de orientação direta + 30 horas de estudos individuais e produção de relatórios)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Fundamentos Teóricos da Psicopedagogia",
+              "carga": ""
+            },
+            {
+              "nome": "Ética, Profissão e Práticas Psicopedagógicas",
+              "carga": ""
+            },
+            {
+              "nome": "Aprendizagem, Desenvolvimento Humano e Inteligência Emocional",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Inclusão e Dificuldades na Aprendizagem",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do Ensino Superior",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Fundamentos da Neurociência aplicada à Psicopedagogia",
+              "carga": ""
+            },
+            {
+              "nome": "Psicomotricidade, Jogos, Brincadeiras na Prática Psicopedagógica",
+              "carga": ""
+            },
+            {
+              "nome": "Direitos Humanos, Diversidade e Políticas Públicas",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Andragogia aplicada a Psicopedagogia: o Aprender do Adulto",
+              "carga": ""
+            },
+            {
+              "nome": "Diagnóstico, Intervenção Psicopedagógica e Estágio: Teoria e Prática",
+              "carga": "90h de orientação direta + 30 horas de estudos individuais e produção de relatórios"
+            }
+          ]
+        }
       ]
     },
     {

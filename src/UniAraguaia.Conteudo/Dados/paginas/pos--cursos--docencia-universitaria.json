@@ -35,48 +35,58 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "texto",
-      "html": "• 1. Fundamentos da docência universitária;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 2. Aprendizagem e desenvolvimento humano;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 3. Ensino superior brasileiro: organização e legislação;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 4. Didática e docência no ensino superior;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 5. Currículo, conhecimento e formação universitária;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 6. Metodologia do ensino superior;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 7. Tecnologias digitais, inteligência artificial e prática pedagógica;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 8. Processos de avaliação na educação superior;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 9. Direitos humanos, diversidade e políticas públicas;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 10. Pesquisa e produção acadêmica;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 11. Estágio supervisionado em docência universitária;"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Fundamentos da docência universitária",
+              "carga": ""
+            },
+            {
+              "nome": "Aprendizagem e desenvolvimento humano",
+              "carga": ""
+            },
+            {
+              "nome": "Ensino superior brasileiro: organização e legislação",
+              "carga": ""
+            },
+            {
+              "nome": "Didática e docência no ensino superior",
+              "carga": ""
+            },
+            {
+              "nome": "Currículo, conhecimento e formação universitária",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do ensino superior",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias digitais, inteligência artificial e prática pedagógica",
+              "carga": ""
+            },
+            {
+              "nome": "Processos de avaliação na educação superior",
+              "carga": ""
+            },
+            {
+              "nome": "Direitos humanos, diversidade e políticas públicas",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa e produção acadêmica",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio supervisionado em docência universitária",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

@@ -65,82 +65,272 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Antropologia Jurídica",
-        "Atualização Jurídica I",
-        "Atualização Jurídica II",
-        "Ciência Política e Teoria Geral do Estado",
-        "Criminologia",
-        "Direito Administrativo I",
-        "Direito Administrativo II",
-        "Direito Agrário",
-        "Direito Ambiental e Direitos Coletivos",
-        "Direito Aplicado ao Agronegócio e ao Cooperativismo",
-        "Direito Civil I",
-        "Direito Civil II",
-        "Direito Civil III",
-        "Direito Civil IV",
-        "Direito Civil V",
-        "Direito Civil VI",
-        "Direito Civil VII",
-        "Direito Constitucional I",
-        "Direito Constitucional II",
-        "Direito da Criança e do Idoso",
-        "Direito do Consumidor",
-        "Direito do Trabalho I",
-        "Direito do Trabalho II",
-        "Direito Empresarial I",
-        "Direito Empresarial II",
-        "Direito Internacional Público e Privado",
-        "Direito Penal I",
-        "Direito Penal II",
-        "Direito Penal III",
-        "Direito Penal IV",
-        "Direito Previdenciário e Seguridade Social",
-        "Direito Processual Penal I"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Direito Processual Penal II",
-        "Direito Processual Penal III",
-        "Direito Processual Trabalhista",
-        "Direito Tributário",
-        "Direitos Humanos",
-        "Disciplina Optativa II",
-        "Economia",
-        "Ética Profissional",
-        "Execuções Penais",
-        "Filosofia do Direito",
-        "Filosofia Geral",
-        "História do Direito",
-        "História e Cultura Afrobrasileira, Africana e Indígena",
-        "Introdução ao Estudo do Direito",
-        "Linguagem e Argumentação",
-        "Metodologia da Pesquisa",
-        "Negociação, Mediação, Conciliação e Arbitragem",
-        "Optativa I",
-        "Prática Jurídica I",
-        "Prática Jurídica II",
-        "Prática Jurídica III",
-        "Processo Civil I",
-        "Processo Civil II",
-        "Processo Civil III",
-        "Psicologia Jurídica",
-        "Responsabilidade Civil",
-        "Sociologia Geral e Jurídica",
-        "Teoria da Constituição",
-        "Teoria Geral do Direito e Hermenêutica",
-        "Teoria Geral do Processo",
-        "Trabalho de Conclusão de Curso I",
-        "Trabalho de Conclusão de Curso II"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Antropologia Jurídica",
+              "carga": ""
+            },
+            {
+              "nome": "Atualização Jurídica I",
+              "carga": ""
+            },
+            {
+              "nome": "Atualização Jurídica II",
+              "carga": ""
+            },
+            {
+              "nome": "Ciência Política e Teoria Geral do Estado",
+              "carga": ""
+            },
+            {
+              "nome": "Criminologia",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Administrativo I",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Administrativo II",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Agrário",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Ambiental e Direitos Coletivos",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Aplicado ao Agronegócio e ao Cooperativismo",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Civil I",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Civil II",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Civil III",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Civil IV",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Civil V",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Civil VI",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Civil VII",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Constitucional I",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Constitucional II",
+              "carga": ""
+            },
+            {
+              "nome": "Direito da Criança e do Idoso",
+              "carga": ""
+            },
+            {
+              "nome": "Direito do Consumidor",
+              "carga": ""
+            },
+            {
+              "nome": "Direito do Trabalho I",
+              "carga": ""
+            },
+            {
+              "nome": "Direito do Trabalho II",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Empresarial I",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Empresarial II",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Internacional Público e Privado",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Penal I",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Penal II",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Penal III",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Penal IV",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Previdenciário e Seguridade Social",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Processual Penal I",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Processual Penal II",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Processual Penal III",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Processual Trabalhista",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Tributário",
+              "carga": ""
+            },
+            {
+              "nome": "Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Disciplina Optativa II",
+              "carga": ""
+            },
+            {
+              "nome": "Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Ética Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Execuções Penais",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia do Direito",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia Geral",
+              "carga": ""
+            },
+            {
+              "nome": "História do Direito",
+              "carga": ""
+            },
+            {
+              "nome": "História e Cultura Afrobrasileira, Africana e Indígena",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução ao Estudo do Direito",
+              "carga": ""
+            },
+            {
+              "nome": "Linguagem e Argumentação",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia da Pesquisa",
+              "carga": ""
+            },
+            {
+              "nome": "Negociação, Mediação, Conciliação e Arbitragem",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Jurídica I",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Jurídica II",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Jurídica III",
+              "carga": ""
+            },
+            {
+              "nome": "Processo Civil I",
+              "carga": ""
+            },
+            {
+              "nome": "Processo Civil II",
+              "carga": ""
+            },
+            {
+              "nome": "Processo Civil III",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia Jurídica",
+              "carga": ""
+            },
+            {
+              "nome": "Responsabilidade Civil",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia Geral e Jurídica",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Constituição",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria Geral do Direito e Hermenêutica",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria Geral do Processo",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

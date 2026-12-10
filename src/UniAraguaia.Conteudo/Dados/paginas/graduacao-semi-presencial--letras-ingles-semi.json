@@ -50,159 +50,169 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES"
-    },
-    {
-      "tipo": "texto",
-      "html": "• DIDÁTICA FUNDAMENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO AMBIENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO EM DIREITOS HUMANOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ENSINO E APRENDIZAGEM DE LÍNGUAS E CONTEXTOS DIGITAIS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO CURRICULAR"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTUDO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E INDÍGENA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTUDOS LINGUÍSTICOS I: FONÉTICA E FONOLOGIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTUDOS LINGUÍSTICOS II: SOCIOLINGUÍSTICA E ETNOLINGUÍSTICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTUDOS LINGUÍSTICOS III: ANÁLISE DO DISCURSO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ÉTICA NA PRÁTICA PROFISSIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FILOSOFIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS - LIBRAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA E CULTURAS DE LÍNGUA INGLESA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INTRODUÇÃO ÀS TÉCNICAS DE TRADUÇÃO (INGLÊS INSTRUMENTAL)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA INGLESA I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA INGLESA II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA INGLESA III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA INGLESA IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA INGLESA V"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LINGUA PORTUGUESA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA PORTUGUESA APLICADA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LITERATURA ANGLO-AMERICANA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PESQUISA EDUCACIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PESQUISAS E ESTUDOS NA ÁREA DE LÍNGUA E LITERATURA INGLESA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICAS DE LEITURA E ESCRITA NA EDUCAÇÃO BÁSICA I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICAS DE LEITURA E ESCRITA NA EDUCAÇÃO BÁSICA II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PSICOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• SOCIOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TCC"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA E CRÍTICA LITERÁRIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TRABALHO DE CONCLUSÃO DE CURSO I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TRABALHO DE CONCLUSÃO DE CURSO II"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Atividades Complementares",
+              "carga": ""
+            },
+            {
+              "nome": "Didática Fundamental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação em Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": ""
+            },
+            {
+              "nome": "Ensino e Aprendizagem de Línguas e Contextos Digitais",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Curricular",
+              "carga": ""
+            },
+            {
+              "nome": "Estudo de História e Cultura Afro-Brasileira e Indígena",
+              "carga": ""
+            },
+            {
+              "nome": "Estudos Linguísticos I: Fonética e Fonologia",
+              "carga": ""
+            },
+            {
+              "nome": "Estudos Linguísticos II: Sociolinguística e Etnolinguística",
+              "carga": ""
+            },
+            {
+              "nome": "Estudos Linguísticos III: Análise do Discurso",
+              "carga": ""
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Lingua Brasileira de Sinais - LIBRAS",
+              "carga": ""
+            },
+            {
+              "nome": "História da Educação Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "História e Culturas de Língua Inglesa",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução às Técnicas de Tradução (inglês Instrumental)",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Inglesa I",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Inglesa II",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Inglesa III",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Inglesa IV",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Inglesa V",
+              "carga": ""
+            },
+            {
+              "nome": "Lingua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Literatura Anglo-Americana",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa Educacional",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisas e Estudos na Área de Língua e Literatura Inglesa",
+              "carga": ""
+            },
+            {
+              "nome": "Políticas e Legislação da Educação Básica",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC)",
+              "carga": ""
+            },
+            {
+              "nome": "Práticas de Leitura e Escrita na Educação Básica I",
+              "carga": ""
+            },
+            {
+              "nome": "Práticas de Leitura e Escrita na Educação Básica II",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "TCC",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias da Educação e da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria e Crítica Literária",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

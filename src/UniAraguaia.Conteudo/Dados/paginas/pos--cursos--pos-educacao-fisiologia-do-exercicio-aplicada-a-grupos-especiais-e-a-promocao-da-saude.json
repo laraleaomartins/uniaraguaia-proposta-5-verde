@@ -96,8 +96,66 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "texto",
-      "html": "1. Exercício Físico Aplicado à diabetes e doenças metabólicas<br> 2. Prescrição de exercícios para gestantes, crianças e adolescentes<br> 3. Treinamento Resistido e funcional na hipertensão<br> 4. Exercício físico aplicado para o envelhecimento e idosos<br> 5. Prescrição de Exercícios Físicos para prevenção e tratamento do Câncer<br> 6. Exercícios de força e aeróbios para doenças cardiovasculares<br> 7. Treinamento Funcional Aplicado à Grupos Especiais: pouco equipamento e alta eficiência<br> 8. Tópicos especiais em fisiologia do exercício clínico: doenças imunológicas<br> 9. Sobrepeso e obesidade: estratégias para um emagrecimento saudável<br> 10. Metodologia do Ensino Superior<br> 11. Suporte básico de vida aplicado à grupos especiais<br> 12. Prevenção e Recuperação de lesões/patologias osteomusculares<br> 13. Cinesiologia e biomecânica na promoção da saúde"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Exercício Físico Aplicado à diabetes e doenças metabólicas",
+              "carga": ""
+            },
+            {
+              "nome": "Prescrição de exercícios para gestantes, crianças e adolescentes",
+              "carga": ""
+            },
+            {
+              "nome": "Treinamento Resistido e funcional na hipertensão",
+              "carga": ""
+            },
+            {
+              "nome": "Exercício físico aplicado para o envelhecimento e idosos",
+              "carga": ""
+            },
+            {
+              "nome": "Prescrição de Exercícios Físicos para prevenção e tratamento do Câncer",
+              "carga": ""
+            },
+            {
+              "nome": "Exercícios de força e aeróbios para doenças cardiovasculares",
+              "carga": ""
+            },
+            {
+              "nome": "Treinamento Funcional Aplicado à Grupos Especiais: pouco equipamento e alta eficiência",
+              "carga": ""
+            },
+            {
+              "nome": "Tópicos especiais em fisiologia do exercício clínico: doenças imunológicas",
+              "carga": ""
+            },
+            {
+              "nome": "Sobrepeso e obesidade: estratégias para um emagrecimento saudável",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do Ensino Superior",
+              "carga": ""
+            },
+            {
+              "nome": "Suporte básico de vida aplicado à grupos especiais",
+              "carga": ""
+            },
+            {
+              "nome": "Prevenção e Recuperação de lesões/patologias osteomusculares",
+              "carga": ""
+            },
+            {
+              "nome": "Cinesiologia e biomecânica na promoção da saúde",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

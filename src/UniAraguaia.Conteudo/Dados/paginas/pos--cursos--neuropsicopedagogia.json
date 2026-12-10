@@ -70,17 +70,45 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "• Fundamentos de Neuropsicopedagogia",
-        "• Neurociência Aplicada à Aprendizagem",
-        "• Psicologia do Desenvolvimento e Aprendizagem",
-        "• Avaliação Neuropsicopedagógica",
-        "• Intervenções Neuropsicopedagógicas",
-        "• Transtornos Neurológicos e suas Implicações Educacionais",
-        "• Neuropsicopedagogia e Inclusão Escolar",
-        "• Projeto de Pesquisa em Neuropsicopedagogia (EaD)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Fundamentos de Neuropsicopedagogia",
+              "carga": ""
+            },
+            {
+              "nome": "Neurociência Aplicada à Aprendizagem",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia do Desenvolvimento e Aprendizagem",
+              "carga": ""
+            },
+            {
+              "nome": "Avaliação Neuropsicopedagógica",
+              "carga": ""
+            },
+            {
+              "nome": "Intervenções Neuropsicopedagógicas",
+              "carga": ""
+            },
+            {
+              "nome": "Transtornos Neurológicos e suas Implicações Educacionais",
+              "carga": ""
+            },
+            {
+              "nome": "Neuropsicopedagogia e Inclusão Escolar",
+              "carga": ""
+            },
+            {
+              "nome": "Projeto de Pesquisa em Neuropsicopedagogia",
+              "carga": "EaD"
+            }
+          ]
+        }
       ]
     },
     {

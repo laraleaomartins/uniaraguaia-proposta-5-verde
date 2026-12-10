@@ -61,66 +61,208 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Anatomia do Movimento Humano (72 horas)",
-        "Anatomia do Movimento Humano (72 horas)",
-        "Antropologia Social (36 horas)",
-        "Atividade Física e Saúde (72 horas)",
-        "Bioestátistica (36 horas)",
-        "Cinesiologia e Biomecânica (72 horas)",
-        "Dança, Ritimo, Movimento e Linguagem Expressiva (72 horas)",
-        "Disciplina Optativa l / Humanidade Ética e Cidadania (72 horas)",
-        "Disciplina Optativa ll / Bioquímica do Exercício (72 horas)",
-        "Educação Física Adaptada (36 horas)",
-        "Educação Física e Terceira Idade (36 horas)",
-        "Eletiva l - Fund. Metod. do Lazer e da Recreação (72 horas)",
-        "Eletiva ll - Aprendizagem e Desenv. Humano (72 horas)",
-        "Eletiva lll - Educação Física, Cultura e Sociedade (36 horas)",
-        "Epidemiologia e Saúde Pública (36 horas)",
-        "Estágio I (Atividades Esprtivas e de Lazer) (162 horas)",
-        "Estágio II (Atividades Ligadas às Academias) (144 horas)",
-        "Fisiologia e Ética na Educação Física (36 horas)",
-        "Fisiologia do Exercício (36 horas)",
-        "Fisiologia Humana (72 horas)",
-        "Fundamentos Metodológicos da Natação (72 horas)",
-        "Fundamentos Metodológicos das Práticas Corporais (72 horas)"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Fundamentos Metodológicos do Atletismo (90 horas)",
-        "Fundamentos Metodológicos do Basquetebol (72 horas)",
-        "Fundamentos Metodológicos do Futbol (72 horas)",
-        "Fundamentos Metodológicos do Hanbol (72 horas)",
-        "Fundamentos Metodológicos do Voleibol (72 horas)",
-        "Fundamentos Metodológicos da Ginástica (72 horas)",
-        "Gestão e Marketing Esportivo (36 horas)",
-        "Ginástica Laboral (36 horas)",
-        "História da Educação Física (72 horas)",
-        "Informática Básica (36 horas)",
-        "Língua Brasileira de Sinais (Libras) (36 horas)",
-        "Língua Portuguesa (36 horas)",
-        "Medida e Avaliação em Educação Física e Esportes (72 horas)",
-        "Metodologia Científica (108 horas)",
-        "Metodologia da Ginástica de Acabemia (72 horas)",
-        "Metodologia do Treinamento na Musculação (72 horas)",
-        "Nutrição (36 horas)",
-        "Nutrição Aplicado ao esporte (36 horas)",
-        "Organização de Eventos em Ed. Física/Esportes (36 horas)",
-        "Política Educacional Brasileira (36 horas)",
-        "Primeiros Socorros (36 horas)",
-        "Psicologia do Esporte (36 horas)",
-        "Teorias Pedagógicas da Educação Física (36 horas)",
-        "Trabalho de conclusão de Curso I (TCCI) (36 horas)",
-        "Trabalho de conclusão de Curso II (TCCII) (144 horas)",
-        "Treinamento Esportivo (72 horas)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Anatomia do Movimento Humano",
+              "carga": "72h"
+            },
+            {
+              "nome": "Anatomia do Movimento Humano",
+              "carga": "72h"
+            },
+            {
+              "nome": "Antropologia Social",
+              "carga": "36h"
+            },
+            {
+              "nome": "Atividade Física e Saúde",
+              "carga": "72h"
+            },
+            {
+              "nome": "Bioestátistica",
+              "carga": "36h"
+            },
+            {
+              "nome": "Cinesiologia e Biomecânica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Dança, Ritmo, Movimento e Linguagem Expressiva",
+              "carga": "72h"
+            },
+            {
+              "nome": "Disciplina Optativa L / Humanidade Ética e Cidadania",
+              "carga": "72h"
+            },
+            {
+              "nome": "Disciplina Optativa LL / Bioquímica do Exercício",
+              "carga": "72h"
+            },
+            {
+              "nome": "Educação Física Adaptada",
+              "carga": "36h"
+            },
+            {
+              "nome": "Educação Física e Terceira Idade",
+              "carga": "36h"
+            },
+            {
+              "nome": "Eletiva L - Fund. Metod. do Lazer e da Recreação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Eletiva LL - Aprendizagem e Desenv. Humano",
+              "carga": "72h"
+            },
+            {
+              "nome": "Eletiva LLL - Educação Física, Cultura e Sociedade",
+              "carga": "36h"
+            },
+            {
+              "nome": "Epidemiologia e Saúde Pública",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio I (Atividades Esportivas e de Lazer)",
+              "carga": "162h"
+            },
+            {
+              "nome": "Estágio II (Atividades Ligadas às Academias)",
+              "carga": "144h"
+            },
+            {
+              "nome": "Fisiologia e Ética na Educação Física",
+              "carga": "36h"
+            },
+            {
+              "nome": "Fisiologia do Exercício",
+              "carga": "36h"
+            },
+            {
+              "nome": "Fisiologia Humana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos da Natação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos das Práticas Corporais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Atletismo",
+              "carga": "90h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Basquetebol",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Futbol",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Hanbol",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Voleibol",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos da Ginástica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Gestão e Marketing Esportivo",
+              "carga": "36h"
+            },
+            {
+              "nome": "Ginástica Laboral",
+              "carga": "36h"
+            },
+            {
+              "nome": "História da Educação Física",
+              "carga": "72h"
+            },
+            {
+              "nome": "Informática Básica",
+              "carga": "36h"
+            },
+            {
+              "nome": "Língua Brasileira de Sinais (Libras)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": "36h"
+            },
+            {
+              "nome": "Medida e Avaliação em Educação Física e Esportes",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": "108h"
+            },
+            {
+              "nome": "Metodologia da Ginástica de Acabemia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologia do Treinamento na Musculação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Nutrição",
+              "carga": "36h"
+            },
+            {
+              "nome": "Nutrição Aplicado ao esporte",
+              "carga": "36h"
+            },
+            {
+              "nome": "Organização de Eventos em Ed. Física/Esportes",
+              "carga": "36h"
+            },
+            {
+              "nome": "Política Educacional Brasileira",
+              "carga": "36h"
+            },
+            {
+              "nome": "Primeiros Socorros",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia do Esporte",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teorias Pedagógicas da Educação Física",
+              "carga": "36h"
+            },
+            {
+              "nome": "Trabalho de conclusão de Curso I (TCCI)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Trabalho de conclusão de Curso II (TCCII)",
+              "carga": "144h"
+            },
+            {
+              "nome": "Treinamento Esportivo",
+              "carga": "72h"
+            }
+          ]
+        }
       ]
     },
     {

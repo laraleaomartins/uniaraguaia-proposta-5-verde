@@ -35,52 +35,62 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "texto",
-      "html": "• 1. Teoria geral do direito agrário e do agronegócio;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 2. Biotecnologia, propriedade agroindustrial e direito empresarial no agro;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 3. Cadeias produtivas, comercialização e economia agrícola;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 4. Direitos reais e garantias no agronegócio;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 5. Responsabilidade, fiscalização administrativa e crimes ambientais;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 6. Solução de conflitos, arbitragem e contencioso agro;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 7. Mercado de capitais agropecuário: investimento e financiamento;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 8. Contratos do agronegócio;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 9. Governança e sucessão no agronegócio;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 10. Direito notarial e registral aplicado ao agronegócio;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 11. Relações de trabalho no campo e compliance agrícola;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 12. Metodologia do ensino superior;"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Teoria geral do direito agrário e do agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Biotecnologia, propriedade agroindustrial e direito empresarial no agro",
+              "carga": ""
+            },
+            {
+              "nome": "Cadeias produtivas, comercialização e economia agrícola",
+              "carga": ""
+            },
+            {
+              "nome": "Direitos reais e garantias no agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Responsabilidade, fiscalização administrativa e crimes ambientais",
+              "carga": ""
+            },
+            {
+              "nome": "Solução de conflitos, arbitragem e contencioso agro",
+              "carga": ""
+            },
+            {
+              "nome": "Mercado de capitais agropecuário: investimento e financiamento",
+              "carga": ""
+            },
+            {
+              "nome": "Contratos do agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Governança e sucessão no agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Direito notarial e registral aplicado ao agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Relações de trabalho no campo e compliance agrícola",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do ensino superior",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

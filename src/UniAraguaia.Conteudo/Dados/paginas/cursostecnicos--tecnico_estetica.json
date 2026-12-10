@@ -114,80 +114,88 @@
       "texto": "Módulos e disciplinas"
     },
     {
-      "tipo": "texto",
-      "html": "Módulo I: Fundamentos da Estética e Cosmética (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Anatomia e Fisiologia Humana (70h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Introdução e Fundamentos da Estética e Cosmética (50h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tópicos em Citologia, Histologia e Genética (70h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Visagismo e Técnicas de Maquiagem (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Design de Sobrancelhas (50h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Cosmetologia Aplicada à Estética (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo II: Estética Facial, Corporal e Gestão (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Estética Facial (100h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Estética Corporal (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Eletrotermofototerapia (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Biossegurança, Legislação e Primeiros Socorros (70h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Administração Mercadológica (70h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo III: Estética Integrativa e Capilar (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fundamentos da Tricologia e Terapia Capilar (100h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Colorimetria, Corte e Visagismo (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Terapias Integrativas e Spazianas (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Marketing Mercadológico (70h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Projeto Integrador/Trabalho de Conclusão (70h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: Fundamentos da Estética e Cosmética (400h)",
+          "disciplinas": [
+            {
+              "nome": "Anatomia e Fisiologia Humana",
+              "carga": "70h"
+            },
+            {
+              "nome": "Introdução e Fundamentos da Estética e Cosmética",
+              "carga": "50h"
+            },
+            {
+              "nome": "Tópicos em Citologia, Histologia e Genética",
+              "carga": "70h"
+            },
+            {
+              "nome": "Visagismo e Técnicas de Maquiagem",
+              "carga": "80h"
+            },
+            {
+              "nome": "Design de Sobrancelhas",
+              "carga": "50h"
+            },
+            {
+              "nome": "Cosmetologia Aplicada à Estética",
+              "carga": "80h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II: Estética Facial, Corporal e Gestão (400h)",
+          "disciplinas": [
+            {
+              "nome": "Estética Facial",
+              "carga": "100h"
+            },
+            {
+              "nome": "Estética Corporal",
+              "carga": "80h"
+            },
+            {
+              "nome": "Eletrotermofototerapia",
+              "carga": "80h"
+            },
+            {
+              "nome": "Biossegurança, Legislação e Primeiros Socorros",
+              "carga": "70h"
+            },
+            {
+              "nome": "Administração Mercadológica",
+              "carga": "70h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III: Estética Integrativa e Capilar (400h)",
+          "disciplinas": [
+            {
+              "nome": "Fundamentos da Tricologia e Terapia Capilar",
+              "carga": "100h"
+            },
+            {
+              "nome": "Colorimetria, Corte e Visagismo",
+              "carga": "80h"
+            },
+            {
+              "nome": "Terapias Integrativas e Spazianas",
+              "carga": "80h"
+            },
+            {
+              "nome": "Marketing Mercadológico",
+              "carga": "70h"
+            },
+            {
+              "nome": "Projeto Integrador/Trabalho de Conclusão",
+              "carga": "70h"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

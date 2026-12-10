@@ -62,72 +62,232 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Análise e Composição de Projeto 72",
-        "Arquitetura de Interiores 72",
-        "Compatibilização de Projeto e Orçamento 36",
-        "Conforto Ambiental I - Acústico 72",
-        "Conforto Ambiental I - Térmico 72",
-        "Construção I 72",
-        "Construção II 36",
-        "Desenho Aplicado I 72",
-        "Desenho Aplicado II 72",
-        "Desenho Aplicado III 72",
-        "Desenho Básico 72",
-        "Desenho Projetivo 72",
-        "Estágio Supervisionado I",
-        "Estágio Supervisionado II 72",
-        "Estágio Supervisionado III 72",
-        "Estética e História da Arte 72",
-        "Estrutura Aplicada a Arquitetura I 72",
-        "Estrutura Aplicada a Arquitetura II 36",
-        "Expressão Gráfica I 72",
-        "Expressão Gráfica II 72",
-        "Física Experimental 72",
-        "Fundamentos Sociais da Arquitetura e Urbanismo",
-        "Instalações Elétricas",
-        "Instalações Hidrossanitárias 72",
-        "Introdução ao Cálculo 72",
-        "Legislação e Exercício Profissional 36",
-        "Língua Portuguesa 36"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Metodologia Científica 36",
-        "Optativa I 36",
-        "Optativa II 36",
-        "Paisagismo 36",
-        "Patrimônio Histórico e Técnicas Retrospectivas 72",
-        "Planejamento e Controle de Obras 72",
-        "Políticas de Planejamento e Gestão Urbana 72",
-        "Projeto de Arquitetura I 72",
-        "Projeto de Arquitetura II 108",
-        "Projeto de Arquitetura III 108",
-        "Projeto de Arquitetura IV 108",
-        "Projeto de Arquitetura V 108",
-        "Projeto de Arquitetura VI 108",
-        "Projeto de Arquitetura VII",
-        "Projeto de Arquitetura VIII 108",
-        "Tecnologias Sustentáveis",
-        "Teoria e História da Arquitetura e do Urbanismo I 36",
-        "Teoria e História da Arquitetura e do Urbanismo II 36",
-        "Teoria e História da Arquitetura e do Urbanismo III 36",
-        "Teoria e História da Arquitetura e do Urbanismo IV 36",
-        "Teoria e História da Arquitetura e do Urbanismo V 36",
-        "Topografia 72",
-        "Trabalho de Conclusão de Curso I 72",
-        "Trabalho de Conclusão de Curso II 72",
-        "Urbano I 72",
-        "Urbano II 72",
-        "Urbano II 72"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Análise e Composição de Projeto",
+              "carga": "72h"
+            },
+            {
+              "nome": "Arquitetura de Interiores",
+              "carga": "72h"
+            },
+            {
+              "nome": "Compatibilização de Projeto e Orçamento",
+              "carga": "36h"
+            },
+            {
+              "nome": "Conforto Ambiental I - Acústico",
+              "carga": "72h"
+            },
+            {
+              "nome": "Conforto Ambiental I - Térmico",
+              "carga": "72h"
+            },
+            {
+              "nome": "Construção I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Construção II",
+              "carga": "36h"
+            },
+            {
+              "nome": "Desenho Aplicado I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Desenho Aplicado II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Desenho Aplicado III",
+              "carga": "72h"
+            },
+            {
+              "nome": "Desenho Básico",
+              "carga": "72h"
+            },
+            {
+              "nome": "Desenho Projetivo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio Supervisionado III",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estética e História da Arte",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estrutura Aplicada a Arquitetura I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estrutura Aplicada a Arquitetura II",
+              "carga": "36h"
+            },
+            {
+              "nome": "Expressão Gráfica I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Expressão Gráfica II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Física Experimental",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Sociais da Arquitetura e Urbanismo",
+              "carga": ""
+            },
+            {
+              "nome": "Instalações Elétricas",
+              "carga": ""
+            },
+            {
+              "nome": "Instalações Hidrossanitárias",
+              "carga": "72h"
+            },
+            {
+              "nome": "Introdução ao Cálculo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Legislação e Exercício Profissional",
+              "carga": "36h"
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": "36h"
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": "36h"
+            },
+            {
+              "nome": "Optativa I",
+              "carga": "36h"
+            },
+            {
+              "nome": "Optativa II",
+              "carga": "36h"
+            },
+            {
+              "nome": "Paisagismo",
+              "carga": "36h"
+            },
+            {
+              "nome": "Patrimônio Histórico e Técnicas Retrospectivas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Planejamento e Controle de Obras",
+              "carga": "72h"
+            },
+            {
+              "nome": "Políticas de Planejamento e Gestão Urbana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Projeto de Arquitetura I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Projeto de Arquitetura II",
+              "carga": "108h"
+            },
+            {
+              "nome": "Projeto de Arquitetura III",
+              "carga": "108h"
+            },
+            {
+              "nome": "Projeto de Arquitetura IV",
+              "carga": "108h"
+            },
+            {
+              "nome": "Projeto de Arquitetura V",
+              "carga": "108h"
+            },
+            {
+              "nome": "Projeto de Arquitetura VI",
+              "carga": "108h"
+            },
+            {
+              "nome": "Projeto de Arquitetura VII",
+              "carga": ""
+            },
+            {
+              "nome": "Projeto de Arquitetura VIII",
+              "carga": "108h"
+            },
+            {
+              "nome": "Tecnologias Sustentáveis",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria e História da Arquitetura e do Urbanismo I",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teoria e História da Arquitetura e do Urbanismo II",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teoria e História da Arquitetura e do Urbanismo III",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teoria e História da Arquitetura e do Urbanismo IV",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teoria e História da Arquitetura e do Urbanismo V",
+              "carga": "36h"
+            },
+            {
+              "nome": "Topografia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Urbano I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Urbano II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Urbano II",
+              "carga": "72h"
+            }
+          ]
+        }
       ]
     },
     {

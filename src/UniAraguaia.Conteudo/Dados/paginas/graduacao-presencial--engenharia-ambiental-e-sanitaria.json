@@ -53,235 +53,245 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• Auditoria e Perícia"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Avaliação de Impactos Ambientais e Licenciamento"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Cálculo Diferencial e Integral"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Ciência e Tecnologia de Materiais"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Climatologia, Meteorologia e Poluição Atmosférica"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Conforto, Planejamento e Desenvolvimento Ambiental"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Controle Sanitário em Meio Urbano e Rural"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Desenho e Expressão Gráfica"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Direito e Legislação Ambiental"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Ecologia Geral"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Economia"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Educação Ambiental e Cidadania"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Empreendedorismo"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Engenharia de Segurança e Ergonomia"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Estágio Supervisionado em Engenharia"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Ética e Legislação Profissional"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fenômenos de Transporte"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Física Geral e Experimental"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fundações e Contenções"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Geologia e Mecânica dos Solos"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Geometria Analítica e Álgebra Linear"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gerenciamento e Tratamento de Resíduos Sólidos"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão Ambiental"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Hidráulica"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Hidrologia e Drenagem Urbana"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Instalações Prediais Hidrossanitárias"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Introdução à Ciência da Computação"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Introdução à Engenharia Ambiental e Sanitária"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Libras"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Língua Portuguesa"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Mecânica e Resistência dos Materiais"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Metodologia Científica"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Microbiologia Ambiental"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Modelagem de Sistemas Ambientais"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Optativa I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Optativa II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Planejamento, Orçamento e Controle de Obras"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Probabilidade e Estatística"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Química Geral e Experimental"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Química Orgânica e Bioquímica"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Reciclagem e Novos Materiais"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Recuperação de Áreas Degradadas"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Recursos Energéticos e Fontes Renováveis"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Recursos Hídricos: Gestão e Qualidade"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Saneamento de Alimentos"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Sensoriamento Remoto e Sistemas de Informações Geográficas"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Sistemas de Tratamento de Águas Residuárias"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Sistemas de Tratamento e Abastecimento de Água"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Sociologia e Cultura"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Técnicas Avançadas de Tratamento de Águas e Efluentes"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tópicos Avançados em Engenharia Ambiental e Sanitária"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Topografia"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Toxicologia Ambiental"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Trabalho de Conclusão de Curso I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Trabalho de Conclusão de Curso II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tratamento de Resíduos Gasosos e Perigosos"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Auditoria e Perícia",
+              "carga": ""
+            },
+            {
+              "nome": "Avaliação de Impactos Ambientais e Licenciamento",
+              "carga": ""
+            },
+            {
+              "nome": "Cálculo Diferencial e Integral",
+              "carga": ""
+            },
+            {
+              "nome": "Ciência e Tecnologia de Materiais",
+              "carga": ""
+            },
+            {
+              "nome": "Climatologia, Meteorologia e Poluição Atmosférica",
+              "carga": ""
+            },
+            {
+              "nome": "Conforto, Planejamento e Desenvolvimento Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Controle Sanitário em Meio Urbano e Rural",
+              "carga": ""
+            },
+            {
+              "nome": "Desenho e Expressão Gráfica",
+              "carga": ""
+            },
+            {
+              "nome": "Direito e Legislação Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Ecologia Geral",
+              "carga": ""
+            },
+            {
+              "nome": "Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Educação Ambiental e Cidadania",
+              "carga": ""
+            },
+            {
+              "nome": "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena",
+              "carga": ""
+            },
+            {
+              "nome": "Empreendedorismo",
+              "carga": ""
+            },
+            {
+              "nome": "Engenharia de Segurança e Ergonomia",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado em Engenharia",
+              "carga": ""
+            },
+            {
+              "nome": "Ética e Legislação Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Fenômenos de Transporte",
+              "carga": ""
+            },
+            {
+              "nome": "Física Geral e Experimental",
+              "carga": ""
+            },
+            {
+              "nome": "Fundações e Contenções",
+              "carga": ""
+            },
+            {
+              "nome": "Geologia e Mecânica dos Solos",
+              "carga": ""
+            },
+            {
+              "nome": "Geometria Analítica e Álgebra Linear",
+              "carga": ""
+            },
+            {
+              "nome": "Gerenciamento e Tratamento de Resíduos Sólidos",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Hidráulica",
+              "carga": ""
+            },
+            {
+              "nome": "Hidrologia e Drenagem Urbana",
+              "carga": ""
+            },
+            {
+              "nome": "Instalações Prediais Hidrossanitárias",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução à Ciência da Computação",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução à Engenharia Ambiental e Sanitária",
+              "carga": ""
+            },
+            {
+              "nome": "Libras",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Mecânica e Resistência dos Materiais",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": ""
+            },
+            {
+              "nome": "Microbiologia Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Modelagem de Sistemas Ambientais",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa II",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento, Orçamento e Controle de Obras",
+              "carga": ""
+            },
+            {
+              "nome": "Probabilidade e Estatística",
+              "carga": ""
+            },
+            {
+              "nome": "Química Geral e Experimental",
+              "carga": ""
+            },
+            {
+              "nome": "Química Orgânica e Bioquímica",
+              "carga": ""
+            },
+            {
+              "nome": "Reciclagem e Novos Materiais",
+              "carga": ""
+            },
+            {
+              "nome": "Recuperação de Áreas Degradadas",
+              "carga": ""
+            },
+            {
+              "nome": "Recursos Energéticos e Fontes Renováveis",
+              "carga": ""
+            },
+            {
+              "nome": "Recursos Hídricos: Gestão e Qualidade",
+              "carga": ""
+            },
+            {
+              "nome": "Saneamento de Alimentos",
+              "carga": ""
+            },
+            {
+              "nome": "Sensoriamento Remoto e Sistemas de Informações Geográficas",
+              "carga": ""
+            },
+            {
+              "nome": "Sistemas de Tratamento de Águas Residuárias",
+              "carga": ""
+            },
+            {
+              "nome": "Sistemas de Tratamento e Abastecimento de Água",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia e Cultura",
+              "carga": ""
+            },
+            {
+              "nome": "Técnicas Avançadas de Tratamento de Águas e Efluentes",
+              "carga": ""
+            },
+            {
+              "nome": "Tópicos Avançados em Engenharia Ambiental e Sanitária",
+              "carga": ""
+            },
+            {
+              "nome": "Topografia",
+              "carga": ""
+            },
+            {
+              "nome": "Toxicologia Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": ""
+            },
+            {
+              "nome": "Tratamento de Resíduos Gasosos e Perigosos",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

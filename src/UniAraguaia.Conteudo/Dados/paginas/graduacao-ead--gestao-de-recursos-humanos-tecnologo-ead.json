@@ -57,75 +57,85 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• CONTABILIDADE GERAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CULTURA E CLIMA ORGANIZACIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• DESENVOLVIMENTO DE EQUIPES E MEDIAÇÃO DE CONFLITOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• DIREITO TRABALHISTA E PREVIDENCIÁRIO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GESTÃO DE CARGOS E SALÁRIOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GESTÃO DE CARREIRAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GESTÃO ESTRATÉGICA DE PESSOAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INSTITUIÇOES DE DIREITO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INTRODUÇÃO A ECONOMIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA PORTUGUESA APLICADA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• OPTATIVA I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• OPTATIVA II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ORGANIZAÇÃO SISTEMAS E MÉTODOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PSICOLOGIA ORGANIZACIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• RECURSOS HUMANOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA DA ADMINISTRAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Contabilidade Geral",
+              "carga": ""
+            },
+            {
+              "nome": "Cultura e Clima Organizacional",
+              "carga": ""
+            },
+            {
+              "nome": "Desenvolvimento de Equipes e Mediação de Conflitos",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Trabalhista e Previdenciário",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Cargos e Salários",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Carreiras",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão Estratégica de Pessoas",
+              "carga": ""
+            },
+            {
+              "nome": "Instituiçoes de Direito",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução a Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa II",
+              "carga": ""
+            },
+            {
+              "nome": "Organização Sistemas e Métodos",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia Organizacional",
+              "carga": ""
+            },
+            {
+              "nome": "Recursos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Administração",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

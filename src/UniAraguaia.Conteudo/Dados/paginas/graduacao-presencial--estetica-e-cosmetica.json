@@ -61,50 +61,144 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Anatomia Humana (72h)",
-        "Atividades complementares (40h)",
-        "Biossegurança, ética, bioética e Legislação aplicada à estética (72h)",
-        "Citologia, Histologia e Genética (72h)",
-        "Colorimetria e texturização capilar (36h)",
-        "Design de Sobrancelhas (36h)",
-        "Direitos Humanos, Diversidade e Políticas Públicas (72h)",
-        "Disciplina Optativa (72h)",
-        "Disfunções dermatológicas aplicadas à estética (72h)",
-        "Eletroterapia aplicada à estética (72h)",
-        "Estagio supervisionado (108h)",
-        "Estética aplicada à cirurgia plástica (72h)",
-        "Estética integrada e humanizada (72h)",
-        "Farmacologia, Formulações em cosmetologia e princípios ativos (36h)",
-        "Inovações científicas e tecnológicas em estética e cosmética (72h)",
-        "Introdução e Fundamentos da Estética e Cosmética (72h)"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Língua Portuguesa (36h)",
-        "Marketing, Empreendedorismo e Gestão em serviços de estética e cosmética (108h)",
-        "Massoterapia e Drenagem linfática aplicada à estética (72h)",
-        "Métodos e técnicas de avaliação estética (72h)",
-        "Nutrição, dietética e reeducação alimentar aplicada à estética (72h)",
-        "Podologia (36h)",
-        "Psicologia Aplicada à Estética (72h)",
-        "Recursos estéticos e cosméticos capilares (72h)",
-        "Recursos estéticos e cosméticos corporais (72h)",
-        "Recursos estéticos e cosméticos faciais (72h)",
-        "Saúde Coletiva (72h)",
-        "Terapias alternativas em estética (72h)",
-        "Tópicos em Fisiologia Humana (72h)",
-        "Tópicos em Química e Bioquímica (72h)",
-        "Tópicos integradores em estética e cosmética (72h)",
-        "Visagismo, imagem pessoal, etiqueta e técnicas de maquiagem (72h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Anatomia Humana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Atividades complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Biossegurança, ética, bioética e Legislação aplicada à estética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Citologia, Histologia e Genética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Colorimetria e texturização capilar",
+              "carga": "36h"
+            },
+            {
+              "nome": "Design de Sobrancelhas",
+              "carga": "36h"
+            },
+            {
+              "nome": "Direitos Humanos, Diversidade e Políticas Públicas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Disciplina Optativa",
+              "carga": "72h"
+            },
+            {
+              "nome": "Disfunções dermatológicas aplicadas à estética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Eletroterapia aplicada à estética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estagio supervisionado",
+              "carga": "108h"
+            },
+            {
+              "nome": "Estética aplicada à cirurgia plástica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estética integrada e humanizada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Farmacologia, Formulações em cosmetologia e princípios ativos",
+              "carga": "36h"
+            },
+            {
+              "nome": "Inovações científicas e tecnológicas em estética e cosmética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Introdução e Fundamentos da Estética e Cosmética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": "36h"
+            },
+            {
+              "nome": "Marketing, Empreendedorismo e Gestão em serviços de estética e cosmética",
+              "carga": "108h"
+            },
+            {
+              "nome": "Massoterapia e Drenagem linfática aplicada à estética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Métodos e técnicas de avaliação estética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Nutrição, dietética e reeducação alimentar aplicada à estética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Podologia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia Aplicada à Estética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Recursos estéticos e cosméticos capilares",
+              "carga": "72h"
+            },
+            {
+              "nome": "Recursos estéticos e cosméticos corporais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Recursos estéticos e cosméticos faciais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Saúde Coletiva",
+              "carga": "72h"
+            },
+            {
+              "nome": "Terapias alternativas em estética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Tópicos em Fisiologia Humana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Tópicos em Química e Bioquímica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Tópicos integradores em estética e cosmética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Visagismo, imagem pessoal, etiqueta e técnicas de maquiagem",
+              "carga": "72h"
+            }
+          ]
+        }
       ]
     },
     {

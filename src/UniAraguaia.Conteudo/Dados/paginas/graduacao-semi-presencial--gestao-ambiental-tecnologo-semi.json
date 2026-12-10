@@ -53,86 +53,128 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Avaliação e Perícia Ambiental",
-        "Direito e Legislação Ambiental",
-        "Educação Ambiental, Meio Ambiente e Cidadania",
-        "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena",
-        "Ética na Prática Profissional",
-        "Fundamentos de Gestão Ambiental",
-        "Gestão da Qualidade e Produtividade",
-        "Gestão de Projetos Ambientais",
-        "Gestão de Recursos Hídricos",
-        "Gestão de Resíduos Sólidos",
-        "Gestão de Unidades de Conservação",
-        "Introdução à Economia",
-        "Libras",
-        "Licenciamento Ambiental",
-        "Língua Portuguesa"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Avaliação e Perícia Ambiental",
-        "Direito e Legislação Ambiental",
-        "Educação Ambiental, Meio Ambiente e Cidadania",
-        "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena",
-        "Ética na Prática Profissional",
-        "Fundamentos de Gestão Ambiental",
-        "Gestão da Qualidade e Produtividade",
-        "Gestão de Projetos Ambientais",
-        "Gestão de Recursos Hídricos",
-        "Gestão de Resíduos Sólidos",
-        "Gestão de Unidades de Conservação",
-        "Introdução à Economia",
-        "Libras",
-        "Licenciamento Ambiental",
-        "Língua Portuguesa"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Métodos Quantitativos",
-        "Monitoramento da Qualidade Ambiental",
-        "Optativa I",
-        "Optativa II",
-        "Planejamento Estratégico",
-        "Química Geral e Orgânica",
-        "Reciclagem e Novos Materiais",
-        "Recuperação de Áreas Degradadas",
-        "Sistemas de Gestão Ambiental",
-        "Tecnologias Ambientais",
-        "Teorias da Administração",
-        "Toxicologia Ambiental",
-        "Tratamento e Disposição de Efluentes Líquidos"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Métodos Quantitativos",
-        "Monitoramento da Qualidade Ambiental",
-        "Optativa I",
-        "Optativa II",
-        "Planejamento Estratégico",
-        "Química Geral e Orgânica",
-        "Reciclagem e Novos Materiais",
-        "Recuperação de Áreas Degradadas",
-        "Sistemas de Gestão Ambiental",
-        "Tecnologias Ambientais",
-        "Teorias da Administração",
-        "Toxicologia Ambiental",
-        "Tratamento e Disposição de Efluentes Líquidos"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Avaliação e Perícia Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Direito e Legislação Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação Ambiental, Meio Ambiente e Cidadania",
+              "carga": ""
+            },
+            {
+              "nome": "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena",
+              "carga": ""
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos de Gestão Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão da Qualidade e Produtividade",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Projetos Ambientais",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Recursos Hídricos",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Resíduos Sólidos",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Unidades de Conservação",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução à Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Libras",
+              "carga": ""
+            },
+            {
+              "nome": "Licenciamento Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Métodos Quantitativos",
+              "carga": ""
+            },
+            {
+              "nome": "Monitoramento da Qualidade Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa II",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento Estratégico",
+              "carga": ""
+            },
+            {
+              "nome": "Química Geral e Orgânica",
+              "carga": ""
+            },
+            {
+              "nome": "Reciclagem e Novos Materiais",
+              "carga": ""
+            },
+            {
+              "nome": "Recuperação de Áreas Degradadas",
+              "carga": ""
+            },
+            {
+              "nome": "Sistemas de Gestão Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias Ambientais",
+              "carga": ""
+            },
+            {
+              "nome": "Teorias da Administração",
+              "carga": ""
+            },
+            {
+              "nome": "Toxicologia Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Tratamento e Disposição de Efluentes Líquidos",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

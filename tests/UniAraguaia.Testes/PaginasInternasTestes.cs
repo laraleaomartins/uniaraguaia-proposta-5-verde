@@ -1,5 +1,6 @@
 using System.Text.RegularExpressions;
 using UniAraguaia.Conteudo;
+using UniAraguaia.Dominio.Paginas;
 using UniAraguaia.Publicacao;
 using UniAraguaia.Visao;
 
@@ -9,7 +10,7 @@ namespace UniAraguaia.Testes;
 /// Confere as páginas internas: todo curso tem a sua, todas são geradas, nenhum link interno fica quebrado
 /// e nenhum link vazio ou âncora solta leva, sem querer, de volta à página inicial (por causa do &lt;base&gt;).
 /// </summary>
-public class PaginasInternasTestes : IDisposable
+public partial class PaginasInternasTestes : IDisposable
 {
     private const string EnderecoDoSiteOficial = "https://www.uniaraguaia.edu.br/";
 
@@ -98,6 +99,36 @@ public class PaginasInternasTestes : IDisposable
         Assert.All(destinos, destino => Assert.StartsWith(EnderecoDoSiteOficial, destino));
     }
 
+    [Fact]
+    public void Toda_matriz_curricular_segue_o_mesmo_formato()
+    {
+        var matrizes = new RepositorioDePaginas(LeitorDeJson.DaPastaDoPrograma()).ListarPaginas()
+            .SelectMany(pagina => pagina.Blocos.OfType<BlocoDeMatriz>().Select(matriz => (pagina.Endereco, matriz)))
+            .ToList();
+
+        var foraDoFormato = matrizes
+            .SelectMany(item => item.matriz.Grupos.SelectMany(grupo => grupo.Disciplinas)
+                .Where(disciplina => string.IsNullOrWhiteSpace(disciplina.Nome) || !FormatoDaCarga().IsMatch(disciplina.Carga))
+                .Select(disciplina => $"{item.Endereco}: {disciplina.Nome} ({disciplina.Carga})"));
+
+        Assert.NotEmpty(matrizes);
+        Assert.Empty(foraDoFormato);
+    }
+
+    [Fact]
+    public void Todo_curso_com_matriz_no_oficial_mostra_a_matriz()
+    {
+        // Biomedicina e Odontologia não publicam a matriz no site oficial
+        string[] semMatrizNoOficial = ["graduacao-presencial/biomedicina", "graduacao-presencial/odontologia"];
+
+        var semMatriz = new RepositorioDePaginas(LeitorDeJson.DaPastaDoPrograma()).ListarPaginas()
+            .Where(pagina => pagina.EhCurso && !pagina.Blocos.OfType<BlocoDeMatriz>().Any())
+            .Select(pagina => pagina.Endereco)
+            .Except(semMatrizNoOficial);
+
+        Assert.Empty(semMatriz);
+    }
+
     public void Dispose()
     {
         if (Directory.Exists(_pasta))
@@ -134,4 +165,8 @@ public class PaginasInternasTestes : IDisposable
 
         return caminho;
     }
+
+    /// <summary>"72h", "36h, EaD", "EaD" ou vazio (o oficial não informou); um complemento oficial pode vir depois das horas.</summary>
+    [GeneratedRegex(@"^(\d+h( [^,]+)?)?(, EaD)?$|^EaD$")]
+    private static partial Regex FormatoDaCarga();
 }

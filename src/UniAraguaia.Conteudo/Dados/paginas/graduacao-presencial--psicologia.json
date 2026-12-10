@@ -65,82 +65,272 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "ANATOMIA HUMANA / (72H)",
-        "ANTROPOLOGIA E CULTURA BRASILEIRA / (36H)",
-        "AVALIAÇÃO PSICOLÓGICA I: PSICOMETRIA / (36H)",
-        "AVALIAÇÃO PSICOLÓGICA II: TÉCNICAS PSICOMÉTRICAS / (72H)",
-        "AVALIAÇÃO PSICOLÓGICA III: TÉCNICAS PROJETIVAS / (72H)",
-        "DISCIPLINA DE ÊNFASE I, II OU III (7 Período) / (36H)",
-        "DISCIPLINA DE ÊNFASE I, II OU III (8 Período) / (72H)",
-        "DISCIPLINA DE ÊNFASE I, II OU III (9 Período) / (72H)",
-        "ESTÁGIO BÁSICO I: PSICOLOGIA SOCIAL COMUNITÁRIA / (36H)",
-        "ESTÁGIO BÁSICO II: PSICOLOGIA E SAÚDE / (36H)",
-        "ESTÁGIO BÁSICO III: PSICOLOGIA ESCOLAR E EDUCACIONAL / (36H)",
-        "ESTÁGIO BÁSICO IV: PSICOLOGIA DO TRABALHO E DAS ORGANIZAÇÕES / (36H)",
-        "ESTÁGIO SUPERVISIONADO CURRICULAR I / (234H)",
-        "ESTÁGIO SUPERVISIONADO CURRICULAR II / (234H)",
-        "ÉTICA PROFISSIONAL EM PSICOLOGIA / (36H)",
-        "FILOSOFIA E PSICOLOGIA / (72H)",
-        "FISIOLOGIA HUMANA / (36H)",
-        "GENÉTICA HUMANA / (36H)",
-        "HISTÓRIA DA PSICOLOGIA / (72H)",
-        "INTERVENÇÕES EM URGÊNCIAS PSICOLÓGICAS / (36H)",
-        "INTRODUÇÃO À ESTATÍSTICA / (36H)",
-        "LEGISLAÇÃO PROFISSIONAL EM PSICOLOGIA / (36H)",
-        "LÍNGUA BRASILEIRA DE SINAIS (LIBRAS) / (36H)",
-        "LINGUAGEM E INTERPRETAÇÃO TEXTUAL / (72H)",
-        "METODOLOGIA EM PESQUISA CIENTÍFICA / (72H)",
-        "NEUROPSICOLOGIA / (36H)",
-        "PRÁTICAS DE PESQUISA EM PSICOLOGIA / (72H)",
-        "PROCESSOS PSICOLÓGICOS BÁSICOS / (36H)",
-        "PSICODIAGNÓSTICO / (36H)",
-        "PSICOFARMACOLOGIA / (36H)",
-        "PSICOLOGIA DA APRENDIZAGEM / (72H)",
-        "PSICOLOGIA DA PERSONALIDADE: ABORDAGEM CENTRADA NA PESSOA E GESTALT-TERAPIA / (72H)",
-        "PSICOLOGIA DA PERSONALIDADE: ANÁLISE DO COMPORTAMENTO E PSICOLOGIA COGNITIVA / (72H)",
-        "PSICOLOGIA DA PERSONALIDADE: PSICANÁLISE / (72H)",
-        "PSICOLOGIA DO DESENVOLVIMENTO I / (72H)",
-        "PSICOLOGIA DO DESENVOLVIMENTO II / (72H)",
-        "PSICOLOGIA DO DESENVOLVIMENTO III / (72H)",
-        "PSICOLOGIA DO ESPORTE / (36H)",
-        "PSICOLOGIA DO TRABALHO E DAS ORGANIZAÇÕES / (72H)",
-        "PSICOLOGIA DO TRÂNSITO E MOBILIDADE URBANA / (72H)",
-        "PSICOLOGIA E ATENÇÃO À SAÚDE / (72H)"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "PSICOLOGIA E ORIENTAÇÃO DE CARREIRA / (72H)",
-        "PSICOLOGIA E POLÍTICAS PÚBLICAS / (36H)",
-        "PSICOLOGIA E PROCESSOS GRUPAIS / (36H)",
-        "PSICOLOGIA E RELAÇÕES DE GÊNERO E SEXUALIDADE / (72H)",
-        "PSICOLOGIA E RELAÇÕES ÉTNICO-RACIAIS / (36H)",
-        "PSICOLOGIA ESCOLAR E EDUCACIONAL / (72H)",
-        "PSICOLOGIA HOSPITALAR / (36H)",
-        "PSICOLOGIA JURÍDICA / (36H)",
-        "PSICOLOGIA SOCIAL I / (72H)",
-        "PSICOLOGIA SOCIAL II / (72H)",
-        "PSICOLOGIA, DIVERSIDADE E INCLUSÃO / (36H)",
-        "PSICOLOGIA: CIÊNCIA E PROFISSÃO / (36H)",
-        "PSICOPATOLOGIA CLÍNICA / (36H)",
-        "PSICOPATOLOGIA GERAL / (36H)",
-        "SOCIOLOGIA / (72H)",
-        "TÉCNICAS DE ENTREVISTA E OBSERVAÇÃO / (36H)",
-        "TEORIAS E SISTEMAS EM PSICOLOGIA: ANÁLISE DO COMPORTAMENTO / (72H)",
-        "TEORIAS E SISTEMAS EM PSICOLOGIA: FENOMENOLOGIA, EXISTENCIALISMO E HUMANISMO / (72H)",
-        "TEORIAS E SISTEMAS EM PSICOLOGIA: PSICANÁLISE / (72H)",
-        "TERAPIA CONJUGAL E FAMILIAR / (72H)",
-        "TRABALHO DE CONCLUSÃO DE CURSO I / (90H)",
-        "TRABALHO DE CONCLUSÃO DE CURSO II / (90H)",
-        "DISCIPLINA ELETIVAS DE ÊNFASE CARGA HORÁRIO"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Anatomia Humana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": "36h"
+            },
+            {
+              "nome": "Avaliação Psicológica I: Psicometria",
+              "carga": "36h"
+            },
+            {
+              "nome": "Avaliação Psicológica II: Técnicas Psicométricas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Avaliação Psicológica III: Técnicas Projetivas",
+              "carga": "72h"
+            },
+            {
+              "nome": "DISCIPLINA DE ÊNFASE I, II OU III (7 Período)",
+              "carga": "36h"
+            },
+            {
+              "nome": "DISCIPLINA DE ÊNFASE I, II OU III (8 Período)",
+              "carga": "72h"
+            },
+            {
+              "nome": "DISCIPLINA DE ÊNFASE I, II OU III (9 Período)",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio Básico I: Psicologia Social Comunitária",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio Básico II: Psicologia e Saúde",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio Básico III: Psicologia Escolar e Educacional",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio Básico IV: Psicologia do Trabalho e das Organizações",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio Supervisionado Curricular I",
+              "carga": "234h"
+            },
+            {
+              "nome": "Estágio Supervisionado Curricular II",
+              "carga": "234h"
+            },
+            {
+              "nome": "Ética Profissional em Psicologia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Filosofia e Psicologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fisiologia Humana",
+              "carga": "36h"
+            },
+            {
+              "nome": "Genética Humana",
+              "carga": "36h"
+            },
+            {
+              "nome": "História da Psicologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Intervenções em Urgências Psicológicas",
+              "carga": "36h"
+            },
+            {
+              "nome": "Introdução à Estatística",
+              "carga": "36h"
+            },
+            {
+              "nome": "Legislação Profissional em Psicologia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Língua Brasileira de Sinais (LIBRAS)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Linguagem e Interpretação Textual",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologia em Pesquisa Científica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Neuropsicologia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Práticas de Pesquisa em Psicologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Processos Psicológicos Básicos",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicodiagnóstico",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicofarmacologia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia da Aprendizagem",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia da Personalidade: Abordagem Centrada na Pessoa e Gestalt-Terapia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia da Personalidade: Análise do Comportamento e Psicologia Cognitiva",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia da Personalidade: Psicanálise",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia do Desenvolvimento I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia do Desenvolvimento II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia do Desenvolvimento III",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia do Esporte",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia do Trabalho e das Organizações",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia do Trânsito e Mobilidade Urbana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia e Atenção à Saúde",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia e Orientação de Carreira",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia e Políticas Públicas",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia e Processos Grupais",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia e Relações de Gênero e Sexualidade",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia e Relações Étnico-Raciais",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia Escolar e Educacional",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia Hospitalar",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia Jurídica",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia Social I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia Social II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia, Diversidade e Inclusão",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia: Ciência e Profissão",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicopatologia Clínica",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicopatologia Geral",
+              "carga": "36h"
+            },
+            {
+              "nome": "Sociologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Técnicas de Entrevista e Observação",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teorias e Sistemas em Psicologia: Análise do Comportamento",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teorias e Sistemas em Psicologia: Fenomenologia, Existencialismo e Humanismo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teorias e Sistemas em Psicologia: Psicanálise",
+              "carga": "72h"
+            },
+            {
+              "nome": "Terapia Conjugal e Familiar",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": "90h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": "90h"
+            },
+            {
+              "nome": "Disciplina Eletivas de Ênfase Carga Horário",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

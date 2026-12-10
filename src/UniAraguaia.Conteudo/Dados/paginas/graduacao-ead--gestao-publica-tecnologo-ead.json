@@ -53,79 +53,89 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• Contabilidade Geral e Pública"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Controladoria e Accountability"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Direito Administrativo"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Direito Financeiro"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Direito Tributário"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Disciplina Optativa I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Disciplina Optativa"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Disciplina Optativa III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Disciplina Optativa IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Economia e Finanças Públicas"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão Aplicada aos Entes Federados"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão de Pessoas"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão Participativa"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Instituições de Direito e Direito Constitucional"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Introdução à Gestão Pública"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Língua Portuguesa Aplicada"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Mediação e Negociação no Setor Público"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Organização, Sistemas e Métodos"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Contabilidade Geral e Pública",
+              "carga": ""
+            },
+            {
+              "nome": "Controladoria e Accountability",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Administrativo",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Financeiro",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Tributário",
+              "carga": ""
+            },
+            {
+              "nome": "Disciplina Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Disciplina Optativa",
+              "carga": ""
+            },
+            {
+              "nome": "Disciplina Optativa III",
+              "carga": ""
+            },
+            {
+              "nome": "Disciplina Optativa IV",
+              "carga": ""
+            },
+            {
+              "nome": "Economia e Finanças Públicas",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão Aplicada aos Entes Federados",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Pessoas",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão Participativa",
+              "carga": ""
+            },
+            {
+              "nome": "Instituições de Direito e Direito Constitucional",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução à Gestão Pública",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Mediação e Negociação no Setor Público",
+              "carga": ""
+            },
+            {
+              "nome": "Organização, Sistemas e Métodos",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

@@ -79,20 +79,57 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Introdução à Inteligência Artificial na Educação",
-        "Machine Learning para a Educação",
-        "Processamento de Linguagem Natural na Educação",
-        "Ferramentas e Plataformas de IA para a Educação",
-        "Design Thinking e UX para Soluções Educacionais com IA",
-        "Realidade Virtual e Aumentada na Educação",
-        "Dominar os fundamentos da IA e suas áreas de aplicação na educação (Machine Learning, Deep Learning, PLN, etc.).",
-        "Criar soluções inovadoras utilizando ferramentas e técnicas de IA, como plataformas de ensino adaptativo, sistemas de tutoria inteligente e análise de dados educacionais.",
-        "Aplicar a IA em diferentes contextos educacionais, promovendo a personalização do ensino e a melhoria da aprendizagem.",
-        "Desenvolver habilidades de pesquisa e pensamento crítico para usar a IA de forma ética e responsável na educação.",
-        "Integrar a IA com outras tecnologias educacionais, como realidade virtual e aumentada, para criar experiências imersivas e engajadoras."
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Introdução à Inteligência Artificial na Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Machine Learning para a Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Processamento de Linguagem Natural na Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Ferramentas e Plataformas de IA para a Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Design Thinking e UX para Soluções Educacionais com IA",
+              "carga": ""
+            },
+            {
+              "nome": "Realidade Virtual e Aumentada na Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Dominar os fundamentos da IA e suas áreas de aplicação na educação (Machine Learning, Deep Learning, PLN, etc.)",
+              "carga": ""
+            },
+            {
+              "nome": "Criar soluções inovadoras utilizando ferramentas e técnicas de IA, como plataformas de ensino adaptativo, sistemas de tutoria inteligente e análise de dados educacionais",
+              "carga": ""
+            },
+            {
+              "nome": "Aplicar a IA em diferentes contextos educacionais, promovendo a personalização do ensino e a melhoria da aprendizagem",
+              "carga": ""
+            },
+            {
+              "nome": "Desenvolver habilidades de pesquisa e pensamento crítico para usar a IA de forma ética e responsável na educação",
+              "carga": ""
+            },
+            {
+              "nome": "Integrar a IA com outras tecnologias educacionais, como realidade virtual e aumentada, para criar experiências imersivas e engajadoras",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

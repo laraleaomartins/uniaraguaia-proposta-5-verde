@@ -63,24 +63,73 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "1. Relacionamento Interpessoal, Ética Profissional e a Inteligência Emocional Aplicada",
-        "2. Empreendedorismo, Inovação e Gestão de Startups",
-        "3. Comportamento do Consumidor e Neuromarketing",
-        "4. Auditoria Operacional e Harmonização Contábil",
-        "5. Metodologia do Ensino Superior (EAD)",
-        "6. Projeto de Pesquisa (EAD)",
-        "7. Planejamento e Comunicação Estratégica de Vendas",
-        "8. Gestão de Resultados, Metas e Indicadores de Desempenho",
-        "9. Controladoria e Finanças",
-        "10. Perícia Tributária",
-        "11. Prática de Perícia",
-        "12. Planejamento Tributário",
-        "13. Inteligência de Mercado",
-        "14. Fidelização de Clientes Marketing Digital e Gestão de CRM",
-        "15. Líder Coaching e Gestão de Equipes de Alto Desempenho"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Relacionamento Interpessoal, Ética Profissional e a Inteligência Emocional Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Empreendedorismo, Inovação e Gestão de Startups",
+              "carga": ""
+            },
+            {
+              "nome": "Comportamento do Consumidor e Neuromarketing",
+              "carga": ""
+            },
+            {
+              "nome": "Auditoria Operacional e Harmonização Contábil",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do Ensino Superior",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Projeto de Pesquisa",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Planejamento e Comunicação Estratégica de Vendas",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Resultados, Metas e Indicadores de Desempenho",
+              "carga": ""
+            },
+            {
+              "nome": "Controladoria e Finanças",
+              "carga": ""
+            },
+            {
+              "nome": "Perícia Tributária",
+              "carga": ""
+            },
+            {
+              "nome": "Prática de Perícia",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento Tributário",
+              "carga": ""
+            },
+            {
+              "nome": "Inteligência de Mercado",
+              "carga": ""
+            },
+            {
+              "nome": "Fidelização de Clientes Marketing Digital e Gestão de CRM",
+              "carga": ""
+            },
+            {
+              "nome": "Líder Coaching e Gestão de Equipes de Alto Desempenho",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

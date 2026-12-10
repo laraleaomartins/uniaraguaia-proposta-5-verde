@@ -35,48 +35,58 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "texto",
-      "html": "• 1. Fundamentos de neuroanatomia e neurofisiologia;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 2. Neuropsicologia do desenvolvimento e transtornos do neurodesenvolvimento;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 3. Neuropsicologia do adulto e do envelhecimento;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 4. Avaliação da inteligência e cognição (WISC-IV, WAIS-III e WASI);"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 5. Avaliação das funções executivas, atenção, linguagem e memória;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 6. Avaliação psicológica da personalidade;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 7. Avaliação dos transtornos de aprendizagem e altas habilidades;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 8. Ética e elaboração de documentos psicológicos (laudos, pareceres e relatórios);"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 9. Reabilitação neuropsicológica e intervenção multidisciplinar;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 10. Avaliação psicológica nos contextos hospitalar, jurídico, organizacional, de porte de armas e de orientação profissional;"
-    },
-    {
-      "tipo": "texto",
-      "html": "• 11. Prática clínica supervisionada na Clínica Escola UniAraguaia;"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Fundamentos de neuroanatomia e neurofisiologia",
+              "carga": ""
+            },
+            {
+              "nome": "Neuropsicologia do desenvolvimento e transtornos do neurodesenvolvimento",
+              "carga": ""
+            },
+            {
+              "nome": "Neuropsicologia do adulto e do envelhecimento",
+              "carga": ""
+            },
+            {
+              "nome": "Avaliação da inteligência e cognição (WISC-IV, WAIS-III e WASI)",
+              "carga": ""
+            },
+            {
+              "nome": "Avaliação das funções executivas, atenção, linguagem e memória",
+              "carga": ""
+            },
+            {
+              "nome": "Avaliação psicológica da personalidade",
+              "carga": ""
+            },
+            {
+              "nome": "Avaliação dos transtornos de aprendizagem e altas habilidades",
+              "carga": ""
+            },
+            {
+              "nome": "Ética e elaboração de documentos psicológicos (laudos, pareceres e relatórios)",
+              "carga": ""
+            },
+            {
+              "nome": "Reabilitação neuropsicológica e intervenção multidisciplinar",
+              "carga": ""
+            },
+            {
+              "nome": "Avaliação psicológica nos contextos hospitalar, jurídico, organizacional, de porte de armas e de orientação profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Prática clínica supervisionada na Clínica Escola UniAraguaia",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

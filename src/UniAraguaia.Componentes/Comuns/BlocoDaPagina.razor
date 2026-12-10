@@ -1,5 +1,5 @@
 @using UniAraguaia.Dominio.Paginas
-@* Um pedaço do conteúdo oficial de uma página interna: título, parágrafo, lista, imagem, botão, link, tabela ou formulário.
+@* Um pedaço do conteúdo oficial de uma página interna: título, parágrafo, lista, imagem, botão, link, tabela, matriz curricular ou formulário.
    O texto vem do site oficial sem mudança; aqui só se decide a aparência. *@
 @switch (Bloco)
 {
@@ -56,6 +56,28 @@
                     </tr>
                 }
             </table>
+        </div>
+        break;
+    case BlocoDeMatriz matriz:
+        <div class="pi-matriz a">
+            @foreach (var grupo in matriz.Grupos)
+            {
+                <section class="pi-matriz-grupo">
+                    @if (!string.IsNullOrEmpty(grupo.Titulo))
+                    {
+                        <h4>@grupo.Titulo</h4>
+                    }
+                    <ul>
+                        @foreach (var disciplina in grupo.Disciplinas)
+                        {
+                            <li><span>@disciplina.Nome</span>@if (!string.IsNullOrEmpty(disciplina.Carga))
+                            {
+                                <small>@disciplina.Carga</small>
+                            }</li>
+                        }
+                    </ul>
+                </section>
+            }
         </div>
         break;
     case BlocoDeFormulario formulario:

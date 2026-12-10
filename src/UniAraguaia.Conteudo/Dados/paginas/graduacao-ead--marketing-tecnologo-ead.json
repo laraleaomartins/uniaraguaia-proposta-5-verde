@@ -50,91 +50,101 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• ADMINISTRAÇÃO MERCADOLÓGICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• AGILE MARKETING"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• COMPORTAMENTO DO CONSUMIDOR"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CONTABILIDADE GERAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• E-COMMERCE"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO DAS RELAÇÕES ÉTNICO-RACIAIS E PARA O ENSINO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E AFRICANA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTATÍSTICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GESTÃO DE CUSTOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INGLÊS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INSTITUIÇÕES DE DIREITO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INTRODUÇÃO A ECONOMIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LIBRAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• MARKETING"
-    },
-    {
-      "tipo": "texto",
-      "html": "• MARKETING DIGITAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PESQUISA DE MARKETING E MERCADO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PLANEJAMENTO DE MARKETING"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TÉCNICAS DE NEGOCIAÇÃO E DECISÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA DA ADMINISTRAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TRADE MARKETING"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração Mercadológica",
+              "carga": ""
+            },
+            {
+              "nome": "Agile Marketing",
+              "carga": ""
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Comportamento do Consumidor",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade Geral",
+              "carga": ""
+            },
+            {
+              "nome": "E-Commerce",
+              "carga": ""
+            },
+            {
+              "nome": "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana",
+              "carga": ""
+            },
+            {
+              "nome": "Estatística",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Custos",
+              "carga": ""
+            },
+            {
+              "nome": "Inglês",
+              "carga": ""
+            },
+            {
+              "nome": "Instituições de Direito",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução a Economia",
+              "carga": ""
+            },
+            {
+              "nome": "LIBRAS",
+              "carga": ""
+            },
+            {
+              "nome": "Marketing",
+              "carga": ""
+            },
+            {
+              "nome": "Marketing Digital",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa de Marketing e Mercado",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento de Marketing",
+              "carga": ""
+            },
+            {
+              "nome": "Técnicas de Negociação e Decisão",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Administração",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Trade Marketing",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

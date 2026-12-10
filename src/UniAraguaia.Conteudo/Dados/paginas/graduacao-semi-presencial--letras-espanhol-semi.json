@@ -54,99 +54,180 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "ANTROPOLOGIA E CULTURA BRASILEIRA",
-        "ATIVIDADES COMPLEMENTARES",
-        "CURRÍCULO E CULTURAS",
-        "DIDÁTICA FUNDAMENTAL",
-        "EDUCAÇÃO AMBIENTAL",
-        "EDUCAÇÃO EM DIREITOS HUMANOS",
-        "EDUCAÇÃO, DIVERSIDADE E INCLUSÃO",
-        "ENSINO E APRENDIZAGEM DE LÍNGUAS E CONTEXTOS DIGITAIS",
-        "ESTÁGIO CURRICULAR",
-        "ESTUDO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E INDÍGENA",
-        "ESTUDOS LINGUÍSTICOS I: FONÉTICA E FONOLOGIA",
-        "ESTUDOS LINGUÍSTICOS II: SOCIOLINGUÍSTICA E ETNOLINGUÍSTICA",
-        "ESTUDOS LINGUÍSTICOS III: ANÁLISE DO DISCURSO",
-        "ÉTICA NA PRÁTICA PROFISSIONAL",
-        "FILOSOFIA DA EDUCAÇÃO",
-        "FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS - LIBRAS",
-        "HISTÓRIA DA EDUCAÇÃO BRASILEIRA",
-        "HISTÓRIA E CULTURAS DE LÍNGUA ESPANHOLA",
-        "INTRODUÇÃO ÀS TÉCNICAS DE TRADUÇÃO (ESPANHOL INSTRUMENTAL)",
-        "LÍNGUA ESPANHOLA I",
-        "LÍNGUA ESPANHOLA II",
-        "LÍNGUA ESPANHOLA III",
-        "LÍNGUA ESPANHOLA IV"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Avaliação e Perícia Ambiental",
-        "Direito e Legislação Ambiental",
-        "Educação Ambiental, Meio Ambiente e Cidadania",
-        "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana e Indígena",
-        "Ética na Prática Profissional",
-        "Fundamentos de Gestão Ambiental",
-        "Gestão da Qualidade e Produtividade",
-        "Gestão de Projetos Ambientais",
-        "Gestão de Recursos Hídricos",
-        "Gestão de Resíduos Sólidos",
-        "Gestão de Unidades de Conservação",
-        "Introdução à Economia",
-        "Libras",
-        "Licenciamento Ambiental",
-        "Língua Portuguesa"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "LÍNGUA ESPANHOLAV",
-        "LINGUA PORTUGUESA",
-        "LÍNGUA PORTUGUESA APLICADA",
-        "LITERATURA HISPANO-AMERICANA",
-        "Matriz curricular com TCC",
-        "PESQUISA EDUCACIONAL",
-        "PESQUISAS E ESTUDOS NA ÁREA DE LÍNGUA E LITERATURA ESPANHOLA",
-        "PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO",
-        "POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA",
-        "PRÁTICA COMO COMPONENTE CURRICULAR (PCC)",
-        "PRÁTICAS DE LEITURA E ESCRITA NA EDUCAÇÃO BÁSICA I",
-        "PRÁTICAS DE LEITURA E ESCRITA NA EDUCAÇÃO BÁSICA II",
-        "PSICOLOGIA DA EDUCAÇÃO",
-        "SOCIOLOGIA DA EDUCAÇÃO",
-        "TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO",
-        "TEORIA E CRÍTICA LITERÁRIA",
-        "TRABALHO DE CONCLUSÃO DE CURSO I",
-        "TRABALHO DE CONCLUSÃO DE CURSO II"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Métodos Quantitativos",
-        "Monitoramento da Qualidade Ambiental",
-        "Optativa I",
-        "Optativa II",
-        "Planejamento Estratégico",
-        "Química Geral e Orgânica",
-        "Reciclagem e Novos Materiais",
-        "Recuperação de Áreas Degradadas",
-        "Sistemas de Gestão Ambiental",
-        "Tecnologias Ambientais",
-        "Teorias da Administração",
-        "Toxicologia Ambiental",
-        "Tratamento e Disposição de Efluentes Líquidos"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": ""
+            },
+            {
+              "nome": "Currículo e Culturas",
+              "carga": ""
+            },
+            {
+              "nome": "Didática Fundamental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação em Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": ""
+            },
+            {
+              "nome": "Ensino e Aprendizagem de Línguas e Contextos Digitais",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Curricular",
+              "carga": ""
+            },
+            {
+              "nome": "Estudo de História e Cultura Afro-Brasileira e Indígena",
+              "carga": ""
+            },
+            {
+              "nome": "Estudos Linguísticos I: Fonética e Fonologia",
+              "carga": ""
+            },
+            {
+              "nome": "Estudos Linguísticos II: Sociolinguística e Etnolinguística",
+              "carga": ""
+            },
+            {
+              "nome": "Estudos Linguísticos III: Análise do Discurso",
+              "carga": ""
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Lingua Brasileira de Sinais - LIBRAS",
+              "carga": ""
+            },
+            {
+              "nome": "História da Educação Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "História e Culturas de Língua Espanhola",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução às Técnicas de Tradução (espanhol Instrumental)",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Espanhola I",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Espanhola II",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Espanhola III",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Espanhola IV",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Espanholav",
+              "carga": ""
+            },
+            {
+              "nome": "Lingua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Literatura Hispano-Americana",
+              "carga": ""
+            },
+            {
+              "nome": "Matriz curricular com TCC",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa Educacional",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisas e Estudos na Área de Língua e Literatura Espanhola",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Organização do Trabalho Pedagógico",
+              "carga": ""
+            },
+            {
+              "nome": "Políticas e Legislação da Educação Básica",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC)",
+              "carga": ""
+            },
+            {
+              "nome": "Práticas de Leitura e Escrita na Educação Básica I",
+              "carga": ""
+            },
+            {
+              "nome": "Práticas de Leitura e Escrita na Educação Básica II",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias da Educação e da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria e Crítica Literária",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

@@ -61,59 +61,69 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• COMÉRCIO EXTERIOR E OPERAÇÕES ADUANEIRAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CONTABILIDADE DE CUSTOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CONTABILIDADE GERAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO E GESTÃO AMBIENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EMPREENDEDORISMO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GESTÃO DE MARCA – BRANDING"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INTRODUÇÃO A ECONOMIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• OPTATIVA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PSICOLOGIA ORGANIZACIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TÉCNICAS DE NEGOCIAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA DA ADMINISTRAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração Financeira e Orçamentária",
+              "carga": ""
+            },
+            {
+              "nome": "Comércio Exterior e Operações Aduaneiras",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade de Custos",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade Geral",
+              "carga": ""
+            },
+            {
+              "nome": "Educação e Gestão Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Empreendedorismo",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Marca – Branding",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução a Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia Organizacional",
+              "carga": ""
+            },
+            {
+              "nome": "Técnicas de Negociação",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Administração",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "texto",

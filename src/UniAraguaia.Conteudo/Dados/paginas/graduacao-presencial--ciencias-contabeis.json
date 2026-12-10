@@ -66,62 +66,192 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "ANÁLISE DAS DEMONSTRAÇÕES CONTÁBEIS (72 horas)",
-        "AUDITORIA CONTÁBIL (72 horas)",
-        "CONTABILIDADE AVANÇADA (72 horas)",
-        "CONTABILIDADE COMERCIAL (72 horas)",
-        "CONTABILIDADE DO AGRONEGÓCIO (72 horas)",
-        "CONTABILIDADE E ANÁLISE DE CUSTOS (72 horas)",
-        "CONTABILIDADE GERAL I (72 horas)",
-        "CONTABILIDADE GERAL II (72 horas)",
-        "CONTABILIDADE GERAL III (72 horas)",
-        "CONTABILIDADE GERENCIAL (72 horas)",
-        "CONTABILIDADE INTERNACIONAL (72 horas)",
-        "CONTABILIDADE PÚBLICA (72 horas)",
-        "CONTABILIDADE TRIBUTÁRIA (72 horas)",
-        "CONTROLADORIA (72 horas)",
-        "DIREITO EMPRESARIAL – EaD (72 horas)",
-        "DIREITO TRABALHISTA E PREVIDENCIÁRIO (72 horas)",
-        "DIREITO TRIBUTÁRIO (72 horas)",
-        "DISCIPLINA OPTATIVA – EaD (36 horas)",
-        "DISCIPLINA OPTATIVA – EaD (36 horas)",
-        "DISCIPLINA OPTATIVA - TÓPICOS ESPECIAIS EM CIÊNCIAS CONTÁBEIS (36 horas)",
-        "ESTÁGIO EM CONTABILIDADE I (72 horas)",
-        "ESTÁGIO EM CONTABILIDADE II (72 horas)",
-        "ESTÁGIO EM CONTABILIDADE III (72 horas)",
-        "ESTÁGIO EM CONTABILIDADE IV (72 horas)",
-        "ESTATÍSTICA APLICADA (72 horas)",
-        "ÉTICA GERAL E PROFISSIONAL - EaD (36 horas)",
-        "GESTÃO E CONTABILIDADE DO TERCEIRO SETOR (36 horas)",
-        "GESTÃO FINANCEIRA - EaD (72 horas)"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "INSTITUIÇÕES DE DIREITO – EaD (72 horas)",
-        "INTRODUÇÃO À ADMINISTRAÇÃO - EaD (72 horas)",
-        "INTRODUÇÃO À ECONOMIA - EaD (72 horas)",
-        "LÍNGUA PORTUGUESA APLICADA – EaD (72 horas)",
-        "MARKETING APLICADO – EaD (36 horas)",
-        "MATEMÁTICA FINANCEIRA (72 horas)",
-        "MERCADO DE CAPITAIS (72 horas)",
-        "METODOLOGIA CIENTÍFICA – EaD (36 horas)",
-        "MÉTODOS QUANTITATIVOS (72 horas)",
-        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS - EaD (72 horas)",
-        "PERÍCIA CONTÁBIL, MEDIAÇÃO E ARBITRAGEM (72 horas)",
-        "PSICOLOGIA DAS ORGANIZAÇÕES – EaD (36 horas)",
-        "SOCIOLOGIA - EaD (36 horas)",
-        "TCC II (108 horas)",
-        "TECNOLOGIA DA INFORMAÇÃO – EaD (72 horas)",
-        "TEORIAS DA CONTABILIDADE (72 horas)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Análise das Demonstrações Contábeis",
+              "carga": "72h"
+            },
+            {
+              "nome": "Auditoria Contábil",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Avançada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Comercial",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade do Agronegócio",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade e Análise de Custos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Geral I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Geral II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Geral III",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Gerencial",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Internacional",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Pública",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Tributária",
+              "carga": "72h"
+            },
+            {
+              "nome": "Controladoria",
+              "carga": "72h"
+            },
+            {
+              "nome": "Direito Empresarial",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Direito Trabalhista e Previdenciário",
+              "carga": "72h"
+            },
+            {
+              "nome": "Direito Tributário",
+              "carga": "72h"
+            },
+            {
+              "nome": "Disciplina Optativa",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Disciplina Optativa",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Disciplina Optativa - Tópicos Especiais em Ciências Contábeis",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio em Contabilidade I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio em Contabilidade II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio em Contabilidade III",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio em Contabilidade IV",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estatística Aplicada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Ética Geral e Profissional",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Gestão e Contabilidade do Terceiro Setor",
+              "carga": "36h"
+            },
+            {
+              "nome": "Gestão Financeira",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Instituições de Direito",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Introdução à Administração",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Introdução à Economia",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Marketing Aplicado",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Matemática Financeira",
+              "carga": "72h"
+            },
+            {
+              "nome": "Mercado de Capitais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Métodos Quantitativos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Organização, Sistemas e Métodos",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Perícia Contábil, Mediação e Arbitragem",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia das Organizações",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Sociologia",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "TCC II",
+              "carga": "108h"
+            },
+            {
+              "nome": "Tecnologia da Informação",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Teorias da Contabilidade",
+              "carga": "72h"
+            }
+          ]
+        }
       ]
     },
     {

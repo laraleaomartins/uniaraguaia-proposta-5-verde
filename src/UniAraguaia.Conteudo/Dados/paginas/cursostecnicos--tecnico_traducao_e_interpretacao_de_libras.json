@@ -126,92 +126,100 @@
       "texto": "Módulos e disciplinas"
     },
     {
-      "tipo": "texto",
-      "html": "Módulo I (240h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão Educacional (75h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tecnologia da Informação e Comunicação na Educação (45h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fundamentos da Educação Especial (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Aspectos Históricos, Culturais e Identitários dos Surdos (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo II (488h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Textos e Diálogos em Libras em Nível Básico (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Textos e Diálogos em Libras em Nível Pré-Intermediário (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Textos e Diálogos em Libras em Nível Intermediário (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Textos e Diálogos em Libras em Nível Avançado (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Aspectos Linguísticos: Nível Fonológico e Morfossintático da Libras (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Aspectos Linguísticos: Nível Semântico, Pragmático e Discursivo da Libras (48h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tecnologias de Registro da Libras (44h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tradução e Interpretação em Diferentes Perspectivas, Tipos e Processos (48h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo III (472h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Demandas e Contextos da Atuação Profissional (48h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Libras no Contexto Comunitário (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Libras na Educação Básica (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Libras na Educação Superior (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Libras em Conferências (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Libras no Contexto Midiático e Artístico (72h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Oficina de Ações Educativas e Planejamento da Interpretação e Tradução da Libras (88h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I (240h)",
+          "disciplinas": [
+            {
+              "nome": "Gestão Educacional",
+              "carga": "75h"
+            },
+            {
+              "nome": "Tecnologia da Informação e Comunicação na Educação",
+              "carga": "45h"
+            },
+            {
+              "nome": "Fundamentos da Educação Especial",
+              "carga": "60h"
+            },
+            {
+              "nome": "Aspectos Históricos, Culturais e Identitários dos Surdos",
+              "carga": "60h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II (488h)",
+          "disciplinas": [
+            {
+              "nome": "Textos e Diálogos em Libras em Nível Básico",
+              "carga": "72h"
+            },
+            {
+              "nome": "Textos e Diálogos em Libras em Nível Pré-Intermediário",
+              "carga": "72h"
+            },
+            {
+              "nome": "Textos e Diálogos em Libras em Nível Intermediário",
+              "carga": "72h"
+            },
+            {
+              "nome": "Textos e Diálogos em Libras em Nível Avançado",
+              "carga": "72h"
+            },
+            {
+              "nome": "Aspectos Linguísticos: Nível Fonológico e Morfossintático da Libras",
+              "carga": "60h"
+            },
+            {
+              "nome": "Aspectos Linguísticos: Nível Semântico, Pragmático e Discursivo da Libras",
+              "carga": "48h"
+            },
+            {
+              "nome": "Tecnologias de Registro da Libras",
+              "carga": "44h"
+            },
+            {
+              "nome": "Tradução e Interpretação em Diferentes Perspectivas, Tipos e Processos",
+              "carga": "48h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III (472h)",
+          "disciplinas": [
+            {
+              "nome": "Demandas e Contextos da Atuação Profissional",
+              "carga": "48h"
+            },
+            {
+              "nome": "Libras no Contexto Comunitário",
+              "carga": "72h"
+            },
+            {
+              "nome": "Libras na Educação Básica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Libras na Educação Superior",
+              "carga": "60h"
+            },
+            {
+              "nome": "Libras em Conferências",
+              "carga": "60h"
+            },
+            {
+              "nome": "Libras no Contexto Midiático e Artístico",
+              "carga": "72h"
+            },
+            {
+              "nome": "Oficina de Ações Educativas e Planejamento da Interpretação e Tradução da Libras",
+              "carga": "88h"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

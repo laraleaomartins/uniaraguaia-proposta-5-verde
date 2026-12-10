@@ -44,21 +44,61 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Departamento Pessoal Estratégico e os Novos Modelos de Gestão",
-        "Recrutamento, Seleção, Treinamento e Dinâmica de Grupo",
-        "Relacionamento Interpessoal, Ética Profissional e a Inteligência Emocional Aplicada",
-        "Gestão da Remuneração Estratégica e a Avaliação de Desempenho",
-        "Comunicação, Marketing Pessoal e a Gestão da Captação e Retenção de Talentos",
-        "Direito Constitucional do Trabalho e a Reforma Trabalhista",
-        "Legislação Trabalhista e Previdenciária Aplicada às Relações de Trabalho",
-        "Gestão da Folha de Pagamento: Práticas e Cálculos Trabalhistas",
-        "Gestão de Negócios e o Impacto da Folha de Pagamento nos Resultados Organizacionais",
-        "Visão Estratégica da Segurança, Saúde Ocupacional e as Rotinas Trabalhistas",
-        "Metodologia do Ensino Superior (EAD)",
-        "Métodos e Técnica de Pesquisa Científica (EaD)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Departamento Pessoal Estratégico e os Novos Modelos de Gestão",
+              "carga": ""
+            },
+            {
+              "nome": "Recrutamento, Seleção, Treinamento e Dinâmica de Grupo",
+              "carga": ""
+            },
+            {
+              "nome": "Relacionamento Interpessoal, Ética Profissional e a Inteligência Emocional Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão da Remuneração Estratégica e a Avaliação de Desempenho",
+              "carga": ""
+            },
+            {
+              "nome": "Comunicação, Marketing Pessoal e a Gestão da Captação e Retenção de Talentos",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Constitucional do Trabalho e a Reforma Trabalhista",
+              "carga": ""
+            },
+            {
+              "nome": "Legislação Trabalhista e Previdenciária Aplicada às Relações de Trabalho",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão da Folha de Pagamento: Práticas e Cálculos Trabalhistas",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Negócios e o Impacto da Folha de Pagamento nos Resultados Organizacionais",
+              "carga": ""
+            },
+            {
+              "nome": "Visão Estratégica da Segurança, Saúde Ocupacional e as Rotinas Trabalhistas",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do Ensino Superior",
+              "carga": "EaD"
+            },
+            {
+              "nome": "Métodos e Técnica de Pesquisa Científica",
+              "carga": "EaD"
+            }
+          ]
+        }
       ]
     },
     {

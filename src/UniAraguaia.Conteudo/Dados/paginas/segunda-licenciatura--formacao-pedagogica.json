@@ -39,14 +39,103 @@
       "texto": "Matriz Curricular"
     },
     {
-      "tipo": "tabela",
-      "linhas": [
-        [
-          "Disciplinas"
-        ],
-        [
-          "<strong>PRIMEIRO PERÍODO</strong><br><br> • Didática Fundamental<br><br> • Filosofia<br><br> • Fundamentos da Educação<br><br> • Fundamentos da Educação Infantil<br><br> • Política e Legislação da Educação Básica<br><br> • Psicologia da Educação<br><br> • Tecnologias da Educação e da comunicação<br><br> <strong>SEGUNDO PERÍODO</strong><br><br> • Educação, Diversidade e Inclusão I<br><br> • Estágio Supervisionado na Educação Infantil<br><br> • Fundamentos da Alfabetização e Letramento<br><br> • Pesquisa e Prática na Educação Infantil (PCC)<br><br> • Pesquisa e Prática na Educação de Jovens e Adultos (PCC)<br><br> • Pesquisa e Prática no Ensino Fundamental<br><br> • Planejamento e Organização do Trabalho Pedagógico<br><br> <strong>TERCEIRO PERÍODO</strong><br><br> • Estágio supervisionado em Ensino Fundamental I<br><br> • Teoria, Métodos e Práticas de Ciências da Natureza<br><br> • Teoria, Métodos e Práticas de História<br><br> • Teoria, Métodos e Práticas de Geografia<br><br> • Teoria, Métodos e Práticas de Língua Portuguesa<br><br> • Teoria, Métodos e Práticas de Matemática<br><br>"
-        ]
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Primeiro Período",
+          "disciplinas": [
+            {
+              "nome": "Didática Fundamental",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Educação Infantil",
+              "carga": ""
+            },
+            {
+              "nome": "Política e Legislação da Educação Básica",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias da Educação e da comunicação",
+              "carga": ""
+            }
+          ]
+        },
+        {
+          "titulo": "Segundo Período",
+          "disciplinas": [
+            {
+              "nome": "Educação, Diversidade e Inclusão I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado na Educação Infantil",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Alfabetização e Letramento",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa e Prática na Educação Infantil (PCC)",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa e Prática na Educação de Jovens e Adultos (PCC)",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa e Prática no Ensino Fundamental",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Organização do Trabalho Pedagógico",
+              "carga": ""
+            }
+          ]
+        },
+        {
+          "titulo": "Terceiro Período",
+          "disciplinas": [
+            {
+              "nome": "Estágio supervisionado em Ensino Fundamental I",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de Ciências da Natureza",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de História",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de Geografia",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de Língua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas de Matemática",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

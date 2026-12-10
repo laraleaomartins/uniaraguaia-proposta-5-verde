@@ -150,116 +150,124 @@
       "texto": "Módulos e disciplinas"
     },
     {
-      "tipo": "texto",
-      "html": "Módulo I: Fundamentos e Promoção da Saúde (370h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• História da Enfermagem: História e Processos de Trabalho da Enfermagem (20h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Anatomia e Fisiologia Humanas (60h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Microbiologia e Parasitologia (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Políticas Públicas de Saúde e SUS (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Biossegurança e Controle de Infecção (40h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Farmacologia Aplicada à Enfermagem I (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Psicologia e Ética Profissional (30h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Português Instrumental (30h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Nutrição e Dietética (30h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo II: Assistência Clínica, Farmacologia, Saúde Coletiva e Populações Específicas (480h + 400h de estágio"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fundamentos do Cuidado de Enfermagem (100h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atuação em Clínica Médica (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atuação em Clínica Cirúrgica (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Farmacologia Aplicada à Enfermagem II (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Epidemiologia e Vigilância em Saúde (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Assistência à Saúde da Criança e do Adolescente (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Assistência em Saúde Mental e do Idoso (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Estágio Supervisionado (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo III: Assistência Especializada, Tecnologias, Cuidados Críticos e Gestão (350h + 200h de estágio)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atendimento em Urgência e Emergência (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atendimento Domiciliar (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atuação em Centro Cirúrgico e CME (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Informática em Saúde e Inteligência Artificial (40h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atenção ao Paciente Grave (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão do Serviço de Enfermagem (30h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Atuação em Unidade de Terapia Intensiva (UTI) (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Estágio Supervisionado (200h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: Fundamentos e Promoção da Saúde (370h)",
+          "disciplinas": [
+            {
+              "nome": "História da Enfermagem: História e Processos de Trabalho da Enfermagem",
+              "carga": "20h"
+            },
+            {
+              "nome": "Anatomia e Fisiologia Humanas",
+              "carga": "60h, EaD"
+            },
+            {
+              "nome": "Microbiologia e Parasitologia",
+              "carga": "40h"
+            },
+            {
+              "nome": "Políticas Públicas de Saúde e SUS",
+              "carga": "40h"
+            },
+            {
+              "nome": "Biossegurança e Controle de Infecção",
+              "carga": "40h, EaD"
+            },
+            {
+              "nome": "Farmacologia Aplicada à Enfermagem I",
+              "carga": "80h"
+            },
+            {
+              "nome": "Psicologia e Ética Profissional",
+              "carga": "30h, EaD"
+            },
+            {
+              "nome": "Português Instrumental",
+              "carga": "30h, EaD"
+            },
+            {
+              "nome": "Nutrição e Dietética",
+              "carga": "30h, EaD"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II: Assistência Clínica, Farmacologia, Saúde Coletiva e Populações Específicas (480h + 400h de estágio",
+          "disciplinas": [
+            {
+              "nome": "Fundamentos do Cuidado de Enfermagem",
+              "carga": "100h"
+            },
+            {
+              "nome": "Atuação em Clínica Médica",
+              "carga": "80h"
+            },
+            {
+              "nome": "Atuação em Clínica Cirúrgica",
+              "carga": "80h"
+            },
+            {
+              "nome": "Farmacologia Aplicada à Enfermagem II",
+              "carga": "40h"
+            },
+            {
+              "nome": "Epidemiologia e Vigilância em Saúde",
+              "carga": "40h"
+            },
+            {
+              "nome": "Assistência à Saúde da Criança e do Adolescente",
+              "carga": "60h"
+            },
+            {
+              "nome": "Assistência em Saúde Mental e do Idoso",
+              "carga": "80h"
+            },
+            {
+              "nome": "Estágio Supervisionado",
+              "carga": "400h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III: Assistência Especializada, Tecnologias, Cuidados Críticos e Gestão (350h + 200h de estágio)",
+          "disciplinas": [
+            {
+              "nome": "Atendimento em Urgência e Emergência",
+              "carga": "60h"
+            },
+            {
+              "nome": "Atendimento Domiciliar",
+              "carga": "60h"
+            },
+            {
+              "nome": "Atuação em Centro Cirúrgico e CME",
+              "carga": "40h"
+            },
+            {
+              "nome": "Informática em Saúde e Inteligência Artificial",
+              "carga": "40h, EaD"
+            },
+            {
+              "nome": "Atenção ao Paciente Grave",
+              "carga": "60h"
+            },
+            {
+              "nome": "Gestão do Serviço de Enfermagem",
+              "carga": "30h"
+            },
+            {
+              "nome": "Atuação em Unidade de Terapia Intensiva (UTI)",
+              "carga": "60h"
+            },
+            {
+              "nome": "Estágio Supervisionado",
+              "carga": "200h"
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "texto",

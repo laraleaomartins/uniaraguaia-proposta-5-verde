@@ -65,243 +65,253 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• ANÁLISE DOS MANUSCRITOS DO NOVO TESTAMENTO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ANÁLISE DOS MANUSCRITOS DO PRIMEIRO TESTAMENTO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ANTROPOLOGIA DA RELIGIÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ARQUEOLOGIA BÍBLICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES V"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CURRÍCULO E CULTURAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• DIDÁTICA FUNDAMENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO AMBIENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO DAS RELAÇÕES ÉTNICO-RACIAIS E O ENSINO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E AFRICANA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO EM DIREITOS HUMANOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EPISTEMOLOGIA E DOS TEXTOS SAGRADOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ÉTICA NA PRÁTICA PROFISSIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EXEGESE BÍBLICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FENÔMENO RELIGIOSO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FILOSOFIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FILOSOFIA DAS TRADIÇÕES RELIGIOSAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FUNDAMENTOS DA LINGUA BRASILEIRA DE SINAIS - LIBRAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GEOGRAFIA BÍBLICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GREGO I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GREGO II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HEBRAICO I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HEBRAICO II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HERMENÊUTICA DAS ESCRITURAS SAGRADAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DE ISRAEL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DO CRISTIANISMO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HOMILÉTICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INTRODUÇÃO A TEOLOGIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LINGUA PORTUGUESA APLICADA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PESQUISA EDUCACIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• POLITICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) V"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) VI"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) VII"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PRÁTICA COMO COMPONENTE CURRICULAR (PCC) VIII"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PSICOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• SOCIOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEOLOGIA CONTEMPORÂNEA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEOLOGIA DO NOVO TESTAMENTO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEOLOGIA DO PRIMEIRO TESTAMENTO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEOLOGIA SISTEMÁTICA I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEOLOGIA SISTEMÁTICA II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TRABALHO DE CONCLUSÃO DE CURSO"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Análise dos Manuscritos do Novo Testamento",
+              "carga": ""
+            },
+            {
+              "nome": "Análise dos Manuscritos do Primeiro Testamento",
+              "carga": ""
+            },
+            {
+              "nome": "Antropologia da Religião",
+              "carga": ""
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Arqueologia Bíblica",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares I",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares II",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares III",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares IV",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares V",
+              "carga": ""
+            },
+            {
+              "nome": "Currículo e Culturas",
+              "carga": ""
+            },
+            {
+              "nome": "Didática Fundamental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação das Relações Étnico-Raciais e o Ensino de História e Cultura Afro-Brasileira e Africana",
+              "carga": ""
+            },
+            {
+              "nome": "Educação em Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": ""
+            },
+            {
+              "nome": "Epistemologia e dos Textos Sagrados",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado III",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado IV",
+              "carga": ""
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Exegese Bíblica",
+              "carga": ""
+            },
+            {
+              "nome": "Fenômeno Religioso",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia das Tradições Religiosas",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Lingua Brasileira de Sinais - LIBRAS",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia Bíblica",
+              "carga": ""
+            },
+            {
+              "nome": "Grego I",
+              "carga": ""
+            },
+            {
+              "nome": "Grego II",
+              "carga": ""
+            },
+            {
+              "nome": "Hebraico I",
+              "carga": ""
+            },
+            {
+              "nome": "Hebraico II",
+              "carga": ""
+            },
+            {
+              "nome": "Hermenêutica das Escrituras Sagradas",
+              "carga": ""
+            },
+            {
+              "nome": "História da Educação Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "História de Israel",
+              "carga": ""
+            },
+            {
+              "nome": "História do Cristianismo",
+              "carga": ""
+            },
+            {
+              "nome": "Homilética",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução a Teologia",
+              "carga": ""
+            },
+            {
+              "nome": "Lingua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa Educacional",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Organização do Trabalho Pedagógico",
+              "carga": ""
+            },
+            {
+              "nome": "Politicas e Legislação da Educação Básica",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC) I",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC) II",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC) III",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC) IV",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC) V",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC) VI",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC) VII",
+              "carga": ""
+            },
+            {
+              "nome": "Prática Como Componente Curricular (PCC) VIII",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias da Educação e da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Teologia Contemporânea",
+              "carga": ""
+            },
+            {
+              "nome": "Teologia do Novo Testamento",
+              "carga": ""
+            },
+            {
+              "nome": "Teologia do Primeiro Testamento",
+              "carga": ""
+            },
+            {
+              "nome": "Teologia Sistemática I",
+              "carga": ""
+            },
+            {
+              "nome": "Teologia Sistemática II",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

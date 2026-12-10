@@ -61,64 +61,200 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Anatomia humana 72",
-        "Atenção alimentar para grupos especiais (modalidade a distância) 72",
-        "Avaliação e diagnóstico nutricional 72",
-        "Bioestatística (modalidade a distância) 72",
-        "Biologia humana 108",
-        "Bioquímica 108",
-        "Bromatologia 72",
-        "Ciências sociais e saúde (modalidade a distância) 36",
-        "Controle de qualidade e legislação de alimentos (modalidade a distância) 72",
-        "Disciplina Optativa 36",
-        "Economia (modalidade a distância) 36",
-        "Educação nutricional e promoção da saúde 72",
-        "Epidemiologia e Saúde Pública 36",
-        "Estágio Supervisionado I 230",
-        "Estágio Supervisionado II 230",
-        "Estágio Supervisionado III 230",
-        "Estudo experimental dos alimentos (modalidade a distância) 36",
-        "Farmacologia aplicada à nutrição 72",
-        "Fisiologia humana 72",
-        "Genômica nutricional 36",
-        "Imunologia básica 72",
-        "Introdução à nutrição e ética profissional 36",
-        "Introdução à técnica dietética 72"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Língua Portuguesa (modalidade a distância) 36",
-        "Marketing e empreendedorismo (modalidade a distância) 36",
-        "Metodologia da pesquisa científica (modalidade a distância) 36",
-        "Microbiologia e parasitologia 72",
-        "Microbiologia geral e dos alimentos 72",
-        "Nutrição e dietética 72",
-        "Nutrição e longevidade 36",
-        "Nutrição em saúde pública I 36",
-        "Nutrição em saúde pública II 36",
-        "Nutrição esportiva 72",
-        "Nutrição materno-infantil e do adolescente I 72",
-        "Nutrição materno-infantil e do adolescente II 72",
-        "Patologia da nutrição e dietoterapia I 72",
-        "Patologia da nutrição e dietoterapia II 72",
-        "Patologia geral 72",
-        "Planejamento e gestão de unidade de alimentação e nutrição I 72",
-        "Planejamento e gestão de unidade de alimentação e nutrição II 72",
-        "Psicologia aplicada à nutrição (modalidade a distância) 36",
-        "Química geral 72",
-        "Técnica dietética avançada 72",
-        "Tecnologia dos alimentos 72",
-        "Trabalho de Conclusão de Curso I 72",
-        "Trabalho de Conclusão de Curso II 72"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Anatomia humana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Atenção alimentar para grupos especiais (modalidade a distância)",
+              "carga": "72h"
+            },
+            {
+              "nome": "Avaliação e diagnóstico nutricional",
+              "carga": "72h"
+            },
+            {
+              "nome": "Bioestatística (modalidade a distância)",
+              "carga": "72h"
+            },
+            {
+              "nome": "Biologia humana",
+              "carga": "108h"
+            },
+            {
+              "nome": "Bioquímica",
+              "carga": "108h"
+            },
+            {
+              "nome": "Bromatologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Ciências sociais e saúde (modalidade a distância)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Controle de qualidade e legislação de alimentos (modalidade a distância)",
+              "carga": "72h"
+            },
+            {
+              "nome": "Disciplina Optativa",
+              "carga": "36h"
+            },
+            {
+              "nome": "Economia (modalidade a distância)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Educação nutricional e promoção da saúde",
+              "carga": "72h"
+            },
+            {
+              "nome": "Epidemiologia e Saúde Pública",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": "230h"
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": "230h"
+            },
+            {
+              "nome": "Estágio Supervisionado III",
+              "carga": "230h"
+            },
+            {
+              "nome": "Estudo experimental dos alimentos (modalidade a distância)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Farmacologia aplicada à nutrição",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fisiologia humana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Genômica nutricional",
+              "carga": "36h"
+            },
+            {
+              "nome": "Imunologia básica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Introdução à nutrição e ética profissional",
+              "carga": "36h"
+            },
+            {
+              "nome": "Introdução à técnica dietética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Língua Portuguesa (modalidade a distância)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Marketing e empreendedorismo (modalidade a distância)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Metodologia da pesquisa científica (modalidade a distância)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Microbiologia e parasitologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Microbiologia geral e dos alimentos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Nutrição e dietética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Nutrição e longevidade",
+              "carga": "36h"
+            },
+            {
+              "nome": "Nutrição em saúde pública I",
+              "carga": "36h"
+            },
+            {
+              "nome": "Nutrição em saúde pública II",
+              "carga": "36h"
+            },
+            {
+              "nome": "Nutrição esportiva",
+              "carga": "72h"
+            },
+            {
+              "nome": "Nutrição materno-infantil e do adolescente I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Nutrição materno-infantil e do adolescente II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Patologia da nutrição e dietoterapia I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Patologia da nutrição e dietoterapia II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Patologia geral",
+              "carga": "72h"
+            },
+            {
+              "nome": "Planejamento e gestão de unidade de alimentação e nutrição I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Planejamento e gestão de unidade de alimentação e nutrição II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia aplicada à nutrição (modalidade a distância)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Química geral",
+              "carga": "72h"
+            },
+            {
+              "nome": "Técnica dietética avançada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Tecnologia dos alimentos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": "72h"
+            }
+          ]
+        }
       ]
     },
     {

@@ -61,69 +61,220 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Administração e Gerenciamento de Enfermagem I",
-        "Administração e Gerenciamento de Enfermagem II",
-        "Anatomia I",
-        "Anatomia II",
-        "Bioestatística",
-        "Bioética e Ética Aplicada a Enfermagem",
-        "Bioquímica",
-        "Biossegurança",
-        "Central de Material e Esterilização (CME)",
-        "Enfermagem Cirúrgica",
-        "Enfermagem Clínica I",
-        "Enfermagem Clínica II",
-        "Enfermagem e Unidade de Terapia Intensiva",
-        "Enfermagem em Urgência e Emergência",
-        "Enfermagem Pediátrica e Neonatológica I",
-        "Enfermagem Pediátrica e Neonatológica II",
-        "Epidemiologia",
-        "Estágio Supervisionado I",
-        "Estágio Supervisionado II",
-        "Farmacologia",
-        "Filosofia e Sociologia Aplicada à Enfermagem",
-        "Fisiologia",
-        "Genética",
-        "Histologia e Embriologia I",
-        "Histologia e Embriologia II",
-        "História da Enfermagem"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Imunologia",
-        "Língua Portuguesa",
-        "Metodologia Científica",
-        "Microbiologia",
-        "Nutrição Aplicada à Enfermagem",
-        "Optativa I",
-        "Optativa II",
-        "Parasitologia",
-        "Patologia",
-        "Práticas de Saúde Coletiva",
-        "Práticas Metodológicas de Enfermagem I",
-        "Práticas Metodológicas De Enfermagem II",
-        "Processos Infecciosos",
-        "Promoção da Saúde",
-        "Psicologia Aplicada à Enfermagem",
-        "Qualidade e Segurança do Paciente",
-        "Saúde Coletiva",
-        "Saúde da Mulher I",
-        "Saúde da Mulher II",
-        "Saúde do Adolescente",
-        "Saúde Mental",
-        "Semiologia e Semiotécnica Aplicada à Enfermagem",
-        "Trabalho de Conclusão de Curso I",
-        "Trabalho de Conclusão de Curso II",
-        "Vigilância em Saúde"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração e Gerenciamento de Enfermagem I",
+              "carga": ""
+            },
+            {
+              "nome": "Administração e Gerenciamento de Enfermagem II",
+              "carga": ""
+            },
+            {
+              "nome": "Anatomia I",
+              "carga": ""
+            },
+            {
+              "nome": "Anatomia II",
+              "carga": ""
+            },
+            {
+              "nome": "Bioestatística",
+              "carga": ""
+            },
+            {
+              "nome": "Bioética e Ética Aplicada a Enfermagem",
+              "carga": ""
+            },
+            {
+              "nome": "Bioquímica",
+              "carga": ""
+            },
+            {
+              "nome": "Biossegurança",
+              "carga": ""
+            },
+            {
+              "nome": "Central de Material e Esterilização (CME)",
+              "carga": ""
+            },
+            {
+              "nome": "Enfermagem Cirúrgica",
+              "carga": ""
+            },
+            {
+              "nome": "Enfermagem Clínica I",
+              "carga": ""
+            },
+            {
+              "nome": "Enfermagem Clínica II",
+              "carga": ""
+            },
+            {
+              "nome": "Enfermagem e Unidade de Terapia Intensiva",
+              "carga": ""
+            },
+            {
+              "nome": "Enfermagem em Urgência e Emergência",
+              "carga": ""
+            },
+            {
+              "nome": "Enfermagem Pediátrica e Neonatológica I",
+              "carga": ""
+            },
+            {
+              "nome": "Enfermagem Pediátrica e Neonatológica II",
+              "carga": ""
+            },
+            {
+              "nome": "Epidemiologia",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": ""
+            },
+            {
+              "nome": "Farmacologia",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia e Sociologia Aplicada à Enfermagem",
+              "carga": ""
+            },
+            {
+              "nome": "Fisiologia",
+              "carga": ""
+            },
+            {
+              "nome": "Genética",
+              "carga": ""
+            },
+            {
+              "nome": "Histologia e Embriologia I",
+              "carga": ""
+            },
+            {
+              "nome": "Histologia e Embriologia II",
+              "carga": ""
+            },
+            {
+              "nome": "História da Enfermagem",
+              "carga": ""
+            },
+            {
+              "nome": "Imunologia",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": ""
+            },
+            {
+              "nome": "Microbiologia",
+              "carga": ""
+            },
+            {
+              "nome": "Nutrição Aplicada à Enfermagem",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa II",
+              "carga": ""
+            },
+            {
+              "nome": "Parasitologia",
+              "carga": ""
+            },
+            {
+              "nome": "Patologia",
+              "carga": ""
+            },
+            {
+              "nome": "Práticas de Saúde Coletiva",
+              "carga": ""
+            },
+            {
+              "nome": "Práticas Metodológicas de Enfermagem I",
+              "carga": ""
+            },
+            {
+              "nome": "Práticas Metodológicas de Enfermagem II",
+              "carga": ""
+            },
+            {
+              "nome": "Processos Infecciosos",
+              "carga": ""
+            },
+            {
+              "nome": "Promoção da Saúde",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia Aplicada à Enfermagem",
+              "carga": ""
+            },
+            {
+              "nome": "Qualidade e Segurança do Paciente",
+              "carga": ""
+            },
+            {
+              "nome": "Saúde Coletiva",
+              "carga": ""
+            },
+            {
+              "nome": "Saúde da Mulher I",
+              "carga": ""
+            },
+            {
+              "nome": "Saúde da Mulher II",
+              "carga": ""
+            },
+            {
+              "nome": "Saúde do Adolescente",
+              "carga": ""
+            },
+            {
+              "nome": "Saúde Mental",
+              "carga": ""
+            },
+            {
+              "nome": "Semiologia e Semiotécnica Aplicada à Enfermagem",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": ""
+            },
+            {
+              "nome": "Vigilância em Saúde",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

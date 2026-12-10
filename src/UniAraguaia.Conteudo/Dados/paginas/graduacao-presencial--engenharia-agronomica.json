@@ -61,76 +61,248 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "AGROMETEOROLOGIA E CLIMATOLOGIA (72 horas)",
-        "ÁLGEBRA LINEAR (36 horas)",
-        "ANATOMIA VEGETAL (72 horas)",
-        "ANATOMIA, FISIOLOGIA E HIGIENE ANIMAL(36 horas)",
-        "BIOLOGIA CELULAR (72 horas)",
-        "BIOQUÍMICA (72 horas)",
-        "CÁLCULO DIFERENCIAL E INTEGRAL I (72 horas)",
-        "CIÊNCIAS DO SOLO (72 horas)",
-        "CONSERVAÇÃO E MANEJO DO SOLO (72 horas)",
-        "CONSTITUIÇÃO, PROPRIEDADES E CLASSIFICAÇÃO DE SOLOS (36 horas)",
-        "CONSTRUÇÕES RURAIS (72 horas)",
-        "DESENHO APLICADO À ENGENHARIA(36 horas)",
-        "ECOLOGIA GERAL (36 horas)",
-        "ECONOMIA RURAL (36 horas)",
-        "ENTOMOLOGIA AGRÍCOLA (72 horas)",
-        "ENTOMOLOGIA GERAL (36 horas)",
-        "ESTAGIO SUPERVISIONADO I (36 horas)",
-        "ESTÁGIO SUPERVISIONADO II (72 horas)",
-        "ESTÁGIO SUPERVISIONADO III (72 horas)",
-        "ÉTICA E LEGISLAÇÃO PROFISSIONAL (36 horas)",
-        "EXPERIMENTAÇÃO E ESTATÍSTICA (108 horas)",
-        "EXTENSÃO E DESENVOLVIMENTO RURAL (36 horas)",
-        "FÍSICA GERAL E EXPERIMENTAL I (72 horas)",
-        "FÍSICA GERAL E EXPERIMENTAL II (72 horas)",
-        "FISIOLOGIA VEGETAL (72 horas)",
-        "FITOPATOLOGIA (72 horas)",
-        "FITOTECNIA I (72 horas)",
-        "TECNOLOGIA DE PRODUTOS AGROPECUÁRIOS (36 horas)",
-        "TOPOGRAFIA (72 horas)"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "FITOTECNIA II (72 horas)",
-        "FRUTICULTURA (72 horas)",
-        "GENÉTICA (72 horas)",
-        "GEOPROCESSAMENTO (36 horas)",
-        "GESTÃO DO AGRONEGÓCIO (36 horas)",
-        "HIDRÁULICA (72 horas)",
-        "HIDROLOGIA (36 horas)",
-        "INFORMÁTICA APLICADA À ENGENHARIA - EaD (36 horas)",
-        "INTRODUÇÃO À AGRONOMIA (36 horas)",
-        "IRRIGAÇÃO E DRENAGEM (72 horas)",
-        "MANEJO E PRODUÇÃO FLORESTAL (36 horas)",
-        "MANEJO NA PRODUÇÃO ANIMAL I (72 horas)",
-        "MANEJO NA PRODUÇÃO ANIMAL II (72 horas)",
-        "MÁQUINAS, MOTORES E MECANIZAÇÃO AGRÍCOLA (72 horas)",
-        "MELHORAMENTO ANIMAL (36 horas)",
-        "MELHORAMENTO VEGETAL (72 horas)",
-        "METODOLOGIA CIENTÍFICA - EaD (36 horas)",
-        "MICROBIOLOGIA (72 horas)",
-        "MORFOLOGIA E TAXONOMIA VEGETAL (72 horas)",
-        "NUTRIÇÃO ANIMAL E FORRAGICULTURA (36 horas)",
-        "NUTRIÇÃO DE PLANTAS E ADUBAÇÃO (72 horas)",
-        "PLANEJAMENTO E GESTÃO NA AGRICULTURA FAMILIAR (36 horas)",
-        "PRODUÇÃO E TECNOLOGIA DE SEMENTES (72 horas)",
-        "QUÍMICA GERAL E ANALÍTICA (72 horas)",
-        "QUÍMICA ORGÂNICA APLICADA (36 horas)",
-        "SOCIOLOGIA - EaD (36 horas)",
-        "TRABALHO DE CONCLUSÃO DE CURSO I (36 horas)",
-        "TRABALHO DE CONCLUSÃO DE CURSO II (72 horas)",
-        "ZOOLOGIA GERAL (72 horas)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Agrometeorologia e Climatologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Álgebra Linear",
+              "carga": "36h"
+            },
+            {
+              "nome": "Anatomia Vegetal",
+              "carga": "72h"
+            },
+            {
+              "nome": "Anatomia, Fisiologia e Higiene Animal",
+              "carga": "36h"
+            },
+            {
+              "nome": "Biologia Celular",
+              "carga": "72h"
+            },
+            {
+              "nome": "Bioquímica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Cálculo Diferencial e Integral I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Ciências do Solo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Conservação e Manejo do Solo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Constituição, Propriedades e Classificação de Solos",
+              "carga": "36h"
+            },
+            {
+              "nome": "Construções Rurais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Desenho Aplicado à Engenharia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Ecologia Geral",
+              "carga": "36h"
+            },
+            {
+              "nome": "Economia Rural",
+              "carga": "36h"
+            },
+            {
+              "nome": "Entomologia Agrícola",
+              "carga": "72h"
+            },
+            {
+              "nome": "Entomologia Geral",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estagio Supervisionado I",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio Supervisionado III",
+              "carga": "72h"
+            },
+            {
+              "nome": "Ética e Legislação Profissional",
+              "carga": "36h"
+            },
+            {
+              "nome": "Experimentação e Estatística",
+              "carga": "108h"
+            },
+            {
+              "nome": "Extensão e Desenvolvimento Rural",
+              "carga": "36h"
+            },
+            {
+              "nome": "Física Geral e Experimental I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Física Geral e Experimental II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fisiologia Vegetal",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fitopatologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fitotecnia I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Tecnologia de Produtos Agropecuários",
+              "carga": "36h"
+            },
+            {
+              "nome": "Topografia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fitotecnia II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fruticultura",
+              "carga": "72h"
+            },
+            {
+              "nome": "Genética",
+              "carga": "72h"
+            },
+            {
+              "nome": "Geoprocessamento",
+              "carga": "36h"
+            },
+            {
+              "nome": "Gestão do Agronegócio",
+              "carga": "36h"
+            },
+            {
+              "nome": "Hidráulica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Hidrologia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Informática Aplicada à Engenharia",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Introdução à Agronomia",
+              "carga": "36h"
+            },
+            {
+              "nome": "Irrigação e Drenagem",
+              "carga": "72h"
+            },
+            {
+              "nome": "Manejo e Produção Florestal",
+              "carga": "36h"
+            },
+            {
+              "nome": "Manejo na Produção Animal I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Manejo na Produção Animal II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Máquinas, Motores e Mecanização Agrícola",
+              "carga": "72h"
+            },
+            {
+              "nome": "Melhoramento Animal",
+              "carga": "36h"
+            },
+            {
+              "nome": "Melhoramento Vegetal",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Microbiologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Morfologia e Taxonomia Vegetal",
+              "carga": "72h"
+            },
+            {
+              "nome": "Nutrição Animal e Forragicultura",
+              "carga": "36h"
+            },
+            {
+              "nome": "Nutrição de Plantas e Adubação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Planejamento e Gestão na Agricultura Familiar",
+              "carga": "36h"
+            },
+            {
+              "nome": "Produção e Tecnologia de Sementes",
+              "carga": "72h"
+            },
+            {
+              "nome": "Química Geral e Analítica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Química Orgânica Aplicada",
+              "carga": "36h"
+            },
+            {
+              "nome": "Sociologia",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": "36h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": "72h"
+            },
+            {
+              "nome": "Zoologia Geral",
+              "carga": "72h"
+            }
+          ]
+        }
       ]
     },
     {

@@ -73,69 +73,220 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "ADMINISTRAÇÃO DE PRODUÇÃO",
-        "ADMINISTRAÇÃO DE RECURSOS HUMANOS I",
-        "ADMINISTRAÇÃO DE RECURSOS HUMANOS II",
-        "ADMINISTRAÇÃO DE RECURSOS MATERIAIS E LOGÍSTICA",
-        "ADMINISTRAÇÃO DE SISTEMAS DE INFORMAÇÕES",
-        "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA I",
-        "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA II",
-        "ADMINISTRAÇÃO MERCADOLÓGICA",
-        "ANTROPOLOGIA E CULTURA BRASILEIRA",
-        "ATIVIDADES COMPLEMENTARES",
-        "ATIVIDADES DE CAMPO DE ESTÁGIO SUPERVISIONADO",
-        "COMÉRCIO EXTERIOR E OPERAÇÕES ADUANEIRAS",
-        "COMPORTAMENTO DO CONSUMIDOR",
-        "CONSULTORIA EMPRESARIAL",
-        "CONTABILIDADE E ANÁLISE DE CUSTOS",
-        "CONTABILIDADE GERAL I",
-        "CONTABILIDADE GERAL II",
-        "CONTROLADORIA",
-        "DIREITO EMPRESARIAL",
-        "DIREITO TRABALHISTA E PREVIDENCIÁRIO",
-        "DISCIPLINA OPTATIVA I",
-        "DISCIPLINA OPTATIVA II",
-        "EDUCAÇÃO DAS RELAÇÕES ÉTNICOS RACIAIS PARA O ENSINO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "EDUCAÇÃO E GESTÃO AMBIENTAL",
-        "EMPREENDEDORISMO",
-        "ESTÁGIO SUPERVISIONADO I",
-        "ESTÁGIO SUPERVISIONADO II",
-        "ESTATÍSTICA APLICADA",
-        "ÉTICA GERAL E PROFISSIONAL",
-        "GESTÃO DA QUALIDADE E PRODUTIVIDADE",
-        "INSTITUIÇÕES DE DIREITO",
-        "INTRODUÇÃO À ECONOMIA",
-        "JOGOS EMPRESARIAIS",
-        "LIBRAS",
-        "LÍNGUA PORTUGUESA APLICADA",
-        "MACROECONOMIA",
-        "MARKETING APLICADO",
-        "MATEMÁTICA FINANCEIRA",
-        "METODOLOGIA CIENTÍFICA",
-        "MÉTODOS QUANTITATIVOS",
-        "ORÇAMENTO EMPRESARIAL",
-        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS I",
-        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS II",
-        "PESQUISA OPERACIONAL",
-        "PLANEJAMENTO ESTRATÉGICO",
-        "PSICOLOGIA DAS ORGANIZAÇÕES",
-        "SOCIOLOGIA",
-        "TÉCNICAS DE NEGOCIAÇÃO E DECISÃO",
-        "TEORIA DA ADMINISTRAÇÃO I",
-        "TEORIA DA COMUNICAÇÃO",
-        "TEORIA GERAL DA ADMINISTRAÇÃO II"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração de Produção",
+              "carga": ""
+            },
+            {
+              "nome": "Administração de Recursos Humanos I",
+              "carga": ""
+            },
+            {
+              "nome": "Administração de Recursos Humanos II",
+              "carga": ""
+            },
+            {
+              "nome": "Administração de Recursos Materiais e Logística",
+              "carga": ""
+            },
+            {
+              "nome": "Administração de Sistemas de Informações",
+              "carga": ""
+            },
+            {
+              "nome": "Administração Financeira e Orçamentária I",
+              "carga": ""
+            },
+            {
+              "nome": "Administração Financeira e Orçamentária II",
+              "carga": ""
+            },
+            {
+              "nome": "Administração Mercadológica",
+              "carga": ""
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades de Campo de Estágio Supervisionado",
+              "carga": ""
+            },
+            {
+              "nome": "Comércio Exterior e Operações Aduaneiras",
+              "carga": ""
+            },
+            {
+              "nome": "Comportamento do Consumidor",
+              "carga": ""
+            },
+            {
+              "nome": "Consultoria Empresarial",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade e Análise de Custos",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade Geral I",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade Geral II",
+              "carga": ""
+            },
+            {
+              "nome": "Controladoria",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Empresarial",
+              "carga": ""
+            },
+            {
+              "nome": "Direito Trabalhista e Previdenciário",
+              "carga": ""
+            },
+            {
+              "nome": "Disciplina Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Disciplina Optativa II",
+              "carga": ""
+            },
+            {
+              "nome": "Educação das Relações Étnicos Raciais para o Ensino de História e Cultura Afro-Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Educação e Gestão Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Empreendedorismo",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": ""
+            },
+            {
+              "nome": "Estatística Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Ética Geral e Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão da Qualidade e Produtividade",
+              "carga": ""
+            },
+            {
+              "nome": "Instituições de Direito",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução à Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Jogos Empresariais",
+              "carga": ""
+            },
+            {
+              "nome": "LIBRAS",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Macroeconomia",
+              "carga": ""
+            },
+            {
+              "nome": "Marketing Aplicado",
+              "carga": ""
+            },
+            {
+              "nome": "Matemática Financeira",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": ""
+            },
+            {
+              "nome": "Métodos Quantitativos",
+              "carga": ""
+            },
+            {
+              "nome": "Orçamento Empresarial",
+              "carga": ""
+            },
+            {
+              "nome": "Organização, Sistemas e Métodos I",
+              "carga": ""
+            },
+            {
+              "nome": "Organização, Sistemas e Métodos II",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa Operacional",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento Estratégico",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia das Organizações",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia",
+              "carga": ""
+            },
+            {
+              "nome": "Técnicas de Negociação e Decisão",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Administração I",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria Geral da Administração II",
+              "carga": ""
+            }
+          ]
+        }
       ]
     },
     {

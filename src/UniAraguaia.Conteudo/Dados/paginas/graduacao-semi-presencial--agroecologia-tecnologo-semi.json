@@ -53,48 +53,160 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Avaliação e Perícia Ambiental 72h",
-        "Biofísica 72h",
-        "Biogeografia 108h",
-        "Biologia Celular 72h",
-        "Bioquímica 90h",
-        "Direito e Legislação Ambiental 72h",
-        "Direitos Humanos, Diversidade e Políticas Públicas 72h",
-        "Economia Rural e Cooperativismo 90h",
-        "Educação Ambiental 72h",
-        "Educação das Relações Étnico-Raciais e para o Ensino De História e Cultura Afro-Brasileira, Africana e Indígena 72h",
-        "Educação, Diversidade e Inclusão 72h",
-        "Energias Alternativas 72h",
-        "Entomologia Agrícola 72h",
-        "Extensão Rural e Gestão da Agricultura Familiar 90h",
-        "Fundamentos da Agroecologia 90h",
-        "Gênese, Classificação, Nutrição e Fertilidade de Solos 108h",
-        "Genética E Melhoramento de Plantas 90h",
-        "Geologia Geral 72h",
-        "Hidrologia 72h",
-        "Horticultura de Base Agroecológica 90h",
-        "Libras 72h",
-        "Língua Portuguesa Aplicada 72h",
-        "Manejo Agroecológico de Culturas Anuais e Perenes 108h",
-        "Manejo Agroecológico de Doenças, Pragas e Plantas Espontâneas 108h",
-        "Manejo Agroecológico de Solos e Recuperação de Áreas Degradadas 72h",
-        "Manejo da Irrigação 72h",
-        "Manejo de Criação Animal Agroecológica 90h",
-        "Metodologia Científica 72h",
-        "Microbiologia 72h",
-        "Morfologia Vegetal 72h",
-        "Planejamento e Gestão Ambiental Rural 72h",
-        "Probabilidade e Estatística 90h",
-        "Química Geral e Orgânica 72h",
-        "Sistemas Agroflorestais 72h",
-        "Sociologia 72h",
-        "Tecnologia de Produtos Agropecuários 72h"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Avaliação e Perícia Ambiental",
+              "carga": "72h"
+            },
+            {
+              "nome": "Biofísica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Biogeografia",
+              "carga": "108h"
+            },
+            {
+              "nome": "Biologia Celular",
+              "carga": "72h"
+            },
+            {
+              "nome": "Bioquímica",
+              "carga": "90h"
+            },
+            {
+              "nome": "Direito e Legislação Ambiental",
+              "carga": "72h"
+            },
+            {
+              "nome": "Direitos Humanos, Diversidade e Políticas Públicas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Economia Rural e Cooperativismo",
+              "carga": "90h"
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": "72h"
+            },
+            {
+              "nome": "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira, Africana e Indígena",
+              "carga": "72h"
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": "72h"
+            },
+            {
+              "nome": "Energias Alternativas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Entomologia Agrícola",
+              "carga": "72h"
+            },
+            {
+              "nome": "Extensão Rural e Gestão da Agricultura Familiar",
+              "carga": "90h"
+            },
+            {
+              "nome": "Fundamentos da Agroecologia",
+              "carga": "90h"
+            },
+            {
+              "nome": "Gênese, Classificação, Nutrição e Fertilidade de Solos",
+              "carga": "108h"
+            },
+            {
+              "nome": "Genética e Melhoramento de Plantas",
+              "carga": "90h"
+            },
+            {
+              "nome": "Geologia Geral",
+              "carga": "72h"
+            },
+            {
+              "nome": "Hidrologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Horticultura de Base Agroecológica",
+              "carga": "90h"
+            },
+            {
+              "nome": "Libras",
+              "carga": "72h"
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Manejo Agroecológico de Culturas Anuais e Perenes",
+              "carga": "108h"
+            },
+            {
+              "nome": "Manejo Agroecológico de Doenças, Pragas e Plantas Espontâneas",
+              "carga": "108h"
+            },
+            {
+              "nome": "Manejo Agroecológico de Solos e Recuperação de Áreas Degradadas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Manejo da Irrigação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Manejo de Criação Animal Agroecológica",
+              "carga": "90h"
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Microbiologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Morfologia Vegetal",
+              "carga": "72h"
+            },
+            {
+              "nome": "Planejamento e Gestão Ambiental Rural",
+              "carga": "72h"
+            },
+            {
+              "nome": "Probabilidade e Estatística",
+              "carga": "90h"
+            },
+            {
+              "nome": "Química Geral e Orgânica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Sistemas Agroflorestais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Sociologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Tecnologia de Produtos Agropecuários",
+              "carga": "72h"
+            }
+          ]
+        }
       ]
     },
     {

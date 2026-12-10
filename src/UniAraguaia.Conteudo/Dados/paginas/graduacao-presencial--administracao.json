@@ -65,67 +65,212 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "ADMINISTRAÇÃO DE PRODUÇÃO / (72H)",
-        "ADMINISTRAÇÃO DE PRODUÇÃO / (36H)",
-        "ADMINISTRAÇÃO DE RECURSOS HUMANOS / (72H)",
-        "ADMINISTRAÇÃO DE RECURSOS HUMANOS / (72H)",
-        "ADMINISTRAÇÃO DE RECURSOS MATERIAIS E LOGÍSTICA / (72H)",
-        "ADMINISTRAÇÃO DE SISTEMAS DE INFORMAÇÕES / EaD (36H)",
-        "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA / (72H)",
-        "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA / (72H)",
-        "ADMINISTRAÇÃO MERCADOLÓGICA I (72H)",
-        "ADMINISTRAÇÃO MERCADOLÓGICA II / EaD (72H)",
-        "COMÉRCIO EXTERIOR E OPERAÇÕES ADUANEIRAS / (36H)",
-        "COMPORTAMENTO DO CONSUMIDOR / (36H)",
-        "CONSULTORIA EMPRESARIAL / EaD (36H)",
-        "CONTABILIDADE E ANÁLISE DE CUSTOS / EaD (36H)",
-        "CONTABILIDADE GERAL / (72H)",
-        "CONTABILIDADE GERAL / (72H)",
-        "CONTROLADORIA / (72H)",
-        "DIREITO EMPRESARIAL / EaD (72H)",
-        "DIREITO TRABALHISTA E PREVIDENCIÁRIO / EaD (72H)",
-        "EMPREENDEDORISMO / (72H)",
-        "ESTÁGIO SUPERVISIONADO / (36H)",
-        "ESTÁGIO SUPERVISIONADO / (36H)",
-        "ESTATÍSTICA APLICADA / (72H)",
-        "ÉTICA GERAL E PROFISSIONAL / EaD (36H)",
-        "GESTÃO AMBIENTAL / (36H)",
-        "GESTÃO DA QUALIDADE E PRODUTIVIDADE / (72H)",
-        "INSTITUIÇÕES DE DIREITO / EaD (72H)"
-      ]
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "INTRODUÇÃO A ECONOMIA / EaD (72H)",
-        "JOGOS EMPRESARIAIS / (36H)",
-        "LÍNGUA PORTUGUESA APLICADA / EaD (72H)",
-        "MACROECONOMIA / EaD (36H)",
-        "MATEMÁTICA FINANCEIRA / (72H)",
-        "METODOLOGIA CIENTÍFICA / EaD (36H)",
-        "MÉTODOS QUANTITATIVOS / (72H)",
-        "OPTATIVA I - EaD36",
-        "OPTATIVA II – EaD36",
-        "OPTATIVA III - EaD36",
-        "ORÇAMENTO EMPRESARIAL / (36H)",
-        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS / (72H)",
-        "ORGANIZAÇÃO, SISTEMAS E MÉTODOS / (72H)",
-        "PESQUISA OPERACIONAL / EaD (72H)",
-        "PLANEJAMENTO ESTRATÉGICO / EaD (72H)",
-        "PSICOLOGIA DAS ORGANIZAÇÕES / EaD (36H)",
-        "SOCIOLOGIA / EaD (36H)",
-        "TÉCNICAS DE NEGOCIAÇÃO E DECISÃO / (36H)",
-        "TEORIA DA ADMINISTRAÇÃO / (72H)",
-        "TEORIA DA ADMINISTRAÇÃO / (72H)",
-        "TÓPICOS AVANÇADOS EM ADMINISTRAÇÃO / (36H)",
-        "TRABALHO DE CONCLUSÃO DO CURSO / (36H)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração de Produção",
+              "carga": "72h"
+            },
+            {
+              "nome": "Administração de Produção",
+              "carga": "36h"
+            },
+            {
+              "nome": "Administração de Recursos Humanos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Administração de Recursos Humanos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Administração de Recursos Materiais e Logística",
+              "carga": "72h"
+            },
+            {
+              "nome": "Administração de Sistemas de Informações",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Administração Financeira e Orçamentária",
+              "carga": "72h"
+            },
+            {
+              "nome": "Administração Financeira e Orçamentária",
+              "carga": "72h"
+            },
+            {
+              "nome": "Administração Mercadológica I",
+              "carga": "72h"
+            },
+            {
+              "nome": "Administração Mercadológica II",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Comércio Exterior e Operações Aduaneiras",
+              "carga": "36h"
+            },
+            {
+              "nome": "Comportamento do Consumidor",
+              "carga": "36h"
+            },
+            {
+              "nome": "Consultoria Empresarial",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Contabilidade e Análise de Custos",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Contabilidade Geral",
+              "carga": "72h"
+            },
+            {
+              "nome": "Contabilidade Geral",
+              "carga": "72h"
+            },
+            {
+              "nome": "Controladoria",
+              "carga": "72h"
+            },
+            {
+              "nome": "Direito Empresarial",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Direito Trabalhista e Previdenciário",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Empreendedorismo",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio Supervisionado",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio Supervisionado",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estatística Aplicada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Ética Geral e Profissional",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Gestão Ambiental",
+              "carga": "36h"
+            },
+            {
+              "nome": "Gestão da Qualidade e Produtividade",
+              "carga": "72h"
+            },
+            {
+              "nome": "Instituições de Direito",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Introdução a Economia",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Jogos Empresariais",
+              "carga": "36h"
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Macroeconomia",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Matemática Financeira",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Métodos Quantitativos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Optativa I",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Optativa II",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Optativa III",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Orçamento Empresarial",
+              "carga": "36h"
+            },
+            {
+              "nome": "Organização, Sistemas e Métodos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Organização, Sistemas e Métodos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Pesquisa Operacional",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Planejamento Estratégico",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Psicologia das Organizações",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Sociologia",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Técnicas de Negociação e Decisão",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teoria da Administração",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria da Administração",
+              "carga": "72h"
+            },
+            {
+              "nome": "Tópicos Avançados em Administração",
+              "carga": "36h"
+            },
+            {
+              "nome": "Trabalho de Conclusão do Curso",
+              "carga": "36h"
+            }
+          ]
+        }
       ]
     },
     {

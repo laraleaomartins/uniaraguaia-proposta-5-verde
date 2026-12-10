@@ -57,79 +57,89 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• ANÁLISE DAS DEMONSTRAÇÕES CONTÁBEIS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• AUDITORIA E PERÍCIA FINANCEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CONTABILIDADE GERAL I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CONTABILIDADE GERAL II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CONTABILIDADE E PLANEJAMENTO TRIBUTÁRIO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CONTROLADORIA E ACCOUNTABILITY"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GERENCIAMENTO DE RISCO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GESTÃO DE CUSTOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INSTITUIÇOES DE DIREITO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• INTRODUÇÃO A ECONOMIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA PORTUGUESA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• MATEMÁTICA FINANCEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• OPTATIVA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ORÇAMENTO EMPRESARIAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ORGANIZAÇÃO SISTEMAS E MÉTODOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PLANEJAMENTO E GESTÃO FINANCEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TEORIA DA ADMINISTRAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Análise das Demonstrações Contábeis",
+              "carga": ""
+            },
+            {
+              "nome": "Auditoria e Perícia Financeira",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade Geral I",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade Geral II",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade e Planejamento Tributário",
+              "carga": ""
+            },
+            {
+              "nome": "Controladoria e Accountability",
+              "carga": ""
+            },
+            {
+              "nome": "Gerenciamento de Risco",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Custos",
+              "carga": ""
+            },
+            {
+              "nome": "Instituiçoes de Direito",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução a Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Matemática Financeira",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa",
+              "carga": ""
+            },
+            {
+              "nome": "Orçamento Empresarial",
+              "carga": ""
+            },
+            {
+              "nome": "Organização Sistemas e Métodos",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Gestão Financeira",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Administração",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

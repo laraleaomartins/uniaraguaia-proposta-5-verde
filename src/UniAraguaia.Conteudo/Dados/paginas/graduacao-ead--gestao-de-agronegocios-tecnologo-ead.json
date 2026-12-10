@@ -53,155 +53,165 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• Administração da Produção"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Administração Mercadológica"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Agricultura Familiar"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Antropologia e Cultura"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Cadeias Produtivas I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Cadeias Produtivas II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Comercialização Agrícola"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Contabilidade de Custos"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Cooperativismo"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Desenvolvimento Sustentável e Agronegócio"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Economia"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Empreendedorismo"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Estatística"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gerenciamento de Tisco"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão Aplicada ao Agronegócio"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão da Qualidade e Produtividade"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão de Arranjos Produtivos"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão de Recursos Humanos"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão de Recursos Naturais e Agroecologia"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão e Elaboração de Projetos"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão Financeira"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Inglês Instrumental"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Introdução ao Agronegócio"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Legislação Aplicada ao Agronegócio"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Libras"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Língua Portuguesa"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Logística e Administração de Materiais"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Matemática Financeira"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Mercado Internacional"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Optativa I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Optativa II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Optativa III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Planejamento Estratégico"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Política Agrícola"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Produção de Commodities"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Turismo Rural"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração da Produção",
+              "carga": ""
+            },
+            {
+              "nome": "Administração Mercadológica",
+              "carga": ""
+            },
+            {
+              "nome": "Agricultura Familiar",
+              "carga": ""
+            },
+            {
+              "nome": "Antropologia e Cultura",
+              "carga": ""
+            },
+            {
+              "nome": "Cadeias Produtivas I",
+              "carga": ""
+            },
+            {
+              "nome": "Cadeias Produtivas II",
+              "carga": ""
+            },
+            {
+              "nome": "Comercialização Agrícola",
+              "carga": ""
+            },
+            {
+              "nome": "Contabilidade de Custos",
+              "carga": ""
+            },
+            {
+              "nome": "Cooperativismo",
+              "carga": ""
+            },
+            {
+              "nome": "Desenvolvimento Sustentável e Agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana",
+              "carga": ""
+            },
+            {
+              "nome": "Empreendedorismo",
+              "carga": ""
+            },
+            {
+              "nome": "Estatística",
+              "carga": ""
+            },
+            {
+              "nome": "Gerenciamento de Tisco",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão Aplicada ao Agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão da Qualidade e Produtividade",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Arranjos Produtivos",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Recursos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Recursos Naturais e Agroecologia",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão e Elaboração de Projetos",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão Financeira",
+              "carga": ""
+            },
+            {
+              "nome": "Inglês Instrumental",
+              "carga": ""
+            },
+            {
+              "nome": "Introdução ao Agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Legislação Aplicada ao Agronegócio",
+              "carga": ""
+            },
+            {
+              "nome": "Libras",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": ""
+            },
+            {
+              "nome": "Logística e Administração de Materiais",
+              "carga": ""
+            },
+            {
+              "nome": "Matemática Financeira",
+              "carga": ""
+            },
+            {
+              "nome": "Mercado Internacional",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa II",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa III",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento Estratégico",
+              "carga": ""
+            },
+            {
+              "nome": "Política Agrícola",
+              "carga": ""
+            },
+            {
+              "nome": "Produção de Commodities",
+              "carga": ""
+            },
+            {
+              "nome": "Turismo Rural",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

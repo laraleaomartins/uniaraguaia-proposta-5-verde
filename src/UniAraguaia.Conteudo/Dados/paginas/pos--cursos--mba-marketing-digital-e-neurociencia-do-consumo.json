@@ -50,40 +50,50 @@
       "texto": "O que você vai aprender?"
     },
     {
-      "tipo": "texto",
-      "html": "1. Fundamentos de Marketing e o Contexto Digital"
-    },
-    {
-      "tipo": "texto",
-      "html": "2. Neurociência e Tomada de Decisão do Consumidor"
-    },
-    {
-      "tipo": "texto",
-      "html": "3. Design Thinking, Branding e Consciência do Consumidor"
-    },
-    {
-      "tipo": "texto",
-      "html": "4. Neuromarketing e Criatividade: Storytelling e Gamificação"
-    },
-    {
-      "tipo": "texto",
-      "html": "5. UX Writing"
-    },
-    {
-      "tipo": "texto",
-      "html": "6. UX Design"
-    },
-    {
-      "tipo": "texto",
-      "html": "7. Mídia, Mensagens e Percepção dos Consumidores"
-    },
-    {
-      "tipo": "texto",
-      "html": "8. Tendências para o Marketing e o Comportamento dos Consumidores"
-    },
-    {
-      "tipo": "texto",
-      "html": "9. Metodologia do Ensino Superior (EaD)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Fundamentos de Marketing e o Contexto Digital",
+              "carga": ""
+            },
+            {
+              "nome": "Neurociência e Tomada de Decisão do Consumidor",
+              "carga": ""
+            },
+            {
+              "nome": "Design Thinking, Branding e Consciência do Consumidor",
+              "carga": ""
+            },
+            {
+              "nome": "Neuromarketing e Criatividade: Storytelling e Gamificação",
+              "carga": ""
+            },
+            {
+              "nome": "UX Writing",
+              "carga": ""
+            },
+            {
+              "nome": "UX Design",
+              "carga": ""
+            },
+            {
+              "nome": "Mídia, Mensagens e Percepção dos Consumidores",
+              "carga": ""
+            },
+            {
+              "nome": "Tendências para o Marketing e o Comportamento dos Consumidores",
+              "carga": ""
+            },
+            {
+              "nome": "Metodologia do Ensino Superior",
+              "carga": "EaD"
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "titulo",

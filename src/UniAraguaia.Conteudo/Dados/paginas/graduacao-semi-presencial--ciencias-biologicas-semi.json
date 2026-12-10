@@ -49,211 +49,221 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "texto",
-      "html": "• ANATOMIA HUMANA E COMPARADA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ATIVIDADES COMPLEMENTARES V"
-    },
-    {
-      "tipo": "texto",
-      "html": "• BIOESTATÍSTICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• BIOFÍSICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• BIOGEOGRAFIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• BIOLOGIA CELULAR"
-    },
-    {
-      "tipo": "texto",
-      "html": "• BIOLOGIA MOLECULAR"
-    },
-    {
-      "tipo": "texto",
-      "html": "• BIOQUÍMICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• CURRÍCULO E CULTURAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• DIDÁTICA FUNDAMENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ECOLOGIA GERAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO AMBIENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO EM DIREITOS HUMANOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO III"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ESTÁGIO SUPERVISIONADO IV"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ÉTICA NA PRÁTICA PROFISSIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• EVOLUÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FILOSOFIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FISIOLOGIA HUMANA E COMPARADA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FISIOLOGIA VEGETAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• FUNDAMENTOS DA LÍNGUA BRASILEIRA DE SINAIS - LIBRAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GENÉTICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• GEOLOGIA GERAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTOLOGIA E EMBRIOLOGIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• LÍNGUA PORTUGUESA APLICADA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• MICROBIOLOGIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• MORFOLOGIA VEGETAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PALEONTOLOGIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PESQUISA E PRÁTICA DE ENSINO DE CIÊNCIAS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PESQUISA E PRÁTICA PARA O ENSINO DE BIOLOGIA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PESQUISA EDUCACIONAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• PSICOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• QUÍMICA GERAL E ORGÂNICA"
-    },
-    {
-      "tipo": "texto",
-      "html": "• SISTEMÁTICA VEGETAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "• SOCIOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TECNOLOGIAS DA EDUCAÇÃO E DA COMUNICAÇÃO"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TRABALHO DE CONCLUSÃO DE CURSO I"
-    },
-    {
-      "tipo": "texto",
-      "html": "• TRABALHO DE CONCLUSÃO DE CURSO II"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ZOOLOGIA DE INVERTEBRADOS"
-    },
-    {
-      "tipo": "texto",
-      "html": "• ZOOLOGIA DE VERTEBRADOS"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Anatomia Humana e Comparada",
+              "carga": ""
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares I",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares II",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares III",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares IV",
+              "carga": ""
+            },
+            {
+              "nome": "Atividades Complementares V",
+              "carga": ""
+            },
+            {
+              "nome": "Bioestatística",
+              "carga": ""
+            },
+            {
+              "nome": "Biofísica",
+              "carga": ""
+            },
+            {
+              "nome": "Biogeografia",
+              "carga": ""
+            },
+            {
+              "nome": "Biologia Celular",
+              "carga": ""
+            },
+            {
+              "nome": "Biologia Molecular",
+              "carga": ""
+            },
+            {
+              "nome": "Bioquímica",
+              "carga": ""
+            },
+            {
+              "nome": "Currículo e Culturas",
+              "carga": ""
+            },
+            {
+              "nome": "Didática Fundamental",
+              "carga": ""
+            },
+            {
+              "nome": "Ecologia Geral",
+              "carga": ""
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação em Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado III",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado IV",
+              "carga": ""
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Evolução",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Fisiologia Humana e Comparada",
+              "carga": ""
+            },
+            {
+              "nome": "Fisiologia Vegetal",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Língua Brasileira de Sinais - LIBRAS",
+              "carga": ""
+            },
+            {
+              "nome": "Genética",
+              "carga": ""
+            },
+            {
+              "nome": "Geologia Geral",
+              "carga": ""
+            },
+            {
+              "nome": "Histologia e Embriologia",
+              "carga": ""
+            },
+            {
+              "nome": "História da Educação Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Microbiologia",
+              "carga": ""
+            },
+            {
+              "nome": "Morfologia Vegetal",
+              "carga": ""
+            },
+            {
+              "nome": "Paleontologia",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa e Prática de Ensino de Ciências",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa e Prática para o Ensino de Biologia",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa Educacional",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Organização do Trabalho Pedagógico",
+              "carga": ""
+            },
+            {
+              "nome": "Políticas e Legislação da Educação Básica",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Química Geral e Orgânica",
+              "carga": ""
+            },
+            {
+              "nome": "Sistemática Vegetal",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias da Educação e da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso II",
+              "carga": ""
+            },
+            {
+              "nome": "Zoologia de Invertebrados",
+              "carga": ""
+            },
+            {
+              "nome": "Zoologia de Vertebrados",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

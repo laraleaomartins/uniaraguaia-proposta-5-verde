@@ -130,88 +130,96 @@
       "texto": "Módulos e disciplinas"
     },
     {
-      "tipo": "texto",
-      "html": "Módulo I: Fundamentos do Design (320h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• História do Design e Fundamentos Estéticos (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Teoria da Cor e Percepção Visual (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Desenho Artístico e Ilustração (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tipografia e Caligrafia (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Ética, Sustentabilidade e Cidadania no Design (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Projeto Integrador I (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo II: Ferramentas e Produção Gráfica (340h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fotografia, Composição e Tratamento de Imagens (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Computação Gráfica e Ferramentas Digitais I (Photoshop, Illustrator, CorelDRAW, GIMP e outros) (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Computação Gráfica II (InDesign e softwares de editoração e diagramação) (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Design Editorial e Diagramação (livros, revistas e mídias digitais) (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Produção Gráfica, Pré-impressão e Processos de Impressão (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Projeto Integrador II (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo III: Aplicações Profissionais em Design (340h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Identidade Visual, Branding e Design de Embalagens (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Animação Digital, Motion Graphics e Multimídia (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Design para Web, UX/UI e Mídias Sociais (50h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Inteligência Artificial Aplicada ao Design (30h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Empreendedorismo e Inovação no Design (40h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Projeto Integrador III (Portfólio Profissional e Projeto Final) (80h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: Fundamentos do Design (320h)",
+          "disciplinas": [
+            {
+              "nome": "História do Design e Fundamentos Estéticos",
+              "carga": "40h"
+            },
+            {
+              "nome": "Teoria da Cor e Percepção Visual",
+              "carga": "40h"
+            },
+            {
+              "nome": "Desenho Artístico e Ilustração",
+              "carga": "80h"
+            },
+            {
+              "nome": "Tipografia e Caligrafia",
+              "carga": "60h"
+            },
+            {
+              "nome": "Ética, Sustentabilidade e Cidadania no Design",
+              "carga": "40h"
+            },
+            {
+              "nome": "Projeto Integrador I",
+              "carga": "60h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II: Ferramentas e Produção Gráfica (340h)",
+          "disciplinas": [
+            {
+              "nome": "Fotografia, Composição e Tratamento de Imagens",
+              "carga": "60h"
+            },
+            {
+              "nome": "Computação Gráfica e Ferramentas Digitais I (Photoshop, Illustrator, CorelDRAW, GIMP e outros)",
+              "carga": "80h"
+            },
+            {
+              "nome": "Computação Gráfica II (InDesign e softwares de editoração e diagramação)",
+              "carga": "60h"
+            },
+            {
+              "nome": "Design Editorial e Diagramação (livros, revistas e mídias digitais)",
+              "carga": "60h"
+            },
+            {
+              "nome": "Produção Gráfica, Pré-impressão e Processos de Impressão",
+              "carga": "40h"
+            },
+            {
+              "nome": "Projeto Integrador II",
+              "carga": "40h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III: Aplicações Profissionais em Design (340h)",
+          "disciplinas": [
+            {
+              "nome": "Identidade Visual, Branding e Design de Embalagens",
+              "carga": "80h"
+            },
+            {
+              "nome": "Animação Digital, Motion Graphics e Multimídia",
+              "carga": "60h"
+            },
+            {
+              "nome": "Design para Web, UX/UI e Mídias Sociais",
+              "carga": "50h"
+            },
+            {
+              "nome": "Inteligência Artificial Aplicada ao Design",
+              "carga": "30h"
+            },
+            {
+              "nome": "Empreendedorismo e Inovação no Design",
+              "carga": "40h"
+            },
+            {
+              "nome": "Projeto Integrador III (Portfólio Profissional e Projeto Final)",
+              "carga": "80h"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

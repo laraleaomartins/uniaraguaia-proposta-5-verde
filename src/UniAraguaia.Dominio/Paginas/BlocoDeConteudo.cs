@@ -15,4 +15,5 @@ namespace UniAraguaia.Dominio.Paginas;
 [JsonDerivedType(typeof(BlocoDeLink), "link")]
 [JsonDerivedType(typeof(BlocoDeTabela), "tabela")]
 [JsonDerivedType(typeof(BlocoDeFormulario), "formulario")]
+[JsonDerivedType(typeof(BlocoDeMatriz), "matriz")]
 public abstract record BlocoDeConteudo;

@@ -171,61 +171,75 @@
       "html": "Conheça a estrutura curricular do curso."
     },
     {
-      "tipo": "titulo",
-      "nivel": 4,
-      "texto": "Módulo I: Fundamentos do Desenvolvimento e da Educação"
-    },
-    {
-      "tipo": "texto",
-      "html": "240 horas"
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Gestão Educacional (75h)",
-        "Tecnologia da Informação e Comunicação na Educação (45h)",
-        "Fundamentos da Educação Especial (60h)",
-        "Língua Brasileira de Sinais (Libras) (60h)"
-      ]
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 4,
-      "texto": "Módulo II: Gestão e Criação Lúdica"
-    },
-    {
-      "tipo": "texto",
-      "html": "280 horas"
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Ética e Relações Humanas (45h)",
-        "Psicologia do Desenvolvimento e da Aprendizagem (60h)",
-        "Gestão de Brinquedotecas e Ludotecas (40h)",
-        "Oficina de Brinquedos (60h)",
-        "Jogos e Recreações (75h)"
-      ]
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 4,
-      "texto": "Módulo III: Expressão e Sustentabilidade no Brincar"
-    },
-    {
-      "tipo": "texto",
-      "html": "280 horas"
-    },
-    {
-      "tipo": "lista",
-      "ordenada": false,
-      "itens": [
-        "Literatura Infantil (60h)",
-        "Educação para Sustentabilidade (60h)",
-        "Teatro, Música e Dança (80h)",
-        "Oficina de Atividades Lúdicas (80h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: Fundamentos do Desenvolvimento e da Educação (240h)",
+          "disciplinas": [
+            {
+              "nome": "Gestão Educacional",
+              "carga": "75h"
+            },
+            {
+              "nome": "Tecnologia da Informação e Comunicação na Educação",
+              "carga": "45h"
+            },
+            {
+              "nome": "Fundamentos da Educação Especial",
+              "carga": "60h"
+            },
+            {
+              "nome": "Língua Brasileira de Sinais (Libras)",
+              "carga": "60h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II: Gestão e Criação Lúdica (280h)",
+          "disciplinas": [
+            {
+              "nome": "Ética e Relações Humanas",
+              "carga": "45h"
+            },
+            {
+              "nome": "Psicologia do Desenvolvimento e da Aprendizagem",
+              "carga": "60h"
+            },
+            {
+              "nome": "Gestão de Brinquedotecas e Ludotecas",
+              "carga": "40h"
+            },
+            {
+              "nome": "Oficina de Brinquedos",
+              "carga": "60h"
+            },
+            {
+              "nome": "Jogos e Recreações",
+              "carga": "75h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III: Expressão e Sustentabilidade no Brincar (280h)",
+          "disciplinas": [
+            {
+              "nome": "Literatura Infantil",
+              "carga": "60h"
+            },
+            {
+              "nome": "Educação para Sustentabilidade",
+              "carga": "60h"
+            },
+            {
+              "nome": "Teatro, Música e Dança",
+              "carga": "80h"
+            },
+            {
+              "nome": "Oficina de Atividades Lúdicas",
+              "carga": "80h"
+            }
+          ]
+        }
       ]
     },
     {

@@ -45,241 +45,205 @@
     {
       "tipo": "titulo",
       "nivel": 3,
-      "texto": "MATRIZ CURRICULAR"
+      "texto": "Matriz curricular"
     },
     {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• ANTROPOLOGIA E CULTURA BRASILEIRA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• BIOGEOGRAFIA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• CARTOGRAFIA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• CLIMATOLOGIA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• COMUNICAÇÃO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• CURRÍCULO E CULTURAS"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• DIDÁTICA FUNDAMENTAL"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• EDUCAÇÃO AMBIENTAL"
-    },
-    {
-      "tipo": "texto",
-      "html": "<strong>• EDUCAÇÃO DAS RELAÇÕES ÉTNICO- RACIAIS E O ENSINO DE HISTÓRIA E CULTURA AFRO-BRASILEIRA E AFRICANA</strong>"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• EDUCAÇÃO EM DIREITOS HUMANOS"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• EDUCAÇÃO, DIVERSIDADE E INCLUSÃO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• ESTÁGIO SUPERVISIONADO I"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• ESTÁGIO SUPERVISIONADO II"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• ESTÁGIO SUPERVISIONADO III"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• ESTÁGIO SUPERVISIONADO IV"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• ÉTICA NA PRÁTICA PROFISSIONAL"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• FILOSOFIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• FUNDAMENTOS DA LÍNGUA BRASILEIRA DE SINAIS - LIBRAS"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• FUNDAMENTOS DO GEOPROCESSAMENTO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOESTATÍSTICA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA CULTURAL"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA DA INDÚSTRIA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA DA POPULAÇÃO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA DOS TRANSPORTES"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA ECONÔMICA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA POLÍTICA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA REGIONAL DO BRASIL"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA RURAL"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOGRAFIA URBANA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOLOGIA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• GEOMORFOLOGIA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• HIDROGRAFIA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• HISTÓRIA DA EDUCAÇÃO BRASILEIRA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• HISTÓRIA DO PENSAMENTO GEOGRÁFICO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• LÍNGUA PORTUGUESA APLICADA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• MUDANÇAS AMBIENTAIS, NATURAIS E ANTRÓPICAS"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• OPTATIVA I"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• OPTATIVA II"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• PESQUISA EDUCACIONAL"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• PLANEJAMENTO E ORGANIZAÇÃO DO TRABALHO PEDAGÓGICO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• POLÍTICAS E LEGISLAÇÃO DA EDUCAÇÃO BÁSICA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• PSICOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• REGIÃO E REGIONALIZAÇÃO DO ESPAÇO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• REGIONALIZAÇÃO DO ESPAÇO MUNDIAL"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• SOCIOLOGIA DA EDUCAÇÃO"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• TECNOLOGIAS DA EDUCAÇÃO E DA"
-    },
-    {
-      "tipo": "titulo",
-      "nivel": 3,
-      "texto": "• TRABALHO DE CONCLUSÃO DE CURSO"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Biogeografia",
+              "carga": ""
+            },
+            {
+              "nome": "Cartografia",
+              "carga": ""
+            },
+            {
+              "nome": "Climatologia",
+              "carga": ""
+            },
+            {
+              "nome": "Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Currículo e Culturas",
+              "carga": ""
+            },
+            {
+              "nome": "Didática Fundamental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": ""
+            },
+            {
+              "nome": "Educação das Relações Étnico-Raciais e o Ensino de História e Cultura Afro-Brasileira e Africana",
+              "carga": ""
+            },
+            {
+              "nome": "Educação em Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado I",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado II",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado III",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado IV",
+              "carga": ""
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos da Língua Brasileira de Sinais - LIBRAS",
+              "carga": ""
+            },
+            {
+              "nome": "Fundamentos do Geoprocessamento",
+              "carga": ""
+            },
+            {
+              "nome": "Geoestatística",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia Cultural",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia da Indústria",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia da População",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia dos Transportes",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia Econômica",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia Política",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia Regional do Brasil",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia Rural",
+              "carga": ""
+            },
+            {
+              "nome": "Geografia Urbana",
+              "carga": ""
+            },
+            {
+              "nome": "Geologia",
+              "carga": ""
+            },
+            {
+              "nome": "Geomorfologia",
+              "carga": ""
+            },
+            {
+              "nome": "Hidrografia",
+              "carga": ""
+            },
+            {
+              "nome": "História da Educação Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "História do Pensamento Geográfico",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa Aplicada",
+              "carga": ""
+            },
+            {
+              "nome": "Mudanças Ambientais, Naturais e Antrópicas",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa I",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa II",
+              "carga": ""
+            },
+            {
+              "nome": "Pesquisa Educacional",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Organização do Trabalho Pedagógico",
+              "carga": ""
+            },
+            {
+              "nome": "Políticas e Legislação da Educação Básica",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Região e Regionalização do Espaço",
+              "carga": ""
+            },
+            {
+              "nome": "Regionalização do Espaço Mundial",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia da Educação",
+              "carga": ""
+            },
+            {
+              "nome": "Tecnologias da Educação e da",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso",
+              "carga": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "tipo": "texto",

@@ -138,80 +138,88 @@
       "texto": "Módulos e disciplinas"
     },
     {
-      "tipo": "texto",
-      "html": "Módulo I (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Ética, Cidadania e Responsabilidade Social (40h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fundamentos de Anatomia e Fisiologia (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Nutrição nos Ciclos de Vida (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fundamentos da Nutrição Humana (60h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Avaliação Nutricional de Indivíduos e Coletividades (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Fundamentos de Técnica e Dietética (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo II (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Controle de Qualidade e Legislação de Alimentos (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Tecnologia de Alimentos e Rotulagem (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão de Unidades de Alimentação e Nutrição (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Educação Alimentar e Promoção da Saúde (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Nutrição e Saúde Coletiva (80h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "Módulo III (400h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Organização e Planejamento Físico em Unidades de Alimentação e Nutrição (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Bases da Dietoterapia (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Elaboração e Execução de Cardápios (80h)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Gestão e Empreendedorismo Aplicados à Nutrição e Dietética (80h, a distância)"
-    },
-    {
-      "tipo": "texto",
-      "html": "• Projeto Integrador (80h)"
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I (400h)",
+          "disciplinas": [
+            {
+              "nome": "Ética, Cidadania e Responsabilidade Social",
+              "carga": "40h, EaD"
+            },
+            {
+              "nome": "Fundamentos de Anatomia e Fisiologia",
+              "carga": "80h"
+            },
+            {
+              "nome": "Nutrição nos Ciclos de Vida",
+              "carga": "60h"
+            },
+            {
+              "nome": "Fundamentos da Nutrição Humana",
+              "carga": "60h"
+            },
+            {
+              "nome": "Avaliação Nutricional de Indivíduos e Coletividades",
+              "carga": "80h"
+            },
+            {
+              "nome": "Fundamentos de Técnica e Dietética",
+              "carga": "80h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II (400h)",
+          "disciplinas": [
+            {
+              "nome": "Controle de Qualidade e Legislação de Alimentos",
+              "carga": "80h"
+            },
+            {
+              "nome": "Tecnologia de Alimentos e Rotulagem",
+              "carga": "80h"
+            },
+            {
+              "nome": "Gestão de Unidades de Alimentação e Nutrição",
+              "carga": "80h"
+            },
+            {
+              "nome": "Educação Alimentar e Promoção da Saúde",
+              "carga": "80h"
+            },
+            {
+              "nome": "Nutrição e Saúde Coletiva",
+              "carga": "80h, EaD"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III (400h)",
+          "disciplinas": [
+            {
+              "nome": "Organização e Planejamento Físico em Unidades de Alimentação e Nutrição",
+              "carga": "80h"
+            },
+            {
+              "nome": "Bases da Dietoterapia",
+              "carga": "80h"
+            },
+            {
+              "nome": "Elaboração e Execução de Cardápios",
+              "carga": "80h"
+            },
+            {
+              "nome": "Gestão e Empreendedorismo Aplicados à Nutrição e Dietética",
+              "carga": "80h, EaD"
+            },
+            {
+              "nome": "Projeto Integrador",
+              "carga": "80h"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
