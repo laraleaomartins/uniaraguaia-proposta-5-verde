@@ -7,7 +7,7 @@
             <li style="--k:@posicao"><b>@marco.Marca</b><strong>@marco.Titulo</strong><span>@marco.Texto</span></li>
         }
     </ol>
-    <p class="hist-mais"><LinkDoSite Link="QuemSomos">@QuemSomos.Texto <Icone Nome="seta" /></LinkDoSite></p>
+    <p class="hist-mais"><LinkDoSite Link="QuemSomos" Classe="bt bt-v">@QuemSomos.Texto <Icone Nome="seta" /></LinkDoSite></p>
     <div class="hist-fotos" tabindex="0" aria-label="@Textos.HistoriaFotosRotulo">
         @foreach (var (foto, posicao) in Fotos.ComPosicao())
         {
