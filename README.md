@@ -320,6 +320,45 @@ Cada página tem:
 Para mudar o texto de uma página, abra o arquivo dela e mude o texto do bloco. Para criar uma página, copie uma parecida, troque o nome do arquivo e o `endereco`, e ponha um link para ela num menu ou numa lista.
 Os testes avisam se algum link apontar para uma página que não existe.
 
+### Título da aba e resumo no Google (automáticos)
+
+- **Título da aba:** é o `titulo` da página seguido da `area` (por exemplo, "Administração – Graduação EaD | UniAraguaia"). Quando o título e a área são iguais, aparece só um. Assim o curso presencial e o EaD não ficam com o mesmo título no Google.
+- **Resumo no Google:** é o começo do primeiro bloco `texto` da página que tenha pelo menos 60 letras, cortado em 155. Para mudar o resumo, mude o primeiro parágrafo da página. Página sem texto fica sem resumo, e o Google escolhe um trecho sozinho.
+
+### Links para outros sites (revistas, órgãos, currículos)
+
+- Use sempre o endereço com `https://` quando o site abrir assim. Os currículos Lattes, o FIES e o ProUni já estão com `https://`.
+- Endereços longos escritos por extenso quebram de linha sozinhos no celular. Não é preciso encurtar.
+- Revistas e sites de outras instituições mudam de endereço com o tempo. Uma vez por semestre, vale clicar nos links das páginas de periódicos. Se um não abrir, procure o nome da revista na internet e troque o `href` pelo endereço novo. Se a revista acabou, apague o trecho dela (do nome até o fim do link).
+
+**Revisão de 11/12/2026:**
+
+- 68 links ganharam endereço novo, conferido um a um.
+- Saíram 7 revistas que deixaram de existir, sem endereço novo: LEPESPE, Equilíbrio Corporal e Saúde (Uniban), Via Esporte & Tracks, Propaganda e Marketing (em Periódicos online, Bueno), Espaços da Escola (Unijuí, em Pedagogia) e Caderno de Letras (UFRJ, em Letras).
+- Na "Revista Floresta" (Periódicos de Engenharia Ambiental e Sanitária), o link levava para outra revista; agora leva para a Floresta.
+
+**Links que ficaram como estavam e precisam ser conferidos de novo.** O site não abriu, mas não há prova de que a revista acabou:
+
+| Revista ou site | Página | Endereço atual no site |
+|---|---|---|
+| Arquivos de Ciências da Saúde da UNIPAR | Periódicos de Fisioterapia | `https://ojs.revistasunipar.com.br/index.php/saude` |
+| Boletim GEPEM (UFRRJ) | Periódicos de Matemática | `http://www.ufrrj.br/SEER/index.php?journal=gepem&page=index` |
+| Equipe de Obra (PINI) | Periódicos online (Bueno) | `http://www.equipedeobra.com.br/` |
+| Harvard Business Review Brasil | Periódicos de Gestão Comercial | `http://www.br.org/magazine` |
+| Infraestrutura Urbana (PINI) | Periódicos online (Bueno) | `http://www.infraestruturaurbana.com.br/` |
+| Ingeniería Sanitaria y Ambiental (AIDIS) | Periódicos online (Bueno) | `http://www..aidis.org.br/html/esp/not_xxxiv_aidis.html` |
+| Jornal Internacional de Estudos em Educação Matemática (JIEEM) | Periódicos de Matemática | `http://pgsskroton.com.br/seer/index.php/jieem/index` |
+| Modelagem na Educação Matemática (FURB) | Periódicos de Matemática | `http://proxy.furb.br/ojs/index.php/modelagem/index` |
+| RCA - Revista de Controle e Administração (CGM-Rio) | Periódicos de Gestão Comercial | `http://www7.rio.rj.gov.br/cgm/comunicacao/publicacoes/` |
+| Revista Brasileira de Biomecânica | Periódicos online (Bueno) | `http://citrus.uspnet.usp.br/biomecan/ojs/index.php/rbb/login` |
+| Revista Ciência em Movimento (IPA Metodista) | Periódicos online (Bueno) | `https://www.metodista.br/revistas/revistas-ipa/index.php/EUM/login` |
+| Revista Propaganda (link da propmark) | Periódicos de Jornalismo | `http://propmark.com.br/revista-propaganda` |
+| Revista do CREA-GO | Periódicos online (Bueno) | `http://www.crea-go.org.br/site/destino.php?id_menu=54` |
+
+- **UniAraguaia USA** (menu e rodapé de todas as páginas, `https://www.uniaraguaiausa.com/`): o site não respondeu. Perguntar à faculdade se ele continua existindo.
+- **Boletim GEPEM:** a revista existe em `https://periodicos.ufrrj.br/index.php/gepem`, mas o certificado de segurança desse site estava vencido. Quando a universidade renovar, troque o link por esse endereço.
+- **Links da própria UniAraguaia que estão quebrados também no site oficial:** relatório da CPA de 2016, Política de Privacidade versão 1.0, "Sites importantes" da biblioteca e a revista REINPG no portal de periódicos. A correção depende da faculdade publicar esses arquivos.
+
 ## 12. Cores, fontes e ícones
 
 **Cores e medidas:** ficam no começo do `src/UniAraguaia.Publicacao/wwwroot/css/site.css`, no bloco `:root`. Cada cor tem um nome e é usada no site inteiro: mude num lugar e muda em tudo.
@@ -353,10 +392,11 @@ Se um teste falhar, o site **não** é publicado e o anterior continua no ar. Ve
 
 ## 14. Antes de virar o site oficial
 
-Duas coisas existem só porque este site ainda é uma proposta:
+Três coisas existem só porque este site ainda é uma proposta:
 
 1. **A faixa do topo** que avisa que é uma proposta: o texto é o `FaixaPrototipo` do `Textos.resx`, e a faixa é a linha `<div class="faixa" ...>` do `src/UniAraguaia.Componentes/EstruturaDoSite/MolduraDoSite.razor`. Apague essa linha.
 2. **O pedido aos buscadores para não indexar**: é a linha `<meta name="robots" content="noindex, nofollow">` do mesmo arquivo. Apague essa linha para o Google mostrar o site.
+3. **A descrição da página inicial no Google**: é o `PaginaDescricao` do `Textos.resx`, que hoje começa com "Protótipo do novo site…". Troque por uma frase sobre a UniAraguaia.
 
 ## 15. Como o código está dividido
 
