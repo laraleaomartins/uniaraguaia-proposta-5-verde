@@ -335,14 +335,13 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
 
 /* ===== carrosséis de imagem: cada slide é uma imagem pronta (como trocar e as medidas: README) =====
    proporção = largura/altura da imagem; a imagem encolhe inteira, sem cortar.
-   largura = o máximo que o carrossel de notícias ocupa em tela larga (com 16/9, 1280px dá 720px de altura).
-   reserva = espaço do topo da página + barra das setas; o carrossel encolhe para caber na tela sem rolar. */
-:root{--slide-noticias-proporcao:16/9;--slide-noticias-largura:1280px;--slide-noticias-reserva:180px;--slide-destaques-proporcao:16/9}
+   largura = o máximo que o carrossel de notícias ocupa em tela larga (com 16/9, 1280px dá 720px de altura). */
+:root{--slide-noticias-proporcao:16/9;--slide-noticias-largura:1280px;--slide-destaques-proporcao:16/9}
 .slide-link{display:block}
 /* ===== slider de notícias ===== */
 .nt{position:relative;margin:0;padding-bottom:52px;background:var(--noite)}
 .nt-h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.nt-trilho{display:flex;max-width:min(var(--slide-noticias-largura),calc((100svh - var(--slide-noticias-reserva)) * var(--slide-noticias-proporcao)));margin:0 auto;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;outline:none}
+.nt-trilho{display:flex;max-width:var(--slide-noticias-largura);margin:0 auto;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;outline:none}
 .nt-trilho::-webkit-scrollbar{display:none}
 .nt-s{flex:0 0 100%;scroll-snap-align:start}
 .nt-s img{display:block;width:100%;height:auto;aspect-ratio:var(--slide-noticias-proporcao);object-fit:contain}
