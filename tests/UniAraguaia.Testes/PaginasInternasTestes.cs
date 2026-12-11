@@ -2,7 +2,8 @@ using System.Text.RegularExpressions;
 using UniAraguaia.Conteudo;
 using UniAraguaia.Dominio.Paginas;
 using UniAraguaia.Publicacao;
-using UniAraguaia.Visao;
+using UniAraguaia.Visao.Itens;
+using UniAraguaia.Visao.ViewModels;
 
 namespace UniAraguaia.Testes;
 

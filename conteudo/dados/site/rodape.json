@@ -1,0 +1,86 @@
+[
+  {
+    "titulo": "Ingresso",
+    "links": [
+      {
+        "texto": "Vestibular",
+        "endereco": "portal-uniaraguaia/processo-seletivo/"
+      },
+      {
+        "texto": "ENEM",
+        "endereco": "portal-uniaraguaia/enem/"
+      },
+      {
+        "texto": "Portador de diploma",
+        "endereco": "portal-uniaraguaia/portador-de-diploma/"
+      },
+      {
+        "texto": "Transferência",
+        "endereco": "portal-uniaraguaia/transferencia/"
+      },
+      {
+        "texto": "Cursos técnicos",
+        "endereco": "cursostecnicos/cursos/"
+      },
+      {
+        "texto": "UniAraguaia USA",
+        "endereco": "https://www.uniaraguaiausa.com/",
+        "bandeira": "img/marca/bandeira-estados-unidos.png"
+      }
+    ]
+  },
+  {
+    "titulo": "Para quem já estuda",
+    "links": [
+      {
+        "texto": "Portal do Aluno",
+        "endereco": "https://www.portalprismaweb.com.br/PortalWeb/v2/Login/8281c443-ed4b-4c99-bdb7-9fb1acbaa9ea"
+      },
+      {
+        "texto": "Plataforma EaD",
+        "endereco": "https://portalead.uniaraguaia.edu.br/login/index.php?loginredirect=1"
+      },
+      {
+        "texto": "Minha Biblioteca",
+        "endereco": "https://faculdadearaguaia.edu.br/minhabiblioteca"
+      },
+      {
+        "texto": "Calendário acadêmico",
+        "endereco": "portal-uniaraguaia/calendario-academico/"
+      },
+      {
+        "texto": "Portal do egresso",
+        "endereco": "portal-do-egresso/"
+      }
+    ]
+  },
+  {
+    "titulo": "Institucional",
+    "links": [
+      {
+        "texto": "Quem somos",
+        "endereco": "portal-uniaraguaia/quem-somos/"
+      },
+      {
+        "texto": "Nossos portais",
+        "endereco": "portal/"
+      },
+      {
+        "texto": "Unidades",
+        "endereco": "portal-uniaraguaia/unidades/"
+      },
+      {
+        "texto": "Ouvidoria",
+        "endereco": "portal-uniaraguaia/ouvidoria/"
+      },
+      {
+        "texto": "CPA",
+        "endereco": "portal-uniaraguaia/cpa/"
+      },
+      {
+        "texto": "Política de privacidade",
+        "endereco": "portal-uniaraguaia/politica-de-privacidade/"
+      }
+    ]
+  }
+]

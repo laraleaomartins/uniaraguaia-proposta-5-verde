@@ -11,8 +11,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- Os arquivos de conteúdo vão junto com o programa, na pasta Dados -->
-    <None Update="Dados\**\*.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Os textos e listas ficam em conteudo/dados, na raiz do repositório, e vão junto com o programa, na pasta Dados -->
+    <None Include="..\..\conteudo\dados\**\*.json" Link="Dados\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

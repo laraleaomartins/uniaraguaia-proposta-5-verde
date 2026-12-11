@@ -2,7 +2,7 @@ using System.Text.Json;
 
 namespace UniAraguaia.Conteudo;
 
-/// <summary>Lê os arquivos da pasta Dados e os transforma nos tipos do domínio.</summary>
+/// <summary>Lê os arquivos de conteudo/dados (copiados para a pasta Dados do programa) e os transforma nos tipos do domínio.</summary>
 public sealed class LeitorDeJson
 {
     /// <summary>O "tipo" dos blocos de conteúdo pode vir em qualquer posição do objeto no JSON.</summary>
@@ -32,13 +32,22 @@ public sealed class LeitorDeJson
         return conteudo;
     }
 
-    /// <summary>Lê todos os arquivos .json de uma subpasta de Dados, em ordem alfabética do nome do arquivo.</summary>
+    /// <summary>Lê todos os arquivos .json de uma subpasta de Dados, inclusive das pastas dentro dela, em ordem alfabética do caminho.</summary>
     public IReadOnlyList<T> LerPasta<T>(string subpasta)
     {
         return Directory
-            .EnumerateFiles(Path.Combine(_pastaDosDados, subpasta), "*.json")
-            .Order(StringComparer.Ordinal)
-            .Select(caminho => Ler<T>(Path.GetRelativePath(_pastaDosDados, caminho)))
+            .EnumerateFiles(Path.Combine(_pastaDosDados, subpasta), "*.json", SearchOption.AllDirectories)
+            .Select(caminho => Path.GetRelativePath(_pastaDosDados, caminho))
+            .OrderBy(OrdemDoEndereco, StringComparer.Ordinal)
+            .Select(Ler<T>)
             .ToList();
+    }
+
+    /// <summary>Troca a barra das subpastas por "--" para manter a ordem de antes, quando as páginas ficavam todas na mesma pasta.</summary>
+    private static string OrdemDoEndereco(string caminhoRelativo)
+    {
+        return caminhoRelativo
+            .Replace(Path.DirectorySeparatorChar, '/')
+            .Replace("/", "--");
     }
 }

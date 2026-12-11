@@ -3,7 +3,7 @@ using UniAraguaia.Dominio.Repositorios;
 
 namespace UniAraguaia.Conteudo;
 
-/// <summary>Páginas internas guardadas uma por arquivo na pasta Dados/paginas.</summary>
+/// <summary>Páginas internas guardadas uma por arquivo em conteudo/dados/paginas, cada uma na pasta do próprio endereço.</summary>
 public sealed class RepositorioDePaginas : IPaginaRepositorio
 {
     private const string Pasta = "paginas";

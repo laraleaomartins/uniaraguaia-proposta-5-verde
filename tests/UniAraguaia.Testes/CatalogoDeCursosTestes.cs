@@ -1,5 +1,6 @@
 using UniAraguaia.Conteudo;
-using UniAraguaia.Visao;
+using UniAraguaia.Visao.Itens;
+using UniAraguaia.Visao.ViewModels;
 
 namespace UniAraguaia.Testes;
 

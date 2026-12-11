@@ -13,7 +13,7 @@ public sealed class RepositorioDeCursos : ICursoRepositorio
         _leitor = leitor;
     }
 
-    public IReadOnlyList<Modalidade> ListarModalidades() => _leitor.Ler<List<Modalidade>>("modalidades.json");
+    public IReadOnlyList<Modalidade> ListarModalidades() => _leitor.Ler<List<Modalidade>>("cursos/modalidades.json");
 
-    public IReadOnlyList<Curso> ListarCursos() => _leitor.Ler<List<Curso>>("cursos.json");
+    public IReadOnlyList<Curso> ListarCursos() => _leitor.Ler<List<Curso>>("cursos/cursos.json");
 }

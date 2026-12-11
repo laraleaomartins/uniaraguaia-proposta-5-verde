@@ -20,8 +20,11 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- Visual (CSS), JavaScript e imagens vão junto com o programa -->
+    <!-- Visual (CSS) e JavaScript vão junto com o programa -->
     <None Update="wwwroot\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Imagens e vídeos ficam em conteudo/, na raiz do repositório; no site, continuam em img/ e video/ -->
+    <None Include="..\..\conteudo\imagens\**\*" Link="wwwroot\img\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\conteudo\videos\**\*" Link="wwwroot\video\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

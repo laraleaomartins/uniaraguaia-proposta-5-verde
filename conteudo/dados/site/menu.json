@@ -1,0 +1,193 @@
+[
+  {
+    "titulo": "Cursos",
+    "links": [
+      {
+        "texto": "Graduação presencial",
+        "endereco": "graduacao-presencial/"
+      },
+      {
+        "texto": "Graduação semipresencial",
+        "endereco": "graduacao-semi-presencial/"
+      },
+      {
+        "texto": "Graduação EaD",
+        "endereco": "graduacao-ead/"
+      },
+      {
+        "texto": "Pós-graduação",
+        "endereco": "pos/"
+      },
+      {
+        "texto": "Segunda licenciatura",
+        "endereco": "segunda-licenciatura/"
+      },
+      {
+        "texto": "Cursos técnicos",
+        "endereco": "cursostecnicos/cursos/"
+      },
+      {
+        "texto": "UniAraguaia USA",
+        "endereco": "https://www.uniaraguaiausa.com/",
+        "bandeira": "img/marca/bandeira-estados-unidos.png"
+      }
+    ]
+  },
+  {
+    "titulo": "Ingresso",
+    "links": [
+      {
+        "texto": "Vestibular (inscrição simplificada)",
+        "endereco": "portal-uniaraguaia/processo-seletivo/"
+      },
+      {
+        "texto": "Nota do ENEM",
+        "endereco": "portal-uniaraguaia/enem/"
+      },
+      {
+        "texto": "Portador de diploma",
+        "endereco": "portal-uniaraguaia/portador-de-diploma/"
+      },
+      {
+        "texto": "Transferência",
+        "endereco": "portal-uniaraguaia/transferencia/"
+      },
+      {
+        "texto": "FIES",
+        "endereco": "http://sisfiesportal.mec.gov.br/"
+      },
+      {
+        "texto": "PROUNI",
+        "endereco": "http://prouniportal.mec.gov.br/"
+      },
+      {
+        "texto": "Unidades e polos",
+        "endereco": "portal-uniaraguaia/unidades/"
+      }
+    ]
+  },
+  {
+    "titulo": "A UniAraguaia",
+    "links": [
+      {
+        "texto": "Quem somos",
+        "endereco": "portal-uniaraguaia/quem-somos/"
+      },
+      {
+        "texto": "Dirigentes e coordenadores",
+        "endereco": "portal-uniaraguaia/dirigentes-e-coordenadores/"
+      },
+      {
+        "texto": "Documentos institucionais",
+        "endereco": "portal-uniaraguaia/documentos-institucionais/"
+      },
+      {
+        "texto": "Secretaria geral",
+        "endereco": "portal-uniaraguaia/secretaria-geral/"
+      },
+      {
+        "texto": "CPA – Comissão Própria de Avaliação",
+        "endereco": "portal-uniaraguaia/cpa/"
+      },
+      {
+        "texto": "Ouvidoria",
+        "endereco": "portal-uniaraguaia/ouvidoria/"
+      },
+      {
+        "texto": "Atendimento ao discente – INCLUI",
+        "endereco": "portal-uniaraguaia/inclui/"
+      },
+      {
+        "texto": "Política de privacidade",
+        "endereco": "portal-uniaraguaia/politica-de-privacidade/"
+      },
+      {
+        "texto": "Termos de uso do e-mail institucional",
+        "endereco": "portal-uniaraguaia/termos-de-uso-email-institucional/"
+      }
+    ]
+  },
+  {
+    "titulo": "Acadêmico",
+    "links": [
+      {
+        "texto": "Calendário acadêmico",
+        "endereco": "portal-uniaraguaia/calendario-academico/"
+      },
+      {
+        "texto": "Diplomas registrados",
+        "endereco": "portal-uniaraguaia/diplomas-registrados/"
+      },
+      {
+        "texto": "Trabalho de conclusão de curso",
+        "endereco": "portal-uniaraguaia/trabalho-de-conclusao-de-curso/"
+      },
+      {
+        "texto": "Portal do egresso",
+        "endereco": "portal-do-egresso/"
+      },
+      {
+        "texto": "Araguaia On-line",
+        "endereco": "https://www.araguaiaonline.com/"
+      },
+      {
+        "texto": "Protocolo de biossegurança",
+        "endereco": "https://www.uniaraguaia.edu.br/cdn/files/div/Protocolo-de-Biosseguranca-UniAraguaia-versao-2022-1.pdf"
+      }
+    ]
+  },
+  {
+    "titulo": "Biblioteca",
+    "links": [
+      {
+        "texto": "Biblioteca Carmo Bernardes",
+        "endereco": "portal-uniaraguaia/biblioteca-carmo-bernardes/"
+      },
+      {
+        "texto": "Consulta ao acervo físico",
+        "endereco": "portal-uniaraguaia/biblioteca-acervo-online/"
+      },
+      {
+        "texto": "Biblioteca On-line",
+        "endereco": "portal-uniaraguaia/minha-biblioteca/"
+      },
+      {
+        "texto": "Minha Biblioteca",
+        "endereco": "https://faculdadearaguaia.edu.br/minhabiblioteca"
+      }
+    ]
+  },
+  {
+    "titulo": "Pesquisa e extensão",
+    "links": [
+      {
+        "texto": "Iniciação científica",
+        "endereco": "portal-uniaraguaia/iniciacao-cientifica/"
+      },
+      {
+        "texto": "Produções acadêmicas",
+        "endereco": "portal-uniaraguaia/producoes-academicas-uniaraguaia/"
+      },
+      {
+        "texto": "Extensão",
+        "endereco": "portal-uniaraguaia/extensao/"
+      },
+      {
+        "texto": "Revistas científicas",
+        "endereco": "portal-uniaraguaia/revistas-cientificas/"
+      },
+      {
+        "texto": "Jornada científica",
+        "endereco": "portal-uniaraguaia/jornada-cientifica/"
+      },
+      {
+        "texto": "Editais",
+        "endereco": "portal-uniaraguaia/editais-uniaraguaia/"
+      },
+      {
+        "texto": "Programa Intervalo de Aula",
+        "endereco": "https://www.youtube.com/@CanalIntervaloDeAula"
+      }
+    ]
+  }
+]

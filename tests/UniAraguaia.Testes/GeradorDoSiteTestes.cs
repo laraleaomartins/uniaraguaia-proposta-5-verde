@@ -26,7 +26,7 @@ public class GeradorDoSiteTestes : IDisposable
         var html = await GerarPaginaAsync();
 
         Assert.Contains("noindex", html);
-        Assert.Contains("img/bandeira-estados-unidos.png", html);
+        Assert.Contains("img/marca/bandeira-estados-unidos.png", html);
     }
 
     [Fact]

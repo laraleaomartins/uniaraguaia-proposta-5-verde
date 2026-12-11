@@ -1,0 +1,52 @@
+[
+  {
+    "imagem": "img/fotos/espacos/fachada.webp",
+    "textoAlternativo": "Fachada da UniAraguaia com o letreiro verde Centro Universitário no alto, vista da Avenida T-10",
+    "legenda": "Nossa sede na Av. T-10"
+  },
+  {
+    "imagem": "img/fotos/formatura/capelos-no-palco.webp",
+    "textoAlternativo": "Dois formandos de beca preta e faixa azul seguram o capelo acima da cabeça no palco, com letras grandes UniAraguaia na frente e o painel da UniAraguaia ao fundo",
+    "legenda": "Colação de grau"
+  },
+  {
+    "imagem": "img/fotos/espacos/letreiro.webp",
+    "textoAlternativo": "Letreiro verde da UniAraguaia, Centro Universitário, no alto do prédio",
+    "legenda": "Nossa marca no alto do prédio"
+  },
+  {
+    "imagem": "img/fotos/espacos/atendimento.webp",
+    "textoAlternativo": "Corredor de atendimento com paredes laranja e verde e placas indicando secretaria, financeiro e matrículas",
+    "legenda": "Secretaria, financeiro e matrículas"
+  },
+  {
+    "imagem": "img/fotos/formatura/juramento.webp",
+    "textoAlternativo": "Formandos de beca com a mão no peito durante o juramento, diante do painel UniAraguaia Centro Universitário",
+    "legenda": "O juramento"
+  },
+  {
+    "imagem": "img/fotos/espacos/biblioteca-corredor.webp",
+    "textoAlternativo": "Corredor do acervo da biblioteca, com estantes cheias de livros dos dois lados",
+    "legenda": "Biblioteca Carmo Bernardes"
+  },
+  {
+    "imagem": "img/fotos/espacos/sala-verde-entrada.webp",
+    "textoAlternativo": "Entrada da Sala Verde UniAraguaia, com a placa verde e laranja acima da porta",
+    "legenda": "Sala Verde UniAraguaia"
+  },
+  {
+    "imagem": "img/fotos/formatura/turma-com-diplomas.webp",
+    "textoAlternativo": "Turma de formandos de beca e capelo sorrindo com os diplomas na mão, em frente ao painel UniAraguaia Centro Universitário",
+    "legenda": "Diploma na mão"
+  },
+  {
+    "imagem": "img/fotos/espacos/biblioteca-estantes.webp",
+    "textoAlternativo": "Estantes da biblioteca com livros de vários cursos",
+    "legenda": "Acervo à mão"
+  },
+  {
+    "imagem": "img/fotos/espacos/sala-verde-interior.webp",
+    "textoAlternativo": "Interior da Sala Verde, com mesa de madeira, bancos verdes e painel de folhas",
+    "legenda": "Sala Verde por dentro"
+  }
+]
