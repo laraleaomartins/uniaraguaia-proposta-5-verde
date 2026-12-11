@@ -8,6 +8,8 @@ Quem visita só baixa esses arquivos: não há servidor rodando nem banco de dad
 
 **Este README é o manual de manutenção.** Tudo o que pode ser mudado no site está explicado aqui: onde fica, como mudar e, nas imagens, o tamanho certo.
 Nenhuma mudança comum exige programar: quase tudo é texto em arquivos `.json`, no `Textos.resx` ou arquivos de imagem.
+Todo o conteúdo fica junto na pasta **`conteudo/`**, na raiz do repositório: textos em `conteudo/dados/`, imagens em `conteudo/imagens/` e vídeos em `conteudo/videos/` (mapa completo na seção 2).
+Há também o **manual em PDF**, com o mesmo conteúdo e mais exemplos, em `docs/manual-de-manutencao.pdf`.
 
 ## Sumário
 
@@ -44,6 +46,24 @@ dotnet run --project src/UniAraguaia.Publicacao -- saida
 
 ## 2. Como mudar qualquer coisa (o caminho de sempre)
 
+### Onde fica cada coisa
+
+| O que | Pasta |
+|---|---|
+| Contatos, menu, rodapé, atalhos e portais (vale para o site todo) | `conteudo/dados/site/` |
+| Partes da página inicial (carrosséis, ingresso, editais, história…) | `conteudo/dados/pagina-inicial/` |
+| Lista de cursos, modalidades e artes animadas | `conteudo/dados/cursos/` |
+| Páginas internas, uma pasta por área (seção 11) | `conteudo/dados/paginas/` |
+| Logos, selos e bandeira | `conteudo/imagens/marca/` |
+| Fotos (prédio, espaços, formatura, quem somos) | `conteudo/imagens/fotos/` |
+| Cartões e emblemas dos cursos | `conteudo/imagens/cursos/` |
+| Imagens dos dois carrosséis | `conteudo/imagens/carrossel-noticias/` e `conteudo/imagens/carrossel-destaques/` |
+| Artes animadas do topo dos cursos | `conteudo/videos/cursos/` |
+| Textos fixos da tela | `src/UniAraguaia.Componentes/Recursos/Textos.resx` |
+| Cores, fontes e medidas | `src/UniAraguaia.Publicacao/wwwroot/css/site.css` |
+
+### O caminho de sempre
+
 1. Abra o arquivo indicado neste manual e faça a mudança.
 2. Gere o site (seção 1) e confira no navegador.
 3. Rode os testes (seção 13). Eles avisam se algo ficou faltando, como um link que não existe.
@@ -77,7 +97,7 @@ Exemplos de textos que se mudam com frequência:
 
 ## 4. Cursos
 
-Todos os cursos ficam em `src/UniAraguaia.Conteudo/Dados/cursos.json`. A lista de cursos, as contagens por modalidade ("15 cursos"), a busca e o cartão do vestibular são montados a partir dele.
+Todos os cursos ficam em `conteudo/dados/cursos/cursos.json`. A lista de cursos, as contagens por modalidade ("15 cursos"), a busca e o cartão do vestibular são montados a partir dele.
 
 ```json
 {
@@ -92,7 +112,7 @@ Todos os cursos ficam em `src/UniAraguaia.Conteudo/Dados/cursos.json`. A lista d
     "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=317"
   },
   "professores": 10,
-  "emblema": "img/emblemas/presencial-administracao.webp",
+  "emblema": "img/cursos/emblemas/presencial-administracao.webp",
   "pagina": "graduacao-presencial/administracao"
 }
 ```
@@ -103,13 +123,37 @@ Todos os cursos ficam em `src/UniAraguaia.Conteudo/Dados/cursos.json`. A lista d
 - `emblema`: o desenho do curso (seção 7). Pode ficar sem.
 - `pagina`: a página interna do curso (seção 11).
 
-**Para criar um curso:** copie o bloco de um curso parecido e troque os valores. Crie a página interna dele (seção 11). Se quiser, ponha o emblema e a arte animada (seção 7).
+### Informações do curso e corpo docente
+
+Tudo o que aparece na página de um curso fica no arquivo dela, em `conteudo/dados/paginas/<modalidade>/<curso>.json` (por exemplo, `conteudo/dados/paginas/graduacao-presencial/biomedicina.json`):
+
+- **Dados do topo** (unidade, titulação, duração, turno): lista `ficha`, cada item com `rotulo` e `valor`.
+- **Botões do topo** ("Inscrever-se", "Falar com Consultor"): lista `acoes`. O link de inscrição segue a mesma regra do `codevento` do `cursos.json`.
+- **Corpo docente:** dentro de `blocos`, procure o bloco `titulo` com o texto `CORPO DOCENTE`. Os professores são os blocos `texto` logo abaixo dele, um por professor: o nome em `<strong>…</strong>`, o cargo depois do traço e o link do Lattes depois de `<br>`. Para incluir um professor, copie o bloco de outro e troque o nome e o link. Para tirar, apague o bloco inteiro.
+- **Apresentação, áreas de atuação, estágio, TCC, matriz curricular:** os outros blocos, na ordem em que aparecem.
+- O número de professores do cartão da lista de cursos é o campo `professores` do `cursos.json`. Ele não é contado sozinho: atualize junto quando mudar o corpo docente.
+
+### Passo a passo para criar um curso
+
+1. Em `conteudo/dados/cursos/cursos.json`, copie o bloco de um curso da mesma modalidade e troque os valores (nome, duração, `codevento`, `pagina`).
+2. Crie a página do curso: copie o `.json` de um curso parecido em `conteudo/dados/paginas/<modalidade>/`, dê o nome do novo curso ao arquivo e troque o `endereco`, o `titulo`, a `ficha`, os botões e os blocos.
+3. Na página da modalidade (`conteudo/dados/paginas/graduacao-presencial.json`, `graduacao-semi-presencial.json` ou `graduacao-ead.json`), copie o bloco `imagem` do cartão de outro curso, troque o `link` para a página nova e o `src` para o cartão novo.
+4. Faça o cartão do curso (seção 7, 1200 × 1160) e ponha em `conteudo/imagens/cursos/cartoes/`.
+5. Se quiser, ponha o emblema em `conteudo/imagens/cursos/emblemas/` e a arte animada em `conteudo/videos/cursos/`, e registre a arte em `conteudo/dados/cursos/artes-dos-cursos.json` (seção 7).
+6. Atualize as quantidades nos testes (abaixo), gere o site e confira a lista de cursos, a página nova e o link de inscrição.
+
 Depois, atualize nos testes as quantidades esperadas: `tests/UniAraguaia.Testes/CatalogoDeCursosTestes.cs` (total de cursos e cursos por modalidade) e `GradeDeModalidadesTestes.cs`. Os testes existem para avisar quando um curso some sem querer. Por isso, quando a mudança é de propósito, o número esperado também muda.
 
-**Para tirar um curso:** apague o bloco dele e ajuste os mesmos números nos testes.
+### Passo a passo para tirar um curso
 
-Os nomes das modalidades ficam em `src/UniAraguaia.Conteudo/Dados/modalidades.json` (`nome` completo e `nomeCurto`, usado nos botões).
-| Frase de cada modalidade na grade "Escolha como estudar" | `src/UniAraguaia.Conteudo/Dados/modalidades-em-destaque.json` | `titulo` e `complemento` de cada modalidade. |
+1. Apague o bloco dele no `conteudo/dados/cursos/cursos.json`.
+2. Apague o bloco `imagem` do cartão dele na página da modalidade (passo 3 acima).
+3. Apague a página dele em `conteudo/dados/paginas/<modalidade>/` e a linha dele no `artes-dos-cursos.json`, se houver.
+4. Apague o cartão, o emblema e a arte animada, se não forem mais usados.
+5. Ajuste os números nos testes. Os testes avisam se ficou algum link para a página apagada: procure esse link e tire.
+
+Os nomes das modalidades ficam em `conteudo/dados/cursos/modalidades.json` (`nome` completo e `nomeCurto`, usado nos botões).
+A frase de cada modalidade na grade "Escolha como estudar" fica em `conteudo/dados/pagina-inicial/modalidades-em-destaque.json` (`titulo` e `complemento`).
 
 ## 5. Cartão "Inscrições" do vestibular (atualizar todo ano)
 
@@ -121,7 +165,7 @@ Ele não é imagem: é texto, então se muda direto no `Textos.resx`.
 1. No `Textos.resx`, troque o **Valor** de `InscricoesAno` pelo ano novo (por exemplo, de `2027` para `2028`).
 2. Ainda no `Textos.resx`, procure (Ctrl+F) o ano antigo e troque nos outros textos que falam do vestibular, como `IngressoChapeu` ("Ingresso 2027").
 3. Troque o slide do vestibular no carrossel de notícias por uma imagem nova com o ano novo (seção 6).
-4. Em `src/UniAraguaia.Conteudo/Dados/cursos.json`, troque o `codevento` dos links de inscrição pelo do novo processo (seção 4).
+4. Em `conteudo/dados/cursos/cursos.json`, troque o `codevento` dos links de inscrição pelo do novo processo (seção 4).
 5. Gere o site e confira o cartão, o carrossel e um link de inscrição.
 
 **Os outros textos do cartão** (todos no `Textos.resx`):
@@ -135,7 +179,7 @@ Ele não é imagem: é texto, então se muda direto no `Textos.resx`.
 | `InscricoesBotaoCurso` | O botão laranja (leva à lista de cursos) | Escolher meu curso |
 | `InscricoesBotaoWhatsApp` | O botão de contorno | Tirar dúvidas no WhatsApp |
 
-- **O número do WhatsApp** do botão é o `whatsAppIngresso` do `src/UniAraguaia.Conteudo/Dados/instituicao.json` (seção 8).
+- **O número do WhatsApp** do botão é o `whatsAppIngresso` do `conteudo/dados/site/instituicao.json` (seção 8).
 - **As modalidades e as quantidades** ("Presencial 15", "EaD 10"…) são contadas sozinhas a partir do `cursos.json`. Não se digita número nenhum.
 - **As cores e o tamanho** ficam no `src/UniAraguaia.Publicacao/wwwroot/css/site.css`, no bloco que começa com `/* ===== cartão Inscrições`. O fundo usa as cores do site (seção 12). Ao mudar as cores do site, o cartão acompanha.
 - O nome do componente (`CartaoInscricoes2027.razor`) traz o ano só como nome de arquivo. Não precisa renomear.
@@ -147,8 +191,8 @@ O site só mostra a imagem e, se houver endereço, faz a imagem inteira virar li
 
 | Carrossel | Pasta das imagens | Lista dos slides | Tamanho da imagem |
 |---|---|---|---|
-| Notícias (logo abaixo do topo) | `src/UniAraguaia.Publicacao/wwwroot/img/carrossel-noticias/` (computador) e `.../carrossel-noticias/celular/` (celular) | `src/UniAraguaia.Conteudo/Dados/noticias.json` | **1920 × 700 px** no computador e **1600 × 900 px** (16:9) no celular |
-| "Viva a UniAraguaia" | `src/UniAraguaia.Publicacao/wwwroot/img/carrossel-destaques/` | `src/UniAraguaia.Conteudo/Dados/destaques.json` | **1600 × 900 px** (formato 16:9) |
+| Notícias (logo abaixo do topo) | `conteudo/imagens/carrossel-noticias/` (computador) e `.../carrossel-noticias/celular/` (celular) | `conteudo/dados/pagina-inicial/noticias.json` | **1920 × 700 px** no computador e **1600 × 900 px** (16:9) no celular |
+| "Viva a UniAraguaia" | `conteudo/imagens/carrossel-destaques/` | `conteudo/dados/pagina-inicial/destaques.json` | **1600 × 900 px** (formato 16:9) |
 
 Cada slide, no `.json`, tem três campos:
 
@@ -160,7 +204,7 @@ Cada slide, no `.json`, tem três campos:
 }
 ```
 
-- `imagem`: o caminho do arquivo, a partir de `wwwroot`.
+- `imagem`: o caminho do arquivo. Nos `.json`, `img/` quer dizer a pasta `conteudo/imagens/`: `img/carrossel-noticias/vestibular-2027.webp` é o arquivo `conteudo/imagens/carrossel-noticias/vestibular-2027.webp`.
 - `textoAlternativo`: escreva aqui **o mesmo texto que está na imagem**. É o que o leitor de tela lê para quem não enxerga, e é o que o Google entende do slide.
 - `endereco` (opcional): para onde o slide leva ao ser clicado. Sem `endereco`, o slide é só imagem, sem link.
 
@@ -189,33 +233,33 @@ Os tamanhos abaixo são os das imagens atuais. Use o mesmo tamanho ou maior, **n
 
 ### Imagens fixas: um arquivo só para todas
 
-Os caminhos das imagens fixas (logos, selo, fotos do prédio, e-MEC) ficam juntos em `src/UniAraguaia.Componentes/Comuns/Imagens.cs`, cada um com uma nota do que é e do tamanho.
-Para trocar: ponha o arquivo novo em `src/UniAraguaia.Publicacao/wwwroot/img/` e mude o caminho no `Imagens.cs`. Ou use o mesmo nome do arquivo antigo, sem mexer no `Imagens.cs`.
+Os caminhos das imagens fixas (logos, selo, fotos do prédio, e-MEC) ficam juntos em `src/UniAraguaia.Componentes/Apoio/Imagens.cs`, cada um com uma nota do que é e do tamanho.
+Para trocar: ponha o arquivo novo em `conteudo/imagens/` e mude o caminho no `Imagens.cs`. Ou use o mesmo nome do arquivo antigo, sem mexer no `Imagens.cs`.
 
 | O que é | Nome no `Imagens.cs` → arquivo | Tamanho atual (px) | Cuidados |
 |---|---|---|---|
-| Logo colorido (topo e destaques) | `LogoColorido` → `img/logo-colorido.webp` | 440 × 80 | Fundo transparente, mais ou menos 5,5 de largura para 1 de altura. |
-| Logo branco (só no rodapé) | `LogoBranco` → `img/logo-branco.webp` | 440 × 81 | Fundo transparente, mesma proporção do colorido. |
-| Selo "Conceito 5" do MEC | `SeloMec` → `img/selo-conceito-5-mec.webp` | 260 × 238 | Fundo transparente. O texto ao lado ("Conceito 5, a nota máxima do MEC") vem do `Textos.resx` (`SeloConceito`, `SeloNota`, `SeloSubtitulo`). |
-| Prédio com alunos na entrada (capa e seção sobre a UniAraguaia) | `PredioComAlunos` → `img/predio-com-alunos.webp` | 800 × 900 (em pé) | O site preenche o quadro e pode cortar as bordas: deixe o prédio e o letreiro no centro. |
-| Cartão do e-MEC (fim da página inicial) | `EmecCartao` → `img/emec-cartao.png` | 278 × 374 | |
-| QR Code do e-MEC (rodapé) | `EmecQr` → `img/emec-qr.png` | 184 × 184 | Quadrado. |
-| Selo Google for Education (rodapé) | `GoogleForEducation` → `img/google-for-education.webp` | 220 × 129 | |
+| Logo colorido (topo e destaques) | `LogoColorido` → `img/marca/logo-colorido.webp` | 440 × 80 | Fundo transparente, mais ou menos 5,5 de largura para 1 de altura. |
+| Logo branco (só no rodapé) | `LogoBranco` → `img/marca/logo-branco.webp` | 440 × 81 | Fundo transparente, mesma proporção do colorido. |
+| Selo "Conceito 5" do MEC | `SeloMec` → `img/marca/selo-conceito-5-mec.webp` | 260 × 238 | Fundo transparente. O texto ao lado ("Conceito 5, a nota máxima do MEC") vem do `Textos.resx` (`SeloConceito`, `SeloNota`, `SeloSubtitulo`). |
+| Prédio com alunos na entrada (capa e seção sobre a UniAraguaia) | `PredioComAlunos` → `img/fotos/predio-com-alunos.webp` | 800 × 900 (em pé) | O site preenche o quadro e pode cortar as bordas: deixe o prédio e o letreiro no centro. |
+| Cartão do e-MEC (fim da página inicial) | `EmecCartao` → `img/marca/emec-cartao.png` | 278 × 374 | |
+| QR Code do e-MEC (rodapé) | `EmecQr` → `img/marca/emec-qr.png` | 184 × 184 | Quadrado. |
+| Selo Google for Education (rodapé) | `GoogleForEducation` → `img/marca/google-for-education.webp` | 220 × 129 | |
 
 ### Imagens que ficam em listas `.json`
 
 | O que é | Onde mudar | Pasta e tamanho atual | Cuidados |
 |---|---|---|---|
-| Fotos do mosaico da história (fachada, formatura, secretaria, biblioteca, Sala Verde…) | `src/UniAraguaia.Conteudo/Dados/fotos-dos-espacos.json`: `imagem`, `textoAlternativo` (o que a foto mostra, para quem não enxerga) e `legenda` (a faixa escrita sobre a foto) | `img/espacos/` e `img/formatura/`, 560 × 700 (em pé, 4:5) | O site preenche um quadro em pé e pode cortar as bordas: deixe o assunto no centro. O crédito das fotos é o `HistoriaCredito` do `Textos.resx`. |
-| Emblema de cada curso (lista de cursos) | campo `emblema` do curso em `src/UniAraguaia.Conteudo/Dados/cursos.json` | `img/emblemas/`, 160 de largura, altura livre | Fundo transparente. |
-| Arte animada do topo das páginas de curso | `src/UniAraguaia.Conteudo/Dados/artes-dos-cursos.json` (`pagina` e `video`) | `video/cursos/`, vídeo MP4 1280 × 720 (16:9) | Roda sem som, uma vez, quando a página abre. Mantenha o 16:9 e o arquivo leve (até uns 3 MB). |
-| Bandeira ao lado de "UniAraguaia USA" | campo `bandeira` do link, em `atalhos.json`, `menu.json` e `rodape.json` | `img/bandeira-estados-unidos.png`, 200 × 122 | |
-| Cartões dos cursos nas páginas de graduação presencial, semipresencial e EaD | blocos `imagem` de `graduacao-presencial.json`, `graduacao-semi-presencial.json` e `graduacao-ead.json`, em `src/UniAraguaia.Conteudo/Dados/paginas/` | `img/cartoes-dos-cursos/`, 1200 × 1160, nomeados `modalidade-curso.webp` (ex.: `presencial-direito.webp`) | Cada cartão é uma imagem só: foto no alto (1200 × 760) e, embaixo, em fundo branco, o nome do curso, o grau, a duração e o botão "Saiba mais", com margem interna. Os cartões semipresenciais e EaD têm o selo da modalidade sobre a foto. Para trocar, faça a arte nova no mesmo tamanho e substitua o arquivo com o mesmo nome. As fotos atuais são do Unsplash, licença gratuita (uso comercial permitido, sem crédito obrigatório). |
-| Imagens dentro das páginas internas | blocos `imagem` do `.json` da página (seção 11) | `img/files/`, `img/home-ead/`, `img/home-semi/` e outras | A imagem aparece inteira, na largura do texto. |
+| Fotos do mosaico da história (fachada, formatura, secretaria, biblioteca, Sala Verde…) | `conteudo/dados/pagina-inicial/fotos-dos-espacos.json`: `imagem`, `textoAlternativo` (o que a foto mostra, para quem não enxerga) e `legenda` (a faixa escrita sobre a foto) | `img/fotos/espacos/` e `img/fotos/formatura/`, 560 × 700 (em pé, 4:5) | O site preenche um quadro em pé e pode cortar as bordas: deixe o assunto no centro. O crédito das fotos é o `HistoriaCredito` do `Textos.resx`. |
+| Emblema de cada curso (lista de cursos) | campo `emblema` do curso em `conteudo/dados/cursos/cursos.json` | `img/cursos/emblemas/`, 160 de largura, altura livre | Fundo transparente. |
+| Arte animada do topo das páginas de curso | `conteudo/dados/cursos/artes-dos-cursos.json` (`pagina` e `video`) | `conteudo/videos/cursos/` (no `.json`, `video/cursos/…`), vídeo MP4 1280 × 720 (16:9), nomeado com o nome do curso | Roda sem som, uma vez, quando a página abre. Mantenha o 16:9 e o arquivo leve (até uns 3 MB). |
+| Bandeira ao lado de "UniAraguaia USA" | campo `bandeira` do link, em `atalhos.json`, `menu.json` e `rodape.json` | `img/marca/bandeira-estados-unidos.png`, 200 × 122 | |
+| Cartões dos cursos nas páginas de graduação presencial, semipresencial e EaD | blocos `imagem` de `graduacao-presencial.json`, `graduacao-semi-presencial.json` e `graduacao-ead.json`, em `conteudo/dados/paginas/` | `img/cursos/cartoes/`, 1200 × 1160, nomeados `modalidade-curso.webp` (ex.: `presencial-direito.webp`) | Cada cartão é uma imagem só: foto no alto (1200 × 760) e, embaixo, em fundo branco, o nome do curso, o grau, a duração e o botão "Saiba mais", com margem interna. Os cartões semipresenciais e EaD têm o selo da modalidade sobre a foto. Para trocar, faça a arte nova no mesmo tamanho e substitua o arquivo com o mesmo nome. As fotos atuais são do Unsplash, licença gratuita (uso comercial permitido, sem crédito obrigatório). |
+| Imagens dentro das páginas internas | blocos `imagem` do `.json` da página (campo `src`, seção 11) | A maioria ainda vem do site oficial (o `src` começa com `https://www.uniaraguaia.edu.br/`). As próprias deste site ficam em `conteudo/imagens/fotos/` | A imagem aparece inteira, na largura do texto. Para usar uma imagem própria, ponha o arquivo em `conteudo/imagens/fotos/` e troque o `src` por `img/fotos/nome-do-arquivo.webp`. |
 
 ## 8. Contatos, endereço, horário e redes sociais
 
-Ficam em `src/UniAraguaia.Conteudo/Dados/instituicao.json` e aparecem em vários lugares de uma vez (topo, rodapé, botões flutuantes, cartão do vestibular):
+Ficam em `conteudo/dados/site/instituicao.json` e aparecem em vários lugares de uma vez (topo, rodapé, botões flutuantes, cartão do vestibular):
 
 | Campo | O que é |
 |---|---|
@@ -226,16 +270,16 @@ Ficam em `src/UniAraguaia.Conteudo/Dados/instituicao.json` e aparecem em vários
 | `whatsAppIngresso` | WhatsApp do ingresso: o botão verde da barra fixa no pé da tela e o botão do cartão do vestibular. O texto depois de `?text=` é a mensagem que já vem escrita, com `+` no lugar dos espaços. |
 | `mapa` | Link do Google Maps do botão "Como chegar". |
 | `cadastroNoEmec` | Link do cadastro da UniAraguaia no e-MEC. |
-| `redesSociais` | Lista das redes sociais do rodapé. Cada uma tem `texto` (nome), `endereco` (link), `perfil` (o que aparece embaixo do nome, ex.: `@uniaraguaia`) e `icone` (`instagram`, `facebook` ou `youtube`; para outra rede, acrescente o desenho em `Icones.cs` e a cor do quadradinho no `site.css`, na regra `.rb-<icone> .i`). |
+| `redesSociais` | Lista das redes sociais do rodapé. Cada uma tem `texto` (nome), `endereco` (link), `perfil` (o que aparece embaixo do nome, ex.: `@uniaraguaia`) e `icone` (`instagram`, `facebook` ou `youtube`; para outra rede, acrescente o desenho em `src/UniAraguaia.Componentes/Apoio/Icones.cs` e a cor do quadradinho no `site.css`, na regra `.rb-<icone> .i`). |
 
 ## 9. Menu, rodapé, atalhos e portais
 
 | O que é | Arquivo | Como é |
 |---|---|---|
-| Menu (botão ☰ do topo) | `src/UniAraguaia.Conteudo/Dados/menu.json` | Grupos com `titulo` e uma lista de `links` (`texto` e `endereco`). |
-| Colunas de links do rodapé | `src/UniAraguaia.Conteudo/Dados/rodape.json` | Mesmo formato do menu. |
-| Atalhos da página inicial (Acesso rápido) | `src/UniAraguaia.Conteudo/Dados/atalhos.json` | `icone` (seção 12) e `link`. |
-| Portais do aluno e do professor | `src/UniAraguaia.Conteudo/Dados/portais.json` | `link` e `descricao` (a frase pequena embaixo). |
+| Menu (botão ☰ do topo) | `conteudo/dados/site/menu.json` | Grupos com `titulo` e uma lista de `links` (`texto` e `endereco`). |
+| Colunas de links do rodapé | `conteudo/dados/site/rodape.json` | Mesmo formato do menu. |
+| Atalhos da página inicial (Acesso rápido) | `conteudo/dados/site/atalhos.json` | `icone` (seção 12) e `link`. |
+| Portais do aluno e do professor | `conteudo/dados/site/portais.json` | `link` e `descricao` (a frase pequena embaixo). |
 
 Quando o topo mostra links (Cursos, Ingresso, Pesquisa e extensão), eles levam a trechos da página inicial, e o texto deles fica no `Textos.resx`.
 O botão "Inscreva-se" do topo leva à página do Processo Seletivo.
@@ -244,16 +288,16 @@ O botão "Inscreva-se" do topo leva à página do Processo Seletivo.
 
 | O que é | Arquivo | Campos |
 |---|---|---|
-| Formas de ingresso (inscrição simplificada, ENEM, transferência, portador de diploma) | `src/UniAraguaia.Conteudo/Dados/formas-de-ingresso.json` | `icone`, `titulo`, `texto` |
-| Documentos para a matrícula | `src/UniAraguaia.Conteudo/Dados/documentos-para-matricula.json` | Uma lista simples de frases. |
-| Editais em destaque | `src/UniAraguaia.Conteudo/Dados/editais.json` | `rotulo` (por exemplo, "Edital 01/2026 · PDF"), `titulo` e `endereco` (o link do PDF). |
-| Cartões de informação (bolsas, FIES, PROUNI…) | `src/UniAraguaia.Conteudo/Dados/cartoes-de-informacao.json` | `icone`, `titulo`, `texto` e `acoes` (os botões, cada um com `texto` e `endereco`). |
-| Linha do tempo da história | `src/UniAraguaia.Conteudo/Dados/marcos-historicos.json` | `marca` (o ano grande), `titulo`, `texto` |
+| Formas de ingresso (inscrição simplificada, ENEM, transferência, portador de diploma) | `conteudo/dados/pagina-inicial/formas-de-ingresso.json` | `icone`, `titulo`, `texto` |
+| Documentos para a matrícula | `conteudo/dados/pagina-inicial/documentos-para-matricula.json` | Uma lista simples de frases. |
+| Editais em destaque | `conteudo/dados/pagina-inicial/editais.json` | `rotulo` (por exemplo, "Edital 01/2026 · PDF"), `titulo` e `endereco` (o link do PDF). |
+| Cartões de informação (bolsas, FIES, PROUNI…) | `conteudo/dados/pagina-inicial/cartoes-de-informacao.json` | `icone`, `titulo`, `texto` e `acoes` (os botões, cada um com `texto` e `endereco`). |
+| Linha do tempo da história | `conteudo/dados/pagina-inicial/marcos-historicos.json` | `marca` (o ano grande), `titulo`, `texto` |
 
 ## 11. Páginas internas
 
-Cada página interna (cursos, pós, portal, biblioteca, processo seletivo…) é um arquivo em `src/UniAraguaia.Conteudo/Dados/paginas/`.
-O nome do arquivo é o endereço da página com `--` no lugar de `/`. Por exemplo, `graduacao-presencial--direito.json` é a página `graduacao-presencial/direito/`.
+Cada página interna (cursos, pós, portal, biblioteca, processo seletivo…) é um arquivo em `conteudo/dados/paginas/`.
+As pastas e o nome do arquivo seguem o endereço da página. Por exemplo, `conteudo/dados/paginas/graduacao-presencial/direito.json` é a página `graduacao-presencial/direito/`, e `conteudo/dados/paginas/graduacao-presencial.json` é a página `graduacao-presencial/`.
 
 Cada página tem:
 
@@ -288,9 +332,9 @@ Os testes avisam se algum link apontar para uma página que não existe.
 | `--tinta` | `#1A2620` | Cor do texto. |
 
 **Fontes:** títulos em Montserrat, texto corrido em Nunito e botões em Rubik, todas do Google Fonts.
-Os nomes ficam nas variáveis `--f-tit`, `--f-txt` e `--f-ui` do mesmo bloco `:root`. O carregamento das fontes fica em `src/UniAraguaia.Componentes/Comuns/MolduraDoSite.razor`.
+Os nomes ficam nas variáveis `--f-tit`, `--f-txt` e `--f-ui` do mesmo bloco `:root`. O carregamento das fontes fica em `src/UniAraguaia.Componentes/EstruturaDoSite/MolduraDoSite.razor`.
 
-**Ícones:** são desenhos em código (SVG), não arquivos de imagem. Ficam em `src/UniAraguaia.Componentes/Comuns/Icones.cs` e pegam a cor do texto em volta.
+**Ícones:** são desenhos em código (SVG), não arquivos de imagem. Ficam em `src/UniAraguaia.Componentes/Apoio/Icones.cs` e pegam a cor do texto em volta.
 Nos `.json`, o campo `icone` usa um destes nomes: `seta`, `anterior`, `proximo`, `abrir`, `subir`, `menu`, `fechar`, `pessoa`, `monitor`, `livro`, `troca`, `diploma`, `externo`, `estrela`, `pino`, `relogio`, `busca`, `lapis`, `documento`, `fone`, `whatsapp`, `prancheta`, `acessibilidade`, `capelo`.
 Para trocar o desenho de um ícone, substitua o conteúdo `<path ...>` dele pelo de outro ícone SVG de 24 × 24. Para criar um ícone novo, acrescente uma linha com um nome novo e use esse nome no `.json`.
 
@@ -310,18 +354,28 @@ Se um teste falhar, o site **não** é publicado e o anterior continua no ar. Ve
 
 Duas coisas existem só porque este site ainda é uma proposta:
 
-1. **A faixa do topo** que avisa que é uma proposta: o texto é o `FaixaPrototipo` do `Textos.resx`, e a faixa é a linha `<div class="faixa" ...>` do `src/UniAraguaia.Componentes/Comuns/MolduraDoSite.razor`. Apague essa linha.
+1. **A faixa do topo** que avisa que é uma proposta: o texto é o `FaixaPrototipo` do `Textos.resx`, e a faixa é a linha `<div class="faixa" ...>` do `src/UniAraguaia.Componentes/EstruturaDoSite/MolduraDoSite.razor`. Apague essa linha.
 2. **O pedido aos buscadores para não indexar**: é a linha `<meta name="robots" content="noindex, nofollow">` do mesmo arquivo. Apague essa linha para o Google mostrar o site.
 
 ## 15. Como o código está dividido
 
 ```
+conteudo/
+  dados/                   Os textos do site em .json (site, pagina-inicial, cursos, paginas).
+  imagens/                 As imagens. No site, ficam em img/ (conteudo/imagens/marca → img/marca).
+  videos/                  As artes animadas dos cursos. No site, ficam em video/.
 src/
   UniAraguaia.Dominio      O que é cada coisa: Curso, Modalidade, Slide, Link… e as interfaces dos repositórios.
-  UniAraguaia.Conteudo     De onde vem o conteúdo: lê os arquivos .json da pasta Dados.
-  UniAraguaia.Visao        Prepara o conteúdo para a tela (ViewModels): conta cursos por modalidade, ordena, junta.
-  UniAraguaia.Componentes  As seções da página em Razor (Cabeçalho, Catálogo de cursos, Rodapé…) e o Textos.resx.
-  UniAraguaia.Publicacao   O programa que monta as páginas e grava o site estático na pasta de saída.
+  UniAraguaia.Conteudo     De onde vem o conteúdo: lê os arquivos .json de conteudo/dados.
+  UniAraguaia.Visao        Prepara o conteúdo para a tela: ViewModels/ (uma por página) e Itens/ (cada item de lista).
+  UniAraguaia.Componentes  As partes da página em Razor e o Textos.resx:
+    EstruturaDoSite/         o que se repete em todas as páginas (moldura, cabeçalho, menu, rodapé, barra fixa);
+    SecoesDaPaginaInicial/   cada seção da página inicial (carrosséis, cursos, ingresso, história…);
+    BlocosDasPaginasInternas/ os blocos das páginas internas e o formulário;
+    Comuns/                  peças pequenas usadas em vários lugares (ícone, link, selo do MEC);
+    Apoio/                   código de apoio: caminhos das imagens fixas, desenhos dos ícones;
+    Paginas/                 a página inicial e o modelo das páginas internas.
+  UniAraguaia.Publicacao   O programa que monta as páginas e grava o site estático na pasta de saída. O CSS e o JavaScript ficam no wwwroot dele.
 tests/
   UniAraguaia.Testes       Confere os cursos, a contagem por modalidade, os links de inscrição e o site gerado.
 ```
