@@ -28,6 +28,7 @@ Há também o **manual em PDF**, com o mesmo conteúdo e mais exemplos, em `docs
 13. Testes e publicação
 14. Antes de virar o site oficial
 15. Como o código está dividido
+16. Artes animadas dos cursos: como gerar e prompts prontos
 
 ## 1. Abrir, gerar e conferir o site
 
@@ -58,7 +59,7 @@ dotnet run --project src/UniAraguaia.Publicacao -- saida
 | Fotos (prédio, espaços, formatura, quem somos) | `conteudo/imagens/fotos/` |
 | Cartões e emblemas dos cursos | `conteudo/imagens/cursos/` |
 | Imagens dos dois carrosséis | `conteudo/imagens/carrossel-noticias/` e `conteudo/imagens/carrossel-destaques/` |
-| Artes animadas do topo dos cursos | `conteudo/videos/cursos/` |
+| Artes animadas do topo dos cursos (prompts na seção 16) | `conteudo/videos/cursos/` |
 | Textos fixos da tela | `src/UniAraguaia.Componentes/Recursos/Textos.resx` |
 | Cores, fontes e medidas | `src/UniAraguaia.Publicacao/wwwroot/css/site.css` |
 
@@ -384,3 +385,275 @@ Cada camada só conhece a de baixo: os componentes não sabem que o conteúdo ve
 Para trocar a origem (por exemplo, um painel de administração no futuro), basta outra classe que implemente `ICursoRepositorio` e `IConteudoRepositorio`; o resto não muda.
 
 Regras de escrita do código: nomes em português, uma classe por arquivo, e só `if` (sem `else` e sem operador ternário).
+
+## 16. Artes animadas dos cursos: como gerar e prompts prontos
+
+A arte do topo de cada página de curso é um vídeo curto, sem som, em que um desenho de traço branco se forma sozinho sobre o fundo verde. É a única imagem feita por inteligência artificial que o site aceita.
+
+### Como gerar uma arte nova
+
+1. **No Flow** (labs.google/flow): crie um vídeo em **Vídeo → Elementos** (só texto), formato **16:9**, **720p**, **8 segundos**. As primeiras 15 artes foram feitas com o modelo **Omni 1.2 Flash**.
+2. **No Gemini** (alternativa): **Mais ferramentas → Criar vídeo**, formato 16:9.
+3. Copie o prompt pronto do curso, mais abaixo, e cole inteiro. O mesmo prompt serve no Flow e no Gemini.
+4. Confira antes de usar: o desenho deve se formar sozinho, **sem mão, sem caneta, sem letras e sem números**, com fundo verde e detalhes laranja, igual às artes que já estão no site.
+5. Baixe o vídeo, dê a ele o nome do curso (por exemplo, `geografia.mp4`) e ponha em `conteudo/videos/cursos/`.
+6. Em `conteudo/dados/cursos/artes-dos-cursos.json`, acrescente uma linha com a página do curso e o vídeo, copiando uma que já existe:
+
+```json
+{ "pagina": "graduacao-semi-presencial/geografia-semi", "video": "video/cursos/geografia.mp4" }
+```
+
+**O que já se aprendeu:**
+
+- Não use o modo **Frames** (imagem de início e de fim): o resultado saiu com rabiscos e uma mão.
+- Peça **formas geométricas** em vez de objetos com escrita: "blocos de alfabeto" saíram com letras.
+- O modelo mais simples do Flow (Veo 3.1 Lite) **não** chegou à qualidade das 15 primeiras: três artes feitas com ele foram reprovadas.
+- Gerar vídeo gasta créditos da conta. Comprar créditos é decisão de quem paga a conta.
+
+### Curso novo, sem prompt pronto
+
+Copie qualquer prompt abaixo e troque só o trecho depois de `SUBJECT:`: o nome do curso em inglês, dois pontos, e três ou quatro objetos que representem o curso, também em inglês. Exemplo: `SUBJECT: law: balanced scales of justice with a gavel in front and a classical greek column, orange accent on the scale pans.`
+
+As 15 artes da graduação presencial vieram prontas do pacote inicial e o prompt delas não foi registrado. As da graduação EaD em Administração e Ciências Contábeis usam a mesma arte do curso presencial.
+
+### Prompts prontos, um por curso
+
+### Pedagogia
+
+Graduação semipresencial (`graduacao-semi-presencial/pedagogia-semi`) e Segunda licenciatura (`segunda-licenciatura/segunda-licenciatura-pedagogia`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Pedagogy: an open book with a pencil, a small apple and three plain stacked toy blocks with simple geometric shapes (circle, triangle, star) on their faces.
+```
+
+### Ciências Biológicas
+
+Graduação semipresencial (`graduacao-semi-presencial/ciencias-biologicas-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Biological Sciences: a large leaf with detailed veins, a butterfly, a round living cell with its nucleus and a magnifying glass.
+```
+
+### História
+
+Graduação semipresencial (`graduacao-semi-presencial/historia-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: History: a classical Greek column, an hourglass, a rolled parchment scroll and a feather quill.
+```
+
+### Agroecologia
+
+Graduação semipresencial (`graduacao-semi-presencial/agroecologia-tecnologo-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Agroecology: a young plant sprouting from rows of soil, a small sun, a water drop and a ladybug on a leaf.
+```
+
+### Geografia
+
+Graduação semipresencial (`graduacao-semi-presencial/geografia-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Geography: a globe with meridian lines, a compass rose, a folded map and a mountain range.
+```
+
+### Gestão Ambiental
+
+Graduação semipresencial (`graduacao-semi-presencial/gestao-ambiental-tecnologo-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Environmental Management: planet Earth cradled by two leaves, a circular recycling arrows symbol and a small wind turbine.
+```
+
+### Letras
+
+Graduação semipresencial (`graduacao-semi-presencial/letras-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Languages and Literature: an open book with a feather quill and an ink bottle, with two empty speech bubbles floating above.
+```
+
+### Letras – Espanhol
+
+Graduação semipresencial (`graduacao-semi-presencial/letras-espanhol-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Spanish Language and Literature: an open book with a feather quill, two empty speech bubbles, a classical Spanish guitar and a hand fan.
+```
+
+### Letras – Inglês
+
+Graduação semipresencial (`graduacao-semi-presencial/letras-ingles-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: English Language and Literature: an open book with a feather quill, two empty speech bubbles, a teacup and a clock tower silhouette.
+```
+
+### Teologia
+
+Graduação semipresencial (`graduacao-semi-presencial/teologia-semi`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Theology: an open book with soft rays of light rising from its pages, a dove and an olive branch.
+```
+
+### Gestão Comercial
+
+Graduação EaD (`graduacao-ead/gestao-comercial-tecnologo-ead`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Commercial Management: a shopping cart, a price tag, a storefront awning and a rising bar chart.
+```
+
+### Gestão Financeira
+
+Graduação EaD (`graduacao-ead/gestao-financeira-tecnologo-ead`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Financial Management: stacked coins, a piggy bank, a calculator and a rising line chart.
+```
+
+### Gestão Pública
+
+Graduação EaD (`graduacao-ead/gestao-publica-tecnologo-ead`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Public Management: a civic building with columns and a dome, a clipboard with checkmarks and a group of three simple person icons.
+```
+
+### Gestão de Agronegócios
+
+Graduação EaD (`graduacao-ead/gestao-de-agronegocios-tecnologo-ead`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Agribusiness Management: a tractor, wheat stalks, a grain silo and a rising bar chart.
+```
+
+### Gestão de Recursos Humanos
+
+Graduação EaD (`graduacao-ead/gestao-de-recursos-humanos-tecnologo-ead`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Human Resources Management: three simple person icons connected by lines, an ID badge and a handshake.
+```
+
+### Jornalismo
+
+Graduação EaD (`graduacao-ead/jornalismo-ead`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Journalism: a vintage microphone, a folded newspaper with only lines for text, and a camera.
+```
+
+### Marketing - Tecnológico
+
+Graduação EaD (`graduacao-ead/marketing-tecnologo-ead`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Marketing: a megaphone, a target with an arrow in the center, a lightbulb and a heart icon.
+```
+
+### Publicidade e Propaganda
+
+Graduação EaD (`graduacao-ead/publicidade-e-propaganda-ead`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Advertising: a film clapperboard, a paintbrush with a paint splash, an empty billboard frame and a star.
+```
+
+### Direito Agrário e Agronegócio
+
+Pós-graduação (`pos/cursos/pos-graduacao-direito-agrario-e-agronegocio`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Agrarian Law and Agribusiness: scales of justice standing over a field with wheat stalks and a small tractor.
+```
+
+### Docência Universitária
+
+Pós-graduação (`pos/cursos/docencia-universitaria`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: University Teaching: a graduation cap on a stack of books, a lectern and an empty chalkboard.
+```
+
+### Engenharia de Segurança do Trabalho
+
+Pós-graduação (`pos/cursos/pos-graduacao-engenharia-de-seguranca-do-trabalho`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Occupational Safety Engineering: a safety hard hat, safety goggles, a shield with a check mark and a traffic cone.
+```
+
+### Fisiologia do Exercício Aplicada a Grupos Especiais e à Promoção da Saúde
+
+Pós-graduação (`pos/cursos/pos-educacao-fisiologia-do-exercicio-aplicada-a-grupos-especiais-e-a-promocao-da-saude`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Exercise Physiology: lungs outline, a running shoe, a stopwatch and a heartbeat pulse line.
+```
+
+### Inteligência Artificial com Ênfase em Educação
+
+Pós-graduação (`pos/cursos/inteligencia-artificial-com-enfase-em-educacao`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Artificial Intelligence in Education: a brain made of circuit lines and connected nodes, an open book and a graduation cap.
+```
+
+### MBA Gestão Estratégica Comercial e Contábil
+
+Pós-graduação (`pos/cursos/mba-gestao-estrategica-comercial-e-contabil`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Strategic Commercial and Accounting Management: a chess knight, a pie chart, a ledger book and an upward arrow.
+```
+
+### MBA Gestão de Recursos Humanos, Departamento Pessoal e Relações Trabalhistas
+
+Pós-graduação (`pos/cursos/mba-gestao-de-recursos-humanos-departamento-pessoal-e-relacoes-trabalhistas`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: HR, Personnel and Labor Relations: a document folder, three simple person icons, a handshake and a calendar.
+```
+
+### MBA Marketing Digital e Neurociência do Consumo
+
+Pós-graduação (`pos/cursos/mba-marketing-digital-e-neurociencia-do-consumo`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Digital Marketing and Consumer Neuroscience: a brain outline with a small shopping cart inside, a smartphone with a heart icon and a mouse cursor.
+```
+
+### Neuropsicologia e Avaliação Psicológica
+
+Pós-graduação (`pos/cursos/neuropsicologia-e-avaliacao-psicologica`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Neuropsychology: a human head profile outline with a brain inside, a clipboard with a checklist and a magnifying glass.
+```
+
+### Neuropsicopedagogia
+
+Pós-graduação (`pos/cursos/neuropsicopedagogia`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Neuropsychopedagogy: a brain outline next to an open book, a pencil and a lightbulb.
+```
+
+### Psicopedagogia Institucional e Clínica
+
+Pós-graduação (`pos/cursos/psicopedagogia-institucional-e-clinica`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Psychopedagogy: an open book with a small heart, puzzle pieces fitting together and colored pencils.
+```
+
+### Formação Pedagógica
+
+Segunda licenciatura (`segunda-licenciatura/formacao-pedagogica`)
+
+```text
+Elegant 2D motion-graphics animation. Minimalist white line-art illustration that draws itself stroke by stroke, like an invisible pen (no visible pen, no hand, no drawing tool), on a solid deep emerald green background with a subtle radial gradient (center #038F46, edges #033333) and soft radial light rays. Clean single-weight white lines with a soft glow, a few small flat orange (#F37721) accent shapes and a few translucent mint (#CCFFCC) fills. Illustration centered in the upper two-thirds of the frame, empty green space at the bottom. After the drawing completes, the illustration gently breathes with a very slow push-in. Static camera, no text, no letters, no numbers, no logos, no people, no faces. Premium, institutional, calm and inspiring. SUBJECT: Teacher Training: an empty chalkboard with a pointer, a small stack of books, an apple and a graduation cap.
+```
