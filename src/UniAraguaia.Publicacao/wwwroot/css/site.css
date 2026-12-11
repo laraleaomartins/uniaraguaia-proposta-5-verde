@@ -337,7 +337,7 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
    proporção = largura/altura da imagem; a imagem encolhe inteira, sem cortar.
    largura = o máximo que o carrossel de notícias ocupa em tela larga (com 16/9, 1280px dá 720px de altura).
    reserva = espaço do topo da página + barra das setas; o carrossel encolhe para caber na tela sem rolar. */
-:root{--slide-noticias-proporcao:16/9;--slide-noticias-largura:1280px;--slide-noticias-reserva:204px;--slide-destaques-proporcao:16/9}
+:root{--slide-noticias-proporcao:16/9;--slide-noticias-largura:1280px;--slide-noticias-reserva:180px;--slide-destaques-proporcao:16/9}
 .slide-link{display:block}
 /* ===== slider de notícias ===== */
 .nt{position:relative;margin:0;padding-bottom:52px;background:var(--noite)}
