@@ -337,27 +337,31 @@ Os testes avisam se algum link apontar para uma página que não existe.
 - Saíram 7 revistas que deixaram de existir, sem endereço novo: LEPESPE, Equilíbrio Corporal e Saúde (Uniban), Via Esporte & Tracks, Propaganda e Marketing (em Periódicos online, Bueno), Espaços da Escola (Unijuí, em Pedagogia) e Caderno de Letras (UFRJ, em Letras).
 - Na "Revista Floresta" (Periódicos de Engenharia Ambiental e Sanitária), o link levava para outra revista; agora leva para a Floresta.
 
-**Links que ficaram como estavam e precisam ser conferidos de novo.** O site não abriu, mas não há prova de que a revista acabou:
+**Segunda busca, também em 11/12/2026.** As 13 revistas que não tinham aberto foram procuradas de novo na internet. Três ganharam endereço novo:
 
-| Revista ou site | Página | Endereço atual no site |
-|---|---|---|
-| Arquivos de Ciências da Saúde da UNIPAR | Periódicos de Fisioterapia | `https://ojs.revistasunipar.com.br/index.php/saude` |
-| Boletim GEPEM (UFRRJ) | Periódicos de Matemática | `http://www.ufrrj.br/SEER/index.php?journal=gepem&page=index` |
-| Equipe de Obra (PINI) | Periódicos online (Bueno) | `http://www.equipedeobra.com.br/` |
-| Harvard Business Review Brasil | Periódicos de Gestão Comercial | `http://www.br.org/magazine` |
-| Infraestrutura Urbana (PINI) | Periódicos online (Bueno) | `http://www.infraestruturaurbana.com.br/` |
-| Ingeniería Sanitaria y Ambiental (AIDIS) | Periódicos online (Bueno) | `http://www..aidis.org.br/html/esp/not_xxxiv_aidis.html` |
-| Jornal Internacional de Estudos em Educação Matemática (JIEEM) | Periódicos de Matemática | `http://pgsskroton.com.br/seer/index.php/jieem/index` |
-| Modelagem na Educação Matemática (FURB) | Periódicos de Matemática | `http://proxy.furb.br/ojs/index.php/modelagem/index` |
-| RCA - Revista de Controle e Administração (CGM-Rio) | Periódicos de Gestão Comercial | `http://www7.rio.rj.gov.br/cgm/comunicacao/publicacoes/` |
-| Revista Brasileira de Biomecânica | Periódicos online (Bueno) | `http://citrus.uspnet.usp.br/biomecan/ojs/index.php/rbb/login` |
-| Revista Ciência em Movimento (IPA Metodista) | Periódicos online (Bueno) | `https://www.metodista.br/revistas/revistas-ipa/index.php/EUM/login` |
-| Revista Propaganda (link da propmark) | Periódicos de Jornalismo | `http://propmark.com.br/revista-propaganda` |
-| Revista do CREA-GO | Periódicos online (Bueno) | `http://www.crea-go.org.br/site/destino.php?id_menu=54` |
+- Arquivos de Ciências da Saúde da UNIPAR (Periódicos de Fisioterapia): `https://revistas.unipar.br/index.php/saude`. É o endereço que a própria revista informa ao registro internacional de revistas (ISSN) e ela publicou edições em 2026. No dia do teste o site da UNIPAR estava fora do ar; vale clicar de novo.
+- Jornal Internacional de Estudos em Educação Matemática, JIEEM (Periódicos de Matemática): `https://jieem.pgsscogna.com.br/jieem`. A empresa trocou de nome (Kroton virou Cogna) e o endereço acompanhou. O site mostra uma tela "Certificando de que você não é um robô" por alguns segundos antes de abrir.
+- Ingeniería Sanitaria y Ambiental, AIDIS (Periódicos online, Bueno): `https://aidisnet.org/revista/`, a página da revista da Associação Interamericana de Engenharia Sanitária e Ambiental.
+
+**Links que continuam como estavam.** O que a busca encontrou sobre cada um:
+
+| Revista ou site | Página | Endereço atual no site | O que se sabe |
+|---|---|---|---|
+| Boletim GEPEM (UFRRJ) | Periódicos de Matemática | `http://www.ufrrj.br/SEER/index.php?journal=gepem&page=index` | Revista ativa; ver o item "Boletim GEPEM" logo abaixo. |
+| Equipe de Obra (PINI) | Periódicos online (Bueno) | `http://www.equipedeobra.com.br/` | O site não existe mais. A editora PINI hoje só dá acesso pela internet às revistas Téchne e aU. Candidata a sair. |
+| Infraestrutura Urbana (PINI) | Periódicos online (Bueno) | `http://www.infraestruturaurbana.com.br/` | Mesma situação da Equipe de Obra. Candidata a sair. |
+| Harvard Business Review Brasil | Periódicos de Gestão Comercial | `http://www.br.org/magazine` | A edição brasileira deixou de circular por volta de 2020. O endereço antigo dela (hbrbr.com.br) hoje é de outro site, sem relação. Candidata a sair. |
+| Modelagem na Educação Matemática (FURB) | Periódicos de Matemática | `http://proxy.furb.br/ojs/index.php/modelagem/index` | A revista está em `https://ojsrevista.furb.br/ojs/index.php/modelagem`, mas todas as páginas pedem login: o público não consegue ler. |
+| RCA - Revista de Controle e Administração (CGM-Rio) | Periódicos de Gestão Comercial | `http://www7.rio.rj.gov.br/cgm/comunicacao/publicacoes/` | Só há registros de 2005 a 2007. O site atual da Controladoria do Rio não tem a revista. Candidata a sair. |
+| Revista Brasileira de Biomecânica | Periódicos online (Bueno) | `http://citrus.uspnet.usp.br/biomecan/ojs/index.php/rbb/login` | O catálogo Latindex marca a revista como inativa. Candidata a sair. |
+| Revista Ciência em Movimento (IPA Metodista) | Periódicos online (Bueno) | `https://www.metodista.br/revistas/revistas-ipa/index.php/EUM/login` | O Centro Universitário Metodista IPA encerrou as atividades (aviso no site dele). Candidata a sair. |
+| Revista Propaganda (link da propmark) | Periódicos de Jornalismo | `http://propmark.com.br/revista-propaganda` | A revista existe (Editora Referência), mas não tem página própria; o site propmark.com.br abre normalmente. |
+| Revista do CREA-GO | Periódicos online (Bueno) | `http://www.crea-go.org.br/site/destino.php?id_menu=54` | O conselho mudou para `https://www.creago.org.br/` e não tem mais página de revista; a última edição encontrada é de 2013. |
 
 - **UniAraguaia USA** (menu e rodapé de todas as páginas, `https://www.uniaraguaiausa.com/`): o site não respondeu. Perguntar à faculdade se ele continua existindo.
 - **Boletim GEPEM:** a revista existe em `https://periodicos.ufrrj.br/index.php/gepem`, mas o certificado de segurança desse site estava vencido. Quando a universidade renovar, troque o link por esse endereço.
 - **Links da própria UniAraguaia que estão quebrados também no site oficial:** relatório da CPA de 2016, Política de Privacidade versão 1.0, "Sites importantes" da biblioteca e a revista REINPG no portal de periódicos. A correção depende da faculdade publicar esses arquivos.
+- **Nota do ENEM: o site oficial dá duas regras diferentes.** A página do processo seletivo diz que vale a nota dos "últimos 10 anos". A página do ENEM diz que vale a nota de 2019 em diante, com 450 pontos ou mais e sem zerar a redação. Em 11/12/2026 as duas continuavam assim no site oficial; não há edital público, e o formulário de inscrição 2027/1 não informa a regra. Este site usa a regra da página do ENEM (a mais detalhada) no cartão "Nota do ENEM" da página inicial (`formas-de-ingresso.json`) e mantém o texto oficial de cada página. Só a faculdade pode dizer qual vale.
 
 ## 12. Cores, fontes e ícones
 
