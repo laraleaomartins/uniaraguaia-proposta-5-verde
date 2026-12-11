@@ -223,7 +223,7 @@ Ficam em `src/UniAraguaia.Conteudo/Dados/instituicao.json` e aparecem em vários
 | `whatsAppIngresso` | WhatsApp do ingresso: o botão verde da barra fixa no pé da tela e o botão do cartão do vestibular. O texto depois de `?text=` é a mensagem que já vem escrita, com `+` no lugar dos espaços. |
 | `mapa` | Link do Google Maps do botão "Como chegar". |
 | `cadastroNoEmec` | Link do cadastro da UniAraguaia no e-MEC. |
-| `redesSociais` | Lista com o texto e o link de cada rede social. |
+| `redesSociais` | Lista das redes sociais do rodapé. Cada uma tem `texto` (nome), `endereco` (link), `perfil` (o que aparece embaixo do nome, ex.: `@uniaraguaia`) e `icone` (`instagram`, `facebook` ou `youtube`; para outra rede, acrescente o desenho em `Icones.cs` e a cor do quadradinho no `site.css`, na regra `.rb-<icone> .i`). |
 
 ## 9. Menu, rodapé, atalhos e portais
 

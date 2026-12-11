@@ -285,6 +285,24 @@
   <data name="RodapeCredito" xml:space="preserve">
     <value>Desenvolvido por Lara Leão Martins</value>
   </data>
+  <data name="RodapeApresentacao" xml:space="preserve">
+    <value>Centro universitário com conceito 5 no MEC, no Setor Bueno, em Goiânia, desde {0}.</value>
+  </data>
+  <data name="RodapeOndeEstamos" xml:space="preserve">
+    <value>Onde estamos</value>
+  </data>
+  <data name="RodapeComoChegar" xml:space="preserve">
+    <value>Como chegar</value>
+  </data>
+  <data name="RodapeFaleConosco" xml:space="preserve">
+    <value>Fale com a gente</value>
+  </data>
+  <data name="RodapeAtendimento" xml:space="preserve">
+    <value>Atendimento</value>
+  </data>
+  <data name="RodapeSigaNos" xml:space="preserve">
+    <value>Siga a UniAraguaia</value>
+  </data>
   <data name="BarraEncontrarCurso" xml:space="preserve">
     <value>Encontrar meu curso</value>
   </data>

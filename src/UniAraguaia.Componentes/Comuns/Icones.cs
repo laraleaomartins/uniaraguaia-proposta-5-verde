@@ -29,6 +29,9 @@ public static class Icones
         ["prancheta"] = "<rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4h6v3H9zM8.5 12l2.5 2.5 4.5-4.5\"/>",
         ["acessibilidade"] = "<circle cx=\"12\" cy=\"4.5\" r=\"2\"/><path d=\"M5 8.5l7 1.5 7-1.5M12 10v5l-3.5 6M12 15l3.5 6\"/>",
         ["capelo"] = "<path d=\"M2 9l10-5 10 5-10 5z\"/><path d=\"M6 11v5c0 1.6 2.7 3 6 3s6-1.4 6-3v-5\"/>",
+        ["instagram"] = "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.2\" cy=\"6.8\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>",
+        ["facebook"] = "<path d=\"M14.5 8.5H17V4.8h-2.8c-2.6 0-4 1.6-4 4.1v2.3H7.6V15h2.6v6h3.9v-6h2.6l.5-3.8h-3.1V9.3c0-.5.3-.8.4-.8z\"/>",
+        ["youtube"] = "<rect x=\"2.5\" y=\"5.5\" width=\"19\" height=\"13\" rx=\"4\"/><path d=\"M10.2 9.3v5.4l4.6-2.7z\" fill=\"currentColor\"/>",
     };
 
     public static string Desenho(string nome)

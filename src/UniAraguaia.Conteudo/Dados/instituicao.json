@@ -29,15 +29,21 @@
   "redesSociais": [
     {
       "texto": "Instagram",
-      "endereco": "https://www.instagram.com/uniaraguaia"
+      "endereco": "https://www.instagram.com/uniaraguaia",
+      "perfil": "@uniaraguaia",
+      "icone": "instagram"
     },
     {
       "texto": "Facebook",
-      "endereco": "https://www.facebook.com/UniAraguaia/"
+      "endereco": "https://www.facebook.com/UniAraguaia/",
+      "perfil": "/UniAraguaia",
+      "icone": "facebook"
     },
     {
       "texto": "YouTube",
-      "endereco": "https://www.youtube.com/@CanalIntervaloDeAula"
+      "endereco": "https://www.youtube.com/@CanalIntervaloDeAula",
+      "perfil": "Intervalo de Aula",
+      "icone": "youtube"
     }
   ]
 }

@@ -58,8 +58,8 @@ border-radius:var(--r-md);transition:transform .2s var(--ease),box-shadow .2s,ba
 .menu-nav summary{font-family:var(--f-tit);font-weight:700;font-size:20px}.menu-nav li a{font-family:var(--f-ui)}
 .menu-portais a{border-radius:var(--r-lg) var(--r-sm) var(--r-lg) var(--r-sm)}.menu-zap{background:var(--laranja);color:var(--tinta);font-family:var(--f-ui)}
 .rod{background:var(--noite);color:#DDE6E0;padding:44px 20px 40px;font-size:15px;position:relative;overflow:hidden}.rod-logo{height:34px;width:auto;margin-bottom:22px}
-.rod p{display:flex;gap:10px;margin:0 0 12px;align-items:flex-start}.rod a{text-decoration:none}.rod-redes{display:flex;gap:18px;margin:20px 0;font-family:var(--f-ui)}
-.rod-redes a{text-decoration:underline;text-underline-offset:3px}.rod-base{display:block!important;font-size:12.5px;opacity:.65;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
+.rod p{display:flex;gap:10px;margin:0 0 12px;align-items:flex-start}.rod a{text-decoration:none}
+.rod-base{display:block!important;font-size:12.5px;opacity:.65;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
 .credito{font:500 11.5px var(--f-ui);color:var(--t2);margin:8px 0 0}
 
 body{background:var(--sup)}
@@ -337,7 +337,7 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
    proporção = largura/altura da imagem; a imagem encolhe inteira, sem cortar.
    largura = o máximo que o carrossel de notícias ocupa em tela larga (com 16/9, 1280px dá 720px de altura).
    reserva = espaço do topo da página + barra das setas; o carrossel encolhe para caber na tela sem rolar. */
-:root{--slide-noticias-proporcao:16/9;--slide-noticias-largura:1280px;--slide-noticias-reserva:180px;--slide-destaques-proporcao:16/9}
+:root{--slide-noticias-proporcao:16/9;--slide-noticias-largura:1280px;--slide-noticias-reserva:204px;--slide-destaques-proporcao:16/9}
 .slide-link{display:block}
 /* ===== slider de notícias ===== */
 .nt{position:relative;margin:0;padding-bottom:52px;background:var(--noite)}
@@ -476,12 +476,27 @@ img[alt^="Letreiro da UniAraguaia, Centro Universitário, no alto do prédio da 
  .hist-fotos figure{animation:revela9 linear both;animation-timeline:view(inline);animation-range:entry 0% entry 60%}
  @keyframes revela9{from{clip-path:inset(12% 0 12% 0 round 24px);opacity:.4}to{clip-path:inset(0 round 0);opacity:1}}
 }
-/* rodapé completo */
-.rod9{padding:56px 20px 120px}
-.rod9 .rd-in{max-width:1180px;margin:0 auto;display:grid;gap:32px}
-.rod9 p{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px}.rod9 p .i{flex:none;margin-top:3px}
-.rod9 small{display:block;opacity:.75;font-size:13px}
-.rd-un{font:700 15px var(--f-ui);letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+/* rodapé: apresentação, cartões de contato, colunas, redes com ícone e selos */
+.rodb{padding:56px 20px 120px;background:radial-gradient(70% 60% at 100% 0%,rgba(2,144,70,.45),transparent 70%),var(--noite)}
+.rb-in{max-width:1180px;margin:0 auto}
+.rodb small{display:block;opacity:.75;font-size:13px}
+.rb-topo{display:flex;align-items:center;gap:28px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
+.rb-topo .rod-logo{margin:0}.rodb .rb-topo p{display:block;margin:0;max-width:46ch;opacity:.85}
+.rb-cartoes{display:grid;gap:16px;margin:28px 0}
+.rb-cartao{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px 8px 22px 8px;padding:22px}
+.rodb .rb-cartao p{display:block;margin:0 0 10px;line-height:1.5}.rb-cartao strong{color:#fff}
+.rb-ic{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--laranja);color:#1A2620;margin-bottom:14px}
+.rb-cartao p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.rb-mapa{display:inline-flex;gap:6px;align-items:center;color:#FFC79F;font:600 14px var(--f-ui)}.rb-mapa .i{width:16px;height:16px;transition:transform .25s var(--ease)}.rb-mapa:hover .i{transform:translateX(3px)}
+.rb-meio{display:grid;gap:32px}
+.rb-rede{display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:16px;margin-bottom:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:inherit;transition:transform .25s var(--ease),background .25s}
+.rb-rede .i{width:40px;height:40px;padding:8px;border-radius:12px;color:#fff}.rb-rede strong{display:block;font:600 15px var(--f-ui);color:#fff}
+.rb-instagram .i{background:linear-gradient(45deg,#F37720,#C9A227 40%,#029046)}.rb-facebook .i{background:var(--verde)}.rb-youtube .i{background:#B4500C}
+.rb-rede:hover{transform:translateX(4px);background:rgba(255,255,255,.12)}
+.rb-pe{display:grid;gap:20px;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
+.rodb .rod-base{border:0;padding:0;margin:0}
+@media(min-width:900px){.rb-cartoes{grid-template-columns:repeat(3,1fr)}.rb-meio{grid-template-columns:2fr 1fr;gap:40px}.rb-pe{grid-template-columns:auto 1fr;align-items:center}.rodb .rod-base{text-align:right}}
+@media(prefers-reduced-motion:reduce){.rb-rede,.rb-mapa .i{transition:none}}
 .rd-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .rd-t{font:700 14px var(--f-ui)!important;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
 .rd-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.rd-col a{color:inherit;text-decoration:none;opacity:.92}.rd-col a:hover{text-decoration:underline}
@@ -511,8 +526,7 @@ img[alt^="Letreiro da UniAraguaia, Centro Universitário, no alto do prédio da 
  .hist-fotos{display:grid;grid-template-columns:repeat(5,1fr);row-gap:24px;overflow:visible;margin:36px 0 0;padding:0}
  .hist-fotos figure:nth-child(even){margin-top:48px}
  .emec{grid-template-columns:auto 1fr;max-width:640px}.emec-qr{width:132px;height:132px}@keyframes emec-scan{50%{transform:translateY(117px)}}
- .rod9 .rd-in{grid-template-columns:1.1fr 2fr;column-gap:56px}.rd-cols{grid-template-columns:repeat(3,1fr)}
- .rd-selos,.rod9 .rod-redes,.rod9 .rod-base{grid-column:1/-1}
+ .rd-cols{grid-template-columns:repeat(3,1fr)}
  .cookies{left:0;right:0;margin:0 auto;bottom:88px;max-width:560px}.topo-bt{bottom:88px;right:24px}
  .mec4{padding:96px max(24px,calc((100% - 1180px)/2))}
 }

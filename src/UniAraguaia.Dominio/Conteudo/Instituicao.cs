@@ -12,5 +12,5 @@ public sealed record Instituicao
     public required Contato WhatsAppIngresso { get; init; }
     public required string Mapa { get; init; }
     public required Link CadastroNoEmec { get; init; }
-    public required IReadOnlyList<Link> RedesSociais { get; init; }
+    public required IReadOnlyList<RedeSocial> RedesSociais { get; init; }
 }

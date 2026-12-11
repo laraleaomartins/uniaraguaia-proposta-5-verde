@@ -1,3 +1,4 @@
+using System.Security.Cryptography;
 using UniAraguaia.Componentes.Paginas;
 
 namespace UniAraguaia.Publicacao;
@@ -18,6 +19,7 @@ public sealed class GeradorDoSite
         await GerarPaginaInicialAsync();
         await GerarPaginasInternasAsync();
         CopiarArquivosEstaticos();
+        CarimbarVersaoDoVisualEDosScripts();
         GerarArquivosDeHospedagem();
     }
 
@@ -64,6 +66,36 @@ public sealed class GeradorDoSite
             Directory.CreateDirectory(Path.GetDirectoryName(destino)!);
             File.Copy(arquivo, destino, overwrite: true);
         }
+    }
+
+    /// <summary>
+    /// Acrescenta "?v=" com uma marca do conteúdo ao endereço do site.css e do site.js em todas as páginas.
+    /// Quando o arquivo muda, a marca muda e o navegador baixa a versão nova em vez de usar a guardada.
+    /// </summary>
+    private void CarimbarVersaoDoVisualEDosScripts()
+    {
+        var trocas = new Dictionary<string, string>
+        {
+            ["\"css/site.css\""] = $"\"css/site.css?v={MarcaDoArquivo("css", "site.css")}\"",
+            ["\"js/site.js\""] = $"\"js/site.js?v={MarcaDoArquivo("js", "site.js")}\"",
+        };
+
+        foreach (var pagina in Directory.EnumerateFiles(_pastaDeSaida, "index.html", SearchOption.AllDirectories))
+        {
+            var html = File.ReadAllText(pagina);
+            foreach (var (antes, depois) in trocas)
+            {
+                html = html.Replace(antes, depois);
+            }
+
+            File.WriteAllText(pagina, html);
+        }
+    }
+
+    private string MarcaDoArquivo(string pasta, string arquivo)
+    {
+        var conteudo = File.ReadAllBytes(Path.Combine(_pastaDeSaida, pasta, arquivo));
+        return Convert.ToHexString(SHA256.HashData(conteudo))[..10].ToLowerInvariant();
     }
 
     /// <summary>

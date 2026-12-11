@@ -421,9 +421,11 @@ function prepararExtras() {
   }
 
   const cookies = buscar('[data-cookies]');
+  /* as propostas dividem o mesmo endereço; a chave leva a pasta de cada uma para o aceite não valer nas outras */
+  const chaveDosCookies = `cookies-ok ${new URL('.', document.baseURI).pathname}`;
   let jaAceitou = false;
   try {
-    jaAceitou = localStorage.getItem('cookies-ok') === '1';
+    jaAceitou = localStorage.getItem(chaveDosCookies) === '1';
   } catch {
     jaAceitou = false;
   }
@@ -432,7 +434,7 @@ function prepararExtras() {
     buscar('[data-cookies-ok]', cookies).addEventListener('click', () => {
       cookies.hidden = true;
       try {
-        localStorage.setItem('cookies-ok', '1');
+        localStorage.setItem(chaveDosCookies, '1');
       } catch {
         /* navegador sem armazenamento: o aviso volta na próxima visita */
       }

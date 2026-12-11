@@ -495,6 +495,36 @@ namespace UniAraguaia.Componentes.Recursos {
         public static string RodapeCredito => ResourceManager.GetString("RodapeCredito", resourceCulture)!;
 
         /// <summary>
+        ///   Centro universitário com conceito 5 no MEC, no Setor Bueno, em Goiânia, desde {0}.
+        /// </summary>
+        public static string RodapeApresentacao => ResourceManager.GetString("RodapeApresentacao", resourceCulture)!;
+
+        /// <summary>
+        ///   Onde estamos
+        /// </summary>
+        public static string RodapeOndeEstamos => ResourceManager.GetString("RodapeOndeEstamos", resourceCulture)!;
+
+        /// <summary>
+        ///   Como chegar
+        /// </summary>
+        public static string RodapeComoChegar => ResourceManager.GetString("RodapeComoChegar", resourceCulture)!;
+
+        /// <summary>
+        ///   Fale com a gente
+        /// </summary>
+        public static string RodapeFaleConosco => ResourceManager.GetString("RodapeFaleConosco", resourceCulture)!;
+
+        /// <summary>
+        ///   Atendimento
+        /// </summary>
+        public static string RodapeAtendimento => ResourceManager.GetString("RodapeAtendimento", resourceCulture)!;
+
+        /// <summary>
+        ///   Siga a UniAraguaia
+        /// </summary>
+        public static string RodapeSigaNos => ResourceManager.GetString("RodapeSigaNos", resourceCulture)!;
+
+        /// <summary>
         ///   Encontrar meu curso
         /// </summary>
         public static string BarraEncontrarCurso => ResourceManager.GetString("BarraEncontrarCurso", resourceCulture)!;

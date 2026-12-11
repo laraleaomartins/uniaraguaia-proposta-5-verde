@@ -1,46 +1,69 @@
-@* Rodapé: logo branco, contatos, colunas de links, selos e redes sociais. *@
-<footer class="rod rod9">
-    <div class="rd-in">
-        <div class="rd-marca">
+@* Rodapé: apresentação com logo branco, cartões de contato, colunas de links, redes sociais com ícone e selos. *@
+<footer class="rod rodb">
+    <div class="rb-in">
+        <div class="rb-topo">
             <img class="rod-logo" src="@Imagens.LogoBranco" alt="@Textos.MarcaNome" width="440" height="81" loading="lazy">
-            <p class="rd-un">@Instituicao.Unidade</p>
-            <p><Icone Nome="pino" /><span>@Instituicao.Endereco</span></p>
-            <p><Icone Nome="fone" /><LinkDoSite Link="Instituicao.Telefone" /></p>
-            <p><Icone Nome="whatsapp" /><span><LinkDoSite Link="Instituicao.WhatsAppCentral.Link" /><small>@Instituicao.WhatsAppCentral.Finalidade</small></span></p>
-            <p><Icone Nome="whatsapp" /><span><LinkDoSite Link="Instituicao.WhatsAppIngresso.Link" /><small>@Instituicao.WhatsAppIngresso.Finalidade</small></span></p>
-            <p><Icone Nome="relogio" /><span>@Instituicao.Horario</span></p>
+            <p>@string.Format(Textos.RodapeApresentacao, Instituicao.AnoDeFundacao)</p>
         </div>
-        <div class="rd-cols">
-            @foreach (var coluna in Colunas)
-            {
-                <div class="rd-col">
-                    <p class="rd-t">@coluna.Titulo</p>
-                    <ul>
-                        @foreach (var link in coluna.Links)
-                        {
-                            <li><LinkDoSite Link="link" /></li>
-                        }
-                    </ul>
-                </div>
-            }
+        <div class="rb-cartoes">
+            <div class="rb-cartao">
+                <span class="rb-ic"><Icone Nome="pino" /></span>
+                <p class="rd-t">@Textos.RodapeOndeEstamos</p>
+                <p><strong>@Instituicao.Unidade</strong><br>@Instituicao.Endereco</p>
+                <LinkDoSite Link="ComoChegar" Classe="rb-mapa">@Textos.RodapeComoChegar <Icone Nome="seta" /></LinkDoSite>
+            </div>
+            <div class="rb-cartao">
+                <span class="rb-ic"><Icone Nome="fone" /></span>
+                <p class="rd-t">@Textos.RodapeFaleConosco</p>
+                <p><LinkDoSite Link="Instituicao.Telefone" /></p>
+                <p><LinkDoSite Link="Instituicao.WhatsAppCentral.Link" /><small>@Instituicao.WhatsAppCentral.Finalidade</small></p>
+                <p><LinkDoSite Link="Instituicao.WhatsAppIngresso.Link" /><small>@Instituicao.WhatsAppIngresso.Finalidade</small></p>
+            </div>
+            <div class="rb-cartao">
+                <span class="rb-ic"><Icone Nome="relogio" /></span>
+                <p class="rd-t">@Textos.RodapeAtendimento</p>
+                <p>@Instituicao.Horario</p>
+            </div>
         </div>
-        <div class="rd-selos">
-            <LinkDoSite Link="Instituicao.CadastroNoEmec" Classe="rd-emec">
-                <img src="@Imagens.EmecQr" alt="" width="64" height="64">
-                <span><strong>@Textos.RodapeEmecTitulo</strong><small>@Textos.RodapeEmecTexto</small></span>
-            </LinkDoSite>
-            <span class="rd-gfe">
-                <img src="@Imagens.GoogleForEducation" alt="@Textos.RodapeGoogleAlternativo" width="110" height="64" loading="lazy">
-                <small>@Textos.RodapeParceira</small>
-            </span>
+        <div class="rb-meio">
+            <div class="rd-cols">
+                @foreach (var coluna in Colunas)
+                {
+                    <div class="rd-col">
+                        <p class="rd-t">@coluna.Titulo</p>
+                        <ul>
+                            @foreach (var link in coluna.Links)
+                            {
+                                <li><LinkDoSite Link="link" /></li>
+                            }
+                        </ul>
+                    </div>
+                }
+            </div>
+            <div class="rb-redes">
+                <p class="rd-t">@Textos.RodapeSigaNos</p>
+                @foreach (var rede in Instituicao.RedesSociais)
+                {
+                    <LinkDoSite Link="rede.Link" Classe="@($"rb-rede rb-{rede.Icone}")">
+                        <Icone Nome="@rede.Icone" />
+                        <span><strong>@rede.Texto</strong><small>@rede.Perfil</small></span>
+                    </LinkDoSite>
+                }
+            </div>
         </div>
-        <div class="rod-redes">
-            @foreach (var rede in Instituicao.RedesSociais)
-            {
-                <LinkDoSite Link="rede" />
-            }
+        <div class="rb-pe">
+            <div class="rd-selos">
+                <LinkDoSite Link="Instituicao.CadastroNoEmec" Classe="rd-emec">
+                    <img src="@Imagens.EmecQr" alt="" width="64" height="64">
+                    <span><strong>@Textos.RodapeEmecTitulo</strong><small>@Textos.RodapeEmecTexto</small></span>
+                </LinkDoSite>
+                <span class="rd-gfe">
+                    <img src="@Imagens.GoogleForEducation" alt="@Textos.RodapeGoogleAlternativo" width="110" height="64" loading="lazy">
+                    <small>@Textos.RodapeParceira</small>
+                </span>
+            </div>
+            <p class="rod-base">@Textos.RodapeDireitos<br>@Textos.RodapeMantenedora<br>@Textos.RodapeCredito</p>
         </div>
-        <p class="rod-base">@Textos.RodapeDireitos<br>@Textos.RodapeMantenedora<br>@Textos.RodapeCredito</p>
     </div>
 </footer>
 
@@ -48,4 +71,6 @@
     [Parameter, EditorRequired] public Instituicao Instituicao { get; set; } = default!;
 
     [Parameter, EditorRequired] public IReadOnlyList<GrupoDeLinks> Colunas { get; set; } = [];
+
+    private Link ComoChegar => new(Textos.RodapeComoChegar, Instituicao.Mapa);
 }
