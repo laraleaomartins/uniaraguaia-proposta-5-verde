@@ -45,6 +45,21 @@
   <data name="NoticiasSlide" xml:space="preserve">
     <value>slide</value>
   </data>
+  <data name="DestaquesChapeu" xml:space="preserve">
+    <value>Em destaque</value>
+  </data>
+  <data name="DestaquesTitulo" xml:space="preserve">
+    <value>Viva a UniAraguaia</value>
+  </data>
+  <data name="DestaqueAnterior" xml:space="preserve">
+    <value>Destaque anterior</value>
+  </data>
+  <data name="DestaqueProximo" xml:space="preserve">
+    <value>Próximo destaque</value>
+  </data>
+  <data name="DestaqueNumero" xml:space="preserve">
+    <value>Destaque {0}</value>
+  </data>
   <data name="NoticiaPosicao" xml:space="preserve">
     <value>{0} de {1}</value>
   </data>

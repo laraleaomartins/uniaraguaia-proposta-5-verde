@@ -1,38 +1,11 @@
-@* Carrossel grande de notícias logo abaixo do topo. Passa sozinho e para quando a pessoa toca. *@
+@* Carrossel grande de notícias logo abaixo do topo: uma imagem pronta por slide (ver README). Passa sozinho e para quando a pessoa toca. *@
 <section class="nt" aria-roledescription="@Textos.NoticiasCarrossel" aria-labelledby="h-nt">
     <h2 id="h-nt" class="nt-h">@Textos.NoticiasTitulo</h2>
     <ul class="nt-trilho" data-nt tabindex="0">
         @foreach (var (noticia, posicao) in Noticias.ComPosicao())
         {
-            <li class="@ClasseDo(noticia)" id="nt-@posicao" aria-roledescription="@Textos.NoticiasSlide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Noticias.Count)">
-                <img src="@noticia.Imagem" alt="@noticia.TextoAlternativo" loading="@CarregamentoDa(posicao)">
-                @if (noticia.EhDestaque)
-                {
-                    <span class="nt-num" aria-hidden="true">@noticia.NumeroEmDestaque</span>
-                }
-                <div class="nt-t">
-                    <span class="nt-ch">@noticia.Chapeu</span>
-                    @if (noticia.UsaSeloMec)
-                    {
-                        <h3 class="nt-h3s">@noticia.Titulo</h3>
-                        <SeloMec Variante="sd-escuro" Decorativo="true" />
-                    }
-                    @if (!noticia.UsaSeloMec)
-                    {
-                        <h3>@noticia.Titulo</h3>
-                    }
-                    <p>@noticia.Resumo</p>
-                    @if (noticia.Etiquetas is not null)
-                    {
-                        <ul class="nt-tags">
-                            @foreach (var etiqueta in noticia.Etiquetas)
-                            {
-                                <li>@etiqueta</li>
-                            }
-                        </ul>
-                    }
-                    <LinkDoSite Link="noticia.Acao" Classe="nt-bt">@noticia.Acao.Texto <Icone Nome="seta" /></LinkDoSite>
-                </div>
+            <li class="nt-s" id="nt-@posicao" aria-roledescription="@Textos.NoticiasSlide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Noticias.Count)">
+                <ImagemDoSlide Slide="noticia" Carregamento="@CarregamentoDa(posicao)" />
             </li>
         }
     </ul>
@@ -47,18 +20,7 @@
 </section>
 
 @code {
-    [Parameter, EditorRequired] public IReadOnlyList<Noticia> Noticias { get; set; } = [];
-
-    /// <summary>A notícia em destaque ganha o formato especial (número grande, brilho e etiquetas).</summary>
-    private static string ClasseDo(Noticia noticia)
-    {
-        if (noticia.EhDestaque)
-        {
-            return "nt-s nt-vest";
-        }
-
-        return "nt-s";
-    }
+    [Parameter, EditorRequired] public IReadOnlyList<Slide> Noticias { get; set; } = [];
 
     /// <summary>Só a primeira foto carrega na hora; as outras quando forem aparecer.</summary>
     private static string? CarregamentoDa(int posicao)

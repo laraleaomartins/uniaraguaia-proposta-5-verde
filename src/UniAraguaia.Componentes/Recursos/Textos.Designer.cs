@@ -95,6 +95,31 @@ namespace UniAraguaia.Componentes.Recursos {
         public static string NoticiasSlide => ResourceManager.GetString("NoticiasSlide", resourceCulture)!;
 
         /// <summary>
+        ///   Em destaque
+        /// </summary>
+        public static string DestaquesChapeu => ResourceManager.GetString("DestaquesChapeu", resourceCulture)!;
+
+        /// <summary>
+        ///   Viva a UniAraguaia
+        /// </summary>
+        public static string DestaquesTitulo => ResourceManager.GetString("DestaquesTitulo", resourceCulture)!;
+
+        /// <summary>
+        ///   Destaque anterior
+        /// </summary>
+        public static string DestaqueAnterior => ResourceManager.GetString("DestaqueAnterior", resourceCulture)!;
+
+        /// <summary>
+        ///   Próximo destaque
+        /// </summary>
+        public static string DestaqueProximo => ResourceManager.GetString("DestaqueProximo", resourceCulture)!;
+
+        /// <summary>
+        ///   Destaque {0}
+        /// </summary>
+        public static string DestaqueNumero => ResourceManager.GetString("DestaqueNumero", resourceCulture)!;
+
+        /// <summary>
         ///   {0} de {1}
         /// </summary>
         public static string NoticiaPosicao => ResourceManager.GetString("NoticiaPosicao", resourceCulture)!;

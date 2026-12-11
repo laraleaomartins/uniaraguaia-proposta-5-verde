@@ -1,0 +1,17 @@
+[
+  {
+    "imagem": "img/carrossel-destaques/biblioteca.webp",
+    "textoAlternativo": "Biblioteca. Biblioteca Carmo Bernardes. Acervo físico na Unidade Bueno e livros digitais na Minha Biblioteca.",
+    "endereco": "https://faculdadearaguaia.edu.br/minhabiblioteca"
+  },
+  {
+    "imagem": "img/carrossel-destaques/jornada-cientifica.webp",
+    "textoAlternativo": "Pesquisa. Jornada Científica. A Jornada de Iniciação Científica foi criada no intuito de inserir o estudante no enquadramento dos métodos científicos, como a busca e leitura de trabalhos científicos, e a redação científica.",
+    "endereco": "#pesquisa"
+  },
+  {
+    "imagem": "img/carrossel-destaques/sala-verde.webp",
+    "textoAlternativo": "Espaços. Sala Verde. Um dos espaços da Unidade Bueno, no Setor Bueno, em Goiânia.",
+    "endereco": "portal-uniaraguaia/unidades/"
+  }
+]

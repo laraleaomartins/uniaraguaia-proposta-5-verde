@@ -14,6 +14,7 @@ public sealed class PaginaInicialViewModel
         Catalogo = catalogo;
         Partes = partes;
         Noticias = conteudo.ListarNoticias();
+        Destaques = conteudo.ListarDestaques();
         Atalhos = conteudo.ListarAtalhos();
         FormasDeIngresso = conteudo.ListarFormasDeIngresso();
         DocumentosParaMatricula = conteudo.ListarDocumentosParaMatricula();
@@ -30,7 +31,8 @@ public sealed class PaginaInicialViewModel
 
     public CatalogoDeCursosViewModel Catalogo { get; }
     public PartesComunsDoSite Partes { get; }
-    public IReadOnlyList<Noticia> Noticias { get; }
+    public IReadOnlyList<Slide> Noticias { get; }
+    public IReadOnlyList<Slide> Destaques { get; }
     public IReadOnlyList<Atalho> Atalhos { get; }
     public IReadOnlyList<FormaDeIngresso> FormasDeIngresso { get; }
     public IReadOnlyList<string> DocumentosParaMatricula { get; }

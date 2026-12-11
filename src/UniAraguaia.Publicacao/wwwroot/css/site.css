@@ -227,11 +227,11 @@ html{scroll-padding-top:92px}
 .bt .i{transition:transform .25s var(--ease)}.bt:hover .i{transform:translateX(4px)}
 /* fotos das seções: aproximação suave enquanto passam pela tela (sem script) */
 @supports (animation-timeline:view()){
- .ft img:not(.foto-predio),.slides img,.mosaico img{animation:passa linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+ .ft img:not(.foto-predio),.mosaico img{animation:passa linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
  @keyframes passa{from{transform:scale(1.12)}to{transform:scale(1)}}
 }
 @media(prefers-reduced-motion:reduce){
- .cab .cab-in>a:first-child img,.foto-predio,.selo-flut,.selo-b::before,.brilho::after,.progresso,.ft img,.slides img,.mosaico img{animation:none!important}
+ .cab .cab-in>a:first-child img,.foto-predio,.selo-flut,.selo-b::before,.brilho::after,.progresso,.ft img,.mosaico img{animation:none!important}
  .cascata>*{opacity:1;transform:none}.cascata.vis>*{animation:none}
  .bt,.bt .i{transition:none}
 }
@@ -298,47 +298,60 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
 
 
 /* ===== setas do carrossel "Viva a UniAraguaia" ===== */
+/* ===== carrossel "Viva a UniAraguaia" ===== */
+.slides{position:relative;margin-top:4px}.slides-trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px}.slides-trilho::-webkit-scrollbar{display:none}
+.slide{flex:0 0 88%;scroll-snap-align:center;background:#fff;border:1px solid var(--linha);border-radius:var(--r-folha) var(--r-sm) var(--r-folha) var(--r-sm);overflow:hidden}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:var(--slide-destaques-proporcao);object-fit:contain}
+.slides-pontos{display:flex;gap:6px;justify-content:center;margin-top:16px}.slides-pontos button{width:28px;height:5px;border-radius:3px;border:0;padding:0;background:var(--linha);overflow:hidden;position:relative}
+.slides-pontos button::before{content:"";position:absolute;inset:0;background:var(--verde);transform:scaleX(0);transform-origin:left}
+.slides-pontos button[aria-current=true]::before{animation:barra 6s linear both}.slides-pontos button::after{content:"";position:absolute;inset:-18px -4px}
+@media(min-width:900px){.slide{flex-basis:46%}}
 .slides-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px}
 .slides-nav .slides-pontos{margin-top:0}
 .slides-seta{width:44px;height:44px;flex:none;border-radius:50%;border:1.5px solid var(--verde);background:#fff;color:var(--verde);display:grid;place-items:center;cursor:pointer;transition:transform .2s var(--ease),background .2s}
 .slides-seta .i{width:22px;height:22px}
 .slides-seta:hover{background:var(--verde-cl)}
 .slides-seta:active{transform:scale(.92)}
+.slides.palco{overflow-x:clip;padding:10px 0 6px}
+.palco .slides-trilho{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.palco .slides-trilho{display:grid;overflow:visible;margin:0;padding:0;scroll-snap-type:none;touch-action:pan-y;user-select:none}
+.palco .slide{grid-area:1/1;justify-self:center;width:80%;transition:transform .7s var(--ease),opacity .5s,filter .5s,box-shadow .5s}
+.palco .slide[data-lugar=centro]{z-index:3;box-shadow:0 26px 54px rgba(3,58,32,.2)}
+.palco .slide[data-lugar=esquerda],.palco .slide[data-lugar=direita]{z-index:2;opacity:.5;filter:saturate(.6);cursor:pointer}
+.palco .slide[data-lugar=esquerda]{transform:translateX(-80%) scale(.84)}
+.palco .slide[data-lugar=direita]{transform:translateX(80%) scale(.84)}
+.palco .slide[data-lugar=esquerda]:hover,.palco .slide[data-lugar=direita]:hover{opacity:.78;filter:none}
+.palco .slide[data-lugar=fora]{z-index:1;transform:scale(.7);opacity:0;pointer-events:none}
+@media(min-width:900px){.palco .slide{width:52%}.palco .slide[data-lugar=esquerda]{transform:translateX(-66%) scale(.82)}.palco .slide[data-lugar=direita]{transform:translateX(66%) scale(.82)}}
+@media(prefers-reduced-motion:reduce){.palco .slide{transition:none}}
 
 /* ===== selo do MEC centralizado e usado onde se fala da nota 5 ===== */
 .selo-dest{justify-content:center}
 .selo-dest.sd-mec{margin:0 0 20px}
-.nt-t .selo-dest{justify-content:flex-start;margin:10px 0 12px}
-.nt-t .sd-med{width:76px}.nt-t .sd-med img{width:68px}
-.nt-t .sd-txt strong{font-size:26px}
-.nt-h3s{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
 .info9-selo{display:block;line-height:0}
 .info9-selo img{width:56px;height:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25))}
 
+/* ===== carrosséis de imagem: cada slide é uma imagem pronta (como trocar e as medidas: README) =====
+   proporção = largura/altura da imagem; a imagem encolhe inteira, sem cortar.
+   largura = o máximo que o carrossel de notícias ocupa em tela larga (com 16/9, 1280px dá 720px de altura). */
+:root{--slide-noticias-proporcao:16/9;--slide-noticias-largura:1280px;--slide-destaques-proporcao:16/9}
+.slide-link{display:block}
 /* ===== slider de notícias ===== */
-.nt{position:relative;margin:0;background:var(--noite)}
+.nt{position:relative;margin:0;padding-bottom:52px;background:var(--noite)}
 .nt-h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.nt-trilho{display:flex;margin:0;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;outline:none}
+.nt-trilho{display:flex;max-width:var(--slide-noticias-largura);margin:0 auto;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;outline:none}
 .nt-trilho::-webkit-scrollbar{display:none}
-.nt-s{position:relative;flex:0 0 100%;scroll-snap-align:start;height:min(72vh,460px);overflow:hidden}
-.nt-s>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.04);transition:transform 6s var(--ease)}
-.nt-s.on>img{transform:scale(1)}
-.nt-s::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,58,32,0) 30%,rgba(3,58,32,.88) 78%,rgba(3,58,32,.96))}
-.nt-t{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:20px 20px 46px;color:#fff;max-width:760px}
-.nt-ch{font:700 .72rem/1 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--laranja)}
-.nt-t h3{font:800 clamp(1.5rem,5.4vw,2.6rem)/1.08 var(--f-tit);margin:10px 0 8px;color:#fff}
-.nt-t p{margin:0 0 14px;font-size:1rem;line-height:1.45;color:rgba(255,255,255,.9)}
-.nt-bt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:12px;background:var(--laranja);color:#1a1a1a;font:700 .95rem/1 var(--f-ui);text-decoration:none}
-.nt-bt .i{width:18px;height:18px}
-.nt-seta{position:absolute;top:50%;z-index:2;width:44px;height:44px;margin-top:-22px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:var(--verde);display:none;place-items:center;cursor:pointer}
+.nt-s{flex:0 0 100%;scroll-snap-align:start}
+.nt-s img{display:block;width:100%;height:auto;aspect-ratio:var(--slide-noticias-proporcao);object-fit:contain}
+.nt-seta{position:absolute;bottom:6px;z-index:2;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:var(--verde);display:none;place-items:center;cursor:pointer}
 .nt-seta .i{width:22px;height:22px}
-.nt-ant{left:16px}.nt-prox{right:16px}
-.nt-pts{position:absolute;left:0;right:0;bottom:16px;z-index:2;display:flex;justify-content:center;gap:4px}
+.nt-ant{left:calc(50% - 150px)}.nt-prox{right:calc(50% - 150px)}
+.nt-pts{position:absolute;left:0;right:0;bottom:12px;z-index:2;display:flex;justify-content:center;gap:4px}
 .nt-p{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
 .nt-p::before{content:"";width:8px;height:8px;border-radius:8px;background:rgba(255,255,255,.55);transition:transform .3s var(--ease),background .3s}
 .nt-p[aria-current]::before{background:var(--laranja);transform:scaleX(2.4)}
-@media(min-width:900px){.nt-s{height:520px}.nt-s>img{left:42%;width:58%}.nt-s::after{background:linear-gradient(90deg,var(--noite) 42%,rgba(3,58,32,0) 52%)}.nt-t{top:0;right:auto;width:42%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:40px 40px 56px 84px}.nt-seta{display:grid;top:auto;bottom:14px;margin:0;width:40px;height:40px}.nt-ant{left:84px}.nt-prox{left:132px;right:auto}.nt-pts{justify-content:flex-start;left:184px;right:auto;bottom:20px}}
-@media(prefers-reduced-motion:reduce){.nt-trilho{scroll-behavior:auto}.nt-s>img{transition:none;transform:none}}
+@media(min-width:900px){.nt-seta{display:grid}}
+@media(prefers-reduced-motion:reduce){.nt-trilho{scroll-behavior:auto}}
 /* cartão grande de informações, logo depois do topo */
 .info9{padding:28px 16px 8px}
 .info9-in{max-width:1180px;margin:0 auto;position:relative;overflow:hidden;color:#fff;border-radius:28px 10px 28px 10px;padding:28px 22px;
@@ -508,28 +521,6 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
 /* ===== bandeira ao lado de "UniAraguaia USA" (acesso rápido, menu e rodapé) ===== */
 .bandeira{width:24px;height:auto;flex:none;border-radius:3px;margin-left:8px;vertical-align:middle;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
 .at-trilho a .bandeira{margin-left:2px}
-
-/* ===== notícia em destaque: Vestibular 2027 ===== */
-.nt-vest::after{background:linear-gradient(180deg,rgba(3,58,32,.25) 0%,rgba(3,58,32,.88) 58%,var(--noite) 100%)}
-.nt-vest::before{content:"";position:absolute;right:-25%;bottom:-35%;width:90%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(243,119,32,.5),rgba(243,119,32,0) 62%);z-index:1;pointer-events:none;animation:nt-brilho 7s ease-in-out infinite alternate}
-.nt-num{display:none;position:absolute;right:12px;top:10px;z-index:1;font:800 clamp(5.5rem,30vw,9rem)/.85 var(--f-tit);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.42);pointer-events:none;animation:nt-entra 1.1s var(--ease) both}
-.nt-vest .nt-t{z-index:2}
-.nt-vest .nt-ch{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:var(--laranja);color:#fff}
-.nt-vest .nt-ch::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;animation:nt-pulso 1.8s infinite}
-.nt-vest h3{font-size:clamp(1.9rem,7vw,3.2rem)}
-.nt-tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 16px;padding:0}
-.nt-tags li{font:600 .78rem/1 var(--f-ui);color:#fff;padding:8px 11px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
-@keyframes nt-pulso{0%{box-shadow:0 0 0 0 rgba(255,255,255,.75)}70%{box-shadow:0 0 0 9px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
-@keyframes nt-brilho{to{transform:translate(-10%,-8%) scale(1.12)}}
-@keyframes nt-entra{from{opacity:0;transform:translateY(28px)}}
-@media(min-width:900px){
-.nt-vest>img{object-position:40% 35%}
-.nt-vest::after{background:linear-gradient(90deg,var(--noite) 42%,rgba(3,58,32,.55) 50%,rgba(3,58,32,0) 64%),linear-gradient(0deg,rgba(3,58,32,.75),rgba(3,58,32,0) 45%)}
-.nt-vest::before{right:auto;left:-14%;bottom:-70%;width:48%;opacity:.7}
-.nt-num{display:block;top:auto;right:5%;bottom:40px;font-size:10.5rem;line-height:.8;color:#fff;-webkit-text-stroke:0;text-shadow:0 10px 40px rgba(3,58,32,.55);z-index:2}
-.nt-num::after{content:"";display:block;height:8px;margin-top:14px;border-radius:8px;background:linear-gradient(90deg,var(--laranja),var(--ouro))}
-}
-@media(prefers-reduced-motion:reduce){.nt-vest::before,.nt-num,.nt-vest .nt-ch::before{animation:none}}
 
 /* ===== Acesso rápido em grade: colunas de mesma largura, sem cartão sobrando sozinho ===== */
 .at-trilho{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;overflow:visible;padding:0 16px 10px}

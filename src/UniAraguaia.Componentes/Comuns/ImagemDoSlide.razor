@@ -1,0 +1,18 @@
+@* A imagem de um slide de carrossel. Com endereço, a imagem inteira vira link; sem endereço, é só a imagem. *@
+@if (Slide.TemLink)
+{
+    <LinkDoSite Link="Slide.Link" Classe="slide-link">@Imagem</LinkDoSite>
+}
+@if (!Slide.TemLink)
+{
+    @Imagem
+}
+
+@code {
+    [Parameter, EditorRequired] public Slide Slide { get; set; } = default!;
+
+    /// <summary>"lazy" para a imagem só carregar quando for aparecer; vazio para carregar na hora.</summary>
+    [Parameter] public string? Carregamento { get; set; }
+
+    private RenderFragment Imagem => @<img src="@Slide.Imagem" alt="@Slide.TextoAlternativo" width="1600" height="900" loading="@Carregamento">;
+}

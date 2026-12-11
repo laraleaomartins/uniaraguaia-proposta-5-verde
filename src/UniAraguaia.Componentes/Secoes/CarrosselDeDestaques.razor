@@ -1,0 +1,28 @@
+@* "Viva a UniAraguaia": uma imagem pronta por cartão (ver README), um cartão no centro e os vizinhos nas laterais, com setas e bolinhas (o palco é montado pelo site.js). *@
+<section class="sec" aria-labelledby="h-dest">
+    <CabecalhoDaSecao Chapeu="@Textos.DestaquesChapeu" Titulo="@Textos.DestaquesTitulo" IdDoTitulo="h-dest" />
+    <div class="slides">
+        <div class="slides-trilho">
+            @foreach (var (destaque, posicao) in Destaques.ComPosicao())
+            {
+                <article class="slide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Destaques.Count)">
+                    <ImagemDoSlide Slide="destaque" Carregamento="lazy" />
+                </article>
+            }
+        </div>
+        <div class="slides-nav">
+            <button type="button" class="slides-seta" data-dir="-1" aria-label="@Textos.DestaqueAnterior"><Icone Nome="anterior" /></button>
+            <div class="slides-pontos">
+                @for (var numero = 1; numero <= Destaques.Count; numero++)
+                {
+                    <button type="button" aria-label="@string.Format(Textos.DestaqueNumero, numero)"></button>
+                }
+            </div>
+            <button type="button" class="slides-seta" data-dir="1" aria-label="@Textos.DestaqueProximo"><Icone Nome="proximo" /></button>
+        </div>
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<Slide> Destaques { get; set; } = [];
+}

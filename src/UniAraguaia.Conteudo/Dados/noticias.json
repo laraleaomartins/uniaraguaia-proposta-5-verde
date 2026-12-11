@@ -1,69 +1,27 @@
 [
   {
-    "imagem": "img/noticias/fachada-vestibular.webp",
-    "textoAlternativo": "Prédio da UniAraguaia na Avenida T-10, com a fachada branca e verde e o letreiro UniAraguaia Centro Universitário no alto, sob céu azul",
-    "chapeu": "Vestibular 2027",
-    "titulo": "Inscrições abertas",
-    "resumo": "Quatro formas de entrar na UniAraguaia. Escolha o curso e faça sua inscrição on-line, em poucos minutos.",
-    "acao": {
-      "texto": "Escolher meu curso",
-      "endereco": "#cursos"
-    },
-    "usaSeloMec": false,
-    "numeroEmDestaque": "2027",
-    "etiquetas": [
-      "Inscrição simplificada",
-      "Nota do ENEM",
-      "Transferência",
-      "Portador de diploma"
-    ]
+    "imagem": "img/carrossel-noticias/vestibular-2027.webp",
+    "textoAlternativo": "Vestibular 2027. Inscrições abertas. Quatro formas de entrar na UniAraguaia. Escolha o curso e faça sua inscrição on-line, em poucos minutos. Inscrição simplificada, Nota do ENEM, Transferência, Portador de diploma.",
+    "endereco": "#cursos"
   },
   {
-    "imagem": "img/noticias/fachada-letreiro.webp",
-    "textoAlternativo": "Fachada da UniAraguaia com o letreiro verde Centro Universitário, na Avenida T-10",
-    "chapeu": "MEC",
-    "titulo": "Conceito 5: a nota máxima do MEC",
-    "resumo": "O único centro universitário de Goiânia com a nota máxima indicada pelo MEC.",
-    "acao": {
-      "texto": "Ver no e-MEC",
-      "endereco": "#h-emecf"
-    },
-    "usaSeloMec": true
+    "imagem": "img/carrossel-noticias/mec-conceito-5.webp",
+    "textoAlternativo": "MEC. Conceito 5: a nota máxima do MEC. O único centro universitário de Goiânia com a nota máxima indicada pelo MEC.",
+    "endereco": "#h-emecf"
   },
   {
-    "imagem": "img/noticias/biblioteca-corredor.webp",
-    "textoAlternativo": "Corredor do acervo da biblioteca, com estantes cheias de livros dos dois lados",
-    "chapeu": "Pesquisa",
-    "titulo": "Jornada de Iniciação Científica",
-    "resumo": "Desde os primeiros períodos, os estudantes elaboram resumos e apresentam trabalhos com o professor orientador.",
-    "acao": {
-      "texto": "Saiba mais",
-      "endereco": "portal-uniaraguaia/jornada-cientifica/"
-    },
-    "usaSeloMec": false
+    "imagem": "img/carrossel-noticias/jornada-cientifica.webp",
+    "textoAlternativo": "Pesquisa. Jornada de Iniciação Científica. Desde os primeiros períodos, os estudantes elaboram resumos e apresentam trabalhos com o professor orientador.",
+    "endereco": "portal-uniaraguaia/jornada-cientifica/"
   },
   {
-    "imagem": "img/noticias/biblioteca-estantes.webp",
-    "textoAlternativo": "Estantes da biblioteca com livros de vários cursos",
-    "chapeu": "Biblioteca",
-    "titulo": "Biblioteca Carmo Bernardes e Minha Biblioteca",
-    "resumo": "Acervo físico na Unidade Bueno e biblioteca digital para os alunos.",
-    "acao": {
-      "texto": "Conhecer a biblioteca",
-      "endereco": "portal-uniaraguaia/biblioteca-carmo-bernardes/"
-    },
-    "usaSeloMec": false
+    "imagem": "img/carrossel-noticias/biblioteca.webp",
+    "textoAlternativo": "Biblioteca. Biblioteca Carmo Bernardes e Minha Biblioteca. Acervo físico na Unidade Bueno e biblioteca digital para os alunos.",
+    "endereco": "portal-uniaraguaia/biblioteca-carmo-bernardes/"
   },
   {
-    "imagem": "img/noticias/atendimento-corredor.webp",
-    "textoAlternativo": "Corredor de atendimento com paredes laranja e verde e placas indicando secretaria, financeiro e matrículas",
-    "chapeu": "Atendimento",
-    "titulo": "Secretaria, financeiro e matrículas",
-    "resumo": "Atendimento presencial na Unidade Bueno, Segunda a sexta, das 8h às 21h · Sábado, das 8h às 12h.",
-    "acao": {
-      "texto": "Como chegar",
-      "endereco": "https://www.google.com/maps/search/?api=1&query=UniAraguaia+Av.+T-10+1047+Setor+Bueno+Goi%C3%A2nia"
-    },
-    "usaSeloMec": false
+    "imagem": "img/carrossel-noticias/atendimento.webp",
+    "textoAlternativo": "Atendimento. Secretaria, financeiro e matrículas. Atendimento presencial na Unidade Bueno, Segunda a sexta, das 8h às 21h · Sábado, das 8h às 12h.",
+    "endereco": "https://www.google.com/maps/search/?api=1&query=UniAraguaia+Av.+T-10+1047+Setor+Bueno+Goi%C3%A2nia"
   }
 ]
