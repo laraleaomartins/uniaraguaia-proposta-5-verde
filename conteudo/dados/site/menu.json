@@ -54,11 +54,11 @@
       },
       {
         "texto": "FIES",
-        "endereco": "http://sisfiesportal.mec.gov.br/"
+        "endereco": "https://sisfiesportal.mec.gov.br/"
       },
       {
         "texto": "PROUNI",
-        "endereco": "http://prouniportal.mec.gov.br/"
+        "endereco": "https://prouniportal.mec.gov.br/"
       },
       {
         "texto": "Unidades e polos",

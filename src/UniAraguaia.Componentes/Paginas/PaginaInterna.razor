@@ -1,6 +1,6 @@
 @using UniAraguaia.Dominio.Paginas
 @* Uma página interna (Quem somos, um curso, a Ouvidoria...): o texto do site oficial, com o visual da proposta. *@
-<MolduraDoSite Partes="Pagina.Partes" Titulo="@Titulo" Raiz="@Conteudo.CaminhoAteARaiz" ClasseDoCorpo="pi" IdDoPrincipal="conteudo" EnderecoDoPrincipal="@EnderecoDoPrincipal">
+<MolduraDoSite Partes="Pagina.Partes" Titulo="@Titulo" Descricao="@Pagina.Resumo" Raiz="@Conteudo.CaminhoAteARaiz" ClasseDoCorpo="pi" IdDoPrincipal="conteudo" EnderecoDoPrincipal="@EnderecoDoPrincipal">
     <section class="@ClasseDoHeroi" data-observa>
         <span class="pi-folha" aria-hidden="true"></span>
         <nav class="pi-trilha a vis" aria-label="@Textos.TrilhaRotulo">
@@ -88,7 +88,7 @@
         }
     }
 
-    private string Titulo => string.Format(Textos.PaginaInternaTitulo, Conteudo.Titulo);
+    private string Titulo => string.Format(Textos.PaginaInternaTitulo, Pagina.TituloDaAba);
 
     private static string ClasseDaAcao(int posicao) => ClassesDasAcoes[Math.Min(posicao, ClassesDasAcoes.Length - 1)];
 }
