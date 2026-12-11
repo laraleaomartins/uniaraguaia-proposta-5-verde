@@ -283,7 +283,13 @@
     <value>Mantida pela Sociedade de Educação e Cultura de Goiás, CNPJ 00.140.831/0001-69.</value>
   </data>
   <data name="RodapeCredito" xml:space="preserve">
-    <value>Desenvolvido por Lara Leão Martins</value>
+    <value>Desenvolvido por</value>
+  </data>
+  <data name="RodapeCreditoNome" xml:space="preserve">
+    <value>Lara Leão Martins</value>
+  </data>
+  <data name="RodapeCreditoWhatsApp" xml:space="preserve">
+    <value>https://wa.me/5562982615252?text=Ol%C3%A1%21%20Gostaria%20de%20desenvolver%20um%20site%3F%20Conte%20um%20pouco%20sobre%20sua%20ideia%20e%20o%20que%20voc%C3%AA%20precisa.%20Vamos%20conversar%21</value>
   </data>
   <data name="RodapeApresentacao" xml:space="preserve">
     <value>Centro universitário com conceito 5 no MEC, no Setor Bueno, em Goiânia, desde {0}.</value>

@@ -62,7 +62,7 @@
                     <small>@Textos.RodapeParceira</small>
                 </span>
             </div>
-            <p class="rod-base">@Textos.RodapeDireitos<br>@Textos.RodapeMantenedora<br>@Textos.RodapeCredito</p>
+            <p class="rod-base">@Textos.RodapeDireitos<br>@Textos.RodapeMantenedora<br>@Textos.RodapeCredito <LinkDoSite Link="Credito" Classe="rb-credito" /></p>
         </div>
     </div>
 </footer>
@@ -73,4 +73,6 @@
     [Parameter, EditorRequired] public IReadOnlyList<GrupoDeLinks> Colunas { get; set; } = [];
 
     private Link ComoChegar => new(Textos.RodapeComoChegar, Instituicao.Mapa);
+
+    private static Link Credito => new(Textos.RodapeCreditoNome, Textos.RodapeCreditoWhatsApp);
 }

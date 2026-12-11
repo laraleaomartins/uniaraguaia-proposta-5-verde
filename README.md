@@ -147,7 +147,7 @@ O site só mostra a imagem e, se houver endereço, faz a imagem inteira virar li
 
 | Carrossel | Pasta das imagens | Lista dos slides | Tamanho da imagem |
 |---|---|---|---|
-| Notícias (logo abaixo do topo) | `src/UniAraguaia.Publicacao/wwwroot/img/carrossel-noticias/` | `src/UniAraguaia.Conteudo/Dados/noticias.json` | **1600 × 900 px** (formato 16:9) |
+| Notícias (logo abaixo do topo) | `src/UniAraguaia.Publicacao/wwwroot/img/carrossel-noticias/` (computador) e `.../carrossel-noticias/celular/` (celular) | `src/UniAraguaia.Conteudo/Dados/noticias.json` | **1920 × 700 px** no computador e **1600 × 900 px** (16:9) no celular |
 | "Viva a UniAraguaia" | `src/UniAraguaia.Publicacao/wwwroot/img/carrossel-destaques/` | `src/UniAraguaia.Conteudo/Dados/destaques.json` | **1600 × 900 px** (formato 16:9) |
 
 Cada slide, no `.json`, tem três campos:
@@ -166,16 +166,18 @@ Cada slide, no `.json`, tem três campos:
 
 A ordem dos slides é a ordem do `.json`. Para tirar um slide, apague o bloco dele; para pôr um novo, copie um bloco e troque os três campos.
 
+**Notícias têm duas artes por slide.** A larga (1920 × 700) aparece no computador; a de celular (1600 × 900, mesmo conteúdo arrumado em 16:9) aparece em telas de até 899 px, onde a larga ficaria baixa demais para ler. No `noticias.json`, a larga vai em `imagem` e a de celular em `imagemCelular`. Sem `imagemCelular`, o celular mostra a larga mesmo.
+
 **A imagem nunca é cortada.** No celular ela encolhe inteira, então o texto desenhado nela fica menor: use letras grandes (título com pelo menos 70 px de altura na imagem de 1600 × 900) e deixe uma margem de uns 60 px nas bordas.
 
 **Para usar outro formato de imagem** (por exemplo, 4:3 ou 21:9), mude as variáveis no começo do bloco "carrosséis de imagem" do `src/UniAraguaia.Publicacao/wwwroot/css/site.css`:
 
 ```css
-:root{--slide-noticias-proporcao:16/9;--slide-noticias-largura:1280px;--slide-destaques-proporcao:16/9}
+:root{--slide-noticias-proporcao:1920/700;--slide-noticias-proporcao-celular:16/9;--slide-noticias-largura:1920px;--slide-noticias-reserva:180px;--slide-destaques-proporcao:16/9}
 ```
 
 - `--slide-noticias-proporcao` e `--slide-destaques-proporcao`: largura/altura das imagens de cada carrossel. Com imagens de 1600 × 1200, por exemplo, use `4/3`. Todas as imagens de um mesmo carrossel devem ter o mesmo formato.
-- `--slide-noticias-largura`: o máximo de largura que o carrossel de notícias ocupa numa tela grande. Com 16:9, 1280px dá 720px de altura. Aumente para ele ficar maior, diminua para ficar menor.
+- `--slide-noticias-largura`: o máximo de largura que o carrossel de notícias ocupa numa tela grande. Com 1920/700, 1920px dá 700px de altura. Numa tela mais baixa, o carrossel encolhe para as setas aparecerem sem rolar (`--slide-noticias-reserva` é o espaço do topo da página mais a barra das setas). Aumente para ele ficar maior, diminua para ficar menor.
 
 Os carrosséis passam sozinhos a cada 6 segundos e param quando a pessoa toca neles. O tempo fica no `src/UniAraguaia.Publicacao/wwwroot/js/site.js` (o número `6000`, em milésimos de segundo).
 

@@ -1,4 +1,5 @@
-@* A imagem de um slide de carrossel. Com endereço, a imagem inteira vira link; sem endereço, é só a imagem. *@
+@* A imagem de um slide de carrossel. Com endereço, a imagem inteira vira link; sem endereço, é só a imagem.
+   Com versão de celular, telas estreitas (até 899px) recebem essa versão, de 1600 × 900. *@
 @if (Slide.TemLink)
 {
     <LinkDoSite Link="Slide.Link" Classe="slide-link">@Imagem</LinkDoSite>
@@ -14,5 +15,20 @@
     /// <summary>"lazy" para a imagem só carregar quando for aparecer; vazio para carregar na hora.</summary>
     [Parameter] public string? Carregamento { get; set; }
 
-    private RenderFragment Imagem => @<img src="@Slide.Imagem" alt="@Slide.TextoAlternativo" width="1600" height="900" loading="@Carregamento">;
+    /// <summary>Largura e altura, em pixels, das imagens deste carrossel (ex.: 1920 e 700).</summary>
+    [Parameter, EditorRequired] public int Largura { get; set; }
+
+    [Parameter, EditorRequired] public int Altura { get; set; }
+
+    private RenderFragment Imagem => @<picture>@VersaoDeCelular()<img src="@Slide.Imagem" alt="@Slide.TextoAlternativo" width="@Largura" height="@Altura" loading="@Carregamento"></picture>;
+
+    private RenderFragment VersaoDeCelular()
+    {
+        if (!Slide.TemImagemCelular)
+        {
+            return _ => { };
+        }
+
+        return @<source media="(max-width: 899px)" srcset="@Slide.ImagemCelular" width="1600" height="900">;
+    }
 }

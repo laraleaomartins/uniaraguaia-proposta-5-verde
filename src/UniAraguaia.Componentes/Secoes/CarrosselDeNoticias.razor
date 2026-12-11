@@ -5,7 +5,7 @@
         @foreach (var (noticia, posicao) in Noticias.ComPosicao())
         {
             <li class="nt-s" id="nt-@posicao" aria-roledescription="@Textos.NoticiasSlide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Noticias.Count)">
-                <ImagemDoSlide Slide="noticia" Carregamento="@CarregamentoDa(posicao)" />
+                <ImagemDoSlide Slide="noticia" Largura="1920" Altura="700" Carregamento="@CarregamentoDa(posicao)" />
             </li>
         }
     </ul>

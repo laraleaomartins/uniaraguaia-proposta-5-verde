@@ -490,9 +490,19 @@ namespace UniAraguaia.Componentes.Recursos {
         public static string RodapeMantenedora => ResourceManager.GetString("RodapeMantenedora", resourceCulture)!;
 
         /// <summary>
-        ///   Desenvolvido por Lara Leão Martins
+        ///   Desenvolvido por
         /// </summary>
         public static string RodapeCredito => ResourceManager.GetString("RodapeCredito", resourceCulture)!;
+
+        /// <summary>
+        ///   Lara Leão Martins
+        /// </summary>
+        public static string RodapeCreditoNome => ResourceManager.GetString("RodapeCreditoNome", resourceCulture)!;
+
+        /// <summary>
+        ///   Link do WhatsApp da desenvolvedora, com a mensagem já escrita
+        /// </summary>
+        public static string RodapeCreditoWhatsApp => ResourceManager.GetString("RodapeCreditoWhatsApp", resourceCulture)!;
 
         /// <summary>
         ///   Centro universitário com conceito 5 no MEC, no Setor Bueno, em Goiânia, desde {0}.
