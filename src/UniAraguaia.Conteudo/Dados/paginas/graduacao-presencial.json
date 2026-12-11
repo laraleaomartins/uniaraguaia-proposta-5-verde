@@ -11,7 +11,8 @@
       "tipo": "imagem",
       "src": "https://www.uniaraguaia.edu.br/cdn/files/slider/UniAraguaia-Cursos-2026-2027-A.png",
       "alt": "UniAraguaia - INSCREVA-SE - Processo Seletivo",
-      "link": "portal-uniaraguaia/processo-seletivo/"
+      "link": "portal-uniaraguaia/processo-seletivo/",
+      "larga": true
     },
     {
       "tipo": "imagem",

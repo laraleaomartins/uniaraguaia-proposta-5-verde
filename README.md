@@ -264,7 +264,7 @@ Cada página tem:
   - `titulo`: um subtítulo;
   - `texto`: um parágrafo;
   - `lista`: uma lista de itens;
-  - `imagem`: uma imagem (com o texto alternativo e, se quiser, um link);
+  - `imagem`: uma imagem (com o texto alternativo e, se quiser, um link). Para uma faixa larga, como o banner do vestibular na página de graduação presencial, acrescente `"larga": true`: a imagem sai da coluna do texto e ocupa até 1200 px;
   - `link` e `botao`: um link ou um botão;
   - `tabela`: uma tabela;
   - `matriz`: a matriz curricular (disciplinas por período);

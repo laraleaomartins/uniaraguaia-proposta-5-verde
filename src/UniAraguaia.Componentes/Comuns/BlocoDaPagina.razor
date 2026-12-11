@@ -32,10 +32,10 @@
         </ul>
         break;
     case BlocoDeImagem { Link: not null } imagem:
-        <figure class="pi-img a"><a href="@imagem.Link"><img src="@imagem.Src" alt="@imagem.Alt" loading="lazy"></a></figure>
+        <figure class="@ClasseDaFigura(imagem)"><a href="@imagem.Link"><img src="@imagem.Src" alt="@imagem.Alt" loading="lazy"></a></figure>
         break;
     case BlocoDeImagem imagem:
-        <figure class="pi-img a"><img src="@imagem.Src" alt="@imagem.Alt" loading="lazy"></figure>
+        <figure class="@ClasseDaFigura(imagem)"><img src="@imagem.Src" alt="@imagem.Alt" loading="lazy"></figure>
         break;
     case BlocoDeBotao botao:
         <p class="a"><LinkDoSite Link="new Link(botao.Texto, botao.Endereco)" Classe="bt bt-l">@if (LinkDeWhatsApp.Eh(botao.Endereco))
@@ -99,4 +99,11 @@
 
     /// <summary>Endereço da página no site oficial: é para lá que vai o formulário sem destino próprio.</summary>
     [Parameter, EditorRequired] public string EnderecoOficial { get; set; } = "";
+
+    /// <summary>A imagem marcada como larga sai da coluna do texto e ocupa até 1200 px.</summary>
+    private static string ClasseDaFigura(BlocoDeImagem imagem) => imagem.Larga switch
+    {
+        true => "pi-img pi-img-larga a",
+        false => "pi-img a",
+    };
 }
