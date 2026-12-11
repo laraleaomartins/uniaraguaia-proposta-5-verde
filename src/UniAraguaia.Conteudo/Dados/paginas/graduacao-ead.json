@@ -9,61 +9,61 @@
   "blocos": [
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-administracao-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-administracao.webp",
       "alt": "Administração - EaD - UniAraguaia",
       "link": "graduacao-ead/administracao/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-ciencias-contabeis-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-ciencias-contabeis.webp",
       "alt": "Ciências Contábeis - EaD - UniAraguaia",
       "link": "graduacao-ead/ciencias-contabeis/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-comercial-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-gestao-comercial-tecnologo.webp",
       "alt": "Gestão Comercial - EaD - UniAraguaia",
       "link": "graduacao-ead/gestao-comercial-tecnologo-ead/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-de-agronegocios-ead_.png",
+      "src": "img/cartoes-dos-cursos/ead-gestao-de-agronegocios-tecnologo.webp",
       "alt": "Gestão de Agronegócios - EaD - UniAraguaia",
       "link": "graduacao-ead/gestao-de-agronegocios-tecnologo-ead/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-de-recursos-humanos-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-gestao-de-recursos-humanos-tecnologo.webp",
       "alt": "Gestão de Recursos Humanos - EaD - UniAraguaia",
       "link": "graduacao-ead/gestao-de-recursos-humanos-tecnologo-ead/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-financeira-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-gestao-financeira-tecnologo.webp",
       "alt": "Gestão Financeira - EaD - UniAraguaia",
       "link": "graduacao-ead/gestao-financeira-tecnologo-ead/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-gestao-publica-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-gestao-publica-tecnologo.webp",
       "alt": "Gestão Pública - EaD - UniAraguaia",
       "link": "graduacao-ead/gestao-publica-tecnologo-ead/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-jornalismo-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-jornalismo.webp",
       "alt": "Jornalismo - EaD - UniAraguaia",
       "link": "graduacao-ead/jornalismo-ead/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-marketing-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-marketing-tecnologo.webp",
       "alt": "Marketing - EaD - UniAraguaia",
       "link": "graduacao-ead/marketing-tecnologo-ead/"
     },
     {
       "tipo": "imagem",
-      "src": "https://www.uniaraguaia.edu.br/graduacao-ead/img/home-ead/uniaraguaia-publicidade-e-propaganda-ead.jpg",
+      "src": "img/cartoes-dos-cursos/ead-publicidade-e-propaganda.webp",
       "alt": "Publicidade e Propaganda - EaD - UniAraguaia",
       "link": "graduacao-ead/publicidade-e-propaganda-ead/"
     },
