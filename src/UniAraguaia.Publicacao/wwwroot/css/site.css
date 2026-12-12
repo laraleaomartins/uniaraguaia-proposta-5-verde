@@ -507,6 +507,7 @@ img[alt^="Letreiro da UniAraguaia, Centro Universitário, no alto do prédio da 
 .rd-emec img{background:#fff;padding:4px;border-radius:8px;image-rendering:pixelated}
 .rd-gfe{display:inline-flex;flex-direction:column;align-items:center;gap:2px;padding:8px 14px;border-radius:14px;background:#fff;color:var(--t2)}
 .rd-gfe img{width:110px;height:auto}
+.rd-gfe small{opacity:1}
 /* barra fixa: ligar */
 .barra-fixa .bt.tel{width:52px;flex:none;padding:0!important;background:#fff;color:var(--verde);box-shadow:inset 0 0 0 1px var(--linha)}
 /* voltar ao topo */

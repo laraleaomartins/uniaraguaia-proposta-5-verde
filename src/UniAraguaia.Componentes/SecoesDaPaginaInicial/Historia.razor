@@ -8,7 +8,7 @@
         }
     </ol>
     <p class="hist-mais"><LinkDoSite Link="QuemSomos" Classe="bt bt-v">@QuemSomos.Texto <Icone Nome="seta" /></LinkDoSite></p>
-    <div class="hist-fotos" tabindex="0" aria-label="@Textos.HistoriaFotosRotulo">
+    <div class="hist-fotos" role="region" tabindex="0" aria-label="@Textos.HistoriaFotosRotulo">
         @foreach (var (foto, posicao) in Fotos.ComPosicao())
         {
             <figure style="--k:@posicao">
